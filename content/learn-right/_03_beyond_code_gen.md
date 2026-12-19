@@ -56,7 +56,47 @@ weight = 5
 **0:18 · Laugh line (1 click).**
 - "Every CS student knows this one. Garbage in, garbage out." Let the ball go in and come out.
 - Click: "That's old. With AI, it's garbage in, ten times garbage out." Let them laugh at the heap.
-- "AI doesn't clean up a lazy prompt. It scales it." So how do you stay on the 10× leverage side? Three stages: before code, while coding, and after code.
+- "AI doesn't clean up a lazy prompt. It scales it." ↓ Let's see what 10× garbage actually looks like in real life.
+{{% /note %}}
+
+---
+
+{{< slide class="tint" >}}
+
+<div class="stage" data-step-fragments>
+  <span class="bc-num in">WHAT 10× GARBAGE LOOKS LIKE</span>
+  <h2 class="t-mid in d1">Built in 2 minutes. <span class="mark" style="--md:0.65s;">Broken on Day 1.</span></h2>
+  <div class="split day1-split">
+    <div class="day1-prompt in d2">
+      <span class="day1-tag">ONE LAZY PROMPT</span>
+      <p class="day1-quote">“Build a registration site for our university event (100 seats).”</p>
+      <div class="day1-reply"><b>AI · 2 MINUTES LATER</b>“Done! Runs on your laptop. Looks great.”</div>
+    </div>
+    <div class="day1-fails">
+      <div class="day1-fail fragment" data-fragment-index="1">
+        <span class="day1-fail-tag">01 · LEAKED STUDENT DATA</span>
+        <p>Anyone opens the list and grabs every student’s phone number and email.</p>
+      </div>
+      <div class="day1-fail fragment" data-fragment-index="2">
+        <span class="day1-fail-tag">02 · OVERBOOKED</span>
+        <p>Two students click Register at the same second. 140 show up for 100 seats.</p>
+      </div>
+      <div class="day1-fail fragment" data-fragment-index="3">
+        <span class="day1-fail-tag">03 · CRASHES AT LAUNCH</span>
+        <p>Worked on your laptop for 1 user. Freezes the minute the link drops in WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+{{% note %}}
+**0:27 · Plain-English Day 1 failure (3 clicks).**
+- Zero intimidating code, 100% relatable to every student in this room.
+- Walk the prompt on the left: "Everyone here has seen AI build a demo in two minutes."
+- Click 1: leaked student data (anyone opens the attendee list).
+- Click 2: overbooked (two clicks at the exact same second, 140 show up for 100 seats).
+- Click 3: crashes the minute the link hits the WhatsApp group.
+- Bridge ↓: "How do you stop this before it happens? Three stages: before code, while coding, after code."
 {{% /note %}}
 
 ---
@@ -80,25 +120,25 @@ weight = 5
       </div>
     </div>
     <div class="wf-ex fragment">
-      <div class="wf-ex-head"><span>EXAMPLE · AID VOUCHER</span><span class="mono">/claim</span></div>
+      <div class="wf-ex-head"><span>EXAMPLE · EVENT APP</span><span class="mono">/register</span></div>
       <div class="wf-prompt-box">
         <span class="wf-tag">YOU → AI</span>
-        <p>“Before we code <code>POST /vouchers/{id}/claim</code>, what security holes and real-world edge cases should we handle?”</p>
+        <p>“Before we code <code>POST /events/{id}/register</code>, what security holes and real-world edge cases should we handle?”</p>
       </div>
       <div class="wf-checks">
         <span class="wf-tag is-mint">CAUGHT BEFORE LINE 1</span>
-        <div class="wf-check"><span>✓</span><span>Verify the voucher belongs to the current user (<code>403</code>)</span></div>
-        <div class="wf-check"><span>✓</span><span>Block shaky-network double-taps with an atomic DB update</span></div>
-        <div class="wf-check"><span>✓</span><span>Return <code>404</code> if the voucher ID does not exist</span></div>
+        <div class="wf-check"><span>✓</span><span>Lock the attendee list to event admins only (<code>403</code>)</span></div>
+        <div class="wf-check"><span>✓</span><span>Prevent overbooking with an atomic seat count in the DB</span></div>
+        <div class="wf-check"><span>✓</span><span>Return <code>404</code> if the event ID does not exist</span></div>
       </div>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**0:28 · Stage 1 of 3 (1 click for the /claim example).**
+**0:28 · Stage 1 of 3 (1 click for the /register example).**
 - Walk through the 3 general habits on the left first: challenge the design, list edge cases, write a short plan. Works for any feature.
-- Click for the right card: "Look what happens on a simple `/claim` endpoint for a community aid voucher. One question before line 1 catches ownership checks, slow-network double-taps, and missing IDs before any code exists."
+- Click for the right card: "Look what happens on a simple `/register` endpoint for our university event. One question before line 1 catches leaked student data, overbooking, and missing IDs before any code exists."
 {{% /note %}}
 
 ---
@@ -121,15 +161,15 @@ weight = 5
       </div>
     </div>
     <div class="wf-ex is-light fragment">
-      <div class="wf-ex-head"><span>EXAMPLE · AID VOUCHER</span><span class="mono">/claim</span></div>
+      <div class="wf-ex-head"><span>EXAMPLE · EVENT APP</span><span class="mono">/register</span></div>
       <div class="wf-compare is-bad">
         <span class="wf-tag is-red">LAZY PROMPT</span>
-        <p>“Write a claim-voucher endpoint.”</p>
-        <span class="wf-compare-out">Looks clean. Ships 2 silent bugs: no ownership check and double-claims on slow 3G.</span>
+        <p>“Write an event registration endpoint.”</p>
+        <span class="wf-compare-out">Looks clean. Ships leaked student data and overbooked seats.</span>
       </div>
       <div class="wf-compare is-good">
         <span class="wf-tag is-mint">GUIDED PROMPT</span>
-        <p>“Implement <code>/claim</code> using our auth check, atomic status update, and <code>VoucherRepo</code> pattern.”</p>
+        <p>“Implement <code>/register</code> using our auth check, atomic seat counter, and <code>EventRepo</code> pattern.”</p>
         <span class="wf-compare-out">Produces a clean, small diff that follows the plan.</span>
       </div>
     </div>
@@ -137,9 +177,9 @@ weight = 5
 </div>
 
 {{% note %}}
-**0:30 · Stage 2 of 3 (1 click for the /claim comparison).**
+**0:30 · Stage 2 of 3 (1 click for the /register comparison).**
 - This is the code generation step everyone knows, done properly: small chunks, feed it your repo rules, keep diffs small enough to actually read.
-- Click for the right card: contrast a lazy prompt (which looks clean but ships silent privacy and double-claim bugs) against a guided prompt grounded in the plan and repo conventions.
+- Click for the right card: contrast a lazy prompt (which looks clean but leaks data and overbooks seats) against a guided prompt grounded in the plan and repo conventions.
 {{% /note %}}
 
 ---
@@ -163,11 +203,11 @@ weight = 5
       </div>
     </div>
     <div class="wf-ex fragment">
-      <div class="wf-ex-head"><span>EXAMPLE · AID VOUCHER</span><span class="mono">run tests</span></div>
+      <div class="wf-ex-head"><span>EXAMPLE · EVENT APP</span><span class="mono">run tests</span></div>
       <div class="wf-tests">
-        <div class="wf-test"><span class="wf-pass">PASS</span><span>claim_otherFamilyVoucher_returns403()</span></div>
-        <div class="wf-test"><span class="wf-pass">PASS</span><span>claim_twoTapsOnSlow3G_claimsOnce()</span></div>
-        <div class="wf-test"><span class="wf-pass">PASS</span><span>claim_unknownVoucher_returns404()</span></div>
+        <div class="wf-test"><span class="wf-pass">PASS</span><span>attendeeList_nonAdmin_returns403()</span></div>
+        <div class="wf-test"><span class="wf-pass">PASS</span><span>register_lastSeatTwoClicks_booksOnce()</span></div>
+        <div class="wf-test"><span class="wf-pass">PASS</span><span>register_unknownEvent_returns404()</span></div>
       </div>
       <div class="wf-human">
         <span class="wf-human-badge">YOU</span>
@@ -249,7 +289,7 @@ weight = 5
     </div>
     <div class="own-art" aria-hidden="true">
       <div class="own-pr in d2">
-        <div class="own-pr-head"><span class="own-merged">Merged</span><span>PR #12 · claimVoucher.js</span></div>
+        <div class="own-pr-head"><span class="own-merged">Merged</span><span>PR #12 · register.js</span></div>
         <div class="own-row"><b>Author</b><span class="own-swap"><span class="own-was">AI</span><span class="own-you">You</span></span></div>
         <div class="own-row"><b>Approved by</b><span class="own-you is-late">You</span></div>
       </div>
@@ -268,7 +308,54 @@ weight = 5
 **The rule. Say it slowly and let it land.**
 - Git doesn't put the model's name on the commit. Watch the card: "AI" gets crossed out, and your name goes on it.
 - Then the pager goes off. "When it breaks at 3 AM, production pages *you*."
-- Bridge (→): "You might be thinking: 'I'm still a student, I don't have a production pager yet.' Good news: you don't need a job to start using AI like an engineer. You can start today, even outside code."
+- Bridge ↓: "Final checkpoint before we step outside code."
+{{% /note %}}
+
+---
+
+{{< slide class="navy" >}}
+
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip"></span><span class="pips-label">1 of 2 · CHECKPOINT 3</span></div>
+<div class="stage poll-stage" data-step-fragments>
+  <div class="poll-wrap is-right">
+    <div class="poll-card in">
+      <span class="poll-kicker">HABIT 05</span>
+      <p class="poll-statement">“Spend 10 minutes arguing with AI about what could break before line 1.”</p>
+      <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
+      <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
+    </div>
+    <div class="poll-foot">
+      <p class="poll-takeaway">The cheapest bug to fix is the one you never write.</p>
+    </div>
+  </div>
+</div>
+
+{{% note %}}
+**Checkpoint 3, Round 1 of 2 (1 click).** Wait for hands before slamming RIGHT. ↓
+{{% /note %}}
+
+---
+
+{{< slide class="navy" >}}
+
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pips-label">2 of 2 · CHECKPOINT 3</span></div>
+<div class="stage poll-stage" data-step-fragments>
+  <div class="poll-wrap is-wrong">
+    <div class="poll-card in">
+      <span class="poll-kicker">HABIT 06</span>
+      <p class="poll-statement">“Pick the trendiest mobile stack for a charity’s simple problem.”</p>
+      <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
+      <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
+    </div>
+    <div class="poll-foot">
+      <p class="poll-takeaway">Over-engineering dies after demo day. Simple tools survive.</p>
+    </div>
+  </div>
+</div>
+
+{{% note %}}
+**Checkpoint 3, Round 2 of 2 (1 click).** SIGHT twist! That brings the total poll to an even 3 WRONG / 3 RIGHT across the talk.
+- Bridge → Act 4: "You do not need a job to practice this mindset. You can start today, even outside code."
 {{% /note %}}
 
 {{% /section %}}

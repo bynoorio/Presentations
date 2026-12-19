@@ -16,7 +16,7 @@ weight = 4
 {{% note %}}
 **0:18 · New section door (10 sec).**
 - Let the room breathe after the real-world basics.
-- "Every day on LinkedIn you hear these five words like they're magic. Let's demystify them in plain words, following ONE real feature from a community aid-voucher app." ↓
+- "Every day on LinkedIn you hear these five words like they're magic. Let's demystify them in plain words, following ONE real feature from a student event registration app." ↓
 {{% /note %}}
 
 ---
@@ -40,11 +40,11 @@ weight = 4
     <div class="chat-demo in d4">
       <div class="chat-msg is-user">
         <span class="chat-who">You</span>
-        <p class="chat-body">Why is <code>claimVoucher()</code> crashing when a family clicks Claim?<span class="chat-paste">+ pasted 40 lines &amp; error</span></p>
+        <p class="chat-body">Why is <code>register()</code> crashing when a student submits the form?<span class="chat-paste">+ pasted 40 lines &amp; error</span></p>
       </div>
       <div class="chat-msg is-ai">
         <span class="chat-who">LLM</span>
-        <p class="chat-body">Line 4: <code>voucher</code> can be <code>null</code>. Check before reading <code>voucher.status</code>.</p>
+        <p class="chat-body">Line 4: <code>event</code> can be <code>null</code>. Check before reading <code>event.seatsLeft</code>.</p>
       </div>
       <div class="chat-limit">Stops here. It can only reply with text.</div>
     </div>
@@ -79,7 +79,7 @@ weight = 4
         <div class="mcp-wire"><span>MCP</span></div>
         <div class="mcp-ports">
           <div class="mcp-port"><b>GitHub</b><span>reads PR #12 &amp; diffs</span></div>
-          <div class="mcp-port"><b>Database</b><span>inspects the vouchers table</span></div>
+          <div class="mcp-port"><b>Database</b><span>inspects the events table</span></div>
           <div class="mcp-port"><b>Team Docs</b><span>reads project spec</span></div>
         </div>
       </div>
@@ -111,13 +111,13 @@ weight = 4
     <div class="stack-copy">
       <h2 class="t-huge"><span class="line"><span>Skills.</span></span></h2>
       <p class="stack-metaphor in d2">Your team’s saved playbook.</p>
-      <p class="t-lead in d3">A plain markdown file inside your repo with rules the AI has to follow every single time.</p>
+      <p class="t-lead in d3">Saved rules the AI follows every time. Start with Project Instructions in chat today, or an <code>AGENTS.md</code> file in your repo.</p>
     </div>
     <div class="skill-card in d4">
-      <div class="skill-bar"><span class="mono">AGENTS.md</span><span class="skill-pill">Repo rules</span></div>
+      <div class="skill-bar"><span class="mono">AGENTS.md</span><span class="skill-pill">Chat or Repo rules</span></div>
       <ul class="skill-list">
         <li><span class="skill-check">✓</span>Always write automated tests</li>
-        <li><span class="skill-check">✓</span>Check ownership on every endpoint</li>
+        <li><span class="skill-check">✓</span>Check permissions on every endpoint</li>
         <li><span class="skill-check">✓</span>Run the test suite before finishing</li>
         <li><span class="skill-check">✓</span>Keep PRs small &amp; readable</li>
       </ul>
@@ -127,7 +127,7 @@ weight = 4
 
 {{% note %}}
 **03 · Skills (30–40 sec).**
-- Instead of repeating the same instructions in every prompt, you save them once in a markdown file inside the repo (`AGENTS.md` or `SKILL.md`).
+- Instead of repeating the same instructions in every prompt, save them once. Today you can put them in ChatGPT or Claude **Project Instructions**, even before using an agent. Later, drop them into `AGENTS.md` or `SKILL.md` inside your repo.
 - Now every time AI touches your project, it knows your stack, your rules, and how to test. (We'll come back to writing a 10-line `AGENTS.md` tonight.)
 {{% /note %}}
 
@@ -148,7 +148,7 @@ weight = 4
       <p class="t-lead in d3">It edits files, runs commands, sees the error, and tries again in a loop until it passes.</p>
     </div>
     <div class="agent-loop in d4">
-      <div class="agent-step"><span class="agent-n">01</span><span>Edits <code>claimVoucher.js</code></span></div>
+      <div class="agent-step"><span class="agent-n">01</span><span>Edits <code>register.js</code></span></div>
       <div class="agent-step is-fail"><span class="agent-n">02</span><span>Runs tests → <b>1 test failed</b></span></div>
       <div class="agent-step"><span class="agent-n">03</span><span>Reads the error &amp; fixes the bug</span></div>
       <div class="agent-step is-pass"><span class="agent-n">04</span><span>Re-runs tests → <b>All green</b></span></div>
@@ -183,7 +183,7 @@ weight = 4
     <div class="shift-timeline in d4">
       <div class="shift-row">
         <span class="shift-time">11:00 PM</span>
-        <div class="shift-card"><b>You assign a ticket</b><span>“Build the claim-voucher endpoint + tests”</span></div>
+        <div class="shift-card"><b>You assign a ticket</b><span>“Build the event-registration endpoint + tests”</span></div>
       </div>
       <div class="shift-row">
         <span class="shift-time">02:14 AM</span>
@@ -209,28 +209,28 @@ weight = 4
 <div class="stage tight" data-step-fragments>
   <div class="bp-head">
     <h2 class="t-mid in">All five, <span class="mark" style="--md:0.55s;">one pull request.</span></h2>
-    <p class="t-small in d2">From a community app ticket to PR #12</p>
+    <p class="t-small in d2">From an event app ticket to PR #12</p>
   </div>
   <div class="bp-flow">
     <div class="bp-card fragment" data-fragment-index="1">
       <span class="bp-step">01 · Thinks</span>
       <b class="bp-name">LLM</b>
-      <p class="bp-ex">Understands the <code>claimVoucher</code> ticket</p>
+      <p class="bp-ex">Understands the <code>register</code> ticket</p>
     </div>
     <div class="bp-card fragment" data-fragment-index="2">
       <span class="bp-step">02 · Connects</span>
       <b class="bp-name">MCP</b>
-      <p class="bp-ex">Pulls the GitHub issue &amp; vouchers table</p>
+      <p class="bp-ex">Pulls the GitHub issue &amp; events table</p>
     </div>
     <div class="bp-card fragment" data-fragment-index="3">
       <span class="bp-step">03 · Follows rules</span>
       <b class="bp-name">Skills</b>
-      <p class="bp-ex">Reads <code>AGENTS.md</code>: ownership + tests</p>
+      <p class="bp-ex">Reads <code>AGENTS.md</code>: permissions + tests</p>
     </div>
     <div class="bp-card fragment" data-fragment-index="4">
       <span class="bp-step">04 · Runs the loop</span>
       <b class="bp-name">Agent</b>
-      <p class="bp-ex">Edits <code>claimVoucher.js</code> &amp; runs tests till green</p>
+      <p class="bp-ex">Edits <code>register.js</code> &amp; runs tests till green</p>
     </div>
     <div class="bp-card is-amber fragment" data-fragment-index="5">
       <span class="bp-step">05 · Opens PR #12</span>
@@ -250,10 +250,10 @@ weight = 4
 {{% note %}}
 **0:23 · The big picture · Six clicks (Space or ↓).**
 - Walk the ONE story left-to-right so the five words stop feeling like separate buzzwords:
-  1. **LLM** understands the `claimVoucher` ticket.
-  2. **MCP** connects to GitHub and the `vouchers` table so it has real context.
+  1. **LLM** understands the `register` ticket.
+  2. **MCP** connects to GitHub and the `events` table so it has real context.
   3. **Skills** (`AGENTS.md`) enforce your team's rules.
-  4. **Agent** edits `claimVoucher.js` and runs tests until green.
+  4. **Agent** edits `register.js` and runs tests until green.
   5. **Autonomous** opens PR #12 while you sleep.
   6. **Click 6:** And sitting underneath all five? **Real-World Basics**, because **you** are the one who opens PR #12, reads the diff, and decides whether it ships.
 {{% /note %}}
@@ -312,7 +312,54 @@ weight = 4
 - This is the exact muscle that unlocks the top three.
 - Every layer we just saw, from LLMs to overnight agents, creates more code for *you* to read.
 - Weekly habit: open one file you didn't write and explain what it does in five lines, out loud.
-- Bridge →: "Now let's see why your habits matter so much. Because AI is a multiplier."
+- Bridge ↓: "Before we move on, Checkpoint 2. Two quick habits."
+{{% /note %}}
+
+---
+
+{{< slide class="navy" >}}
+
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip"></span><span class="pips-label">1 of 2 · CHECKPOINT 2</span></div>
+<div class="stage poll-stage" data-step-fragments>
+  <div class="poll-wrap is-wrong">
+    <div class="poll-card in">
+      <span class="poll-kicker">HABIT 03</span>
+      <p class="poll-statement">“Copy AI’s code the moment all your tests turn green.”</p>
+      <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
+      <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
+    </div>
+    <div class="poll-foot">
+      <p class="poll-takeaway">Green tests mean it ran, not that it is safe or that you own it.</p>
+    </div>
+  </div>
+</div>
+
+{{% note %}}
+**Checkpoint 2, Round 1 of 2 (1 click).** Wait for hands before slamming WRONG. Reinforces "Read before you write." ↓
+{{% /note %}}
+
+---
+
+{{< slide class="navy" >}}
+
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pips-label">2 of 2 · CHECKPOINT 2</span></div>
+<div class="stage poll-stage" data-step-fragments>
+  <div class="poll-wrap is-right">
+    <div class="poll-card in">
+      <span class="poll-kicker">HABIT 04</span>
+      <p class="poll-statement">“Open a pull request to yourself on a solo project and read every line.”</p>
+      <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
+      <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
+    </div>
+    <div class="poll-foot">
+      <p class="poll-takeaway">One habit builds the exact code-review muscle teams hire for.</p>
+    </div>
+  </div>
+</div>
+
+{{% note %}}
+**Checkpoint 2, Round 2 of 2 (1 click).**
+- Bridge → Act 3: "Why do these habits matter so much? Because AI is a multiplier."
 {{% /note %}}
 
 {{% /section %}}
