@@ -2,6 +2,10 @@
 
 Hugo site with reveal.js decks, deployed to GitHub Pages (`present.bynoor.io`) on every push to `main`.
 
+## Writing style
+
+Never use em dashes (U+2014) anywhere in this repository: not in slide copy, speaker notes, markdown docs, or code comments. Use periods, commas, colons, parentheses, or short separate sentences instead.
+
 ## Phone remote
 
 The iPhone can control the slides on the Mac. Both devices only need internet. They do not need the same Wi-Fi.
