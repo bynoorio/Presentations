@@ -110,63 +110,55 @@ weight = 6
 {{< slide class="navy" >}}
 
 <div class="stage" data-step-fragments>
-  <span class="bc-num in">04 · REAL-LIFE TECH SUPPORT</span>
-  <h2 class="t-mid in d1">Fix your Wi-Fi speed.</h2>
-  <div class="bc-wifi">
-    <div class="bc-speed is-slow in d2">
-      <span class="bc-speed-tag">BEFORE</span>
-      <div class="bc-speed-val num">18<span>Mbps</span></div>
-      <p class="bc-speed-sub">“Why does Zoom freeze in my room?”</p>
+  <span class="bc-num in">04 · EVERYDAY TECH HACKS</span>
+  <h2 class="t-mid in d1">Fix the stuff around you.</h2>
+  <div class="bc-hacks">
+    <div class="bc-hack in d2">
+      <div class="bc-hack-top"><span class="bc-hack-tag">HOME WI-FI</span><span class="bc-hack-cost">$0 HARDWARE</span></div>
+      <div class="bc-hack-stat"><span class="bc-hack-before">18 Mbps</span><span class="bc-hack-arrow">→</span><span class="bc-hack-after num">284 Mbps</span></div>
+      <ul class="bc-hack-list fragment" data-fragment-index="1">
+        <li><span>✓</span>Paste router model + signal screenshot</li>
+        <li><span>✓</span>Move 5 GHz off a crowded channel + 80 MHz</li>
+        <li><span>✓</span>Shift router away from the concrete wall</li>
+      </ul>
     </div>
-    <div class="bc-diag in d3">
-      <span class="bc-diag-tag">PASTE ROUTER MODEL + SIGNAL</span>
-      <div class="bc-diag-step"><b>1</b>Move 5 GHz off a crowded channel</div>
-      <div class="bc-diag-step"><b>2</b>Set 80 MHz width + fast DNS</div>
-      <div class="bc-diag-step"><b>3</b>Shift router away from concrete wall</div>
-    </div>
-    <div class="bc-speed is-fast fragment">
-      <span class="bc-speed-tag">AFTER</span>
-      <div class="bc-speed-val num">284<span>Mbps</span></div>
-      <p class="bc-speed-sub">Same router. Same ISP. Zero new hardware.</p>
+    <div class="bc-hack in d3">
+      <div class="bc-hack-top"><span class="bc-hack-tag">LAGGY SMART TV</span><span class="bc-hack-cost">10-MIN FIX</span></div>
+      <div class="bc-hack-stat"><span class="bc-hack-before">4s lag</span><span class="bc-hack-arrow">→</span><span class="bc-hack-after">Brand new</span></div>
+      <ul class="bc-hack-list fragment" data-fragment-index="2">
+        <li><span>✓</span>Disable pre-installed bloatware via ADB</li>
+        <li><span>✓</span>Cut system animations down to <code>0.5×</code></li>
+        <li><span>✓</span>Swap to a clean, ad-free launcher</li>
+      </ul>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**04 · Fix your Wi-Fi speed (1 click for the 284 Mbps reveal).**
-- Real everyday example: instead of calling the ISP or buying a new router, drop your router model and a screenshot of your signal stats into AI and walk through the settings step by step.
+**04 · Everyday tech hacks (2 quick clicks: Wi-Fi fix, then TV fix).**
+- Fast, relatable crowd laugh in one tight slide! Same router, same TV, $0 new hardware.
 {{% /note %}}
 
 ---
 
-<div class="stage" data-step-fragments>
-  <span class="bc-num in">05 · LIVING-ROOM HACKS</span>
-  <h2 class="t-mid in d1">Fix your laggy TV OS.</h2>
-  <div class="bc-tv-wrap in d2">
-    <div class="bc-tv-bezel">
-      <div class="bc-tv-screen">
-        <div class="bc-tv-left">
-          <span class="bc-tv-badge">SMART TV · 2021</span>
-          <p class="bc-tv-pain">Press remote.<br>Wait 4 seconds.<br>Ad banner loads.</p>
-          <span class="bc-tv-prompt">“My Android TV is painfully slow. Give me safe steps to fix it.”</span>
-        </div>
-        <div class="bc-tv-right fragment">
-          <span class="bc-tv-badge is-mint">10-MINUTE AI FIX</span>
-          <div class="bc-tv-fix"><span>✓</span><span>Disable bloated pre-installed apps via ADB</span></div>
-          <div class="bc-tv-fix"><span>✓</span><span>Cut system animations to <code>0.5×</code></span></div>
-          <div class="bc-tv-fix"><span>✓</span><span>Swap to a clean, ad-free launcher</span></div>
-          <div class="bc-tv-done">Feels like a brand-new TV. Cost: $0.</div>
-        </div>
-      </div>
-      <div class="bc-tv-led" aria-hidden="true"></div>
+<div class="stage">
+  <div class="split bc-teach-split">
+    <div class="bc-copy">
+      <span class="bc-num in">05 · PREP LIKE A PRO</span>
+      <h2 class="t-mid in d1">Mock-interview<br>yourself.</h2>
+      <p class="t-lead in d2">Do not wait for a real rejection to find the gaps in your CV or your project.</p>
     </div>
-    <div class="bc-tv-stand" aria-hidden="true"></div>
+    <div class="bc-prompt-card in d3">
+      <div class="bc-prompt-head"><span>COPY THIS PROMPT</span><span class="mono">MOCK INTERVIEWER</span></div>
+      <p class="bc-prompt-text">“Act as a senior engineer hiring a junior. First, <span class="bc-hl">roast my CV</span> line by line. Then ask me <span class="bc-hl">5 tough questions</span> about my main project, one at a time, and grade my answers.”</p>
+      <div class="bc-prompt-foot">Brutal in private so you are calm in the real room.</div>
+    </div>
   </div>
 </div>
 
 {{% note %}}
-**05 · Fix your TV OS (1 click to show the 10-minute fix inside the TV screen).**
-- Everyone in the room has a painfully slow smart TV at home. AI walks you through ADB commands and safe settings so you never brick it.
+**05 · Mock-interview yourself.**
+- Tell students to take a photo of this prompt too! Works for internship interviews, thesis defenses, and graduation project demos.
 {{% /note %}}
 
 ---

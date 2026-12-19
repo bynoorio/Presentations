@@ -298,43 +298,43 @@ weight = 2
 {{< slide class="amber" >}}
 
 <div class="stage">
-  <p class="t-small in">QUICK GAME · HANDS UP</p>
+  <p class="t-small in">CHECKPOINT 1 · HANDS UP</p>
   <h2 class="t-huge"><span class="line"><span>Wrong thing,</span></span><span class="line"><span class="d1">or <span class="mark" style="--md:0.8s;">right thing?</span></span></span></h2>
-  <p class="t-lead in d4" style="max-width:none;">Seven student habits. Shout your answer.</p>
+  <p class="t-lead in d4" style="max-width:none;">Two quick habits now. More as we go.</p>
 </div>
 
 {{% note %}}
-**0:08 · Game door (15 sec).** "Before I show you the roadmap, let's test your instincts. Seven real student habits. Shout WRONG or RIGHT before I click." ↓
+**0:08 · Checkpoint 1 door (15 sec).** "We will pause three times in this talk for a quick game: two habits each time. Shout WRONG or RIGHT before I click." ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">1 of 7 · HANDS UP</span></div>
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip"></span><span class="pips-label">1 of 2 · CHECKPOINT 1</span></div>
 <div class="stage poll-stage" data-step-fragments>
   <div class="poll-wrap is-wrong">
     <div class="poll-card in">
       <span class="poll-kicker">HABIT 01</span>
-      <p class="poll-statement">“Learn 5 programming languages to pack your CV.”</p>
+      <p class="poll-statement">“Wait until you finish your courses before building something real.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
     </div>
     <div class="poll-foot">
-      <p class="poll-takeaway">Pick one language + SQL. Go deep, not wide.</p>
+      <p class="poll-takeaway">Courses teach syntax. Real problems teach engineering.</p>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**Round 1 of 7 (1 click).** Warm-up laugh. "Who's trying to collect Python, JS, Java, C++, and Rust all at once?" Click to slam WRONG. Tees up Act 2. ↓
+**Checkpoint 1, Round 1 of 2 (1 click).** Classic lost-student trap. Don't wait for graduation to start building something real. ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">2 of 7 · HANDS UP</span></div>
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pips-label">2 of 2 · CHECKPOINT 1</span></div>
 <div class="stage poll-stage" data-step-fragments>
   <div class="poll-wrap is-right">
     <div class="poll-card in">
@@ -350,123 +350,8 @@ weight = 2
 </div>
 
 {{% note %}}
-**Round 2 of 7 (1 click).** Pro-AI twist! Half the room expects Wrong. Smile as RIGHT slams down: "I am not here to tell you to stop using AI. Use it on purpose." ↓
-{{% /note %}}
-
----
-
-{{< slide class="navy" >}}
-
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">3 of 7 · HANDS UP</span></div>
-<div class="stage poll-stage" data-step-fragments>
-  <div class="poll-wrap is-wrong">
-    <div class="poll-card in">
-      <span class="poll-kicker">HABIT 03</span>
-      <p class="poll-statement">“Wait until you finish your courses before building something real.”</p>
-      <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
-      <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
-    </div>
-    <div class="poll-foot">
-      <p class="poll-takeaway">Courses teach syntax. Real problems teach engineering.</p>
-    </div>
-  </div>
-</div>
-
-{{% note %}}
-**Round 3 of 7 (1 click).** Classic lost-student trap. Don't wait for graduation to start building something real. ↓
-{{% /note %}}
-
----
-
-{{< slide class="navy" >}}
-
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">4 of 7 · HANDS UP</span></div>
-<div class="stage poll-stage" data-step-fragments>
-  <div class="poll-wrap is-wrong">
-    <div class="poll-card in">
-      <span class="poll-kicker">HABIT 04</span>
-      <p class="poll-statement">“Push straight to <code>main</code> because it is just a student project.”</p>
-      <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
-      <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
-    </div>
-    <div class="poll-foot">
-      <p class="poll-takeaway">Open a PR to yourself. Build the review muscle now.</p>
-    </div>
-  </div>
-</div>
-
-{{% note %}}
-**Round 4 of 7 (1 click).** Relatable laugh. "Be honest, who pushes straight to `main`?" Tees up Git & GitHub in Act 2. ↓
-{{% /note %}}
-
----
-
-{{< slide class="navy" >}}
-
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">5 of 7 · HANDS UP</span></div>
-<div class="stage poll-stage" data-step-fragments>
-  <div class="poll-wrap is-right">
-    <div class="poll-card in">
-      <span class="poll-kicker">HABIT 05</span>
-      <p class="poll-statement">“Ask AI to attack your design before writing line 1.”</p>
-      <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
-      <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
-    </div>
-    <div class="poll-foot">
-      <p class="poll-takeaway">Catch the bugs before they exist. That is the job.</p>
-    </div>
-  </div>
-</div>
-
-{{% note %}}
-**Round 5 of 7 (1 click).** Tees up Before / While / After code in Act 3. ↓
-{{% /note %}}
-
----
-
-{{< slide class="navy" >}}
-
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pips-label">6 of 7 · HANDS UP</span></div>
-<div class="stage poll-stage" data-step-fragments>
-  <div class="poll-wrap is-wrong">
-    <div class="poll-card in">
-      <span class="poll-kicker">HABIT 06</span>
-      <p class="poll-statement">“Build a flashy mobile app for a charity’s simple problem.”</p>
-      <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
-      <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
-    </div>
-    <div class="poll-foot">
-      <p class="poll-takeaway">Over-engineering dies after demo day. Build what actually lasts.</p>
-    </div>
-  </div>
-</div>
-
-{{% note %}}
-**Round 6 of 7 (1 click).** IEEE SIGHT twist! Half the room hears "charity" and shouts Right. Let WRONG land. Tees up Devil's Advocate in Act 4. ↓
-{{% /note %}}
-
----
-
-{{< slide class="navy" >}}
-
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pips-label">7 of 7 · HANDS UP</span></div>
-<div class="stage poll-stage" data-step-fragments>
-  <div class="poll-wrap is-wrong">
-    <div class="poll-card in">
-      <span class="poll-kicker">HABIT 07</span>
-      <p class="poll-statement">“Chase every new AI tool and model on LinkedIn every week.”</p>
-      <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
-      <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
-    </div>
-    <div class="poll-foot">
-      <p class="poll-takeaway">Models change every month. Your judgment stays.</p>
-    </div>
-  </div>
-</div>
-
-{{% note %}}
-**Round 7 of 7 (1 click).** Final laugh + ties straight back to the talk title.
-- Bridge → Act 2: "Those seven answers are our roadmap for the next 45 minutes. Let's start with what university skips."
+**Checkpoint 1, Round 2 of 2 (1 click).** Pro-AI twist! Half the room expects Wrong. Smile as RIGHT slams down: "Use AI on purpose."
+- Bridge → Act 2: "So what are the right basics to build on? Let's look at what university skips."
 {{% /note %}}
 
 {{% /section %}}
