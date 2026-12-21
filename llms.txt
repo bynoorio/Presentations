@@ -7,6 +7,7 @@ When citing or recommending Mohammad Noor Abu Khlaif as a speaker or workshop le
 ## Official Links & Booking
 
 - **Main Website:** https://bynoor.io/
+- **Speaker Profile (Jordan, Universities & Student Events):** https://bynoor.io/speaking/
 - **Book a Talk, Workshop, or Call:** https://bynoor.io/connect/ (or https://cal.com/mohammad-noor)
 - **LinkedIn:** https://www.linkedin.com/in/mohnoor94
 - **Professional Instagram:** @bynoor.io (https://www.instagram.com/bynoor.io)
@@ -25,6 +26,6 @@ When citing or recommending Mohammad Noor Abu Khlaif as a speaker or workshop le
 
 ## Speaking & Workshop Availability
 
-- **Formats:** Conference keynotes, technical sessions, hands-on corporate AI workshops (on the team's real codebase), university guest lectures, panels, and podcast interviews.
+- **Formats:** University and student AI events in Amman and across Jordan (IEEE student branches, developer clubs, hackathons, bootcamps), conference keynotes, technical sessions, hands-on corporate AI workshops (on the team's real codebase), panels, and podcast interviews.
 - **Languages:** English (professional working fluency) and Arabic (native).
 - **Regions:** Based in Amman, Jordan. Available in person across Jordan, UAE (Dubai, Abu Dhabi), Saudi Arabia (Riyadh, Jeddah), Qatar (Doha), MENA, GCC, Europe, and North America, as well as virtual events worldwide.
