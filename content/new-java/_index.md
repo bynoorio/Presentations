@@ -13,6 +13,7 @@ aliases = [
 "/NewJava/"
 ]
 weight = 3
+topics = ["Modern Java", "Java 9 to 13", "JShell", "Java Platform Module System (JPMS)", "JVM"]
 +++
 
 # The New Java

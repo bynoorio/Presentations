@@ -4,8 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#ffffff">
-    <title>{{ or .Title .Site.Title }}</title>
-    <meta name="description" content="Talks by Mohammad Noor AbuKhleif.">
+    {{ partial "seo-meta.html" . }}
     <meta name="color-scheme" content="light">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,7 +19,7 @@
           <h1>Presentations</h1>
           <p>Mohammad Noor AbuKhleif</p>
         </div>
-        <a class="site" href="https://www.bynoor.io">bynoor.io</a>
+        <a class="site" href="https://bynoor.io/">bynoor.io</a>
       </header>
 
       <details class="guide">

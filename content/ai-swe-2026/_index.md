@@ -5,6 +5,7 @@ date = 2026-11-21
 outputs = ["Reveal"]
 url = "/ai-swe-2026/"
 weight = 1
+topics = ["AI-Augmented Software Engineering", "Model Context Protocol (MCP)", "Autonomous AI Agents", "Agent Skills", "AI Developer Platforms", "Software Engineering Fundamentals"]
 
 [reveal_hugo]
 transition = "none"
