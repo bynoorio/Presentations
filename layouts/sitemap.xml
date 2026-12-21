@@ -1,0 +1,31 @@
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+{{- $talks := slice -}}
+{{- $latest := "" -}}
+{{- range (where .Site.Sections "Kind" "section").ByDate.Reverse -}}
+  {{- if .Title -}}
+    {{- $talks = $talks | append . -}}
+    {{- if and (eq $latest "") (gt .Date.Year 1) -}}
+      {{- $latest = .Date.Format "2006-01-02" -}}
+    {{- end -}}
+  {{- end -}}
+{{- end }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>{{ .Site.BaseURL }}</loc>
+    {{- if $latest }}
+    <lastmod>{{ $latest }}</lastmod>
+    {{- end }}
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  {{- range $talks }}
+  <url>
+    <loc>{{ .Permalink }}</loc>
+    {{- if gt .Date.Year 1 }}
+    <lastmod>{{ .Date.Format "2006-01-02" }}</lastmod>
+    {{- end }}
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  {{- end }}
+</urlset>

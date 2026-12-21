@@ -14,6 +14,7 @@ aliases = [
 "/tech-job-market/"
 ]
 weight = 2
+topics = ["Tech Job Market", "Frontend Engineering", "Backend Engineering", "Software Engineering Careers", "Soft Skills"]
 +++
 
 # Cracking the Tech Job Market

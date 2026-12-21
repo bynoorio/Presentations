@@ -14,6 +14,7 @@ aliases = [
 "/tech_interview/"
 ]
 weight = 1
+topics = ["Technical Interview Preparation", "Data Structures and Algorithms", "Coding Interviews", "Internships", "Career Strategy"]
 +++
 
 # Cracking the Tech Job Interview
