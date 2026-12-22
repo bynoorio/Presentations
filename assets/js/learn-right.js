@@ -4,7 +4,6 @@
  * - numbers that count up when their slide opens
  * - the stack ladder (clicker, click, or keys 0-5)
  * - the pull request diff (clicker, buttons, line click, or keys 1-3)
- * - the language cycle (Python → JS → Java → C++ → One language)
  * - self-playing scenes (data-play), no clicks needed
  * - the small bridge the robot builds along the bottom, one plank per slide
  */
@@ -99,107 +98,6 @@
     render();
   }
 
-  /* ---------- Language cycle ---------- */
-  /* Clicker-driven: each step uses the same .strike sweep as the rest of the deck.
-     ↓ normally skips fragments. Remap it on this slide so Space and ↓ both step. */
-
-  var LANGS = ["Python", "JavaScript", "Java", "C++", "One language"];
-  var LANG_SIZE = { Python: "190px", JavaScript: "112px", Java: "200px", "C++": "200px", "One language": "108px" };
-
-  function initLangCycle() {
-    var root = document.querySelector("[data-lang-cycle]");
-    if (!root) return;
-    var nameEl = root.querySelector("[data-lang-name]");
-    var punch = root.querySelector("[data-lang-punch]");
-    var step = 0;
-    var busy = false;
-    var timer = null;
-    var queued = null;
-
-    function clearTimer() {
-      if (timer) { clearTimeout(timer); timer = null; }
-    }
-
-    function paint(next, animate) {
-      clearTimer();
-      busy = false;
-      nameEl.classList.remove("strike", "is-swapping", "is-arriving", "is-final");
-      nameEl.style.removeProperty("--sd");
-      nameEl.textContent = LANGS[next];
-      nameEl.style.fontSize = LANG_SIZE[LANGS[next]] || "160px";
-      nameEl.classList.toggle("is-final", next === LANGS.length - 1);
-      if (punch) punch.classList.toggle("is-shown", next === LANGS.length - 1);
-      if (animate && !reduceMotion) {
-        void nameEl.offsetWidth;
-        nameEl.classList.add("is-arriving");
-      }
-      step = next;
-      if (queued !== null && queued !== step) {
-        var q = queued;
-        queued = null;
-        goTo(q);
-      }
-    }
-
-    function swapTo(next) {
-      busy = true;
-      nameEl.classList.remove("is-arriving", "is-final");
-      // Same reviewer's-pen strike used on "syntax" and the habit slides.
-      nameEl.style.setProperty("--sd", "0s");
-      nameEl.classList.add("strike");
-      void nameEl.offsetWidth;
-      clearTimer();
-      timer = setTimeout(function () {
-        nameEl.classList.add("is-swapping");
-        timer = setTimeout(function () {
-          paint(next, true);
-        }, 280);
-      }, 520);
-    }
-
-    function goTo(next) {
-      next = Math.max(0, Math.min(LANGS.length - 1, next));
-      if (next === step && !busy) return;
-      if (busy) { queued = next; return; }
-      if (reduceMotion || next !== step + 1) {
-        paint(next, next > step && !reduceMotion);
-        return;
-      }
-      swapTo(next);
-    }
-
-    function fromFragments() {
-      var max = 0;
-      root.querySelectorAll(".step-triggers .fragment.visible").forEach(function (el) {
-        max = Math.max(max, Number(el.dataset.langStep));
-      });
-      goTo(max);
-    }
-
-    // ↓ / ↑ step fragments on this slide instead of jumping vertically.
-    document.addEventListener("keydown", function (e) {
-      if (!currentSlideHas(root) || e.metaKey || e.ctrlKey || e.altKey) return;
-      var avail = Reveal.availableFragments();
-      if (e.key === "ArrowDown" && avail.next) {
-        e.preventDefault();
-        e.stopImmediatePropagation();
-        Reveal.nextFragment();
-      } else if (e.key === "ArrowUp" && avail.prev) {
-        e.preventDefault();
-        e.stopImmediatePropagation();
-        Reveal.prevFragment();
-      }
-    }, true);
-
-    Reveal.on("fragmentshown", fromFragments);
-    Reveal.on("fragmenthidden", fromFragments);
-    Reveal.on("slidechanged", function (ev) {
-      if (ev.currentSlide.contains(root)) fromFragments();
-      else paint(0, false);
-    });
-    paint(0, false);
-  }
-
   /* ---------- Fragment stepping with ↓ / ↑ ---------- */
   /* Allow ↓ / ↑ to step through fragments on bar-shift and big-picture slides. */
 
@@ -231,6 +129,7 @@
      - data-counts="1:60 3:284" counts to 60 at step 1, then to 284 at step 3
      - data-burst="7" throws confetti at step 7
      - a fragment with data-step="2" plays step 2 on your click instead of on a timer
+       data-then="3:900 4:2000" goes on by itself: step 3 after 0.9s, step 4 after 2s
      Reduced motion and PDF export jump straight to the last timed step. */
 
   function initScenes() {
@@ -305,21 +204,40 @@
       });
     }
 
-    /* Match the scene to the clicks so far. Waits until the timed steps are done. */
-    function follow(root, id) {
+    function thens(f) {
+      return (f.dataset.then || "").split(" ").filter(Boolean).map(function (pair) { return pair.split(":").map(Number); });
+    }
+
+    /* Match the scene to the clicks so far. Waits until the timed steps are done.
+       live: the click just happened, so what follows it plays out. Otherwise it is already over. */
+    function follow(root, id, live) {
       if (!root.classList.contains("p" + times(root).length)) return;
       var list = presses(root);
       list.forEach(function (f) {
-        if (f.classList.contains("visible") && !root.classList.contains("p" + f.dataset.step)) step(root, Number(f.dataset.step), id);
+        if (!f.classList.contains("visible") || root.classList.contains("p" + f.dataset.step)) return;
+        step(root, Number(f.dataset.step), id);
+        var turn = f.dataset.turn = String(Number(f.dataset.turn || 0) + 1);
+        thens(f).forEach(function (t) {
+          if (instant || !live) { step(root, t[0], id); return; }
+          timers.push(setTimeout(function () {
+            if (id === run && f.dataset.turn === turn && f.classList.contains("visible")) step(root, t[0], id);
+          }, t[1]));
+        });
       });
       list.reverse().forEach(function (f) {
-        if (!f.classList.contains("visible") && root.classList.contains("p" + f.dataset.step)) unstep(root, Number(f.dataset.step), id);
+        if (f.classList.contains("visible") || !root.classList.contains("p" + f.dataset.step)) return;
+        f.dataset.turn = String(Number(f.dataset.turn || 0) + 1);
+        thens(f).reverse().forEach(function (t) { unstep(root, t[0], id); });
+        unstep(root, Number(f.dataset.step), id);
       });
     }
 
     function reset(root) {
       root.classList.remove("is-again");
-      presses(root).forEach(function (f) { root.classList.remove("p" + f.dataset.step); });
+      presses(root).forEach(function (f) {
+        root.classList.remove("p" + f.dataset.step);
+        thens(f).forEach(function (t) { root.classList.remove("p" + t[0]); });
+      });
       times(root).forEach(function (_, i) { root.classList.remove("p" + (i + 1)); });
       root.querySelectorAll("[data-on], [data-off], [data-burst]").forEach(function (el) { el.classList.remove("is-on", "is-off"); });
       root.querySelectorAll("[data-counts]").forEach(function (el) {
@@ -360,7 +278,7 @@
     }
 
     ["fragmentshown", "fragmenthidden"].forEach(function (name) {
-      Reveal.on(name, function () { roots.filter(currentSlideHas).forEach(function (root) { follow(root, run); }); });
+      Reveal.on(name, function () { roots.filter(currentSlideHas).forEach(function (root) { follow(root, run, true); }); });
     });
     Reveal.on("slidechanged", function (ev) { play(ev.currentSlide); });
     if (Reveal.isReady()) play(Reveal.getCurrentSlide());
@@ -595,7 +513,6 @@
     if (!window.Reveal) return;
     initQr();
     initDiff();
-    initLangCycle();
     initStepFragments();
     initScenes();
     initBuild();
