@@ -47,8 +47,15 @@
   var RELAY = {{ . }};
   var TALKS = {{ $talks }};
   var HOME = {{ $.IsHome }};
+  var HTTPS = {{ hasPrefix site.BaseURL "https://" }};
   var params = new URLSearchParams(location.search);
   var mode, key;
+
+  // The relay refuses pages opened over plain http, so switch before connecting.
+  if (HTTPS && location.protocol === "http:" && (params.has("remote") || params.has("deck"))) {
+    location.replace("https:" + location.href.slice(5));
+    return;
+  }
 
   if (params.has("remote")) {
     mode = "remote";
