@@ -116,7 +116,7 @@ weight = 4
 
 {{< slide class="navy" >}}
 
-<div class="stage s1 ai ai-4 has-mcp has-book" data-play="300" data-step-fragments>
+<div class="stage s1 ai ai-4 has-mcp has-book" data-play="300 1500 2600 4000 5000 6000 7000 8100 9400" data-step-fragments>
   <div class="ai-rail" aria-hidden="true"><span class="is-done">LLMs</span><span class="is-done">MCP</span><span class="is-done">Skills</span><span class="is-now">CLI / IDE</span><span class="">Agents</span><span class="">Autonomous</span></div>
   <div class="ai-copy">
     <h2 class="t-big">CLI / IDE.</h2>
@@ -132,12 +132,11 @@ weight = 4
     <span class="ai-say is-bot" style="left:290px;top:226px;" data-on="8">Can I blink?</span>
     <span class="ai-say is-you" style="left:30px;top:540px;" data-on="9">...yes.</span>
   </div>
-  <span class="step-triggers" aria-hidden="true"><span class="fragment" data-fragment-index="1" data-step="2" data-then="3:1100 4:2500 5:3500 6:4500 7:5500 8:6600 9:7900">&nbsp;</span></span>
 </div>
 
 {{% note %}}
-**2.5 · CLI / IDE (30 sec) · one click (Space or ↓).**
-- "What if it could just... come out?" Click: the glass breaks.
+**2.5 · CLI / IDE (30 sec).** Plays by itself.
+- "What if it could just... come out?" The glass breaks after a second and a half.
 - Not a sixth buzzword: it is the **practical half-step out of the browser**. Claude Code, Gemini CLI, Antigravity, Cursor. All three locks open: GitHub, your files, your terminal.
 - It asks before every step: edit? run? blink? That is the sweet spot for most juniors *today*. You see and approve everything.
 - The difference from an agent? **No loop yet.** ↓
