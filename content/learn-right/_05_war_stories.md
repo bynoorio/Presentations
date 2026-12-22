@@ -7,9 +7,25 @@ weight = 7
 
 {{< slide class="navy" >}}
 
-<div class="stage">
-  <h1 class="t-huge"><span class="line"><span>What the job</span></span><span class="line"><span class="d1">looks like.</span></span></h1>
-  <p class="t-lead in d4" style="max-width:none;">Two real stories from my work: <b>Java4Shell</b> and <b>The Wizard.</b></p>
+<div class="stage" data-play="700 1250">
+  <div class="split jb-split">
+    <div class="rb-copy">
+      <h1 class="t-big"><span class="line"><span>What the job</span></span><span class="line"><span class="d1">looks like.</span></span></h1>
+      <p class="t-lead in d3">Two real stories from my work.</p>
+    </div>
+    <div class="jb-posters">
+      <div class="jb-poster is-fire" data-on="1">
+        <span class="jb-no">STORY 1</span>
+        {{< java-cup >}}
+        <b>Java4Shell</b>
+      </div>
+      <div class="jb-poster is-magic" data-on="2">
+        <span class="jb-no">STORY 2</span>
+        {{< wizard >}}
+        <b>The Wizard</b>
+      </div>
+    </div>
+  </div>
 </div>
 
 {{% note %}}
@@ -18,7 +34,7 @@ weight = 7
 
 ---
 
-<div class="stage">
+<div class="stage bl" data-play="1700 3300">
   <div class="j4s-eyebrow in">
     <span class="j4s-pill"><span class="j4s-dot" aria-hidden="true"></span>REAL INCIDENT · JAVA4SHELL</span>
     <span class="j4s-meta">STORY 1 OF 2 · JDK BASE64 DECODER</span>
@@ -28,170 +44,218 @@ weight = 7
       <p class="j4s-num num"><span class="line"><span class="d1">&lt;$<span data-count="200" data-delay="350">200</span></span></span></p>
       <p class="j4s-cost-sub in d3">One AI run. A few hours.</p>
     </div>
-    <div class="j4s-alert in d2">
-      <span class="j4s-alert-tag">HIGH-IMPACT RUNTIME BUG</span>
-      <p class="j4s-alert-lead">A serious bug inside<br><span class="j4s-hi">Java itself.</span></p>
-      <div class="j4s-alert-foot">
-        <span><b>Effort to find</b>Tiny prompt budget</span>
-        <span><b>Blast radius</b>Millions of servers</span>
+    <div class="bl-panel in d2">
+      <p class="j4s-alert-lead">A serious bug inside <span class="j4s-hi">Java itself.</span></p>
+      <div class="bl-map">
+        {{< fleet cols="25" rows="13" >}}
+        <div class="bl-core">{{< java-cup >}}</div>
       </div>
+      <p class="bl-foot"><span>BLAST RADIUS</span><b data-on="2">Millions of servers</b></p>
     </div>
   </div>
 </div>
 
 {{% note %}}
 **0:47 · Story 1. No payload, no CVE lecture unless asked.**
-- "Java4Shell", a real bug in Java's own Base64 decoder.
+- (Plays itself.) "Java4Shell", a real bug in Java's own Base64 decoder.
 - The shocking number: **under $200 and a few hours of AI** to uncover a serious vulnerability inside a runtime trusted by millions of servers.
-- Set up the next click: "Now look at what a $200 AI run forced real companies, including my own team, to do."
+- Point at the map as it turns red: every square is a server running Java.
+- Set up the next slide: "Now look at what a $200 AI run forced real companies, including my own team, to do."
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-<div class="stage" data-step-fragments>
+<div class="stage wr" data-play="1500 3700 5900 8300">
   <h2 class="t-mid"><span class="line"><span class="j4s-lead-dim">Finding it was $200.</span></span><span class="line"><span class="d2">Fixing it everywhere was <span class="mark" style="--md:0.95s;">the job.</span></span></span></h2>
-
-  <div class="j4s-ratio in d3">
-    <div class="j4s-ratio-small"><span>1 AI run · &lt;$200</span></div>
-    <span class="j4s-ratio-arrow" aria-hidden="true">━━▶</span>
-    <div class="j4s-ratio-big"><span>Emergency war room · Hundreds of services · Days of rollout</span></div>
-  </div>
-
-  <div class="j4s-grid">
-    <div class="j4s-card fragment" data-fragment-index="1">
-      <span class="j4s-step">01 · Audit</span>
-      <span class="j4s-card-title">Hunt every runtime</span>
-      <span class="j4s-card-desc">Every service, container, and JDK version exposed.</span>
+  <div class="wr-split">
+    <div class="wr-steps in d3">
+      <div class="wr-step is-1"><b>Audit</b><span>Every service, container, and JDK version.</span></div>
+      <div class="wr-step is-2"><b>Mitigate</b><span>Temporary guards while we wait for the JDK fix.</span></div>
+      <div class="wr-step is-3"><b>Patch &amp; ship</b><span>Rebuild images. Roll out safely.</span></div>
+      <div class="wr-step is-4"><b>At my work</b><span>My team rolled it out across our entire platform.</span></div>
     </div>
-    <div class="j4s-card fragment" data-fragment-index="2">
-      <span class="j4s-step">02 · Mitigate</span>
-      <span class="j4s-card-title">Contain it first</span>
-      <span class="j4s-card-desc">Temporary guards while waiting for the official JDK fix.</span>
-    </div>
-    <div class="j4s-card fragment" data-fragment-index="3">
-      <span class="j4s-step">03 · Patch &amp; ship</span>
-      <span class="j4s-card-title">Roll out the fix</span>
-      <span class="j4s-card-desc">Rebuild images and deploy safely once the JDK patch lands.</span>
-    </div>
-    <div class="j4s-card is-work fragment" data-fragment-index="4">
-      <span class="j4s-step">04 · At my work</span>
-      <span class="j4s-card-title">At scale.</span>
-      <span class="j4s-card-desc">My team had to roll this out across our entire platform.</span>
+    <div class="wr-room in d4">
+      <div class="wr-head"><span>WAR ROOM · DAYS OF ROLLOUT</span><span class="wr-state" aria-hidden="true"><i class="is-0">UNKNOWN</i><i class="is-1">EXPOSED</i><i class="is-2">CONTAINED</i><i class="is-3">PATCHED</i><i class="is-4">HUNDREDS OF SERVICES</i></span></div>
+      <div class="wr-map">{{< fleet cols="30" rows="15" >}}</div>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**0:25 · Story 1, the response (4 quick clicks).**
-- Point at the top asymmetry bar: **1 AI run under $200** triggered an **emergency war room across hundreds of services and days of rollout**.
-- Click 1: Audit every service, container, and JDK version.
-- Click 2: Mitigate first. Because the bug is inside the JDK itself, you can't just edit your own code. You have to put mitigations in place while waiting for the official JDK fix.
-- Click 3: Once the official JDK patch lands, rebuild base images, test, and roll it out safely without breaking live customers.
-- Click 4 (Amber card): "This isn't theory. My team had to roll this out across our entire Java platform. Not one microservice. Hundreds of them."
+**0:25 · Story 1, the response (plays itself, about 10 seconds).**
+- **1 AI run under $200** triggered an **emergency war room across hundreds of services and days of rollout**.
+- Every square is one service. Audit (squares turn red): check every service, container, and JDK version.
+- Mitigate first (amber). Because the bug is inside the JDK itself, you can't just edit your own code. You have to put mitigations in place while waiting for the official JDK fix.
+- Patch (green): once the official JDK patch lands, rebuild base images, test, and roll it out safely without breaking live customers.
+- Then the camera pulls back and you see how many there really are: "This isn't theory. My team had to roll this out across our entire Java platform. Not one microservice. Hundreds of them."
 - Bridge (→): "That's the job AI doesn't remove. And it's not a one-time thing. Apps fall behind every month."
 {{% /note %}}
 
 ---
 
-<div class="stage">
-  <span class="bc-num in">STORY 2 OF 2</span>
-  <h2 class="t-huge"><span class="line"><span>One app? Easy.</span></span><span class="line"><span class="d2">Hundreds?</span></span><span class="line"><span class="d3"><span class="mark" style="--md:1.2s;">Build a tool.</span></span></span></h2>
+<div class="stage on1" data-play="1200 2900">
+  <div class="split on1-split">
+    <div>
+      <span class="bc-num in">STORY 2 OF 2</span>
+      <h2 class="t-big"><span class="line"><span>One app? Easy.</span></span><span class="line" data-on="1"><span>Hundreds?</span></span><span class="line" data-on="2"><span><span class="mark" style="--md:3.2s;">Build a tool.</span></span></span></h2>
+    </div>
+    <div class="on1-pile" aria-hidden="true">
+      <i style="--c:0;--r:6;"></i>
+      <i style="--c:5;--r:6;"></i>
+      <i style="--c:3;--r:6;"></i>
+      <i style="--c:1;--r:6;"></i>
+      <i style="--c:6;--r:6;"></i>
+      <i style="--c:4;--r:6;"></i>
+      <i style="--c:2;--r:6;"></i>
+      <i style="--c:0;--r:5;"></i>
+      <i style="--c:5;--r:5;"></i>
+      <i style="--c:3;--r:5;"></i>
+      <i style="--c:1;--r:5;"></i>
+      <i style="--c:6;--r:5;"></i>
+      <i style="--c:4;--r:5;"></i>
+      <i style="--c:2;--r:5;"></i>
+      <i style="--c:0;--r:4;"></i>
+      <i style="--c:5;--r:4;"></i>
+      <i style="--c:3;--r:4;"></i>
+      <i style="--c:1;--r:4;"></i>
+      <i style="--c:6;--r:4;"></i>
+      <i style="--c:4;--r:4;"></i>
+      <i style="--c:2;--r:4;"></i>
+      <i style="--c:0;--r:3;"></i>
+      <i style="--c:5;--r:3;"></i>
+      <i style="--c:3;--r:3;"></i>
+      <i style="--c:1;--r:3;"></i>
+      <i style="--c:6;--r:3;"></i>
+      <i style="--c:4;--r:3;"></i>
+      <i style="--c:2;--r:3;"></i>
+      <i style="--c:0;--r:2;"></i>
+      <i style="--c:5;--r:2;"></i>
+      <i style="--c:3;--r:2;"></i>
+      <i style="--c:1;--r:2;"></i>
+      <i style="--c:6;--r:2;"></i>
+      <i style="--c:4;--r:2;"></i>
+      <i style="--c:2;--r:2;"></i>
+      <i style="--c:0;--r:1;"></i>
+      <i style="--c:5;--r:1;"></i>
+      <i style="--c:3;--r:1;"></i>
+      <i style="--c:1;--r:1;"></i>
+      <i style="--c:6;--r:1;"></i>
+      <i style="--c:4;--r:1;"></i>
+      <i style="--c:2;--r:1;"></i>
+      <i style="--c:0;--r:0;"></i>
+      <i style="--c:5;--r:0;"></i>
+      <i style="--c:3;--r:0;"></i>
+      <i style="--c:1;--r:0;"></i>
+      <i style="--c:6;--r:0;"></i>
+      <i style="--c:4;--r:0;"></i>
+      <i style="--c:2;--r:0;"></i>
+      {{< wizard class="on1-wiz" >}}
+    </div>
+  </div>
 </div>
 
 {{% note %}}
-**0:26 · Bridge (no clicks).** "Patching one app by hand is easy. Doing it across hundreds of apps, again and again, is a different job. So you build a tool for it. That's my day job."
+**0:26 · Bridge (plays itself).** "Patching one app by hand is easy. Doing it across hundreds of apps, again and again, is a different job. So you build a tool for it. That's my day job."
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-<div class="stage" data-step-fragments>
+<div class="stage ag" data-play="1500 3300 5100">
   <div class="split eg-pain">
     <div class="eg-pain-copy">
       <span class="bc-num in">THE PROBLEM</span>
       <h2 class="t-big"><span class="line"><span>Frameworks</span></span><span class="line"><span class="d1">get old.</span></span></h2>
       <div class="eg-facts">
-        <div class="eg-fact fragment"><b>Hundreds</b><span>of apps on old versions</span></div>
-        <div class="eg-fact fragment"><b>Weeks</b><span>to upgrade one by hand</span></div>
-        <div class="eg-fact fragment"><b>Every repo</b><span>is a little different</span></div>
+        <div class="eg-fact" data-on="1"><b>Hundreds</b><span>of apps on old versions</span></div>
+        <div class="eg-fact" data-on="2"><b>Weeks</b><span>to upgrade one by hand</span></div>
+        <div class="eg-fact" data-on="3"><b>Every repo</b><span>is a little different</span></div>
       </div>
     </div>
     <div class="eg-apps in d2" aria-hidden="true">
-      <div class="eg-app is-old"><span>orders-api</span><b>OUTDATED</b></div>
-      <div class="eg-app is-old"><span>payments</span><b>OUTDATED</b></div>
-      <div class="eg-app is-behind"><span>auth</span><b>BEHIND</b></div>
-      <div class="eg-app is-old"><span>search</span><b>OUTDATED</b></div>
-      <div class="eg-app is-old"><span>billing</span><b>OUTDATED</b></div>
-      <div class="eg-app is-current"><span>gateway</span><b>CURRENT</b></div>
-      <div class="eg-app is-old"><span>inventory</span><b>OUTDATED</b></div>
-      <div class="eg-app is-behind"><span>checkout</span><b>BEHIND</b></div>
-      <div class="eg-app is-old"><span>reports</span><b>OUTDATED</b></div>
-      <div class="eg-app is-old"><span>shipping</span><b>OUTDATED</b></div>
-      <div class="eg-app is-old"><span>catalog</span><b>OUTDATED</b></div>
-      <div class="eg-app is-behind"><span>pricing</span><b>BEHIND</b></div>
-      <div class="eg-app is-old"><span>admin-ui</span><b>OUTDATED</b></div>
-      <div class="eg-app is-old"><span>ledger</span><b>OUTDATED</b></div>
-      <div class="eg-app is-current"><span>profile</span><b>CURRENT</b></div>
-      <div class="eg-app is-old"><span>alerts</span><b>OUTDATED</b></div>
-      <div class="eg-app is-old"><span>cart</span><b>OUTDATED</b></div>
-      <div class="eg-app is-behind"><span>support</span><b>BEHIND</b></div>
-      <div class="eg-app is-old"><span>mobile-bff</span><b>OUTDATED</b></div>
-      <div class="eg-app is-old"><span>analytics</span><b>OUTDATED</b></div>
+      <div class="ag-ver"><span>LATEST FRAMEWORK</span><b><i class="is-1">v1</i><i class="is-2">v2</i><i class="is-3">v3</i><i class="is-4">v4</i></b></div>
+      <div class="eg-app is-old" style="--i:0;"><span>orders-api</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
+      <div class="eg-app is-old" style="--i:7;"><span>payments</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
+      <div class="eg-app is-behind" style="--i:14;"><span>auth</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
+      <div class="eg-app is-old" style="--i:1;"><span>search</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
+      <div class="eg-app is-old" style="--i:8;"><span>billing</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
+      <div class="eg-app is-current" style="--i:15;"><span>gateway</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
+      <div class="eg-app is-old" style="--i:2;"><span>inventory</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
+      <div class="eg-app is-behind" style="--i:9;"><span>checkout</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
+      <div class="eg-app is-old" style="--i:16;"><span>reports</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
+      <div class="eg-app is-old" style="--i:3;"><span>shipping</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
+      <div class="eg-app is-old" style="--i:10;"><span>catalog</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
+      <div class="eg-app is-behind" style="--i:17;"><span>pricing</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
+      <div class="eg-app is-old" style="--i:4;"><span>admin-ui</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
+      <div class="eg-app is-old" style="--i:11;"><span>ledger</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
+      <div class="eg-app is-current" style="--i:18;"><span>profile</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
+      <div class="eg-app is-old" style="--i:5;"><span>alerts</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
+      <div class="eg-app is-old" style="--i:12;"><span>cart</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
+      <div class="eg-app is-behind" style="--i:19;"><span>support</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
+      <div class="eg-app is-old" style="--i:6;"><span>mobile-bff</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
+      <div class="eg-app is-old" style="--i:13;"><span>analytics</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
       <div class="eg-app-more">+ hundreds more</div>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**0:26 · The pain (3 clicks).** Make it relatable first.
+**0:26 · The pain (plays itself, about 6 seconds).** Make it relatable first.
 - "Every app runs on a framework. Frameworks release new versions. Old versions stop getting security fixes."
-- Click through: hundreds of apps, weeks per app by hand, and every repo is a little different, so one script can't do it.
+- Watch the version number: every time it goes up, more apps turn red. Hundreds of apps, weeks per app by hand, and every repo is a little different, so one script can't do it.
 - "You've all fought dependency hell on a uni project. Now imagine hundreds of them."
 {{% /note %}}
 
 ---
 
-<div class="stage" data-step-fragments>
+<div class="stage nv" data-play="1300 2100 2900 3700 5000 6300 7800">
   <div class="split eg-try">
     <div class="eg-try-copy">
       <span class="bc-num in">FIRST TRY</span>
       <h2 class="t-big"><span class="line"><span>Just ask</span></span><span class="line"><span class="d1">the AI?</span></span></h2>
-      <p class="t-lead fragment" data-fragment-index="3">A clever prompt<br>is not a plan.</p>
+      <p class="t-lead" data-on="7">A clever prompt<br>is not a plan.</p>
     </div>
     <div class="eg-chat">
       <div class="eg-msg is-user in d2">
         <span class="eg-who">You</span>
         <p>“Upgrade this app to the new framework version.”</p>
       </div>
-      <div class="eg-msg is-ai in d3">
+      <div class="eg-msg is-ai" data-on="1">
         <span class="eg-who">AI · very confident</span>
-        <div class="eg-step"><b>1</b><span>Bump the version in the build file.</span></div>
-        <div class="eg-step"><b>2</b><span>Run <code>fw migrate --auto</code></span><em class="eg-flag fragment" data-fragment-index="1">Doesn’t exist</em></div>
-        <div class="eg-step"><b>3</b><span>Delete the old config. Done!</span><em class="eg-flag fragment" data-fragment-index="2">Breaks login</em></div>
+        <div class="eg-step" data-on="2"><b>1</b><span>Bump the version in the build file.</span></div>
+        <div class="eg-step" data-on="3"><b>2</b><span>Run <code>fw migrate --auto</code></span><em class="eg-flag" data-on="5">Doesn’t exist</em></div>
+        <div class="eg-step" data-on="4"><b>3</b><span>Delete the old config. Done!</span><em class="eg-flag" data-on="6">Breaks login</em></div>
+      </div>
+      <div class="nv-meters" data-on="4" aria-hidden="true">
+        <div class="nv-meter is-conf"><span>CONFIDENCE</span><div><i></i></div><b><span data-counts="4:100">0</span>%</b></div>
+        <div class="nv-meter is-right"><span>CORRECT</span><div><i></i></div><b><span data-counts="4:100 5:67 6:33">0</span>%</b></div>
       </div>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**0:27 · The naive try (3 clicks).**
+**0:27 · The naive try (plays itself, about 8 seconds).**
 - "First instinct: paste the repo into a chat and ask it to upgrade."
-- Click 1: it invents a command that doesn't exist. Click 2: it deletes config that was holding up security.
-- Click 3: "A clever prompt is not a plan. The model doesn't know our framework, our rules, or this repo."
+- It invents a command that doesn't exist. Then it deletes config that was holding up security. Correctness drops, confidence stays at 100%. That is the laugh.
+- "A clever prompt is not a plan. The model doesn't know our framework, our rules, or this repo."
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-<div class="stage" data-step-fragments>
+<div class="stage wp" data-play="1300 3300 5300 7200 8800 10600 12400">
   <div class="eg-head">
-    <div>
-      <span class="bc-num in">SO WE BUILT</span>
-      <h2 class="t-big in d1">The Wizard.</h2>
+    <div class="wp-title">
+      {{< wizard class="wp-wiz pop" >}}
+      <div>
+        <span class="bc-num in">SO WE BUILT</span>
+        <h2 class="t-big in d1">The Wizard.</h2>
+      </div>
     </div>
     <div class="eg-modes in d2">
       <span class="eg-mode">Human in the loop</span>
@@ -200,26 +264,28 @@ weight = 7
     </div>
   </div>
   <p class="t-lead in d2" style="max-width:none;">Upgrades apps to new framework versions. Safely. Consistently.</p>
-  <div class="eg-pipe">
-    <div class="eg-stage fragment" data-fragment-index="1">
+  <div class="eg-pipe in d3">
+    <div class="wp-rail" aria-hidden="true"><span class="wp-app"><i>APP</i></span></div>
+    <div class="eg-stage is-s1">
       <span class="eg-stage-num">01</span>
       <span class="eg-stage-title">Check</span>
       <span class="eg-stage-desc">What does this app need? Versions, dependencies, risky code.</span>
       <span class="eg-stage-tag">MCP · reads team docs</span>
     </div>
-    <div class="eg-stage fragment" data-fragment-index="2">
+    <div class="eg-stage is-s2">
       <span class="eg-stage-num">02</span>
       <span class="eg-stage-title">Upgrade</span>
       <span class="eg-stage-desc">Recipes for known changes. AI for the messy, repo-specific parts.</span>
       <span class="eg-stage-tag">Skills · the playbook</span>
     </div>
-    <div class="eg-stage is-validate fragment" data-fragment-index="3">
+    <div class="eg-stage is-validate is-s3">
       <span class="eg-stage-num">03</span>
       <span class="eg-stage-title">Validate</span>
+      <span class="wp-verdict" aria-hidden="true"><i class="is-no">✕ FAILED</i><i class="is-ok">✓ PASSED</i></span>
       <span class="eg-stage-desc">Build, tests, checks. Fails? Loops back to fix and retry.</span>
       <span class="eg-stage-tag">Agent · retry loop</span>
     </div>
-    <div class="eg-stage is-summarize fragment" data-fragment-index="4">
+    <div class="eg-stage is-summarize is-s4">
       <span class="eg-stage-num">04</span>
       <span class="eg-stage-title">Summarize</span>
       <span class="eg-stage-desc">Plain-English report: what changed, what needs a human.</span>
@@ -233,59 +299,65 @@ weight = 7
       <span class="eg-loop-label">↺ Fails? Fix &amp; retry</span>
     </div>
   </div>
-  <div class="eg-rule fragment" data-fragment-index="5"><b>Either mode:</b> a human reviews every change before it merges.</div>
+  <div class="eg-rule" data-on="7"><b>Either mode:</b> a human reviews every change before it merges.</div>
 </div>
 
 {{% note %}}
-**0:50 · The tool (5 clicks). This is where Act 2 pays off.**
-- One stage per click. Point at the small tag under each one: "Remember the AI stack? Here it is in a real product."
+**0:50 · The tool (plays itself, about 13 seconds, then stays). This is where Act 2 pays off.**
+- Follow the APP box as it moves. Point at the small tag under each one: "Remember the AI stack? Here it is in a real product."
 - Check uses MCP to read our docs. Upgrade follows a playbook (Skills): fixed recipes for known changes, AI only for the messy parts.
-- Notice it is not a straight line. When Validate fails, it loops back underneath to Upgrade, fixes the error, and retries until green. Only when it passes does the green arrow move forward to Summarize.
+- It is not a straight line. The first Validate FAILS. The app goes back to Upgrade, gets fixed, and tries again. Only when it passes does it move on to Summarize.
 - Modes: it can run with a human in the loop, or fully autonomous.
-- Click 5: "But either way, a human reviews before anything merges. Always."
+- Last bar: "But either way, a human reviews before anything merges. Always."
 {{% /note %}}
 
 ---
 
-<div class="stage" data-step-fragments>
+<div class="stage rs" data-play="1500 1950 2400 2850 4000 5600 6800">
   <div class="split eg-result">
     <div class="eg-result-copy">
       <span class="bc-num in">THE RESULT</span>
       <h2 class="t-huge"><span class="line"><span><span class="strike" style="--sd:0.7s;">Weeks.</span></span></span><span class="line"><span class="d2"><span class="mark" style="--md:1.1s;">&lt; 1 hour.</span></span></span></h2>
       <p class="t-lead in d3" style="max-width:none;">Per app.<br>Across hundreds of apps.</p>
     </div>
-    <div class="eg-pr in d2">
+    <div class="rs-stack in d2"><i class="rs-ghost" style="--g:3;" aria-hidden="true"></i><i class="rs-ghost" style="--g:2;" aria-hidden="true"></i><i class="rs-ghost" style="--g:1;" aria-hidden="true"></i>
+    <div class="eg-pr">
       <div class="eg-pr-head">
         <span class="eg-pr-open">Open</span>
         <span class="eg-pr-title">The Wizard · Upgrade to framework vNext</span>
       </div>
-      <div class="eg-pr-row"><span class="eg-ok">✓</span>Dependencies upgraded</div>
-      <div class="eg-pr-row"><span class="eg-ok">✓</span>Code changes applied</div>
-      <div class="eg-pr-row"><span class="eg-ok">✓</span>Build green</div>
-      <div class="eg-pr-row"><span class="eg-ok">✓</span>Tests passing</div>
-      <div class="eg-pr-row is-human fragment"><span class="eg-warn">!</span>Needs a human: custom security config</div>
-      <div class="eg-pr-foot fragment">App team reviews, merges, and picks the rollout date.</div>
+      <div class="eg-pr-row" data-on="1"><span class="eg-ok">✓</span>Dependencies upgraded</div>
+      <div class="eg-pr-row" data-on="2"><span class="eg-ok">✓</span>Code changes applied</div>
+      <div class="eg-pr-row" data-on="3"><span class="eg-ok">✓</span>Build green</div>
+      <div class="eg-pr-row" data-on="4"><span class="eg-ok">✓</span>Tests passing</div>
+      <div class="eg-pr-row is-human" data-on="5"><span class="eg-warn">!</span>Needs a human: custom security config</div>
+      <div class="eg-pr-foot" data-on="6">App team reviews, merges, and picks the rollout date.</div>
+    </div>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**0:29 · The result (2 clicks).**
+**0:29 · The result (plays itself, about 7 seconds).**
 - Weeks of manual work per app, down to under 1 hour.
-- Click 1: "And this line is my favorite. It knows what it shouldn't touch. It flags it for a human."
-- Click 2: "The app team still reviews, merges, and decides when it goes to production."
+- Amber row: "And this line is my favorite. It knows what it shouldn't touch. It flags it for a human."
+- Last row: "The app team still reviews, merges, and decides when it goes to production."
+- More pull requests stack up behind the first one: same thing, hundreds of apps.
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" auto-animate="true" auto-animate-id="morning" >}}
 
-<div class="stage">
+<div class="stage nx" data-play="1500 2400 3300">
+  <div class="split nx-split">
   <h2 class="t-big" data-id="setup"><span class="line"><span>The Wizard can open</span></span><span class="line"><span class="d1">the pull request</span></span><span class="line"><span class="d2">while you sleep.</span></span></h2>
+  {{< night-shift >}}
+  </div>
 </div>
 
 {{% note %}}
-**0:30.** Read it. Wait. ↓ keeps this line and asks the question under it.
+**0:30.** Read it. Let the three pull requests pop up in the dark. Wait. ↓ keeps this line and asks the question under it.
 {{% /note %}}
 
 ---

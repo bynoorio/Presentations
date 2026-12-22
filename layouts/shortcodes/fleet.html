@@ -1,0 +1,11 @@
+{{- /* A grid of small squares, one per service. --d is the distance from the center (0 to 1), --x the column (0 to 1). */ -}}
+{{- $cols := int (.Get "cols") -}}{{- $rows := int (.Get "rows") -}}
+{{- $cx := div (sub $cols 1) 2.0 -}}{{- $cy := div (sub $rows 1) 2.0 -}}
+{{- $max := math.Sqrt (add (mul $cx $cx) (mul $cy $cy)) -}}
+<svg class="fleet {{ .Get "class" }}" viewBox="0 0 {{ mul $cols 30 }} {{ mul $rows 30 }}" aria-hidden="true">
+{{- range $y := seq 0 (sub $rows 1) -}}{{- range $x := seq 0 (sub $cols 1) -}}
+{{- $dx := sub $x $cx -}}{{- $dy := sub $y $cy -}}
+<rect x="{{ add (mul $x 30) 3 }}" y="{{ add (mul $y 30) 3 }}" width="24" height="24" rx="4" style="--d:{{ printf "%.2f" (div (math.Sqrt (add (mul $dx $dx) (mul $dy $dy))) $max) }};--x:{{ printf "%.2f" (div (float $x) (float (sub $cols 1))) }}"/>
+{{- end -}}{{- end -}}
+</svg>
+{{- /* Trims the last newline. A blank line here would end the HTML block in Markdown. */ -}}
