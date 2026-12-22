@@ -3797,15 +3797,14 @@ body:has(section.present:not(.stack) .cs:not(.p1)) .reveal .controls { color: va
 .wz-shell { fill: #fff; stroke: var(--ink); stroke-width: 6; }
 .wz-face { fill: var(--ink); }
 .wz-limb { fill: none; stroke: #fff; stroke-width: 9; stroke-linecap: round; }
-.on1 .wz-limb, .jb-poster .wz-limb { stroke: var(--ink); }
+.on1 .wz-limb { stroke: var(--ink); }
 .wz-core { fill: var(--amber); }
 .wz-hat { fill: #5b4bd6; stroke: var(--ink); stroke-width: 5; stroke-linejoin: round; }
 .wz-band { fill: none; stroke: var(--amber); stroke-width: 9; }
 .wz-wand { stroke: var(--amber); stroke-width: 7; stroke-linecap: round; }
 .wz-star { fill: #ffd98a; transform-box: fill-box; transform-origin: center; animation: wz-twinkle 1.4s ease-in-out infinite; }
 .wz-arm { transform-origin: 44px -48px; animation: wz-wave 1.4s ease-in-out infinite alternate; }
-.jb-poster .wz-wand, .on1 .wz-wand { stroke: var(--ink); }
-.jb-poster .wz-star { fill: #fff; }
+.on1 .wz-wand { stroke: var(--ink); }
 .on1 .wz-star { fill: var(--amber); }
 @keyframes wz-wave { from { transform: rotate(-9deg); } to { transform: rotate(13deg); } }
 @keyframes wz-twinkle { 50% { transform: scale(1.35) rotate(45deg); } }
@@ -3818,20 +3817,37 @@ body:has(section.present:not(.stack) .cs:not(.p1)) .reveal .controls { color: va
 .fleet { display: block; width: 100%; height: auto; }
 .fleet rect { fill: #35426e; }
 
-/* Section door: two posters slam in */
-.jb-split { grid-template-columns: 1fr 770px; gap: 40px; }
-.jb-posters { display: flex; justify-content: flex-end; gap: 34px; }
-.jb-poster { --from: rotate(-14deg) scale(1.6); width: 366px; height: 560px; box-sizing: border-box; padding: 32px; display: flex; flex-direction: column; justify-content: space-between; border: 10px solid #fff; transition: opacity 0.12s linear, transform 0.32s cubic-bezier(0.5, 0, 0.8, 0.5); }
-.jb-poster.is-on { transform: rotate(-3deg); }
-.jb-poster.is-magic.is-on { transform: rotate(3deg) translateY(26px); }
-.jb-poster.is-fire { background: var(--red); color: #fff; }
-.jb-poster.is-magic { background: var(--amber); color: var(--ink); }
-.jb-no { font-family: var(--mono); font-size: 26px; font-weight: 800; letter-spacing: 0.06em; }
-.jb-poster b { font-size: 52px; font-weight: 900; letter-spacing: -0.045em; line-height: 1; white-space: nowrap; }
-.jb-poster .cup { width: 230px; margin: 0 auto; }
-.jb-poster .cup-crack { stroke: #ffd98a; }
-.jb-poster.is-on .cup-crack { stroke-dashoffset: 0; transition: stroke-dashoffset 0.5s linear 0.8s; }
-.jb-poster .wz { width: 270px; margin: 0 auto; }
+/* Section door: day 1 at the office. The cup cracks on the left, the wizard lands on the right. */
+.reveal .jb .jb-lead { position: absolute; left: 0; top: 246px; max-width: none; }
+.jb-scene { position: absolute; left: 0; top: 0; width: 1680px; height: 1064px; overflow: visible; color: #fff; }
+.jb-floor, .jb-desk { fill: none; stroke: #7f8cb8; stroke-width: 6; stroke-linecap: round; }
+.jb-desk { stroke-width: 14; }
+.jb-lap { fill: #d8dce8; }
+.jb-srv rect, .jb-old rect { fill: #2b3760; }
+.jb-srv path, .jb-old path { fill: none; stroke: #6ee7b7; stroke-width: 7; stroke-linecap: round; }
+.jb-srv .jb-x { stroke: #fff; opacity: 0; }
+.jb-old path { stroke: #8b97ba; stroke-width: 6; }
+.jb-old text { font: 700 32px/1 var(--mono); text-anchor: middle; fill: #8b97ba; }
+.jb-old .jb-up { opacity: 0; } .jb-old .jb-up path { stroke: var(--ink); } .jb-old .jb-up text { fill: var(--ink); }
+.jb-srv, .jb-old { transform-box: fill-box; transform-origin: center; }
+.jb-flame { transform-box: fill-box; transform-origin: 50% 100%; } .jb-flame path { fill: var(--amber); } .jb-flame .jb-hot { fill: #ffd98a; }
+.jb-fire, .jb-wiz { opacity: 0; }
+.jb-cup { transform-box: fill-box; transform-origin: 50% 100%; } .jb-cup .cup-crack { stroke: #ffd98a; }
+.jb-tag { position: absolute; top: 462px; white-space: nowrap; letter-spacing: -0.04em; line-height: 1; }
+.jb-tag span { display: block; margin-bottom: 10px; font-size: 40px; font-weight: 700; letter-spacing: -0.02em; } .jb-tag b { font-size: 66px; font-weight: 800; }
+.jb-tag.is-1 { left: 262px; } .jb-tag.is-1 span { color: #ff8a7a; } .jb-tag.is-2 { left: 1090px; } .jb-tag.is-2 span { color: var(--amber); }
+.s1 .jb-tag[data-on] { transform: rotate(-8deg) scale(1.6); transition: none; } .s1 .jb-tag.is-on { transform: none; transition: opacity 0.1s linear 0.5s, transform 0.3s cubic-bezier(0.5, 0, 0.8, 0.5) 0.5s; }
+.jb .jb-say { left: 840px; bottom: 424px; text-align: center; translate: -50% 0; } .ev-say.is-you.jb-say::after { right: auto; left: 50%; top: 100%; margin: 0 0 0 -16px; border-color: transparent; border-top-color: #fff; }
+/* Story 1: it cracks, and the red runs down from the cup */
+.jb.p2 .cup-crack { stroke-dashoffset: 0; transition: stroke-dashoffset 0.3s linear; } .jb.p2 .jb-cup { animation: s1-buzz 0.5s linear; }
+.jb.p2 .jb-srv rect { fill: var(--red); transition: fill 0.15s linear var(--w); } .jb.p2 .jb-ok { opacity: 0; transition: opacity 0.1s linear var(--w); } .jb.p2 .jb-x { opacity: 1; transition: opacity 0.1s linear var(--w); }
+.jb.p2 .jb-srv { animation: jb-hit 0.35s ease-out var(--w); } @keyframes jb-hit { 40% { transform: scale(1.12); } }
+.jb.p2 .jb-fire { opacity: 1; transition: opacity 0.2s linear 0.8s; } .jb.p2 .jb-flame { animation: jb-flicker 0.5s ease-in-out calc(var(--i) * -0.17s) infinite alternate; } @keyframes jb-flicker { from { transform: scale(1.06, 0.8) skewX(-4deg); } to { transform: scale(0.94, 1.12) skewX(5deg); } }
+.jb .st-cheer { transform: scaleX(1.7); } .jb.p2:not(.p4) .st-arms { opacity: 0; } .jb.p2:not(.p4) .st-cheer { opacity: 1; } .jb.p2:not(.p3) .jb-you { animation: s1-buzz 0.5s linear 0.3s 3; }
+/* Story 2: it lands, and the old apps wake up */
+.jb.p3 .jb-wiz { opacity: 1; animation: jb-land 0.5s cubic-bezier(0.5, 0, 0.8, 0.6); } @keyframes jb-land { from { opacity: 0; transform: translateY(-560px); } }
+.jb.p3 .jb-old rect { fill: #6ee7b7; transition: fill 0.15s linear var(--w); } .jb.p3 .jb-zz { opacity: 0; transition: opacity 0.1s linear var(--w); } .jb.p3 .jb-up { opacity: 1; transition: opacity 0.1s linear var(--w); }
+.jb.p3 .jb-old { animation: jb-hit 0.35s ease-out var(--w); }
 
 /* Story 1: one cracked cup, a map that turns red */
 .bl .j4s-spark { grid-template-columns: 0.98fr 1.02fr; }
@@ -3992,7 +4008,7 @@ body:has(section.present:not(.stack) .cs:not(.p1)) .reveal .controls { color: va
 .nx.p1 .ns-pr.is-1, .nx.p2 .ns-pr.is-2, .nx.p3 .ns-pr.is-3 { opacity: 1; transform: none; }
 
 @media (prefers-reduced-motion: reduce) {
-  .jb-posters *, .bl *, .wr *, .on1 *, .ag *, .nv *, .wp *, .rs *, .nx * { transition: none !important; animation: none !important; }
+  .jb *, .bl *, .wr *, .on1 *, .ag *, .nv *, .wp *, .rs *, .nx * { transition: none !important; animation: none !important; }
 }
 
 /* ---------- Take this home: one small scene per rule ---------- */

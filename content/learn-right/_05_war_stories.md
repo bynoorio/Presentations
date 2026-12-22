@@ -7,29 +7,22 @@ weight = 7
 
 {{< slide class="navy" >}}
 
-<div class="stage" data-play="700 1250">
-  <div class="split jb-split">
-    <div class="rb-copy">
-      <h1 class="t-big"><span class="line"><span>What the job</span></span><span class="line"><span class="d1">looks like.</span></span></h1>
-      <p class="t-lead in d3">Two real stories from my work.</p>
-    </div>
-    <div class="jb-posters">
-      <div class="jb-poster is-fire" data-on="1">
-        <span class="jb-no">STORY 1</span>
-        {{< java-cup >}}
-        <b>Java4Shell</b>
-      </div>
-      <div class="jb-poster is-magic" data-on="2">
-        <span class="jb-no">STORY 2</span>
-        {{< wizard >}}
-        <b>The Wizard</b>
-      </div>
-    </div>
-  </div>
+<div class="stage s1 jb" data-play="700 2900 5300 7500">
+  <h1 class="t-big ev-h"><span class="line"><span>What the job <span class="mark" style="--md:0.65s;">looks like.</span></span></span></h1>
+  <p class="t-lead jb-lead in d3">Two real stories from my work.</p>
+{{< job-scene >}}
+  <div class="jb-tag is-1" data-on="2"><span>Story 1</span><b>Java4Shell</b></div>
+  <div class="jb-tag is-2" data-on="3"><span>Story 2</span><b>The Wizard</b></div>
+  <span class="ev-say is-you jb-say" aria-hidden="true" data-on="1" data-off="2">Day 1!<br>I will code all day.</span>
+  <span class="ev-say is-you jb-say" aria-hidden="true" data-on="4">So... when<br>do I code?</span>
 </div>
 
 {{% note %}}
-**0:46 · Part door.** Seamless baton pass from "Hack yourself first". Two real stories: first a fire that shook the Java world, then a tool I work on: the problem, the naive try, the tool, the result.
+**0:46 · Part door (plays itself, about 8 seconds).** Seamless baton pass from "Hack yourself first".
+- Your first day. Coffee, laptop, and one plan: "I will code all day."
+- **Story 1, left:** the Java cup cracks, and every server under it catches fire. A fire that shook the Java world.
+- **Story 2, right:** a wall of old apps, all asleep on `v1`. The wizard lands and wakes them up on `v4`. That is a tool I work on: the problem, the naive try, the tool, the result.
+- "So... when do I code?" Let them laugh. "Less than you think. This is what the job looks like." ↓ Start with the fire.
 {{% /note %}}
 
 ---
