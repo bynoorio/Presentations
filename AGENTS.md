@@ -13,13 +13,15 @@ The iPhone can control the slides on the Mac. Both devices only need internet. T
 - Mac: `present.bynoor.io/?deck=KEY`
 - iPhone: `present.bynoor.io/?remote=KEY`
 
-The phone lists every talk, opens the one you pick on both devices, and shows a live slide preview, speaker notes, and a timer. The timer starts on the first Next or Back in a talk. Tap it to pause, hold to reset. The key is not in this repo. It lives as a Cloudflare secret.
+The phone lists every talk, opens the one you pick on both devices, and shows a live slide preview, speaker notes, and a timer. The timer starts on the first Next or Back in a talk. Tap it to pause, hold to reset. A badge on the Next button says what Next will do. The key is not in this repo. It lives as a Cloudflare secret.
 
 ### How it works
 
 - `remote-relay/` is a Cloudflare Worker with one Durable Object (`slide-remote.abukhleif94.workers.dev`). It passes messages between the Mac (`deck`) and the phone (`remote`) and remembers the Mac's last page and slide. It only accepts the right key, and only from `present.bynoor.io`, localhost, or private network addresses. The newest Mac tab takes control.
 - `layouts/partials/remote.html` is the site side. It is included from `layouts/index.html` and `layouts/partials/reveal-hugo/body.html`, so it runs on the homepage and every deck. It does nothing unless the URL has `?deck=` or `?remote=`.
 - `config.toml` has `remote_relay`, the Worker address.
+- The badge on the Next button is worked out on the phone, from its own copy of the slide. Nothing extra goes through the relay. It reads fragments for the clicks left. For "Playing" it reads `data-play` and `data-then` (see `assets/js/learn-right.js`) plus any CSS animation on the slide that ends. New slides need nothing extra.
+- The Mac shows three small moving dots in the top right while the slide is still playing, from the same check (`watchScene`). They only appear when the talk was opened with `?deck=`. Other visitors never see them.
 - The phone's talk list is built from the same Hugo sections as the homepage. New talks show up on their own.
 
 There is no fullscreen button on purpose. Browsers only allow entering fullscreen right after a click or key press on that computer, and a message from the phone does not count. Reveal's `F` fullscreen also ends when the page changes. Instead, put the Mac browser window in fullscreen once with `Ctrl` + `Cmd` + `F`. That survives switching talks.

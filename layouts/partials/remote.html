@@ -11,6 +11,16 @@
   .rm-toast { position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 12px); z-index: 60; padding: 10px 18px; border-radius: 999px; background: rgba(11, 18, 32, .88); color: #fff; font: 500 15px/1.2 -apple-system, system-ui, sans-serif; opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; }
   .rm-toast.on { opacity: 1; transform: translate(-50%, 0); }
 
+  .rm-mark { position: fixed; top: 1.6vh; right: 1.2vw; z-index: 40; display: flex; gap: .3vw; opacity: 0; pointer-events: none; transition: opacity .2s ease; }
+  .rm-mark.on { opacity: .75; }
+  .rm-mark i { width: .42vw; height: .42vw; min-width: 5px; min-height: 5px; border-radius: 50%; background: #8a93a5; animation: rm-mark 1.2s ease-in-out infinite; }
+  .rm-mark i:nth-child(2) { animation-delay: .15s; }
+  .rm-mark i:nth-child(3) { animation-delay: .3s; }
+  .rm-mark:not(.on) i { animation-play-state: paused; }
+  @keyframes rm-mark { 0%, 60%, 100% { opacity: .3; } 30% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .rm-mark i { animation: none; } }
+  @media print { .rm-mark { display: none; } }
+
   html.rm-remote, html.rm-remote body { background: #0b1220; }
   html.rm-remote.rm-home body { overflow: hidden; }
   html.rm-remote body.reveal-viewport { height: 56.25vw !important; min-height: 0; }
@@ -32,6 +42,10 @@
   .rm-nav button, .rm-row button, .rm-talk { border: 0; border-radius: 20px; background: #16203a; color: #e6ebf5; font: 600 20px -apple-system, system-ui, sans-serif; transition: transform .08s ease; }
   .rm-nav button:active, .rm-row button:active, .rm-talk:active { transform: scale(.97); }
   .rm-nav .rm-next { background: #3b82f6; font-size: 26px; }
+  .rm-badge { display: table; margin: 8px auto 0; padding: 4px 12px; border-radius: 999px; background: rgba(11, 18, 32, .28); color: #fff; font-size: 15px; line-height: 1.3; font-variant-numeric: tabular-nums; }
+  .rm-badge:empty { display: none; }
+  .rm-badge.clicks { background: #fff; color: #1e3a8a; }
+  .rm-badge.play { background: #fbbf24; color: #0b1220; }
   .rm-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
   .rm-row.rm-sections { grid-template-columns: 1fr 1fr; }
   .rm-row button { height: 40px; border-radius: 14px; font-size: 14px; color: #8a96b0; }
@@ -141,6 +155,53 @@
     else window.addEventListener("load", go);
   }
 
+  // Tells how long the current slide keeps playing. Used by the phone badge and the mark on the Mac.
+  // Timed scenes (data-play, data-then) come from assets/js/learn-right.js.
+  function watchScene(redraw) {
+    var sceneEnd = 0;
+
+    function started() {
+      var slide = Reveal.getCurrentSlide();
+      var scene = slide && slide.querySelector("[data-play]");
+      // Coming back to a slide you already clicked through shows it finished.
+      var done = scene && scene.querySelector(".fragment[data-step].visible");
+      sceneEnd = scene && !done ? Date.now() + Math.max.apply(null, scene.dataset.play.trim().split(/\s+/).map(Number)) : 0;
+      redraw();
+    }
+
+    function clicked(e) {
+      // A click step cuts the timed part short, then may go on by itself.
+      (e.fragments || [e.fragment]).forEach(function (f) {
+        if (!f.dataset.step || !f.closest("[data-play]")) return;
+        var waits = e.type === "fragmentshown" ? (f.dataset.then || "").match(/\d+(?=\s|$)/g) : null;
+        sceneEnd = waits ? Date.now() + Math.max.apply(null, waits.map(Number)) : 0;
+      });
+      redraw();
+    }
+
+    Reveal.on("slidechanged", started);
+    Reveal.on("fragmentshown", clicked);
+    Reveal.on("fragmenthidden", clicked);
+    setInterval(redraw, 200);
+    // Wait for the return value below before the first draw.
+    setTimeout(started, 0);
+
+    return function msLeft() {
+      var slide = Reveal.getCurrentSlide();
+      // A looping slide never finishes. It is always fine to move on.
+      if (!slide || slide.querySelector("[data-loop]")) return 0;
+      var left = sceneEnd - Date.now();
+      if (slide.getAnimations) {
+        slide.getAnimations({ subtree: true }).forEach(function (a) {
+          if (a.playState !== "running" || !a.effect) return;
+          var ms = a.effect.getComputedTiming().endTime - a.currentTime;
+          if (isFinite(ms)) left = Math.max(left, ms); // Endless ones are decoration.
+        });
+      }
+      return left > 150 ? left : 0;
+    };
+  }
+
   if (mode === "deck") deck();
   else remote();
 
@@ -211,6 +272,16 @@
       if (!HOME) {
         ["slidechanged", "fragmentshown", "fragmenthidden", "paused", "resumed", "overviewshown", "overviewhidden"]
           .forEach(function (ev) { Reveal.on(ev, report); });
+
+        // Three quiet dots in the top right while the slide is still playing. Gone means safe to click.
+        var mark = document.createElement("div");
+        mark.className = "rm-mark";
+        mark.setAttribute("aria-hidden", "true");
+        mark.innerHTML = "<i></i><i></i><i></i>";
+        document.body.appendChild(mark);
+        var msLeft = watchScene(function () {
+          mark.classList.toggle("on", msLeft() > 0 && !Reveal.isPaused() && !Reveal.isOverview());
+        });
       }
       connect();
     });
@@ -245,7 +316,7 @@
         '<div class="rm-row"><button data-path="/" type="button">Talks</button><button data-a="first" type="button">Start</button><button data-a="overview" type="button">Overview</button><button data-a="black" type="button">Black</button></div>' +
         '<div class="rm-row rm-sections"><button data-a="left" type="button">« Section</button><button data-a="right" type="button">Section »</button></div>' +
         '<div class="rm-notes"></div>' +
-        '<div class="rm-nav"><button data-a="prev" type="button">‹ Back</button><button class="rm-next" data-a="next" type="button">Next ›</button></div>';
+        '<div class="rm-nav"><button data-a="prev" type="button">‹ Back</button><button class="rm-next" data-a="next" type="button">Next ›<span class="rm-badge"></span></button></div>';
       var swipe = document.createElement("div");
       swipe.className = "rm-swipe";
       document.body.appendChild(swipe);
@@ -258,6 +329,7 @@
     var blackBtn = panel.querySelector('[data-a="black"]');
     var overviewBtn = panel.querySelector('[data-a="overview"]');
     var timerBtn = panel.querySelector(".rm-timer");
+    var badgeEl = panel.querySelector(".rm-badge"), msLeft = null;
     var connected = false, macs = 0, last = null, moving = false;
 
     function setStatus(cls, text) {
@@ -274,6 +346,7 @@
       connected = state === "open";
       if (connected) showPresence();
       else setStatus(state, text);
+      drawBadge();
     };
 
     function go(path) {
@@ -304,7 +377,35 @@
     onMessage = function (msg) {
       if (msg.type === "state") { last = msg; follow(); }
       if (msg.type === "presence") { macs = msg.decks; showPresence(); follow(); }
+      drawBadge();
     };
+
+    // What Next will do: clicks left on this slide, and whether something is still playing.
+    // Read from the phone's own copy of the slide, which follows the Mac step by step.
+    function drawBadge() {
+      if (!msLeft) return;
+      var slide = Reveal.getCurrentSlide();
+      var kind = "", text = "";
+      if (slide && connected && macs > 0 && last && !last.overview) {
+        // Fragments that share an index appear on the same click.
+        var steps = {};
+        slide.querySelectorAll(".fragment:not(.visible)").forEach(function (f) { steps[f.dataset.fragmentIndex] = 1; });
+        var clicks = Object.keys(steps).length;
+        var ms = msLeft();
+        var clicksText = clicks + (clicks === 1 ? " click left" : " clicks left");
+        if (slide.querySelector("[data-loop]")) {
+          text = clicks ? clicksText : "Loops. Next slide";
+        } else if (ms) {
+          kind = "play";
+          text = "Playing, " + Math.ceil(ms / 1000) + "s" + (clicks ? " · " + clicksText : "");
+        } else {
+          text = clicks ? clicksText : Reveal.isLastSlide() ? "Last slide" : "Next slide";
+        }
+        if (clicks && !kind) kind = "clicks";
+      }
+      if (badgeEl.textContent !== text) badgeEl.textContent = text;
+      badgeEl.className = "rm-badge " + kind;
+    }
 
     var wakeLock = null;
     function stayAwake() {
@@ -389,6 +490,7 @@
       if (!HOME) {
         Reveal.configure({ view: null, scrollActivationWidth: 0, keyboard: false, touch: false, controls: false, progress: false, hash: false, history: false });
         Reveal.layout();
+        msLeft = watchScene(drawBadge);
       }
       follow();
       connect();
