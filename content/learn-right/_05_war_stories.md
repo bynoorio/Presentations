@@ -11,17 +11,17 @@ weight = 7
   <h1 class="t-big ev-h"><span class="line"><span>What the job <span class="mark" style="--md:0.65s;">looks like.</span></span></span></h1>
   <p class="t-lead jb-lead in d3">Two real stories from my work.</p>
 {{< job-scene >}}
-  <div class="jb-tag is-1" data-on="2"><span>Story 1</span><b>Java4Shell</b></div>
-  <div class="jb-tag is-2" data-on="3"><span>Story 2</span><b>The Wizard</b></div>
+  <div class="jb-tag is-1" data-on="2"><span>Story 0</span><b>Java4Shell</b></div>
+  <div class="jb-tag is-2" data-on="3"><span>Story 1</span><b>The Wizard</b></div>
   <span class="ev-say is-you jb-say" aria-hidden="true" data-on="1" data-off="2">Day 1!<br>I will code all day.</span>
   <span class="ev-say is-you jb-say" aria-hidden="true" data-on="4">So... when<br>do I code?</span>
 </div>
 
 {{% note %}}
-**0:46 · Part door (plays itself, about 8 seconds).** Seamless baton pass from "Hack yourself first".
+**0:43 · Part door (plays itself, about 8 seconds).** Seamless baton pass from "Hack yourself first".
 - Your first day. Coffee, laptop, and one plan: "I will code all day."
-- **Story 1, left:** the Java cup cracks, and every server under it catches fire. A fire that shook the Java world.
-- **Story 2, right:** a wall of old apps, all asleep on `v1`. The wizard lands and wakes them up on `v4`. That is a tool I work on: the problem, the naive try, the tool, the result.
+- **Story 0, left:** the Java cup cracks, and every server under it catches fire. A fire that shook the Java world.
+- **Story 1, right:** a wall of old apps, all asleep on `v1`. The wizard lands and wakes them up on `v4`. That is a tool I work on: the problem, the naive try, the tool, the result.
 - "So... when do I code?" Let them laugh. "Less than you think. This is what the job looks like." ↓ Start with the fire.
 {{% /note %}}
 
@@ -30,7 +30,7 @@ weight = 7
 <div class="stage bl" data-play="1700 3300">
   <div class="j4s-eyebrow in">
     <span class="j4s-pill"><span class="j4s-dot" aria-hidden="true"></span>REAL INCIDENT · JAVA4SHELL</span>
-    <span class="j4s-meta">STORY 1 OF 2 · JDK BASE64 DECODER</span>
+    <span class="j4s-meta">STORY 0 · JDK BASE64 DECODER</span>
   </div>
   <div class="j4s-spark">
     <div class="j4s-cost">
@@ -49,7 +49,7 @@ weight = 7
 </div>
 
 {{% note %}}
-**0:47 · Story 1. No payload, no CVE lecture unless asked.**
+**0:44 · Story 0. No payload, no CVE lecture unless asked.**
 - (Plays itself.) "Java4Shell", a real bug in Java's own Base64 decoder.
 - The shocking number: **under $200 and a few hours of AI** to uncover a serious vulnerability inside a runtime trusted by millions of servers.
 - Point at the map as it turns red: every square is a server running Java.
@@ -76,7 +76,7 @@ weight = 7
 </div>
 
 {{% note %}}
-**0:25 · Story 1, the response (plays itself, about 12 seconds).** One AI run under $200 started an emergency war room, hundreds of services, and days of rollout.
+**0:45 · Story 0, the response (plays itself, about 12 seconds).** One AI run under $200 started an emergency war room, hundreds of services, and days of rollout.
 - Every face is one service. **Audit** (red): check every service, container, and JDK version.
 - **Guard** (amber): the bug is inside the JDK itself, so you cannot just edit your own code. You put temporary protection in place and wait for the official fix.
 - **Patch** (green): the JDK fix lands. Rebuild the images, test, roll out without breaking live customers.
@@ -89,7 +89,7 @@ weight = 7
 <div class="stage on1" data-play="1200 2900">
   <div class="split on1-split">
     <div>
-      <span class="bc-num in">STORY 2 OF 2</span>
+      <span class="bc-num in">STORY 1</span>
       <h2 class="t-big"><span class="line"><span>One app? Easy.</span></span><span class="line" data-on="1"><span>Hundreds?</span></span><span class="line" data-on="2"><span><span class="mark" style="--md:3.2s;">Build a tool.</span></span></span></h2>
     </div>
     <div class="on1-pile" aria-hidden="true">
@@ -148,7 +148,7 @@ weight = 7
 </div>
 
 {{% note %}}
-**0:26 · Bridge (plays itself).** "Patching one app by hand is easy. Doing it across hundreds of apps, again and again, is a different job. So you build a tool for it. That's my day job."
+**0:46 · Bridge (plays itself).** "Patching one app by hand is easy. Doing it across hundreds of apps, again and again, is a different job. So you build a tool for it. That's my day job."
 {{% /note %}}
 
 ---
@@ -183,7 +183,7 @@ weight = 7
 </div>
 
 {{% note %}}
-**0:26 · The pain (plays itself, about 10 seconds).** Make it relatable first.
+**0:46 · The pain (plays itself, about 10 seconds).** Make it relatable first.
 - "Every app runs on a framework. Frameworks release new versions. Old versions stop getting security fixes."
 - Watch the number in the corner. Every time it goes up, your apps get older: glasses, then a beard, then a cane.
 - The student upgrades one by hand. It takes weeks, because every repo is a little different, so one script can't do it. It is young again! Then v5 comes out.
@@ -206,9 +206,9 @@ weight = 7
       </div>
       <div class="eg-msg is-ai" data-on="1">
         <span class="eg-who">AI · very confident</span>
-        <div class="eg-step" data-on="2"><b>1</b><span>Bump the version in the build file.</span></div>
-        <div class="eg-step" data-on="3"><b>2</b><span>Run <code>fw migrate --auto</code></span><em class="eg-flag" data-on="5">Doesn’t exist</em></div>
-        <div class="eg-step" data-on="4"><b>3</b><span>Delete the old config. Done!</span><em class="eg-flag" data-on="6">Breaks login</em></div>
+        <div class="eg-step" data-on="2"><b>0</b><span>Bump the version in the build file.</span></div>
+        <div class="eg-step" data-on="3"><b>1</b><span>Run <code>fw migrate --auto</code></span><em class="eg-flag" data-on="5">Doesn’t exist</em></div>
+        <div class="eg-step" data-on="4"><b>2</b><span>Delete the old config. Done!</span><em class="eg-flag" data-on="6">Breaks login</em></div>
       </div>
       <div class="nv-meters" data-on="4" aria-hidden="true">
         <div class="nv-meter is-conf"><span>CONFIDENCE</span><div><i></i></div><b><span data-counts="4:100">0</span>%</b></div>
@@ -219,7 +219,7 @@ weight = 7
 </div>
 
 {{% note %}}
-**0:27 · The naive try (plays itself, about 8 seconds).**
+**0:47 · The naive try (plays itself, about 8 seconds).**
 - "First instinct: paste the repo into a chat and ask it to upgrade."
 - It invents a command that doesn't exist. Then it deletes config that was holding up security. Correctness drops, confidence stays at 100%. That is the laugh.
 - "A clever prompt is not a plan. The model doesn't know our framework, our rules, or this repo."
@@ -242,7 +242,7 @@ weight = 7
 </div>
 
 {{% note %}}
-**0:50 · The tool (plays itself, about 14 seconds, then stays). This is where Act 2 pays off.** It upgrades apps to new framework versions, safely and the same way every time.
+**0:48 · The tool (plays itself, about 14 seconds, then stays). This is where Act 2 pays off.** It upgrades apps to new framework versions, safely and the same way every time.
 - Follow the old app. Point at the word under each step: "Remember the AI stack? Here it is in a real product."
 - **Check, MCP:** reads our docs. What does this app need? Versions, dependencies, risky code.
 - **Upgrade, Skills:** follows the playbook. Fixed recipes for known changes, AI only for the messy parts.
@@ -278,7 +278,7 @@ weight = 7
 </div>
 
 {{% note %}}
-**0:29 · The result (plays itself, about 7 seconds).**
+**0:49 · The result (plays itself, about 7 seconds).**
 - Weeks of manual work per app, down to under 1 hour.
 - Amber row: "And this line is my favorite. It knows what it shouldn't touch. It flags it for a human."
 - Last row: "The app team still reviews, merges, and decides when it goes to production."
@@ -297,7 +297,7 @@ weight = 7
 </div>
 
 {{% note %}}
-**0:30.** Read it. Let the three pull requests pop up in the dark. Wait. ↓ keeps this line and asks the question under it.
+**0:50.** Read it. Let the three pull requests pop up in the dark. Wait. ↓ keeps this line and asks the question under it.
 {{% /note %}}
 
 ---
@@ -310,7 +310,7 @@ weight = 7
 </div>
 
 {{% note %}}
-**0:30.** Let the room answer. If it's quiet, ↓ answers it.
+**0:50.** Let the room answer. If it's quiet, ↓ answers it.
 {{% /note %}}
 
 ---
@@ -329,7 +329,7 @@ weight = 7
 </div>
 
 {{% note %}}
-**0:30 – 0:31 · Five clicks. Ask each question out loud and let the room answer before "You." lands.**
+**0:50 – 0:51 · Five clicks. Ask each question out loud and let the room answer before "You." lands.**
 - By the third question they'll shout "you" before it appears. That's the point.
 - Pivot from my story to theirs: the setup line was The Wizard, these questions are about any engineer's job.
 - Who builds the tools: someone had to understand the framework deeply enough to build The Wizard and write its playbooks. Who decided what's safe: that's the "Needs a human" line from the last slide. Who reviews: same rule as PR #12. Who gets paged: "AI wrote it. You own it."
@@ -349,7 +349,7 @@ weight = 7
 </div>
 
 {{% note %}}
-**0:31.** Smile. "Still not convinced? Fine. Here's an example that has nothing to do with code."
+**0:51.** Smile. "Still not convinced? Fine. Here's an example that has nothing to do with code."
 {{% /note %}}
 
 ---
@@ -392,7 +392,7 @@ weight = 7
 </div>
 
 {{% note %}}
-**0:31 – 0:32 · The bridge (4 clicks). Tell it like a story. Slow down.**
+**0:52 – 0:53 · The bridge (4 clicks). Tell it like a story. Slow down.**
 - "Imagine you own a bridge. A real one, over a wadi, somewhere very dusty."
 - Click 1: "Every day the dust comes back. So every day you sweep it." Point at the week: all of it is cleaning.
 - Click 2: "So the things you wanted to do stay as dashed lines. New lights. A second bridge. Someday."
@@ -411,7 +411,7 @@ weight = 7
 </div>
 
 {{% note %}}
-**0:54 · Land it. Then pause.**
+**0:53 · Land it. Then pause.**
 - "That's The Wizard for me. Framework upgrades were our dust. Every month, every app. So we built the tool. Now my team spends that time on work that moves us forward."
 - "What's your bridge? Whether at a company, in your studies, or for a local charity drowning in paper forms: build the tool for the dust, then build something new." Wait three seconds. Let them think.
 - Then →: "The model will change."
@@ -438,7 +438,7 @@ weight = 7
 </div>
 
 {{% note %}}
-**0:55 · The punch.** The reel keeps spinning through model names. The bottom window never changes. "Every month there's a new best model. That part isn't yours to control. This part is." Then →: "Five rules to take home."
+**0:54 · The punch.** The reel keeps spinning through model names. The bottom window never changes. "Every month there's a new best model. That part isn't yours to control. This part is." Then →: "Five rules to take home."
 {{% /note %}}
 
 {{% /section %}}

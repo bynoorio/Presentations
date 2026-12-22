@@ -225,25 +225,25 @@ weight = 2
 {{< slide class="amber" >}}
 
 <div class="stage s1 s1-door">
-  <p class="t-small in">CHECKPOINT 1 · HANDS UP</p>
+  <p class="t-small in">CHECKPOINT 0 · HANDS UP</p>
   <h2 class="t-huge"><span class="line"><span>Wrong thing,</span></span><span class="line"><span class="d1">or <span class="mark" style="--md:0.8s;">right thing?</span></span></span></h2>
   <p class="t-lead in d4" style="max-width:none;">Two quick habits. Don’t trust your first answer.</p>
   <div class="s1-hostbox in d5">{{< robot-host >}}</div>
 </div>
 
 {{% note %}}
-**0:08 · Checkpoint 1 door (15 sec).** "We will pause three times in this talk for a quick game. Shout WRONG or RIGHT before I click." ↓
+**0:08 · Checkpoint 0 door (15 sec).** "We will pause three times in this talk for a quick game. Shout WRONG or RIGHT before I click." About one minute per round. ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip"></span><span class="pips-label">1 of 2 · CHECKPOINT 1</span></div>
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip"></span><span class="pips-label">ROUND 0 · CHECKPOINT 0</span></div>
 <div class="stage poll-stage" data-step-fragments>
   <div class="poll-wrap is-wrong">
     <div class="poll-card in">
-      <span class="poll-kicker">HABIT 01</span>
+      <span class="poll-kicker">HABIT 00</span>
       <p class="poll-statement">“Finish the full course first. Then start a real project.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
@@ -255,18 +255,18 @@ weight = 2
 </div>
 
 {{% note %}}
-**Checkpoint 1, Round 1 of 2 (1 click).** Sounds disciplined, so the room shouts RIGHT. But there is always one more course. Start something real in week one, and let the project tell you what to learn next. ↓
+**Checkpoint 0, Round 0 (1 click).** Sounds disciplined, so the room shouts RIGHT. But there is always one more course. Start something real in week one, and let the project tell you what to learn next. ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pips-label">2 of 2 · CHECKPOINT 1</span></div>
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pips-label">ROUND 1 · CHECKPOINT 0</span></div>
 <div class="stage poll-stage" data-step-fragments>
   <div class="poll-wrap is-right">
     <div class="poll-card in">
-      <span class="poll-kicker">HABIT 02</span>
+      <span class="poll-kicker">HABIT 01</span>
       <p class="poll-statement">“Let AI write code for your graduation project.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
@@ -278,7 +278,7 @@ weight = 2
 </div>
 
 {{% note %}}
-**Checkpoint 1, Round 2 of 2 (1 click).** Sounds like cheating, so most of the room shouts WRONG. Smile as RIGHT slams down: "Use AI on purpose."
+**Checkpoint 0, Round 1 (1 click).** Sounds like cheating, so most of the room shouts WRONG. Smile as RIGHT slams down: "Use AI on purpose."
 - If a professor looks worried: "Follow your course rules. And be ready to explain every line."
 - Bridge → Act 2: "So what are the right basics to build on? Let's look at what university skips."
 {{% /note %}}

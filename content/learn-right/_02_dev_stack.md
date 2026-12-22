@@ -22,7 +22,7 @@ weight = 3
 </div>
 
 {{% note %}}
-**0:13 · Bridge from Part 1 (0:13 – 0:18).** The transcript fills itself in.
+**0:11 · Bridge from Part 1 (0:11 – 0:16).** The transcript fills itself in.
 - Uni starts the foundation (language, DSA, OOP, databases). Respect it. Then point at the last three rows: nobody graded you on these.
 - Three basics every job and every real project needs. The third one is hidden on purpose. Don't say it yet.
 - Ask: "Who still has a folder called `project final 2` on their laptop right now?" Wait for the laughs, then ↓.
@@ -69,7 +69,7 @@ weight = 3
 </div>
 
 {{% note %}}
-**01 · Git · one click (Space or ↓).**
+**00 · Git · one click (Space or ↓).**
 - The folders multiply by themselves: `final`, `final 2`, `final final`, `finaaall`... Let the room laugh, and ask: "Which one do you submit?"
 - Click: they all collapse into **one** folder. Then it plays: v1, v2 with a working login, then v3, a "small fix" that breaks everything. The marker slides back to v2.
 - "Broke something? Go back in one second. That is Git." Next ↓: what happens when you are not alone.
@@ -94,11 +94,11 @@ weight = 3
 </div>
 
 {{% note %}}
-**01 · GitHub & Pull Requests · one click (Space or ↓). Make them vote.**
+**00 · GitHub & Pull Requests · one click (Space or ↓). Make them vote.**
 - Keep the split super clear: **Git** lives on your laptop. **GitHub** is the shared home online where your team works together. Nobody edits the live app directly.
 - The robot stops at the gate with 200 new lines. Read the four lines out loud and ask: "Would you merge it?" Wait. Someone will see `return true`.
 - Click: changes requested. The robot fixes it, you approve, the gate opens, and only then real users get it.
-- Tie it forward: we will see PR #12 again in the AI stack, and later in Checkpoint 2 ("open a PR to yourself"). ↓
+- Tie it forward: we will see PR #12 again in the AI stack, and later in Checkpoint 1 ("open a PR to yourself"). ↓
 {{% /note %}}
 
 ---
@@ -118,7 +118,7 @@ weight = 3
 </div>
 
 {{% note %}}
-**02 · APIs · one click (Space or ↓), about a minute.**
+**01 · APIs · one click (Space or ↓), about a minute.**
 - The first order plays by itself. Your app is the customer, the database is the kitchen, and the **API is the waiter**. You never walk into the kitchen yourself. Order `POST /login`, get `200`.
 - Click when you are ready for the bad days. They play one after the other: `401` (the waiter does not know you, he does not even go to the kitchen), `404` (not on the menu), `500` (the kitchen is on fire, and it is not your fault).
 - Why it matters even more now: every AI model, plugin, and MCP tool orders from apps the exact same way. ↓
@@ -129,7 +129,6 @@ weight = 3
 {{< slide class="navy" >}}
 
 <div class="stage s1 d2-deep" data-play="700 2000 3300 4600 6000" data-step-fragments>
-  <span class="bc-num in">03 · LANGUAGES</span>
   <h2 class="t-big d2-names" aria-hidden="true"><span data-on="1" data-off="2">Python</span><span data-on="2" data-off="3">JavaScript</span><span data-on="3" data-off="4">Java</span><span data-on="4" data-off="5">C++</span><span class="is-ask" data-on="5" data-off="6">Which one</span></h2>
   <p class="d2-enough" aria-hidden="true"><span data-on="1" data-off="5">is enough.</span><span data-on="5" data-off="6">is enough?</span></p>
   <div class="d2-final fragment" data-fragment-index="1" data-step="6" data-then="7:1000 8:1900 9:2800 10:3800">
@@ -141,7 +140,7 @@ weight = 3
 </div>
 
 {{% note %}}
-**03 · One language + SQL · one click (Space or ↓).**
+**02 · One language + SQL · one click (Space or ↓).**
 - It plays by itself: each language gets one small hole, exam deep, then the next semester starts. Python, JavaScript, Java, C++.
 - "Which one is enough?" Stop here and let them fight. Every room has a favorite.
 - Click: **One language is enough.** The student digs: debug it, structure it, ship it, and then hits water. SQL. Real data.
@@ -163,7 +162,7 @@ weight = 3
 </div>
 
 {{% note %}}
-**0:18 · Recap the 3 basics (15 sec).** Plays by itself, from the ground up. Pause at the end so they can take a photo.
+**0:16 · Recap the 3 basics (15 sec).** Plays by itself, from the ground up. Pause at the end so they can take a photo.
 - First the foundation, the same five blocks from the junior bar slide. "This is what uni started. Keep it."
 - Then these three stand on it, and the AI stack lands on top. "One language" is there twice on purpose: uni starts it, you go deep.
 - "Take one pillar away, and guess who falls."

@@ -19,7 +19,7 @@ weight = 8
 </div>
 
 {{% note %}}
-**0:56 · Part door.** "If you forget everything else, keep these five." Each rule is a line they already heard today, in the order they heard it. Each rule has a small scene that plays itself, then drops into the bag at the top. About 30–40 seconds each, then the recap they can scan.
+**0:55 · Part door.** "If you forget everything else, keep these five." Each rule is a line they already heard today, in the order they heard it. Each rule has a small scene that plays itself, then drops into the bag at the top. About 30–40 seconds each, then the recap they can scan.
 - The robot pops out of the bag at the end. The rules count from 0, so if someone laughs: "We are engineers."
 {{% /note %}}
 
@@ -130,10 +130,10 @@ weight = 8
       <div class="f4-code">
         <i class="f4-eye"></i>
         <span>function login(user, pass) {</span>
-        <span>  const u = db.find(user)</span>
-        <span class="f4-bad">  console.log(pass)</span>
-        <span>  if (!u) return error()</span>
-        <span>  return check(u, pass)</span>
+        <span>&nbsp;&nbsp;const u = db.find(user)</span>
+        <span class="f4-bad">&nbsp;&nbsp;console.log(pass)</span>
+        <span>&nbsp;&nbsp;if (!u) return error()</span>
+        <span>&nbsp;&nbsp;return check(u, pass)</span>
         <span>}</span>
         <em class="f4-flag" data-on="2">Leaks passwords!</em>
       </div>
@@ -147,7 +147,7 @@ weight = 8
 **Rule 3 · AI wrote it. You own it.**
 - Read along with the bar. Line 3 prints the password. You caught it, you fixed it, you sign it.
 - Callback to "Who gets paged when it breaks? You."
-- University trains you to push straight to `main`. A pull request to yourself builds the review muscle you need on Day 1.
+- Most student projects go straight to `main`. A pull request to yourself builds the review muscle you need on Day 1.
 {{% /note %}}
 
 ---
@@ -186,7 +186,7 @@ weight = 8
       <div class="rc-slot" aria-hidden="true"></div>
       <div class="rc-window"><div class="rc-paper">
         <div class="rc-head"><span>RULE</span><span>TONIGHT</span></div>
-        <ol class="rc-list">
+        <ol class="rc-list" start="0">
           <li><span aria-hidden="true">0</span><b>Foundation first.</b> <em>one language + SQL</em></li>
           <li><span aria-hidden="true">1</span><b>Get AI out of the browser.</b> <em>install an AI CLI</em></li>
           <li><span aria-hidden="true">2</span><b>Think before you prompt.</b> <em>ask what can go wrong</em></li>
@@ -211,7 +211,7 @@ weight = 8
 </div>
 
 {{% note %}}
-**0:59 · Close. The receipt prints by itself. Read the five slowly, 0 to 4, then the total: "Five rules. Zero excuses." Point at the QR and pause so they can scan it.**
+**0:58 · Close. The receipt prints by itself. Read the five slowly, 0 to 4, then the total: "Five rules. Zero excuses." Point at the QR and pause so they can scan it.**
 - Amman line: the tools are better than ever. The fundamentals and the judgment are the same ones that get you hired and let you build things that actually matter. Then → for the ending.
 {{% /note %}}
 
