@@ -49,189 +49,347 @@ weight = 5
   <span class="bc-num in">AN OLD RULE</span>
   <h2 class="t-mid gb-line"><span class="line"><span class="d1">Garbage in, <span class="gb-old">garbage out.</span></span></span></h2>
   <h2 class="t-mid gb-new fragment">Garbage in, <span class="mark-f">10× garbage out.</span></h2>
-  {{< garbage >}}
+  {{< garbage-multiplier >}}
 </div>
 
 {{% note %}}
 **0:18 · Laugh line (1 click).**
-- "Every CS student knows this one. Garbage in, garbage out." Let the ball go in and come out.
-- Click: "That's old. With AI, it's garbage in, ten times garbage out." Let them laugh at the heap.
-- "AI doesn't clean up a lazy prompt. It scales it." ↓ Let's see what 10× garbage actually looks like in real life.
+- "Every CS student knows this one. Garbage in, garbage out." Let the sleepy human take one lazy input and drop one ball out.
+- Click: "That is the old 1× version. Swap the human for AI, and it is garbage in, ten times garbage out." Let them laugh as the human rolls away, the AI machine slams down, and the heap explodes.
+- "AI does not clean up a lazy prompt. It scales it." ↓ Let's see what 10× garbage actually looks like in real life.
 {{% /note %}}
 
 ---
 
 {{< slide class="tint" >}}
 
-<div class="stage" data-step-fragments>
-  <span class="bc-num in">WHAT 10× GARBAGE LOOKS LIKE</span>
-  <h2 class="t-mid in d1">Built in 2 minutes. <span class="mark" style="--md:0.65s;">Broken on Day 1.</span></h2>
+<div class="stage day1-stage" data-step-fragments>
+  <div class="day1-head">
+    <span class="bc-num in">WHAT 10× GARBAGE LOOKS LIKE</span>
+    <h2 class="t-mid in d1">Built in 15 minutes. <span class="mark" style="--md:0.65s;">Broken on Day 1.</span></h2>
+  </div>
   <div class="split day1-split">
-    <div class="day1-prompt in d2">
-      <span class="day1-tag">ONE LAZY PROMPT</span>
-      <p class="day1-quote">“Build a registration site for our university event (100 seats).”</p>
-      <div class="day1-reply"><b>AI · 2 MINUTES LATER</b>“Done! Runs on your laptop. Looks great.”</div>
+    <div class="day1-left in d2">
+      <div class="day1-prompt">
+        <div class="day1-prompt-top">
+          <span class="day1-tag">ONE LAZY PROMPT</span>
+          <span class="day1-time">15 MIN</span>
+        </div>
+        <p class="day1-quote">“Build a registration site for our university event (100 seats).”</p>
+        <div class="day1-reply"><span class="day1-ai-pill">AI</span><span>“Done! Runs on your laptop. Looks great.”</span></div>
+      </div>
+      <div class="day1-browser">
+        <div class="day1-bar">
+          <div class="day1-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+          <span class="day1-url">localhost:3000/event</span>
+          <div class="day1-status">
+            <span class="day1-st st-0">● 200 OK</span>
+            <span class="day1-st st-1">● LEAKING</span>
+            <span class="day1-st st-2">● OVERBOOKED</span>
+            <span class="day1-st st-3">✕ 503 DOWN</span>
+          </div>
+        </div>
+        <div class="day1-app">
+          <div class="day1-app-head">
+            <div><b class="day1-app-title">Uni Tech Day</b><span class="day1-app-sub">Auditorium A · Free</span></div>
+            <div class="day1-seats">
+              <span class="day1-seat is-ok">1 / 100 seats</span>
+              <span class="day1-seat is-over">140 / 100 seats</span>
+            </div>
+          </div>
+          <div class="day1-meter">
+            <div class="day1-meter-track"><span class="day1-meter-fill"></span></div>
+          </div>
+          <div class="day1-app-foot">
+            <span class="day1-cta">Register now →</span>
+            <div class="day1-endpoint">
+              <span class="day1-ep is-ok">/attendees</span>
+              <span class="day1-ep is-leak">/attendees · PUBLIC</span>
+            </div>
+          </div>
+          <div class="day1-crash">
+            <span class="day1-crash-code">503 · SERVICE UNAVAILABLE</span>
+            <b class="day1-crash-title">Site frozen at launch.</b>
+            <span class="day1-crash-sub">1 laptop user ✓ · WhatsApp drop ✕</span>
+          </div>
+        </div>
+      </div>
     </div>
     <div class="day1-fails">
-      <div class="day1-fail fragment" data-fragment-index="1">
-        <span class="day1-fail-tag">01 · LEAKED STUDENT DATA</span>
+      <div class="day1-fail day1-c1 fragment" data-fragment-index="1">
+        <div class="day1-fail-head">
+          <div class="day1-fail-id"><span class="day1-num">01</span><span class="day1-fail-tag">LEAKED STUDENT DATA</span></div>
+          <span class="day1-chip">NO AUTH</span>
+        </div>
         <p>Anyone opens the list and grabs every student’s phone number and email.</p>
+        <div class="day1-ev">
+          <span class="day1-ev-left"><span class="day1-ev-code">GET /attendees</span><span class="day1-ev-dim">sara@uni.edu · 079-555-0142</span></span>
+          <span class="day1-ev-bad">PUBLIC</span>
+        </div>
       </div>
-      <div class="day1-fail fragment" data-fragment-index="2">
-        <span class="day1-fail-tag">02 · OVERBOOKED</span>
+      <div class="day1-fail day1-c2 fragment" data-fragment-index="2">
+        <div class="day1-fail-head">
+          <div class="day1-fail-id"><span class="day1-num">02</span><span class="day1-fail-tag">OVERBOOKED</span></div>
+          <span class="day1-chip">140 / 100</span>
+        </div>
         <p>Two students click Register at the same second. 140 show up for 100 seats.</p>
+        <div class="day1-ev">
+          <span class="day1-ev-dim">100 cap</span>
+          <span class="day1-cap" aria-hidden="true"><span class="day1-cap-base"></span><span class="day1-cap-over"></span><i class="day1-cap-tick"></i></span>
+          <span class="day1-ev-bad">+40 OVER</span>
+        </div>
       </div>
-      <div class="day1-fail fragment" data-fragment-index="3">
-        <span class="day1-fail-tag">03 · CRASHES AT LAUNCH</span>
-        <p>Worked on your laptop for 1 user. Freezes the minute the link drops in WhatsApp.</p>
+      <div class="day1-fail day1-c3 fragment" data-fragment-index="3">
+        <div class="day1-fail-head">
+          <div class="day1-fail-id"><span class="day1-num">03</span><span class="day1-fail-tag">CRASHES AT LAUNCH</span></div>
+          <span class="day1-chip">503 DOWN</span>
+        </div>
+        <p>Worked on your laptop for 1 user. Freezes the minute you drop it in WhatsApp.</p>
+        <div class="day1-ev">
+          <span class="day1-ev-ok">● 1 user (laptop) · 12ms</span>
+          <span class="day1-ev-bad">✕ 280 clicks (WhatsApp) · frozen</span>
+        </div>
       </div>
     </div>
   </div>
+  <div class="day1-ps fragment" data-fragment-index="4"><span class="day1-ps-pill">* Okay, maybe AI still beats your first draft. You just cannot trust it blind… <b>yet.</b></span></div>
 </div>
 
 {{% note %}}
-**0:27 · Plain-English Day 1 failure (3 clicks).**
+**0:27 · Plain-English Day 1 failure (4 clicks).**
 - Zero intimidating code, 100% relatable to every student in this room.
-- Walk the prompt on the left: "Everyone here has seen AI build a demo in two minutes."
-- Click 1: leaked student data (anyone opens the attendee list).
-- Click 2: overbooked (two clicks at the exact same second, 140 show up for 100 seats).
-- Click 3: crashes the minute the link hits the WhatsApp group.
+- Walk the prompt and shiny 15-minute demo preview on the left: "Everyone here has seen AI build a real-looking app in 15 minutes. Watch the app on the left break live on each click."
+- Click 1: leaked student data (anyone opens `/attendees` and grabs every phone number and email).
+- Click 2: overbooked (two clicks at the exact same second, 140 show up for 100 seats, capacity bar turns red).
+- Click 3: crashes the minute the link hits the WhatsApp group (503 overlay hits the demo app).
+- Click 4: cheeky postscript callback ("Okay, maybe AI still beats your first draft. You just cannot trust it blind... yet."). Keeps us honest while keeping the room smiling.
 - Bridge ↓: "How do you stop this before it happens? Three stages: before code, while coding, after code."
 {{% /note %}}
 
 ---
 
-{{< slide class="navy" >}}
+{{< slide class="navy" auto-animate="true" auto-animate-id="wf-story" >}}
 
-<div class="stack-rail" aria-hidden="true">
-  <span class="rail-pill is-now">01 · Before code</span>
-  <span class="rail-pill">02 · While coding</span>
-  <span class="rail-pill">03 · After code</span>
+<div class="stack-rail" data-id="wf-rail" aria-hidden="true">
+  <span class="rail-pill is-now">00 · Before code</span>
+  <span class="rail-pill">01 · While coding</span>
+  <span class="rail-pill">02 · After code</span>
   <span class="rail-pill">Big picture</span>
 </div>
-<div class="stage stack-stage" data-step-fragments>
+<div class="stage stack-stage">
   <div class="split wf-split">
     <div class="wf-copy">
-      <h2 class="t-mid in">Think before<br>you prompt.</h2>
+      <h2 class="t-mid">Think before<br>you prompt.</h2>
       <div class="wf-list">
-        <div class="wf-item in d1"><b>Challenge the design</b><span>Ask AI what can fail, scale poorly, or get abused.</span></div>
-        <div class="wf-item in d2"><b>List the edge cases</b><span>Permissions, retries, empty inputs, slow networks.</span></div>
-        <div class="wf-item in d3"><b>Agree on a short plan</b><span>Lock down the rules before generating line 1.</span></div>
+        <div class="wf-item"><i class="wf-dot" aria-hidden="true"></i><div><b>Challenge the design</b><span>Ask AI what can fail, scale poorly, or get abused.</span></div></div>
+        <div class="wf-item"><i class="wf-dot" aria-hidden="true"></i><div><b>List the edge cases</b><span>Permissions, concurrent clicks, bad inputs, traffic spikes.</span></div></div>
+        <div class="wf-item"><i class="wf-dot" aria-hidden="true"></i><div><b>Lock a short plan</b><span>Agree on the rules before generating line 1.</span></div></div>
       </div>
     </div>
-    <div class="wf-ex fragment">
-      <div class="wf-ex-head"><span>EXAMPLE · EVENT APP</span><span class="mono">/register</span></div>
-      <div class="wf-prompt-box">
-        <span class="wf-tag">YOU → AI</span>
-        <p>“Before we code <code>POST /events/{id}/register</code>, what security holes and real-world edge cases should we handle?”</p>
+    <div class="wf-rig">
+      <div class="wf-win" data-id="wf-win">
+        <div class="wf-win-bar">
+          <div class="wf-win-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+          <span class="wf-win-title">spec.md · /register</span>
+          <span class="wf-badge is-plan">STEP 00 · PLAN</span>
+        </div>
+        <div class="wf-win-body">
+          <div class="wf-q">
+            <span class="wf-q-tag">YOU → AI</span>
+            <p>“Before we code <span class="wf-code">/register</span>, what can break on Day 1?”</p>
+          </div>
+          <span class="wf-plan-label">PLAN · 3 RULES BEFORE LINE 1</span>
+          <div class="wf-plan">
+            <div class="wf-plan-row"><span class="wf-plan-n">01</span><span class="wf-plan-t">Lock attendee list to event admins only</span><span class="wf-pill-sm">403</span></div>
+            <div class="wf-plan-row"><span class="wf-plan-n">02</span><span class="wf-plan-t">Atomic seat counter in the database</span><span class="wf-pill-sm">≤ 100</span></div>
+            <div class="wf-plan-row"><span class="wf-plan-n">03</span><span class="wf-plan-t">Handle burst load and missing event IDs</span><span class="wf-pill-sm">404</span></div>
+          </div>
+          <span class="wf-win-foot">0 lines coded yet. All 3 Day-1 risks caught upfront.</span>
+        </div>
       </div>
-      <div class="wf-checks">
-        <span class="wf-tag is-mint">CAUGHT BEFORE LINE 1</span>
-        <div class="wf-check"><span>✓</span><span>Lock the attendee list to event admins only (<code>403</code>)</span></div>
-        <div class="wf-check"><span>✓</span><span>Prevent overbooking with an atomic seat count in the DB</span></div>
-        <div class="wf-check"><span>✓</span><span>Return <code>404</code> if the event ID does not exist</span></div>
+      <svg class="wf-wires" viewBox="0 0 780 34" aria-hidden="true">
+        <line class="wf-wire is-plan" x1="130" y1="0" x2="130" y2="34"/>
+        <line class="wf-wire is-plan" x1="390" y1="0" x2="390" y2="34"/>
+        <line class="wf-wire is-plan" x1="650" y1="0" x2="650" y2="34"/>
+      </svg>
+      <div class="wf-dock" data-id="wf-dock">
+        <div class="wf-slot is-plan" data-id="wf-bug-1">
+          <div class="wf-slot-head"><span class="wf-slot-name">01 Data leak</span><span class="wf-slot-badge">Planned</span></div>
+          <span class="wf-slot-sub">GET /attendees</span>
+        </div>
+        <div class="wf-slot is-plan" data-id="wf-bug-2">
+          <div class="wf-slot-head"><span class="wf-slot-name">02 Overbook</span><span class="wf-slot-badge">Planned</span></div>
+          <span class="wf-slot-sub">140 / 100 seats</span>
+        </div>
+        <div class="wf-slot is-plan" data-id="wf-bug-3">
+          <div class="wf-slot-head"><span class="wf-slot-name">03 Launch crash</span><span class="wf-slot-badge">Planned</span></div>
+          <span class="wf-slot-sub">503 burst</span>
+        </div>
       </div>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**0:28 · Stage 1 of 3 (1 click for the /register example).**
-- Walk through the 3 general habits on the left first: challenge the design, list edge cases, write a short plan. Works for any feature.
-- Click for the right card: "Look what happens on a simple `/register` endpoint for our university event. One question before line 1 catches leaked student data, overbooking, and missing IDs before any code exists."
+**0:28 · Stage 00 of the workflow (Before code).**
+- Start from 0: no code exists yet. Same Uni Tech Day `/register` endpoint from the Day-1 disaster slide.
+- One question before line 1 catches all 3 risks. Watch the 3 persistent dock slots at the bottom turn amber `Planned`.
+- Bridge ↓: "Now we write code in Stage 01, watching those exact 3 slots move forward."
 {{% /note %}}
 
 ---
 
-<div class="stack-rail" aria-hidden="true">
-  <span class="rail-pill is-done">01 · Before code</span>
-  <span class="rail-pill is-now">02 · While coding</span>
-  <span class="rail-pill">03 · After code</span>
+{{< slide class="navy" auto-animate="true" auto-animate-id="wf-story" >}}
+
+<div class="stack-rail" data-id="wf-rail" aria-hidden="true">
+  <span class="rail-pill is-done">00 · Before code</span>
+  <span class="rail-pill is-now">01 · While coding</span>
+  <span class="rail-pill">02 · After code</span>
   <span class="rail-pill">Big picture</span>
 </div>
-<div class="stage stack-stage" data-step-fragments>
+<div class="stage stack-stage">
   <div class="split wf-split">
     <div class="wf-copy">
-      <h2 class="t-mid in">Draft in<br>small steps.</h2>
-      <p class="wf-sub in d1">Where most people start, and where they stop.</p>
+      <h2 class="t-mid">Draft in<br>small steps.</h2>
+      <p class="wf-sub">Where most people start, and where they stop.</p>
       <div class="wf-list">
-        <div class="wf-item in d2"><b>One piece at a time</b><span>One endpoint or function, not a whole app in one shot.</span></div>
-        <div class="wf-item in d3"><b>Give it your rules</b><span>Point to existing patterns, types, and <code>AGENTS.md</code>.</span></div>
-        <div class="wf-item in d4"><b>Keep diffs small</b><span>Never accept 400 lines you cannot review in 5 minutes.</span></div>
+        <div class="wf-item"><i class="wf-dot" aria-hidden="true"></i><div><b>One piece at a time</b><span>One endpoint or function, not a whole app in one shot.</span></div></div>
+        <div class="wf-item"><i class="wf-dot" aria-hidden="true"></i><div><b>Give it your rules</b><span>Point to spec.md, existing patterns, and AGENTS.md.</span></div></div>
+        <div class="wf-item"><i class="wf-dot" aria-hidden="true"></i><div><b>Keep diffs small</b><span>Never accept 400 lines you cannot review in 5 minutes.</span></div></div>
       </div>
     </div>
-    <div class="wf-ex is-light fragment">
-      <div class="wf-ex-head"><span>EXAMPLE · EVENT APP</span><span class="mono">/register</span></div>
-      <div class="wf-compare is-bad">
-        <span class="wf-tag is-red">LAZY PROMPT</span>
-        <p>“Write an event registration endpoint.”</p>
-        <span class="wf-compare-out">Looks clean. Ships leaked student data and overbooked seats.</span>
+    <div class="wf-rig">
+      <div class="wf-win" data-id="wf-win">
+        <div class="wf-win-bar">
+          <div class="wf-win-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+          <span class="wf-win-title">register.js · diff</span>
+          <span class="wf-badge is-code">+18 LINES</span>
+        </div>
+        <div class="wf-win-body">
+          <div class="wf-ctx">
+            <span class="wf-ctx-off">✕ 400-line one-shot</span>
+            <span class="wf-ctx-on">+ spec.md</span>
+            <span class="wf-ctx-on">+ AGENTS.md</span>
+          </div>
+          <div class="wf-diff">
+            <div class="wf-diff-row"><span class="wf-plus">+</span><span class="wf-diff-code">requireAdmin(req)</span><span class="wf-diff-note">blocks leak</span></div>
+            <div class="wf-diff-row"><span class="wf-plus">+</span><span class="wf-diff-code">db.reserveSeatAtomic(eventId)</span><span class="wf-diff-note">stops 140/100</span></div>
+            <div class="wf-diff-row"><span class="wf-plus">+</span><span class="wf-diff-code">if (!event) return res.status(404)</span><span class="wf-diff-note">safe guard</span></div>
+          </div>
+          <span class="wf-win-foot">18 lines total. Readable in 2 minutes, follows the plan.</span>
+        </div>
       </div>
-      <div class="wf-compare is-good">
-        <span class="wf-tag is-mint">GUIDED PROMPT</span>
-        <p>“Implement <code>/register</code> using our auth check, atomic seat counter, and <code>EventRepo</code> pattern.”</p>
-        <span class="wf-compare-out">Produces a clean, small diff that follows the plan.</span>
+      <svg class="wf-wires" viewBox="0 0 780 34" aria-hidden="true">
+        <line class="wf-wire is-code" x1="130" y1="0" x2="130" y2="34"/>
+        <line class="wf-wire is-code" x1="390" y1="0" x2="390" y2="34"/>
+        <line class="wf-wire is-code" x1="650" y1="0" x2="650" y2="34"/>
+      </svg>
+      <div class="wf-dock" data-id="wf-dock">
+        <div class="wf-slot is-code" data-id="wf-bug-1">
+          <div class="wf-slot-head"><span class="wf-slot-name">01 Data leak</span><span class="wf-slot-badge">Coded</span></div>
+          <span class="wf-slot-sub">GET /attendees</span>
+        </div>
+        <div class="wf-slot is-code" data-id="wf-bug-2">
+          <div class="wf-slot-head"><span class="wf-slot-name">02 Overbook</span><span class="wf-slot-badge">Coded</span></div>
+          <span class="wf-slot-sub">140 / 100 seats</span>
+        </div>
+        <div class="wf-slot is-code" data-id="wf-bug-3">
+          <div class="wf-slot-head"><span class="wf-slot-name">03 Launch crash</span><span class="wf-slot-badge">Coded</span></div>
+          <span class="wf-slot-sub">503 burst</span>
+        </div>
       </div>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**0:30 · Stage 2 of 3 (1 click for the /register comparison).**
-- This is the code generation step everyone knows, done properly: small chunks, feed it your repo rules, keep diffs small enough to actually read.
-- Click for the right card: contrast a lazy prompt (which looks clean but leaks data and overbooks seats) against a guided prompt grounded in the plan and repo conventions.
+**0:30 · Stage 01 of the workflow (While coding).**
+- This is the code generation step everyone knows, done right: skip the 400-line one-shot, hand AI `spec.md` and `AGENTS.md`, and keep the diff small enough to read in two minutes.
+- Notice all 3 dock slots turn blue `Coded`. They are written, not proven yet.
+- Bridge ↓: "Stage 02 is how you turn Coded into Verified before merge."
 {{% /note %}}
 
 ---
 
-{{< slide class="navy" >}}
+{{< slide class="navy" auto-animate="true" auto-animate-id="wf-story" >}}
 
-<div class="stack-rail" aria-hidden="true">
-  <span class="rail-pill is-done">01 · Before code</span>
-  <span class="rail-pill is-done">02 · While coding</span>
-  <span class="rail-pill is-now">03 · After code</span>
+<div class="stack-rail" data-id="wf-rail" aria-hidden="true">
+  <span class="rail-pill is-done">00 · Before code</span>
+  <span class="rail-pill is-done">01 · While coding</span>
+  <span class="rail-pill is-now">02 · After code</span>
   <span class="rail-pill">Big picture</span>
 </div>
-<div class="stage stack-stage" data-step-fragments>
+<div class="stage stack-stage">
   <div class="split wf-split">
     <div class="wf-copy">
-      <h2 class="t-mid in">Prove it works<br>before merge.</h2>
+      <h2 class="t-mid">Prove it works<br>before merge.</h2>
       <div class="wf-list">
-        <div class="wf-item in d1"><b>AI writes hostile tests</b><span>Test attackers, retries, and bad inputs, not just happy paths.</span></div>
-        <div class="wf-item in d2"><b>AI roasts the diff</b><span>Fresh prompt: hunt for security holes and edge cases.</span></div>
-        <div class="wf-item in d3"><b>You read every line</b><span>Run it locally, trace the logic, and sign off as owner.</span></div>
+        <div class="wf-item"><i class="wf-dot" aria-hidden="true"></i><div><b>AI writes hostile tests</b><span>Test attackers, simultaneous clicks, and load, not just happy paths.</span></div></div>
+        <div class="wf-item"><i class="wf-dot" aria-hidden="true"></i><div><b>AI roasts the diff</b><span>Fresh prompt: hunt for security holes and edge cases.</span></div></div>
+        <div class="wf-item"><i class="wf-dot" aria-hidden="true"></i><div><b>You read every line</b><span>Run it locally, trace the logic, and sign off as owner.</span></div></div>
       </div>
     </div>
-    <div class="wf-ex fragment">
-      <div class="wf-ex-head"><span>EXAMPLE · EVENT APP</span><span class="mono">run tests</span></div>
-      <div class="wf-tests">
-        <div class="wf-test"><span class="wf-pass">PASS</span><span>attendeeList_nonAdmin_returns403()</span></div>
-        <div class="wf-test"><span class="wf-pass">PASS</span><span>register_lastSeatTwoClicks_booksOnce()</span></div>
-        <div class="wf-test"><span class="wf-pass">PASS</span><span>register_unknownEvent_returns404()</span></div>
+    <div class="wf-rig">
+      <div class="wf-win" data-id="wf-win">
+        <div class="wf-win-bar">
+          <div class="wf-win-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+          <span class="wf-win-title">PR #12 · verify</span>
+          <span class="wf-badge is-done">● READY</span>
+        </div>
+        <div class="wf-win-body">
+          <div class="wf-tests-box">
+            <div class="wf-test-row"><span class="wf-pass">PASS</span><span class="wf-test-name">attendeeList_nonAdmin_returns403()</span></div>
+            <div class="wf-test-row"><span class="wf-pass">PASS</span><span class="wf-test-name">lastSeat_twoClicks_booksOnce()</span></div>
+            <div class="wf-test-row"><span class="wf-pass">PASS</span><span class="wf-test-name">launchBurst_280clicks_staysUp()</span></div>
+          </div>
+          <div class="wf-roast">
+            <span class="wf-roast-ok">✓ Fresh AI diff review</span>
+            <span class="wf-roast-sub">0 security holes found</span>
+          </div>
+          <div class="wf-signoff">
+            <span class="wf-signoff-badge">YOU</span>
+            <span>Read the 18-line diff, run locally, merge PR #12.</span>
+          </div>
+        </div>
       </div>
-      <div class="wf-human">
-        <span class="wf-human-badge">YOU</span>
-        <span>Read the 18-line diff, run it locally, then merge.</span>
+      <svg class="wf-wires" viewBox="0 0 780 34" aria-hidden="true">
+        <line class="wf-wire is-done" x1="130" y1="0" x2="130" y2="34"/>
+        <line class="wf-wire is-done" x1="390" y1="0" x2="390" y2="34"/>
+        <line class="wf-wire is-done" x1="650" y1="0" x2="650" y2="34"/>
+      </svg>
+      <div class="wf-dock" data-id="wf-dock">
+        <div class="wf-slot is-done" data-id="wf-bug-1">
+          <div class="wf-slot-head"><span class="wf-slot-name">01 Data leak</span><span class="wf-slot-badge">● Verified</span></div>
+          <span class="wf-slot-sub">GET /attendees</span>
+        </div>
+        <div class="wf-slot is-done" data-id="wf-bug-2">
+          <div class="wf-slot-head"><span class="wf-slot-name">02 Overbook</span><span class="wf-slot-badge">● Verified</span></div>
+          <span class="wf-slot-sub">140 / 100 seats</span>
+        </div>
+        <div class="wf-slot is-done" data-id="wf-bug-3">
+          <div class="wf-slot-head"><span class="wf-slot-name">03 Launch crash</span><span class="wf-slot-badge">● Verified</span></div>
+          <span class="wf-slot-sub">503 burst</span>
+        </div>
       </div>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**0:32 · Stage 3 of 3 (1 click for the verification card).**
+**0:32 · Stage 02 of the workflow (After code).**
 - Crystal clear split between AI and You:
-  1. Ask AI to write hostile tests that actively try to break the code.
-  2. Ask a fresh AI prompt to review the diff for bugs.
-  3. **You** read every line, run it, and decide to merge.
-- Click for the right card: the 3 hostile tests passing, followed by the amber YOU sign-off bar.
+  1. AI writes hostile tests that actively try to break the code.
+  2. A fresh AI prompt reviews the diff for security holes and edge cases.
+  3. **You** read every line, run it locally, and merge `PR #12`.
+- All 3 Day-1 slots finally turn mint `● Verified`.
 {{% /note %}}
 
 ---
 
 <div class="stack-rail" aria-hidden="true">
-  <span class="rail-pill is-done">01 · Before code</span>
-  <span class="rail-pill is-done">02 · While coding</span>
-  <span class="rail-pill is-done">03 · After code</span>
+  <span class="rail-pill is-done">00 · Before code</span>
+  <span class="rail-pill is-done">01 · While coding</span>
+  <span class="rail-pill is-done">02 · After code</span>
   <span class="rail-pill is-now">Big picture</span>
 </div>
 <div class="stage stack-stage">
@@ -239,7 +397,7 @@ weight = 5
   <p class="t-lead in d1" style="max-width:none;">Typing code is only the middle. The leverage is before and after.</p>
   <div class="flow">
     <div class="flow-step before in d2">
-      <span class="flow-when">01 · Before code</span>
+      <div class="flow-head"><span class="flow-when">00 · Before code</span><span class="flow-pill is-plan">Planned</span></div>
       <span class="flow-what">Plan first.</span>
       <ul class="flow-bullets">
         <li>Challenge the design</li>
@@ -248,8 +406,9 @@ weight = 5
       </ul>
       <span class="flow-out">Prevents bugs before line 1</span>
     </div>
+    <span class="flow-arrow in d2" aria-hidden="true">→</span>
     <div class="flow-step during in d3">
-      <span class="flow-when">02 · While coding</span>
+      <div class="flow-head"><span class="flow-when">01 · While coding</span><span class="flow-pill is-code">Coded</span></div>
       <span class="flow-what">Draft small.</span>
       <ul class="flow-bullets">
         <li>Feed your rules</li>
@@ -257,8 +416,9 @@ weight = 5
       </ul>
       <span class="flow-out">Where most people stop</span>
     </div>
+    <span class="flow-arrow in d3" aria-hidden="true">→</span>
     <div class="flow-step after in d4">
-      <span class="flow-when">03 · After code</span>
+      <div class="flow-head"><span class="flow-when">02 · After code</span><span class="flow-pill is-done">Verified</span></div>
       <span class="flow-what">Prove &amp; own.</span>
       <ul class="flow-bullets">
         <li>Hostile tests (AI)</li>
@@ -273,7 +433,7 @@ weight = 5
 {{% note %}}
 **0:23 · The Big Picture.**
 - Tie back to the exact subtitle of the talk: "Beyond Code Generation."
-- Point to the shape: tall Navy on the left, short gray in the middle, tall Amber on the right. Typing code is the small middle step.
+- Point to the shape and status pills: tall Navy (`Planned`) -> short gray (`Coded`) -> tall Amber (`Verified`). Typing code is the small middle step.
 - Bridge to the next Amber slide: "Notice the last line on the right: *Read every line (You)*. Because here is the rule..." → `AI wrote it. You own it.`
 {{% /note %}}
 
@@ -319,7 +479,7 @@ weight = 5
 <div class="stage poll-stage" data-step-fragments>
   <div class="poll-wrap is-right">
     <div class="poll-card in">
-      <span class="poll-kicker">HABIT 05</span>
+      <span class="poll-kicker">HABIT 07</span>
       <p class="poll-statement">“Spend 10 minutes arguing with AI about what could break before line 1.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
@@ -342,7 +502,7 @@ weight = 5
 <div class="stage poll-stage" data-step-fragments>
   <div class="poll-wrap is-wrong">
     <div class="poll-card in">
-      <span class="poll-kicker">HABIT 06</span>
+      <span class="poll-kicker">HABIT 08</span>
       <p class="poll-statement">“Pick the trendiest mobile stack for a charity’s simple problem.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
@@ -354,7 +514,7 @@ weight = 5
 </div>
 
 {{% note %}}
-**Checkpoint 3, Round 2 of 2 (1 click).** SIGHT twist! That brings the total poll to an even 3 WRONG / 3 RIGHT across the talk.
+**Checkpoint 3, Round 2 of 2 (1 click).** SIGHT twist! That brings the total poll to an even 4 WRONG / 4 RIGHT across the talk.
 - Bridge → Act 4: "You do not need a job to practice this mindset. You can start today, even outside code."
 {{% /note %}}
 

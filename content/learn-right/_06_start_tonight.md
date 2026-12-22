@@ -35,7 +35,7 @@ weight = 8
 
 {{% note %}}
 **Rule 1 · Foundation first.**
-- Callback to the 2017 → 2026 bar: the new expectations sit on top of the foundation, they don't replace it.
+- Callback to the 2023 → 2026 bar: the new expectations sit on top of the foundation, they don't replace it.
 - AI multiplies what you bring. Strong foundation, 10× leverage. No foundation, 10× the mess.
 {{% /note %}}
 

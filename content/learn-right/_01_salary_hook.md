@@ -194,7 +194,7 @@ weight = 2
 <div class="stage" data-bar-steps>
   <div class="bar-layout">
     <div class="bar-copy">
-      <span class="bar-era in" data-id="bar-era">2017</span>
+      <span class="bar-era in" data-id="bar-era">2023</span>
       <h2 class="t-big"><span class="line" data-id="bar-h1"><span>The junior</span></span><span class="line"><span class="d1">bar.</span></span></h2>
       <p class="t-lead in d2" data-id="bar-sub">Five skills got you hired.</p>
     </div>
@@ -205,7 +205,7 @@ weight = 2
       </div>
       <div class="bar-line in d2" data-id="the-bar">
         <span class="bar-rule"></span>
-        <span class="bar-tag">2017 · HIRED</span>
+        <span class="bar-tag">2023 · HIRED</span>
       </div>
       <div class="foundation-stack">
         <div class="f-block fragment" data-fragment-index="1" data-id="f-lang">One language</div>
@@ -219,8 +219,8 @@ weight = 2
 </div>
 
 {{% note %}}
-**0:05 · 2017 · Six clicks (Space or ↓).**
-- Clicks 1–5 reveal each foundation skill under the `2017 · HIRED` bar: one language, problem solving (DS & Algos), OOP, databases, soft skills.
+**0:05 · 2023 · Six clicks (Space or ↓).**
+- Clicks 1–5 reveal each foundation skill under the `2023 · HIRED` bar: one language, problem solving (DS & Algos), OOP, databases, soft skills.
 - Click 6 drops `Spring / Node · Real projects` *above* the bar. That used to be the extra mile that made you stand out.
 - Next click ↓ animates the shift to 2026.
 {{% /note %}}
@@ -252,7 +252,7 @@ weight = 2
       </div>
       <div class="bar-ghost" aria-hidden="true">
         <span class="bar-ghost-rule"></span>
-        <span class="bar-ghost-tag">2017 bar</span>
+        <span class="bar-ghost-tag">2023 bar</span>
       </div>
       <div class="foundation-plinth">
         <div class="foundation-head">
