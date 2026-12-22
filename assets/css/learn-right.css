@@ -7039,10 +7039,10 @@ body.is-amber-slide .reveal .controls { color: var(--ink); }
   transform-origin: center;
 }
 
-.fin:has(.br-t4.visible) .mic-fall { animation: mic-drop 1.1s 4.3s both; }
-.fin:has(.br-t4.visible) .mic-hit path { animation: mic-flash 0.5s ease-out 4.85s both; }
-.fin:has(.br-t4.visible) .mic-dust circle { animation: mic-dust 0.9s var(--ease) 4.85s both; }
-.fin:has(.br-t4.visible) .mic-thud { animation: mic-thud 0.4s var(--ease) 4.9s both; }
+.fin:has(.br-t4.visible) .mic-fall { animation: mic-drop 1.1s 4.9s both; }
+.fin:has(.br-t4.visible) .mic-hit path { animation: mic-flash 0.5s ease-out 5.45s both; }
+.fin:has(.br-t4.visible) .mic-dust circle { animation: mic-dust 0.9s var(--ease) 5.45s both; }
+.fin:has(.br-t4.visible) .mic-thud { animation: mic-thud 0.4s var(--ease) 5.5s both; }
 
 @keyframes mic-drop {
   0% { opacity: 1; transform: translate(-60px, -1000px) rotate(-20deg); animation-timing-function: cubic-bezier(0.55, 0, 1, 0.45); }
@@ -8220,7 +8220,7 @@ body:has(section.present:not(.stack) .cs:not(.p1)) .reveal .controls { color: va
 .hk.p5 .hk-first { clip-path: inset(0); }
 
 @media (prefers-reduced-motion: reduce) {
-  .tu *, .bs *, .ft *, .hx *, .cvx *, .cs *, .hk *, .rb * { transition: none !important; animation: none !important; }
+  .tu *, .bs *, .ft *, .hx *, .cvx *, .cs *, .hk *, .hk *::after, .rb * { transition: none !important; animation: none !important; }
   .burst { display: none; }
   .rb-bot { transform: translate(360px, 120px); }
   .rb-lines { opacity: 0; }
@@ -8568,6 +8568,7 @@ body:has(section.present:not(.stack) .cs:not(.p1)) .reveal .controls { color: va
 
 @media (prefers-reduced-motion: reduce) {
   .tk *, .tk .rb-icon { transition: none !important; animation: none !important; }
+  .f3-bug.is-on .f3-body { transform: scale(1.35, 0.34); fill: #7f8cb8; stroke: #7f8cb8; }
   .or-icon { opacity: 1; }
 }
 
@@ -8652,32 +8653,99 @@ body:has(section.present:not(.stack) .fin):not(:has(.fin .br-t4.visible)) .revea
 .fin .br-tag { display: none; }
 .reveal .slides section .fin .br-draw { animation: none !important; stroke-dashoffset: 1; }
 .reveal .slides section .fin .br-fade { animation: none !important; opacity: 0; }
-.reveal .slides section .fin:has(.br-t4.visible) .br-draw { stroke-dashoffset: 0; transition: stroke-dashoffset 1.3s var(--ease) calc(1.1s + var(--d, 0s)); }
-.reveal .slides section .fin:has(.br-t4.visible) .br-fade { opacity: 1; transition: opacity 0.7s linear calc(0.9s + var(--d, 0s)); }
+.reveal .slides section .fin:has(.br-t4.visible) .br-draw { stroke-dashoffset: 0; transition: stroke-dashoffset 1.3s var(--ease) calc(1.7s + var(--d, 0s)); }
+/* The deck is not drawn. The small bridge from the bottom of the screen lands here and becomes it. */
+.reveal .slides section .fin .br-deck { stroke-dashoffset: 0; opacity: 0; }
+.reveal .slides section .fin:has(.br-t4.visible) .br-deck { opacity: 1; transition: opacity 0.12s linear 1.75s; }
+.reveal .slides section .fin:has(.br-t4.visible) .br-fade { opacity: 1; transition: opacity 0.7s linear calc(1.5s + var(--d, 0s)); }
 .reveal .slides section .fin:has(.br-t4.visible) .br-sun-halo { opacity: 0.08; }
-.fin:has(.br-t4.visible) .br-real path { transition-delay: 2.1s; }
-.fin:has(.br-t4.visible) .br-you.is-new { transition-delay: 2.8s; }
-.fin:has(.br-t4.visible) .br-bot { opacity: 1; transform: translateX(1080px); transition: opacity 0.2s linear 2.2s, transform 1.1s var(--ease) 2.2s; }
+.fin:has(.br-t4.visible) .br-real path { transition-delay: 2.7s; }
+.fin:has(.br-t4.visible) .br-you.is-new { transition-delay: 3.4s; }
+.fin:has(.br-t4.visible) .br-bot { opacity: 1; transform: translateX(1080px); transition: opacity 0.2s linear 2.8s, transform 1.1s var(--ease) 2.8s; }
 .fin:has(.br-t4.visible) .br-air { opacity: 1; }
 .fin .br-lamps circle { transition: opacity 0.12s linear; }
-.fin:has(.br-t4.visible) .br-lamps circle:nth-child(6n + 5) { transition-delay: 2.3s; }
-.fin:has(.br-t4.visible) .br-lamps circle:nth-child(6n + 1) { transition-delay: 2.47s; }
-.fin:has(.br-t4.visible) .br-lamps circle:nth-child(6n + 2) { transition-delay: 2.64s; }
-.fin:has(.br-t4.visible) .br-lamps circle:nth-child(6n + 3) { transition-delay: 2.81s; }
-.fin:has(.br-t4.visible) .br-lamps circle:nth-child(6n + 4) { transition-delay: 2.98s; }
-.fin:has(.br-t4.visible) .br-lamps circle:nth-child(6n) { transition-delay: 3.15s; }
+.fin:has(.br-t4.visible) .br-lamps circle:nth-child(6n + 5) { transition-delay: 2.9s; }
+.fin:has(.br-t4.visible) .br-lamps circle:nth-child(6n + 1) { transition-delay: 3.07s; }
+.fin:has(.br-t4.visible) .br-lamps circle:nth-child(6n + 2) { transition-delay: 3.24s; }
+.fin:has(.br-t4.visible) .br-lamps circle:nth-child(6n + 3) { transition-delay: 3.41s; }
+.fin:has(.br-t4.visible) .br-lamps circle:nth-child(6n + 4) { transition-delay: 3.58s; }
+.fin:has(.br-t4.visible) .br-lamps circle:nth-child(6n) { transition-delay: 3.75s; }
 
 /* The mic lands on the deck, between the towers. The bridge takes it. */
 .fin .mic { left: 388px; top: -290px; width: 364px; height: 650px; overflow: visible; }
 .fin .mic-thud { fill: #fff; font-size: 46px; }
-.fin:has(.br-t4.visible) .fin-scene { animation: scene-thud 0.35s ease-out 4.85s; }
+.fin:has(.br-t4.visible) .fin-scene { animation: scene-thud 0.35s ease-out 5.45s; }
 
 .fin-foot { position: absolute; left: 0; right: 0; bottom: 54px; display: flex; justify-content: space-between; align-items: center; opacity: 0; transform: translateY(24px); }
-.fin:has(.br-t4.visible) .fin-foot { opacity: 1; transform: none; transition: opacity 0.4s linear 5.9s, transform 0.6s var(--ease) 5.9s; }
+.fin:has(.br-t4.visible) .fin-foot { opacity: 1; transform: none; transition: opacity 0.4s linear 6.5s, transform 0.6s var(--ease) 6.5s; }
 .fin-qr { width: 178px; height: 178px; padding: 14px; box-sizing: border-box; background: #fff; border-radius: 10px; }
 .fin-qr .tk-qr { display: block; width: 100%; height: 100%; margin: 0; }
 
 @media (prefers-reduced-motion: reduce) {
   .fin *, .fin { transition: none !important; }
   .fin .fin-scene { animation: none !important; }
+}
+
+/* ---------- The bridge along the bottom of every slide ---------- */
+/* Sits between the two footer links and replaces the progress bar. Nobody mentions it until the end. */
+
+.bb { display: none; }
+@media (min-width: 1000px) {
+  html:not(.mb-stage):not(.rm-remote) .bb.is-ready { display: block; }
+  html:not(.mb-stage):not(.rm-remote) .reveal .progress { display: none !important; }
+}
+@media print { .bb { display: none !important; } }
+body:has(.reveal.overview) .bb.is-ready, body:has(.reveal.paused) .bb.is-ready { display: none !important; }
+
+.bb {
+  position: fixed;
+  z-index: 7;
+  left: 250px;
+  bottom: 0;
+  width: calc(100vw - 600px);
+  height: auto;
+  overflow: visible;
+  pointer-events: none;
+  color: var(--ink);
+  transform-origin: 0 0;
+  fill: none;
+  stroke-linecap: round;
+  transition: transform 0.5s var(--ease), color 0.3s linear;
+}
+body.is-dark-slide .bb { color: #fff; }
+/* Dark slides that start out white, and the one that is half and half */
+body:has(section.present:not(.stack) .cs:not(.p1)) .bb,
+body:has(section.present:not(.stack) .fin):not(:has(.fin .br-t4.visible)) .bb { color: var(--ink); }
+body:has(section.present.bleed) .bb { color: #7f8cb8; }
+
+.bb-plank { fill: currentColor; opacity: 0.16; }
+.bb-plank.is-built { opacity: 1; animation: bb-plank 0.35s cubic-bezier(0.5, 0, 0.8, 0.5) 0.45s backwards; }
+@keyframes bb-plank { from { opacity: 0; transform: translateY(-26px) rotate(-3deg); } }
+.bb-tower { stroke: currentColor; stroke-width: 3; transform: scaleY(0); transform-box: fill-box; transform-origin: 50% 100%; }
+.bb-tower.is-built { transform: none; transition: transform 0.6s cubic-bezier(0.3, 1.4, 0.5, 1) 0.5s; }
+.bb-lamp { fill: var(--amber); opacity: 0; }
+body.is-amber-slide .bb-lamp, body.is-amber-slide .bb .wz-core { fill: var(--red); }
+.bb-lamp.is-built { opacity: 1; transition: opacity 0.15s linear 1.1s; }
+.bb-cable { stroke: currentColor; stroke-width: 2.5; stroke-dasharray: 1; stroke-dashoffset: 1; }
+.bb-cable.is-built { stroke-dashoffset: 0; transition: stroke-dashoffset 0.9s var(--ease) 0.9s; }
+.bb-hanger { stroke: currentColor; stroke-width: 1.5; opacity: 0; }
+.bb-hanger.is-built { opacity: 0.5; transition: opacity 0.2s linear calc(0.6s + var(--bd, 0s)); }
+
+.bb-bot { transition: transform 0.7s cubic-bezier(0.5, 0, 0.3, 1); }
+.bb .wz-limb { stroke: currentColor; }
+.bb .wz-shell { stroke-width: 9; }
+.bb .wz-arm, .bb .rb-eyes { animation: none; }
+.is-walking .bb-step { animation: bb-walk 0.23s ease-in-out 3; }
+@keyframes bb-walk { 25% { transform: translateY(-16px) rotate(-7deg); } 75% { transform: translateY(-16px) rotate(7deg); } }
+.is-new-tower .bb-step { animation: bb-cheer 0.8s ease-in-out; }
+@keyframes bb-cheer { 0%, 50% { transform: none; } 25% { transform: translateY(-20px) rotate(-7deg); } 72% { transform: translateY(-85px) rotate(9deg); } 100% { transform: none; } }
+
+/* The reveal: it rises, lands on the big bridge, and hands over to it. The robot stays on the deck. */
+.bb.is-lift { transition: transform 1.1s cubic-bezier(0.6, 0, 0.2, 1) 0.65s, color 0.2s linear 0.2s; }
+.bb.is-lift .bb-built { opacity: 0; transition: opacity 0.35s linear 1.8s; }
+.bb.is-lift .bb-bot { animation: scene-thud-svg 0.35s ease-out 5.45s; }
+@keyframes scene-thud-svg { 25% { translate: 0 12px; } 60% { translate: 0 -5px; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .bb, .bb * { transition: none !important; animation: none !important; }
 }

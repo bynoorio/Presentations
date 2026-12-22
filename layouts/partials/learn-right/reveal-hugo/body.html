@@ -1,2 +1,4 @@
+{{- /* The bridge at the bottom of every slide. learn-right.js draws it and moves the robot (initBuild). */ -}}
+<svg class="bb" viewBox="0 0 1320 84" aria-hidden="true"><g class="bb-built"></g><g class="bb-bot"><g class="bb-step">{{ partial "learn-right/robot-body.html" . }}</g></g></svg>
 {{- $js := resources.Get "js/learn-right.js" | fingerprint -}}
 <script src="{{ $js.RelPermalink }}" defer></script>

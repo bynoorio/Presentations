@@ -12,7 +12,7 @@ weight = 9
     <p class="t-lead fin-mine">I have one for you.</p>
   </div>
   <div class="fin-end">
-    <h2 class="t-huge"><span class="fin-w" style="--w:0.4s;">What’s</span> <span class="fin-w" style="--w:0.65s;">your</span> <span class="fin-w is-key" style="--w:3.4s;">bridge?</span></h2>
+    <h2 class="t-huge"><span class="fin-w" style="--w:0.4s;">What’s</span> <span class="fin-w" style="--w:0.65s;">your</span> <span class="fin-w is-key" style="--w:4s;">bridge?</span></h2>
     <div class="fin-scene">
       {{< bridge >}}
       {{< mic >}}
@@ -34,7 +34,8 @@ weight = 9
 - "Questions?" Wait one beat.
 - Click 1: "Don't you dare." Let them laugh. "I have one for you." shows up by itself.
 - Wait for the laugh to end. Click 2: the lights go out. Say "What's your..." and stop. Let the bridge draw itself. They will finish the sentence in their heads.
-- "bridge?" lands after about 3.5 seconds, then the mic drops.
+- The little bridge at the bottom lifts up and becomes the big one. "bridge?" lands after about 4 seconds, then the mic drops.
+- The reveal, said quietly: "Look at the bottom of the screen. That robot has been building one since my first slide. One plank at a time. You just did not notice." (Never point at it before this moment.)
 - Now say: "Find the dusty thing you do every week. In your studies, your job, your side project. Build the tool that cleans it. Then use the time to build something new."
 - Count three seconds in silence. Then smile: "OK. Now you can ask."
 - This screen stays up for the whole Q&A. Invite blunt questions: salaries, interviews, breaking into big tech, MCP and skills, choosing a student project that actually survives.

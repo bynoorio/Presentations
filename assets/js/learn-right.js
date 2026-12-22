@@ -6,6 +6,7 @@
  * - the pull request diff (clicker, buttons, line click, or keys 1-3)
  * - the language cycle (Python → JS → Java → C++ → One language)
  * - self-playing scenes (data-play), no clicks needed
+ * - the small bridge the robot builds along the bottom, one plank per slide
  */
 (function () {
   "use strict";
@@ -313,6 +314,100 @@
     else Reveal.on("ready", function (ev) { play(ev.currentSlide); });
   }
 
+  /* ---------- The bridge along the bottom ---------- */
+  /* Replaces the progress bar. One plank per slide, one tower per section, all worked out from the deck,
+     so adding or removing slides needs no change here. On the closing slide it lifts off the bottom
+     and lands exactly on the deck of the big bridge. */
+
+  function initBuild() {
+    var svg = document.querySelector(".bb");
+    if (!svg) return;
+    var W = 1320, DECK = 62, TOP = 26;
+    var built = svg.querySelector(".bb-built");
+    var bot = svg.querySelector(".bb-bot");
+    var slides = Reveal.getSlides();
+    var gap = W / slides.length;
+    var parts = [];
+    var last = -1;
+    var walkTimer = null;
+
+    function add(name, attrs, at, delay) {
+      var el = svgEl(name, attrs);
+      if (delay) el.style.setProperty("--bd", delay.toFixed(2) + "s");
+      built.appendChild(el);
+      parts.push({ el: el, at: at });
+    }
+
+    slides.forEach(function (_, i) {
+      add("rect", { class: "bb-plank", x: (i * gap).toFixed(1), y: DECK - 3, width: (gap - 1.5).toFixed(1), height: 6 }, i);
+    });
+
+    var starts = [];
+    slides.forEach(function (s, i) {
+      var h = Reveal.getIndices(s).h;
+      if (starts[h] === undefined) starts[h] = i;
+    });
+    var from = { x: 0, y: DECK };
+    starts.forEach(function (at, h) {
+      if (h === 0) return;
+      var end = h === starts.length - 1;
+      var x = end ? W : at * gap;
+      var to = { x: x, y: end ? DECK : TOP };
+      if (!end) {
+        add("path", { class: "bb-tower", d: "M" + (x - 4) + " 84V" + TOP + "M" + (x + 4) + " 84V" + TOP + "M" + (x - 7) + " " + TOP + "H" + (x + 7) }, at);
+        add("circle", { class: "bb-lamp", cx: x, cy: TOP - 6, r: 4 }, at);
+      }
+      var mid = { x: (from.x + to.x) / 2, y: DECK + 8 };
+      add("path", { class: "bb-cable", pathLength: 1, d: "M" + from.x + " " + from.y + "Q" + mid.x + " " + mid.y + " " + to.x + " " + to.y }, at);
+      var n = Math.max(2, Math.round((to.x - from.x) / gap));
+      for (var k = 1; k < n; k++) {
+        var t = k / n;
+        var y = (1 - t) * (1 - t) * from.y + 2 * t * (1 - t) * mid.y + t * t * to.y;
+        if (y < DECK - 4) {
+          var hx = (from.x + (to.x - from.x) * t).toFixed(1);
+          add("path", { class: "bb-hanger", d: "M" + hx + " " + y.toFixed(1) + "V" + DECK }, at, 0.5 + t * 0.6);
+        }
+      }
+      from = to;
+    });
+
+    function lift(slide) {
+      var deck = slide.querySelector(".fin .br-deck");
+      var on = !!(deck && slide.querySelector(".br-t4.visible"));
+      svg.classList.toggle("is-lift", on);
+      if (!on) { svg.style.transform = ""; return; }
+      var to = deck.getBoundingClientRect();
+      var box = svg.parentNode.getBoundingClientRect();
+      var k = svg.clientWidth / W;
+      var left = parseFloat(getComputedStyle(svg).left);
+      var top = window.innerHeight - svg.clientHeight;
+      var s = to.width / svg.clientWidth;
+      svg.style.transform = "translate(" + (to.left - box.left - left) + "px, " + (to.top + to.height / 2 - top - DECK * k * s) + "px) scale(" + s + ")";
+    }
+
+    function update() {
+      var slide = Reveal.getCurrentSlide();
+      var i = slides.indexOf(slide);
+      if (i < 0) return;
+      parts.forEach(function (p) { p.el.classList.toggle("is-built", p.at <= i); });
+      bot.style.transform = "translate(" + ((i + 0.5) * gap).toFixed(1) + "px, " + (DECK - 3) + "px) scale(0.27)";
+      if (i !== last) {
+        svg.classList.remove("is-walking", "is-new-tower");
+        void svg.getBoundingClientRect();
+        if (last >= 0) svg.classList.add(starts.indexOf(i) > 0 && i > last ? "is-new-tower" : "is-walking");
+        clearTimeout(walkTimer);
+        walkTimer = setTimeout(function () { svg.classList.remove("is-walking", "is-new-tower"); }, 900);
+        last = i;
+      }
+      lift(slide);
+    }
+
+    ["slidechanged", "fragmentshown", "fragmenthidden", "resize"].forEach(function (ev) { Reveal.on(ev, update); });
+    if (Reveal.isReady()) update();
+    else Reveal.on("ready", update);
+    svg.classList.add("is-ready");
+  }
+
   /* ---------- Styled QR ---------- */
   /* Hugo renders a plain QR image at build time. Read its modules and redraw them
      as dots with rounded finder eyes. The <img> stays as the no-JS fallback. */
@@ -450,6 +545,7 @@
     initLangCycle();
     initStepFragments();
     initScenes();
+    initBuild();
     Reveal.on("slidechanged", function (ev) { onSlide(ev.currentSlide); });
     if (Reveal.isReady()) onSlide(Reveal.getCurrentSlide());
     else Reveal.on("ready", function (ev) { onSlide(ev.currentSlide); });
