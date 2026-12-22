@@ -298,7 +298,7 @@ weight = 5
   <div class="poll-wrap is-right">
     <div class="poll-card in">
       <span class="poll-kicker">HABIT 08</span>
-      <p class="poll-statement">“For the first 30 minutes, do not let AI write any code.”</p>
+      <p class="poll-statement">“Your first prompt should not ask for code.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
     </div>
@@ -309,7 +309,7 @@ weight = 5
 </div>
 
 {{% note %}}
-**Checkpoint 3, Round 2 of 4 (1 click).** Sounds slow and old-school. RIGHT: ask it for five ways the feature can fail first. The number is not magic, the order is. Connects to Stage 00 (Before code). ↓
+**Checkpoint 3, Round 2 of 4 (1 click).** Sounds slow and old-school. RIGHT: first ask it for five ways the feature can fail. It can take two minutes. What matters is the order. Connects to Stage 00 (Before code). ↓
 {{% /note %}}
 
 ---

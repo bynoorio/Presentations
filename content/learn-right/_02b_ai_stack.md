@@ -365,18 +365,18 @@ weight = 4
   <div class="poll-wrap is-right">
     <div class="poll-card in">
       <span class="poll-kicker">HABIT 06</span>
-      <p class="poll-statement">“Delete code that works.”</p>
+      <p class="poll-statement">“The AI code works, but you cannot explain it. Delete it.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
     </div>
     <div class="poll-foot">
-      <p class="poll-takeaway fragment" data-fragment-index="1">If you cannot explain it, it is not yours yet. Especially while you are learning.</p>
+      <p class="poll-takeaway fragment" data-fragment-index="1">Then write it again yourself. While you are learning, understanding beats shipping.</p>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**Checkpoint 2, Round 4 of 4 (1 click).** Sounds crazy. Let them laugh, then RIGHT. If AI wrote it and you cannot explain it, delete it and write it yourself.
+**Checkpoint 2, Round 4 of 4 (1 click).** Delete code that works? Sounds crazy. Let them laugh, then RIGHT. If you cannot explain it, it is not yours yet. Delete it and write it yourself.
 - Emphasize on stage: **this is especially for while you are learning now**, when building the mental model matters more than shipping one feature fast.
 - Bridge → Act 3: "Why do these habits matter so much? Because AI is a multiplier."
 {{% /note %}}
