@@ -1,12 +1,20 @@
+{{- /* start="0" counts the cards from 0. robot="true" makes the robot pop out once the cards are in. */ -}}
+{{- $start := int (.Get "start" | default 1) -}}
 <svg class="bag" viewBox="0 0 560 720" role="img" aria-label="Five rule cards drop into a paper takeaway bag">
   <g class="bag-all">
     <path class="bag-back" d="M88 300V262L120 276L152 262L184 276L216 262L248 276L280 262L312 276L344 262L376 276L408 262L440 276L472 262V300Z"/>
     <path class="bag-handle" d="M196 300Q196 196 280 196Q364 196 364 300"/>
-    <g transform="translate(136 196) rotate(-9)"><g class="bag-card" style="--i:0;"><rect x="-54" y="-40" width="108" height="300" rx="8"/><text x="-42" y="12">01</text></g></g>
-    <g transform="translate(208 168) rotate(-4)"><g class="bag-card" style="--i:1;"><rect x="-54" y="-40" width="108" height="300" rx="8"/><text x="-42" y="12">02</text></g></g>
-    <g transform="translate(280 152)"><g class="bag-card" style="--i:2;"><rect x="-54" y="-40" width="108" height="300" rx="8"/><text x="-42" y="12">03</text></g></g>
-    <g transform="translate(352 168) rotate(4)"><g class="bag-card" style="--i:3;"><rect x="-54" y="-40" width="108" height="300" rx="8"/><text x="-42" y="12">04</text></g></g>
-    <g transform="translate(424 196) rotate(9)"><g class="bag-card" style="--i:4;"><rect x="-54" y="-40" width="108" height="300" rx="8"/><text x="-42" y="12">05</text></g></g>
+    {{- if .Get "robot" }}
+    <g class="bag-robot">
+      <path class="bag-arm" d="M404 210Q470 170 452 84"/><circle class="bag-hand" cx="452" cy="76" r="20"/>
+      <g transform="translate(280 196) scale(1.5)">{{ partial "learn-right/robot-body.html" . }}</g>
+    </g>
+    {{- end }}
+    <g transform="translate(136 196) rotate(-9)"><g class="bag-card" style="--i:0;"><rect x="-54" y="-40" width="108" height="300" rx="8"/><text x="-42" y="12">{{ if eq $start 0 }}0{{ else }}01{{ end }}</text></g></g>
+    <g transform="translate(208 168) rotate(-4)"><g class="bag-card" style="--i:1;"><rect x="-54" y="-40" width="108" height="300" rx="8"/><text x="-42" y="12">{{ if eq $start 0 }}1{{ else }}02{{ end }}</text></g></g>
+    <g transform="translate(280 152)"><g class="bag-card" style="--i:2;"><rect x="-54" y="-40" width="108" height="300" rx="8"/><text x="-42" y="12">{{ if eq $start 0 }}2{{ else }}03{{ end }}</text></g></g>
+    <g transform="translate(352 168) rotate(4)"><g class="bag-card" style="--i:3;"><rect x="-54" y="-40" width="108" height="300" rx="8"/><text x="-42" y="12">{{ if eq $start 0 }}3{{ else }}04{{ end }}</text></g></g>
+    <g transform="translate(424 196) rotate(9)"><g class="bag-card" style="--i:4;"><rect x="-54" y="-40" width="108" height="300" rx="8"/><text x="-42" y="12">{{ if eq $start 0 }}4{{ else }}05{{ end }}</text></g></g>
     <path class="bag-front" d="M80 300H480L466 690H94Z"/>
     <path class="bag-fold" d="M122 300L130 690M438 300L430 690"/>
     <g transform="translate(280 500) rotate(-10)">

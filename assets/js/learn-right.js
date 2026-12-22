@@ -285,7 +285,7 @@
 
     function reset(root) {
       times(root).forEach(function (_, i) { root.classList.remove("p" + (i + 1)); });
-      root.querySelectorAll(".is-on, .is-off").forEach(function (el) { el.classList.remove("is-on", "is-off"); });
+      root.querySelectorAll("[data-on], [data-off], [data-burst]").forEach(function (el) { el.classList.remove("is-on", "is-off"); });
       root.querySelectorAll("[data-counts]").forEach(function (el) {
         el.textContent = el.dataset.start;
         el.dataset.now = el.dataset.from || parseFloat(el.dataset.start) || 0;

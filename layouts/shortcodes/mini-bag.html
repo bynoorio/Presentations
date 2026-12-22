@@ -1,0 +1,10 @@
+{{- /* The takeaway bag from the section cover. Holds the earlier rules, and the new one drops in at the last step. */ -}}
+{{- $n := int (.Get "n") -}}
+<svg class="tb" viewBox="0 0 150 170" aria-hidden="true">
+  <path class="tb-back" d="M14 74H136L132 166H18Z"/>
+  {{- range $i := seq 1 $n }}
+  <g transform="translate({{ sub (mul $i 22) 4 }} 22)"><g class="tb-card{{ if eq $i $n }} is-new{{ end }}"><rect width="26" height="90" rx="4"/><text x="13" y="24" text-anchor="middle">{{ sub $i 1 }}</text></g></g>
+  {{- end }}
+  <path class="tb-front" d="M14 80H136L132 166H18Z"/>
+</svg>
+{{- /* Trims the last newline. A blank line here would end the HTML block in Markdown. */ -}}
