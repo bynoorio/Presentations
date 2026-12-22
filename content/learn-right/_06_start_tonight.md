@@ -212,24 +212,7 @@ weight = 8
 
 {{% note %}}
 **0:59 · Close. The receipt prints by itself. Read the five slowly, 0 to 4, then the total: "Five rules. Zero excuses." Point at the QR and pause so they can scan it.**
-- Amman line: the tools are better than ever. The fundamentals and the judgment are the same ones that get you hired and let you build things that actually matter. ↓
-{{% /note %}}
-
----
-
-{{< slide class="navy" >}}
-
-<div class="stage br-stage br is-done">
-  <p class="bc-kicker in">ONE LAST THOUGHT</p>
-  <h2 class="t-big"><span class="line"><span class="d1">What’s your <span class="mark" style="--md:0.9s;">bridge?</span></span></span></h2>
-  <p class="t-lead in d3" style="max-width:none;">Find your dust. Build the tool. Then build something new.</p>
-  {{< bridge >}}
-</div>
-
-{{% note %}}
-**0:59 · One last thought. Say it slowly.**
-- "Remember the bridge? Here's your homework. Find the dusty thing you do every week. In your studies, your job, your side project. Build the tool that cleans it. Then use the time to build something new."
-- Pause. Let them think. Then →.
+- Amman line: the tools are better than ever. The fundamentals and the judgment are the same ones that get you hired and let you build things that actually matter. Then → for the ending.
 {{% /note %}}
 
 {{% /section %}}
