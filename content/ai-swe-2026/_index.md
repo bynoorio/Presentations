@@ -23,6 +23,10 @@ auto_animate_easing = "cubic-bezier(0.22, 1, 0.36, 1)"
     <h1 class="t-big"><span class="line"><span>The AI-Augmented</span></span><span class="line"><span class="d1">Software Engineer</span></span></h1>
     <p class="t-lead in d4" style="margin-top:44px;"><span class="mark" style="--md:0.9s;">Beyond code generation.</span></p>
   </div>
+  <a class="cover-newer in d5" href="/learn-right/">
+    <span>There is a newer, better version of this talk.</span>
+    <strong>Are You Learning the Wrong Things? <span aria-hidden="true">→</span></strong>
+  </a>
   <div class="cover-foot in d5">
     <div><div class="cover-name">Mohammad Noor AbuKhleif</div><div class="t-small">bynoor.io</div></div>
     <a class="cover-url" href="https://present.bynoor.io/ai-swe-2026">present.bynoor.io/ai-swe-2026</a>
