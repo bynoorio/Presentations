@@ -5,6 +5,7 @@
  * - the stack ladder (clicker, click, or keys 0-5)
  * - the pull request diff (clicker, buttons, line click, or keys 1-3)
  * - the language cycle (Python → JS → Java → C++ → One language)
+ * - self-playing scenes (data-play), no clicks needed
  */
 (function () {
   "use strict";
@@ -221,6 +222,97 @@
     }, true);
   }
 
+  /* ---------- Self-playing scenes ---------- */
+  /* <div class="stage" data-play="1500 4000 6500"> plays step 1 at 1.5s, step 2 at 4s, and so on
+     after the slide opens. Edit the numbers to change the pace. Coming back replays the scene.
+     - the stage gets p1, p2, p3... (they stay on), for scene-specific CSS
+     - data-on="2" appears at step 2, data-off="3" leaves at step 3
+     - data-counts="1:60 3:284" counts to 60 at step 1, then to 284 at step 3
+     - data-burst="7" throws confetti at step 7
+     Reduced motion and PDF export jump straight to the last step. */
+
+  function initScenes() {
+    var roots = Array.prototype.slice.call(document.querySelectorAll("[data-play]"));
+    if (!roots.length) return;
+    var instant = reduceMotion || /print-pdf/.test(location.search) || /[?&]view=print/.test(location.search);
+    var timers = [];
+    var run = 0;
+
+    roots.forEach(function (root) {
+      root.querySelectorAll("[data-burst]").forEach(function (box) {
+        for (var i = 0; i < 22; i++) {
+          var bit = document.createElement("i");
+          var angle = (i / 22) * Math.PI * 2;
+          var reach = 90 + (i * 47) % 110;
+          bit.style.setProperty("--x", Math.round(Math.cos(angle) * reach) + "px");
+          bit.style.setProperty("--y", Math.round(Math.sin(angle) * reach) + "px");
+          bit.style.setProperty("--spin", (i * 67) % 360 + "deg");
+          box.appendChild(bit);
+        }
+      });
+      root.querySelectorAll("[data-counts]").forEach(function (el) { el.dataset.start = el.textContent; });
+    });
+
+    function show(el, n) {
+      var clock = el.dataset.fmt === "clock";
+      el.textContent = clock ? Math.floor(n / 60) + ":" + String(Math.round(n) % 60).padStart(2, "0") : format(n);
+      el.dataset.now = n;
+    }
+
+    function countTo(el, target, id) {
+      if (instant) { show(el, target); return; }
+      var from = Number(el.dataset.now);
+      var start = performance.now();
+      (function tick(now) {
+        if (id !== run) return;
+        var t = Math.min(1, Math.max(0, (now - start) / 900));
+        show(el, from + (target - from) * (1 - Math.pow(1 - t, 3)));
+        if (t < 1) requestAnimationFrame(tick);
+      })(start);
+    }
+
+    function step(root, n, id) {
+      root.classList.add("p" + n);
+      root.querySelectorAll('[data-on="' + n + '"], [data-burst="' + n + '"]').forEach(function (el) { el.classList.add("is-on"); });
+      root.querySelectorAll('[data-off="' + n + '"]').forEach(function (el) { el.classList.add("is-off"); });
+      root.querySelectorAll("[data-counts]").forEach(function (el) {
+        el.dataset.counts.split(" ").forEach(function (pair) {
+          var kv = pair.split(":");
+          if (Number(kv[0]) === n) countTo(el, Number(kv[1]), id);
+        });
+      });
+    }
+
+    function reset(root) {
+      times(root).forEach(function (_, i) { root.classList.remove("p" + (i + 1)); });
+      root.querySelectorAll(".is-on, .is-off").forEach(function (el) { el.classList.remove("is-on", "is-off"); });
+      root.querySelectorAll("[data-counts]").forEach(function (el) {
+        el.textContent = el.dataset.start;
+        el.dataset.now = el.dataset.from || parseFloat(el.dataset.start) || 0;
+      });
+    }
+
+    function times(root) { return root.dataset.play.trim().split(/\s+/).map(Number); }
+
+    function play(slide) {
+      var id = ++run;
+      timers.forEach(clearTimeout);
+      timers = [];
+      roots.forEach(function (root) {
+        reset(root);
+        if (!instant && !(slide && slide.contains(root))) return;
+        times(root).forEach(function (ms, i) {
+          if (instant) step(root, i + 1, id);
+          else timers.push(setTimeout(function () { step(root, i + 1, id); }, ms));
+        });
+      });
+    }
+
+    Reveal.on("slidechanged", function (ev) { play(ev.currentSlide); });
+    if (Reveal.isReady()) play(Reveal.getCurrentSlide());
+    else Reveal.on("ready", function (ev) { play(ev.currentSlide); });
+  }
+
   /* ---------- Styled QR ---------- */
   /* Hugo renders a plain QR image at build time. Read its modules and redraw them
      as dots with rounded finder eyes. The <img> stays as the no-JS fallback. */
@@ -357,6 +449,7 @@
     initDiff();
     initLangCycle();
     initStepFragments();
+    initScenes();
     Reveal.on("slidechanged", function (ev) { onSlide(ev.currentSlide); });
     if (Reveal.isReady()) onSlide(Reveal.getCurrentSlide());
     else Reveal.on("ready", function (ev) { onSlide(ev.currentSlide); });
