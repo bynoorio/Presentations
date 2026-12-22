@@ -123,7 +123,8 @@
 
   /* ---------- Self-playing scenes ---------- */
   /* <div class="stage" data-play="1500 4000 6500"> plays step 1 at 1.5s, step 2 at 4s, and so on
-     after the slide opens. Edit the numbers to change the pace. Coming back replays the scene.
+     after the slide opens. Edit the numbers to change the pace. Coming back replays the scene,
+     unless you already clicked through it: then it opens finished.
      - the stage gets p1, p2, p3... (they stay on), for scene-specific CSS
      - data-on="2" appears at step 2, data-off="3" leaves at step 3
      - data-counts="1:60 3:284" counts to 60 at step 1, then to 284 at step 3
@@ -249,9 +250,11 @@
     function times(root) { return root.dataset.play.trim().split(/\s+/).map(Number); }
 
     function schedule(root, id) {
+      /* Coming back to a slide whose clicks are already done: show it finished, don't replay */
+      var done = presses(root).some(function (f) { return f.classList.contains("visible"); });
       times(root).forEach(function (ms, i) {
         function go() { step(root, i + 1, id); follow(root, id); }
-        if (instant) go();
+        if (instant || done) go();
         else timers.push(setTimeout(go, ms));
       });
       /* data-loop="ms": start over, for a slide that waits on screen. The class lets CSS play the way back.
