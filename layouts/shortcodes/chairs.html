@@ -1,0 +1,6 @@
+<div class="s1-chairs" aria-hidden="true">
+{{- range $i := seq 0 6 }}
+<span class="s1-chair{{ if eq $i 4 }} is-mine{{ end }}" style="--i:{{ $i }};"><svg viewBox="0 0 215 330"><path class="s1-leg" d="M52 210L34 322M163 210L181 322M66 250H150"/><rect class="s1-back" x="42" y="20" width="131" height="130" rx="20"/><rect class="s1-seat" x="30" y="176" width="155" height="40" rx="12"/><path class="s1-leg" d="M172 190V128"/><rect class="s1-desk" x="118" y="108" width="92" height="20" rx="8"/></svg>{{ if eq $i 4 }}{{ $.Inner }}{{ end }}</span>
+{{- end }}
+</div>
+{{- /* Trims the last newline. A blank line here would end the HTML block in Markdown. */ -}}

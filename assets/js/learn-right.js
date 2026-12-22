@@ -230,7 +230,8 @@
      - data-on="2" appears at step 2, data-off="3" leaves at step 3
      - data-counts="1:60 3:284" counts to 60 at step 1, then to 284 at step 3
      - data-burst="7" throws confetti at step 7
-     Reduced motion and PDF export jump straight to the last step. */
+     - a fragment with data-step="2" plays step 2 on your click instead of on a timer
+     Reduced motion and PDF export jump straight to the last timed step. */
 
   function initScenes() {
     var roots = Array.prototype.slice.call(document.querySelectorAll("[data-play]"));
@@ -264,8 +265,9 @@
       if (instant) { show(el, target); return; }
       var from = Number(el.dataset.now);
       var start = performance.now();
+      var turn = el.dataset.turn = String(Number(el.dataset.turn || 0) + 1);
       (function tick(now) {
-        if (id !== run) return;
+        if (id !== run || el.dataset.turn !== turn) return;
         var t = Math.min(1, Math.max(0, (now - start) / 900));
         show(el, from + (target - from) * (1 - Math.pow(1 - t, 3)));
         if (t < 1) requestAnimationFrame(tick);
@@ -284,7 +286,40 @@
       });
     }
 
+    /* Steps that wait for a click */
+    function presses(root) { return Array.prototype.slice.call(root.querySelectorAll(".fragment[data-step]")); }
+
+    function unstep(root, n, id) {
+      root.classList.remove("p" + n);
+      root.querySelectorAll('[data-on="' + n + '"]').forEach(function (el) { el.classList.remove("is-on"); });
+      root.querySelectorAll('[data-off="' + n + '"]').forEach(function (el) { el.classList.remove("is-off"); });
+      root.querySelectorAll("[data-counts]").forEach(function (el) {
+        var before = null;
+        var hit = false;
+        el.dataset.counts.split(" ").forEach(function (pair) {
+          var kv = pair.split(":").map(Number);
+          if (kv[0] === n) hit = true;
+          if (kv[0] < n) before = kv[1];
+        });
+        if (hit && before !== null) countTo(el, before, id);
+      });
+    }
+
+    /* Match the scene to the clicks so far. Waits until the timed steps are done. */
+    function follow(root, id) {
+      if (!root.classList.contains("p" + times(root).length)) return;
+      var list = presses(root);
+      list.forEach(function (f) {
+        if (f.classList.contains("visible") && !root.classList.contains("p" + f.dataset.step)) step(root, Number(f.dataset.step), id);
+      });
+      list.reverse().forEach(function (f) {
+        if (!f.classList.contains("visible") && root.classList.contains("p" + f.dataset.step)) unstep(root, Number(f.dataset.step), id);
+      });
+    }
+
     function reset(root) {
+      root.classList.remove("is-again");
+      presses(root).forEach(function (f) { root.classList.remove("p" + f.dataset.step); });
       times(root).forEach(function (_, i) { root.classList.remove("p" + (i + 1)); });
       root.querySelectorAll("[data-on], [data-off], [data-burst]").forEach(function (el) { el.classList.remove("is-on", "is-off"); });
       root.querySelectorAll("[data-counts]").forEach(function (el) {
@@ -295,20 +330,38 @@
 
     function times(root) { return root.dataset.play.trim().split(/\s+/).map(Number); }
 
+    function schedule(root, id) {
+      times(root).forEach(function (ms, i) {
+        function go() { step(root, i + 1, id); follow(root, id); }
+        if (instant) go();
+        else timers.push(setTimeout(go, ms));
+      });
+      /* data-loop="ms": start over, for a slide that waits on screen. The class lets CSS play the way back.
+         data-rounds="n": each time around is a different round, data-round 0 to n-1. */
+      if (root.dataset.loop && !instant) {
+        timers.push(setTimeout(function () {
+          reset(root);
+          root.classList.add("is-again");
+          if (root.dataset.rounds) root.dataset.round = (Number(root.dataset.round) + 1) % Number(root.dataset.rounds);
+          schedule(root, id);
+        }, Number(root.dataset.loop)));
+      }
+    }
+
     function play(slide) {
       var id = ++run;
       timers.forEach(clearTimeout);
       timers = [];
       roots.forEach(function (root) {
         reset(root);
-        if (!instant && !(slide && slide.contains(root))) return;
-        times(root).forEach(function (ms, i) {
-          if (instant) step(root, i + 1, id);
-          else timers.push(setTimeout(function () { step(root, i + 1, id); }, ms));
-        });
+        if (root.dataset.rounds) root.dataset.round = 0;
+        if (instant || (slide && slide.contains(root))) schedule(root, id);
       });
     }
 
+    ["fragmentshown", "fragmenthidden"].forEach(function (name) {
+      Reveal.on(name, function () { roots.filter(currentSlideHas).forEach(function (root) { follow(root, run); }); });
+    });
     Reveal.on("slidechanged", function (ev) { play(ev.currentSlide); });
     if (Reveal.isReady()) play(Reveal.getCurrentSlide());
     else Reveal.on("ready", function (ev) { play(ev.currentSlide); });

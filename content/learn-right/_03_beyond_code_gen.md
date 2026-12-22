@@ -491,21 +491,21 @@ weight = 5
 
 <div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">1 of 4 · CHECKPOINT 3</span></div>
 <div class="stage poll-stage" data-step-fragments>
-  <div class="poll-wrap is-right">
+  <div class="poll-wrap is-wrong">
     <div class="poll-card in">
       <span class="poll-kicker">HABIT 07</span>
-      <p class="poll-statement">“Tell AI: ‘Do not write any code yet. Just list 5 ways this feature can fail.’”</p>
+      <p class="poll-statement">“Ask the AI that wrote the code to review it. It knows the code best.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
-      <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
+      <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
     </div>
     <div class="poll-foot">
-      <p class="poll-takeaway">Five minutes of design pushback prevents hours of Day-1 firefighting.</p>
+      <p class="poll-takeaway fragment" data-fragment-index="1">The same chat defends its own code. Use a fresh prompt to hunt bugs, then read it.</p>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**Checkpoint 3, Round 1 of 4 (1 click).** Wait for hands before slamming RIGHT. Connects directly to Stage 00 (Before code). ↓
+**Checkpoint 3, Round 1 of 4 (1 click).** Sounds responsible, so half the room will say RIGHT. The same chat defends its own assumptions. You need a fresh prompt plus your own eyes. ↓
 {{% /note %}}
 
 ---
@@ -514,21 +514,21 @@ weight = 5
 
 <div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">2 of 4 · CHECKPOINT 3</span></div>
 <div class="stage poll-stage" data-step-fragments>
-  <div class="poll-wrap is-wrong">
+  <div class="poll-wrap is-right">
     <div class="poll-card in">
       <span class="poll-kicker">HABIT 08</span>
-      <p class="poll-statement">“Ask the same AI chat that wrote your feature to review its own code before you merge.”</p>
+      <p class="poll-statement">“For the first 30 minutes, do not let AI write any code.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
-      <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
+      <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
     </div>
     <div class="poll-foot">
-      <p class="poll-takeaway">The same chat defends its own code. Use a fresh prompt to hunt bugs, then read it.</p>
+      <p class="poll-takeaway fragment" data-fragment-index="1">First ask how it can fail. Planning is cheaper than Day-1 firefighting.</p>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**Checkpoint 3, Round 2 of 4 (1 click).** Sneaky trap: sounds responsible, so half the room will say RIGHT. Clarify that the same chat defends its own assumptions; you need a fresh prompt plus your own eyes. ↓
+**Checkpoint 3, Round 2 of 4 (1 click).** Sounds slow and old-school. RIGHT: ask it for five ways the feature can fail first. The number is not magic, the order is. Connects to Stage 00 (Before code). ↓
 {{% /note %}}
 
 ---
@@ -540,18 +540,18 @@ weight = 5
   <div class="poll-wrap is-right">
     <div class="poll-card in">
       <span class="poll-kicker">HABIT 09</span>
-      <p class="poll-statement">“Ask a fresh AI prompt to act like an attacker and try to break your code.”</p>
+      <p class="poll-statement">“Tell AI to attack your own project.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
     </div>
     <div class="poll-foot">
-      <p class="poll-takeaway">Happy-path tests prove it runs. Hostile tests prove it survives real users.</p>
+      <p class="poll-takeaway fragment" data-fragment-index="1">Happy-path tests prove it runs. Hostile tests prove it survives real users.</p>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**Checkpoint 3, Round 3 of 4 (1 click).** Direct payoff right after Round 2: a fresh prompt acting like an attacker catches real holes. ↓
+**Checkpoint 3, Round 3 of 4 (1 click).** Sounds dangerous. RIGHT: a fresh prompt acting like an attacker finds the holes before a real one does. Your own project only. ↓
 {{% /note %}}
 
 ---
@@ -560,21 +560,22 @@ weight = 5
 
 <div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pips-label">4 of 4 · CHECKPOINT 3</span></div>
 <div class="stage poll-stage" data-step-fragments>
-  <div class="poll-wrap is-right">
+  <div class="poll-wrap is-wrong">
     <div class="poll-card in">
       <span class="poll-kicker">HABIT 10</span>
-      <p class="poll-statement">“Before demo day, close AI and explain your own code out loud line by line.”</p>
+      <p class="poll-statement">“Only submit code you wrote yourself.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
-      <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
+      <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
     </div>
     <div class="poll-foot">
-      <p class="poll-takeaway">If you cannot explain it without AI open, it fails on the projector and in interviews.</p>
+      <p class="poll-takeaway fragment" data-fragment-index="1">It does not matter who typed it. It matters who can explain it.</p>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**Checkpoint 3, Round 4 of 4 (1 click).** Back-to-back RIGHT (3 RIGHT / 1 WRONG in Checkpoint 3) breaks the alternating pattern so they cannot guess by rhythm. Ties straight back to solo and team ownership.
+**Checkpoint 3, Round 4 of 4 (1 click).** The most honest-sounding one, so it catches the most people. AI typed it, you own it. Before demo day, close AI and explain it out loud, line by line. If you cannot, it fails on the projector and in interviews.
+- If someone asks about homework: "Follow your course rules. This is about real work."
 - Bridge → Act 4: "You do not need a job to practice this mindset. You can start today, even outside code."
 {{% /note %}}
 

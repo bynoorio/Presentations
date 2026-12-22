@@ -936,21 +936,21 @@ weight = 4
 
 <div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">1 of 4 · CHECKPOINT 2</span></div>
 <div class="stage poll-stage" data-step-fragments>
-  <div class="poll-wrap is-wrong">
+  <div class="poll-wrap is-right">
     <div class="poll-card in">
       <span class="poll-kicker">HABIT 03</span>
-      <p class="poll-statement">“Let an agent write the code and the tests. If CI is green, merge it.”</p>
+      <p class="poll-statement">“Open a pull request to yourself. Then approve it.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
-      <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
+      <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
     </div>
     <div class="poll-foot">
-      <p class="poll-takeaway">AI can write tests that match its own bugs. Green CI never replaces reading the diff.</p>
+      <p class="poll-takeaway fragment" data-fragment-index="1">One clean diff of everything you and AI changed. Read it like a stranger wrote it.</p>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**Checkpoint 2, Round 1 of 4 (1 click).** Wait for hands before slamming WRONG. No "copy" giveaway here: sounds like real engineering until you realize AI writes tests to fit its own code. ↓
+**Checkpoint 2, Round 1 of 4 (1 click).** Sounds silly: who reviews their own work? That is the point: with AI, you did not write all of it. Connects back to GitHub & PRs in Section 2. ↓
 {{% /note %}}
 
 ---
@@ -959,21 +959,21 @@ weight = 4
 
 <div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">2 of 4 · CHECKPOINT 2</span></div>
 <div class="stage poll-stage" data-step-fragments>
-  <div class="poll-wrap is-right">
+  <div class="poll-wrap is-wrong">
     <div class="poll-card in">
       <span class="poll-kicker">HABIT 04</span>
-      <p class="poll-statement">“Open a pull request to yourself on a solo project instead of pushing to main.”</p>
+      <p class="poll-statement">“Give the agent access to everything. More context, better code.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
-      <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
+      <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
     </div>
     <div class="poll-foot">
-      <p class="poll-takeaway">It puts every line you and AI changed in one clean diff, building the review habit teams hire for.</p>
+      <p class="poll-takeaway fragment" data-fragment-index="1">More context, yes. More access, no. Give it only what the task needs.</p>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**Checkpoint 2, Round 2 of 4 (1 click).** Wait for hands: half the room expects WRONG because "who reviews a solo PR?". Connects back to GitHub & PRs in Section 2. ↓
+**Checkpoint 2, Round 2 of 4 (1 click).** The second sentence is true, and that is the trap. Context is what it reads. Access is what it can break: your database, your keys, your main branch. ↓
 {{% /note %}}
 
 ---
@@ -990,7 +990,7 @@ weight = 4
       <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
     </div>
     <div class="poll-foot">
-      <p class="poll-takeaway">Two AIs agreeing still leaves zero humans who understand what is about to ship.</p>
+      <p class="poll-takeaway fragment" data-fragment-index="1">Two AIs agreeing still leaves zero humans who understand what is about to ship.</p>
     </div>
     <p class="poll-ps fragment" data-fragment-index="2"><span class="poll-ps-star" aria-hidden="true">*</span><span>well, at least not yet…</span></p>
   </div>
@@ -1011,18 +1011,19 @@ weight = 4
   <div class="poll-wrap is-right">
     <div class="poll-card in">
       <span class="poll-kicker">HABIT 06</span>
-      <p class="poll-statement">“Delete working AI code and rewrite it yourself if you cannot explain it.”</p>
+      <p class="poll-statement">“Delete code that works.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
     </div>
     <div class="poll-foot">
-      <p class="poll-takeaway">Especially while you are learning now: code you cannot explain fails in interviews &amp; 2&nbsp;AM bugs.</p>
+      <p class="poll-takeaway fragment" data-fragment-index="1">If you cannot explain it, it is not yours yet. Especially while you are learning.</p>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**Checkpoint 2, Round 4 of 4 (1 click).** Feels wasteful when the code already runs, so half the room hesitates. Emphasize on stage: **this is especially for while you are learning now**, when building the mental model matters more than shipping one feature fast.
+**Checkpoint 2, Round 4 of 4 (1 click).** Sounds crazy. Let them laugh, then RIGHT. If AI wrote it and you cannot explain it, delete it and write it yourself.
+- Emphasize on stage: **this is especially for while you are learning now**, when building the mental model matters more than shipping one feature fast.
 - Bridge → Act 3: "Why do these habits matter so much? Because AI is a multiplier."
 {{% /note %}}
 

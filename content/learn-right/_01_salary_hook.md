@@ -7,111 +7,78 @@ weight = 2
 
 {{< slide class="amber" >}}
 
-<div class="stage">
+<div class="stage s1 s1-sal" data-play="1500 5200">
   <h2 class="t-mega"><span class="line"><span>Your first</span></span><span class="line"><span class="d1">salary?</span></span></h2>
   <p class="t-lead in d5">Shout a number. Any number.</p>
+  <div class="s1-phone in d3" aria-hidden="true">
+    <span class="s1-time">9:00</span><span class="s1-date">Payday</span>
+    <div class="s1-push" data-on="1"><span class="s1-app is-bank">JD</span><div><b>Your bank</b><span>Your salary has arrived.</span><strong>JOD <span class="s1-reel" style="--i:0;"><i>4<br>8<br>2<br>7<br>0<br>3<br>9<br>5<br>1<br>6<br>4</i></span><span class="s1-reel" style="--i:3;"><i>7<br>0<br>3<br>9<br>5<br>1<br>6<br>4<br>8<br>2<br>7</i></span><span class="s1-reel" style="--i:6;"><i>9<br>5<br>1<br>6<br>4<br>8<br>2<br>7<br>0<br>3<br>9</i></span><span class="s1-reel" style="--i:8;"><i>1<br>6<br>4<br>8<br>2<br>7<br>0<br>3<br>9<br>5<br>1</i></span></strong></div></div>
+    <div class="s1-push" data-on="2"><span class="s1-app">M</span><div><b>Mom</b><span>Sooo? How much??</span></div></div>
+  </div>
 </div>
 
 {{% note %}}
-**0:00 – 0:02 · Ask it open.**
+**0:00 – 0:02 · Ask it open.** The phone buzzes by itself: the salary message, with a number that never stops spinning. Then Mom writes.
 - Say it before you introduce yourself. Let a few people shout. Don't tally, don't offer ranges.
 - Do **not** say 400, 900, or 1,500 yet. The numbers come next.
 {{% /note %}}
 
 ---
 
-{{< slide auto-animate="true" auto-animate-id="tiers" >}}
+{{< slide class="navy" >}}
 
-<div class="tier">
-  <div class="tier-copy">
-    <p class="t-mega num tier-num in d1" data-id="tier-num" style="--size:200px;"><span><span data-count="350">350</span> – </span><span data-count="550">550</span></p>
-    <p class="t-small in d4" data-id="tier-sub">JOD a month. Agencies and small software houses.</p>
+<div class="stage s1 s1-sky" data-play="300" data-step-fragments>
+  <div class="s1-money" aria-hidden="true">
+    <span class="s1-num num"><span><span data-counts="1:350 2:600 3:1500" data-from="0">1,500</span> –</span><span><span data-counts="1:550 2:1000 3:2000" data-from="0">2,000</span><span class="s1-plus">+</span></span></span>
+    <span class="s1-jod">JOD a month</span>
+    <span class="s1-who" data-on="1" data-off="2">Agencies and small software houses.</span>
+    <span class="s1-who" data-on="2" data-off="3">Local and regional tech. Strong full-stack juniors.</span>
+    <span class="s1-who" data-on="3">Multinationals in Amman: Amazon, Expedia, Careem, and peers.</span>
   </div>
-  <div class="tier-bars">
-    <div class="tier-bar is-current grow-y" data-id="bar-1" style="--h:28%;"></div>
+  <div class="s1-read">
+    <h2>First salaries in Amman</h2>
+    <p>350 to 550 JOD a month: agencies and small software houses.</p>
+    <p class="fragment" data-fragment-index="1" data-step="2">600 to 1,000 JOD a month: local and regional tech, strong full-stack juniors.</p>
+    <p class="fragment" data-fragment-index="2" data-step="3">1,500 to 2,000+ JOD a month: multinationals in Amman. Amazon, Expedia, Careem, and peers.</p>
   </div>
+  {{< skyline >}}
 </div>
 
 {{% note %}}
-**Tier 1.** What most of the room has heard from older friends: about 400. Don't linger. ↓
+**0:02 · Two clicks, one per building.** The first screen looks finished. Don't say there is more.
+- First: what most of the room has heard from older friends, about 400. Stay here a moment. Let them think this is it.
+- Click: the camera pulls back. Product companies, funded startups, regional tech. Still Amman, still Day 1.
+- Click: the lights go off. Let the tower land. Same city, roughly 2x to 3.5x the first one. ↓
 {{% /note %}}
 
 ---
 
-{{< slide auto-animate="true" auto-animate-id="tiers" >}}
+{{< slide >}}
 
-<div class="tier">
-  <div class="tier-copy">
-    <p class="t-mega num tier-num" data-id="tier-num" style="--size:250px;"><span><span data-count="600" data-from="350">600</span> – </span><span data-count="1000" data-from="550">1,000</span></p>
-    <p class="t-small" data-id="tier-sub">JOD a month. Local and regional tech. Strong full-stack juniors.</p>
-  </div>
-  <div class="tier-bars">
-    <div class="tier-bar" data-id="bar-1" style="--h:28%;"></div>
-    <div class="tier-bar is-current grow-y" data-id="bar-2" style="--h:52%;"></div>
-  </div>
+<div class="stage s1 s1-free" data-play="1100 2500 3500 4700">
+  <h2 class="t-huge s1-was"><span class="line"><span>Writing <span class="s1-cut">syntax</span></span></span><span class="line"><span class="d1">got you hired.</span></span></h2>
+  <h2 class="t-mega s1-now"><span data-on="2">AI writes it</span> <span data-on="2"><span class="s1-key">for free.</span></span></h2>
+  <div class="s1-price in d3" aria-hidden="true"><div class="s1-ticket"><span>Syntax</span><strong data-counts="3:0" data-from="2000">2,000</strong><span>JOD</span><em>Free</em></div></div>
 </div>
 
 {{% note %}}
-**Tier 2.** Product companies, funded startups, regional tech. Still Amman, still Day 1. ↓
-{{% /note %}}
-
----
-
-{{< slide class="navy" auto-animate="true" auto-animate-id="tiers" >}}
-
-<div class="tier">
-  <div class="tier-copy">
-    <p class="t-lead" data-id="tier-label">Multinationals, in Amman</p>
-    <p class="t-mega num tier-num" data-id="tier-num" style="--size:310px;"><span><span data-count="1500" data-from="600">1,500</span> – </span><span><span data-count="2000" data-from="1000">2,000</span>+</span></p>
-    <p class="t-small" data-id="tier-sub">JOD a month. Amazon, Expedia, Careem, and peers.</p>
-  </div>
-  <div class="tier-bars">
-    <div class="tier-bar" data-id="bar-1" style="--h:28%;"></div>
-    <div class="tier-bar" data-id="bar-2" style="--h:52%;"></div>
-    <div class="tier-bar is-current grow-y" data-id="bar-3" style="--h:100%;"></div>
-  </div>
-</div>
-
-{{% note %}}
-**Tier 3.** Let the staircase land. Same city, roughly 2× to 3.5× the Tier 1 floor. ↓
-{{% /note %}}
-
----
-
-{{< slide auto-animate="true" auto-animate-id="syntax" >}}
-
-<div class="stage">
-  <h2 class="t-huge" data-id="syntax"><span class="line"><span>Writing <span class="strike" style="--sd:0.9s;">syntax</span></span></span><span class="line"><span class="d1">got you hired.</span></span></h2>
-</div>
-
-{{% note %}}
-**0:03 · The turn.** Say it slowly. The strike lands on "syntax". The next slide keeps this line and pushes it up. ↓
-{{% /note %}}
-
----
-
-{{< slide auto-animate="true" auto-animate-id="syntax" >}}
-
-<div class="stage">
-  <h2 class="t-mid muted settled" data-id="syntax"><span class="line"><span>Writing <span class="strike">syntax</span></span></span><span class="line"><span>got you hired.</span></span></h2>
-  <h2 class="t-mega"><span class="line"><span class="d3">AI writes it</span></span><span class="line"><span class="d4"><span class="mark" style="--md:1.2s;">for free.</span></span></span></h2>
-</div>
-
-{{% note %}}
-**0:03.** Pause. Let the room feel it. ↓
+**0:03 · The turn.** Say the first line slowly. The pen crosses out "syntax", then the price tag drops from 2,000 to 0 by itself. Pause. Let the room feel it. ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="amber" >}}
 
-<div class="stage">
-  <h2 class="t-big"><span class="line"><span class="d2">So are you learning</span></span><span class="line"><span class="d3"><span class="mark" style="--md:0.8s;">the wrong things?</span></span></span></h2>
-  <p class="t-lead in d4" style="max-width:none;">What separates 400 JOD from 2,000, and toy projects from real solutions.</p>
+<div class="stage s1 s1-cross" data-play="1900 3500 4300">
+  <h2 class="t-big"><span class="line"><span class="d1">So are you learning</span></span><span class="line"><span class="d2"><span class="mark" style="--md:0.8s;">the wrong things?</span></span></span></h2>
+  {{< salary-gap >}}
 </div>
 
 {{% note %}}
-**0:04 · Bridge back to the title.** Tie the salary gap straight back to the cover question. Whether you want a top offer or want to build real solutions for your community, syntax isn't the bottleneck anymore. Bridge: "Before I answer that, let me tell you who I am." ↓
+**0:04 · Bridge back to the title.** Same city, two sides. The student tries to cross with "syntax". It is too short.
+- What separates 400 JOD from 2,000, and toy projects from real solutions? Syntax isn't the bottleneck anymore.
+- This gap is the start of the ending ("What's your bridge?"). Don't say so now.
+- Bridge: "Before I answer that, let me tell you who I am." ↓
 {{% /note %}}
 
 ---
@@ -140,171 +107,132 @@ weight = 2
 
 {{< slide auto-animate="true" auto-animate-id="intro" >}}
 
-<div class="stage">
-  <div class="me-row">
-    <div class="me-pic is-small settled" data-id="me-pic">
-      <span class="me-disc" aria-hidden="true"></span>
-      <img class="me-photo" src="pics/noor.png" width="460" height="460" alt="Mohammad Noor AbuKhleif">
-    </div>
-    <p class="t-lead muted settled" data-id="me-name" style="max-width:none;">Hi, I’m Noor.</p>
-  </div>
+<div class="stage s1 s1-sat" data-play="300" data-step-fragments>
   <h2 class="t-huge"><span class="line"><span class="d2">I sat in</span></span><span class="line"><span class="d3">these chairs.</span></span></h2>
-  <h3 class="t-lead in d5" style="max-width:none;">Well, not these exact chairs.<br><span class="muted">Computer Engineering, University of Jordan, right down the road.</span></h3>
+  <h3 class="t-lead"><span class="s1-joke fragment" data-fragment-index="1" data-step="2"><span class="s1-key">Well, not these exact chairs.</span></span> <span class="s1-ju muted fragment" data-fragment-index="1">Computer Engineering, University of Jordan, right down the road.</span></h3>
+  {{< chairs >}}<div class="me-pic is-small settled" data-id="me-pic"><span class="me-disc"></span><img class="me-photo" src="pics/noor.png" width="460" height="460" alt=""></div>{{< /chairs >}}
 </div>
 
 {{% note %}}
-**0:04 · Make it personal (easy Amman laugh).** Say "I sat in these chairs" completely deadpan, pause half a beat as the subtitle lands, then smile: "Well, not these exact chairs. Right down the road at JU." Mention volunteering on campus in 2017 teaching Java, C++, and OOP for free (right in IEEE SIGHT's volunteering DNA). ↓
+**0:04 · Make it personal (easy Amman laugh). One click, and it is the punchline.**
+- Say "I sat in these chairs" completely deadpan. Stop. Look at the chairs.
+- Click: "Well, not these exact chairs." My chair rolls away down the road to JU.
+- Mention volunteering on campus in 2017 teaching Java, C++, and OOP for free (right in IEEE SIGHT's volunteering DNA). ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" auto-animate="true" auto-animate-id="intro" >}}
 
-<div class="stage tl" data-step-fragments>
-  <span class="bc-num in">MY PATH</span>
-  <h2 class="t-mid"><span class="line"><span class="d1">Nine years. Four stops.</span></span></h2>
-  <div class="tl-track">
-    <div class="tl-line" aria-hidden="true"><span class="tl-fill"></span></div>
-    <div class="tl-stop is-0 in d2"><span class="tl-year">2017</span><span class="tl-dot"></span><span class="tl-place">JU</span><span class="tl-role">Taught Java, C++, OOP</span></div>
-    <div class="tl-stop is-1 fragment" data-fragment-index="1"><span class="tl-year">2017–2019</span><span class="tl-dot"></span><span class="tl-place">Atypon</span><span class="tl-role">Intern to Full-Stack</span></div>
-    <div class="tl-stop is-2 fragment" data-fragment-index="2"><span class="tl-year">2019–2021</span><span class="tl-dot"></span><span class="tl-place">Amazon</span><span class="tl-role">SDE</span></div>
-    <div class="tl-stop is-3 fragment" data-fragment-index="3"><span class="tl-year">2021–now</span><span class="tl-dot"></span><span class="tl-place">Expedia</span><span class="tl-role">SDE III <b class="tl-now">NOW</b></span></div>
-    <div class="tl-me">
-      <div class="me-pic is-small settled" data-id="me-pic">
-        <span class="me-disc" aria-hidden="true"></span>
-        <img class="me-photo" src="pics/noor.png" width="460" height="460" alt="">
-      </div>
-    </div>
-  </div>
-  <p class="t-lead fragment" data-fragment-index="4" style="max-width:none;">Since I sat there, <span class="mark-f">the bar moved.</span></p>
+<div class="stage s1 s1-path" data-play="1300 2800 4300 6000">
+  <h2 class="t-big"><span class="line"><span class="d1">Nine years.</span></span><span class="line"><span class="d2">Four stops.</span></span></h2>
+  <svg class="s1-route" viewBox="0 0 1680 620" aria-hidden="true"><path class="s1-rail" d="M150 400L1500 70"/><path class="s1-ahead" d="M1500 70L1720 16"/><path class="s1-ride" pathLength="1" d="M150 400L1500 70"/></svg>
+  <div class="s1-stop is-on" style="--s:0;"><i></i><span>2017</span><b>JU</b><em>Taught Java, C++, OOP</em></div>
+  <div class="s1-stop" style="--s:1;" data-on="1"><i></i><span>2017–2019</span><b>Atypon</b><em>Intern to Full-Stack</em></div>
+  <div class="s1-stop" style="--s:2;" data-on="2"><i></i><span>2019–2021</span><b>Amazon</b><em>SDE</em></div>
+  <div class="s1-stop" style="--s:3;" data-on="3"><i></i><span>2021–now</span><b>Expedia</b><em>SDE III</em></div>
+  <div class="s1-me"><div class="me-pic is-small settled" data-id="me-pic"><span class="me-disc"></span><img class="me-photo" src="pics/noor.png" width="460" height="460" alt=""></div></div>
+  <p class="t-lead s1-moved" data-on="4">Since I sat there, <span class="s1-key">the bar moved.</span></p>
 </div>
 
 {{% note %}}
-**0:05 · Four clicks walk the path, one more for the last line.**
+**0:05 · Plays by itself, one stop every 1.5 seconds.**
 - Start at JU: "In 2017 I was teaching Java, C++, and OOP right here."
-- Click: Atypon, intern to full-stack. Click: Amazon. Click: Expedia Group, where I am now. Interned at Samsung R&D along the way.
-- Click once more for "the bar moved", then ↓ to show how.
+- Atypon, intern to full-stack. Amazon. Expedia Group, where I am now. Interned at Samsung R&D along the way.
+- "The bar moved" lands last. ↓ to show how.
 - **Navigation:** Space or ↓ stays inside a part. → jumps to the next part.
 {{% /note %}}
 
 ---
 
-{{< slide auto-animate="true" auto-animate-id="junior-bar" >}}
+{{< slide >}}
 
-<div class="stage" data-bar-steps>
-  <div class="bar-layout">
-    <div class="bar-copy">
-      <span class="bar-era in" data-id="bar-era">2023</span>
-      <h2 class="t-big"><span class="line" data-id="bar-h1"><span>The junior</span></span><span class="line"><span class="d1">bar.</span></span></h2>
-      <p class="t-lead in d2" data-id="bar-sub">Five skills got you hired.</p>
-    </div>
-    <div class="bar-viz is-then">
-      <div class="extra-mile fragment drop" data-fragment-index="6" data-id="extra-mile">
-        <span class="extra-text">Frameworks · Real projects</span>
-        <span class="extra-tag">Extra mile</span>
-      </div>
-      <div class="bar-line in d2" data-id="the-bar">
-        <span class="bar-rule"></span>
-        <span class="bar-tag">2023 · HIRED</span>
-      </div>
-      <div class="foundation-stack">
-        <div class="f-block fragment" data-fragment-index="1" data-id="f-lang">One language</div>
-        <div class="f-block fragment" data-fragment-index="2" data-id="f-dsa">Problem solving (DSA)</div>
-        <div class="f-block fragment" data-fragment-index="3" data-id="f-oop">OOP</div>
-        <div class="f-block fragment" data-fragment-index="4" data-id="f-db">Databases</div>
-        <div class="f-block fragment" data-fragment-index="5" data-id="f-soft">Soft skills</div>
-      </div>
-    </div>
+<div class="stage s1 s1-tall is-2023" data-play="900 1500 2100 2700 3300 4100 5600">
+  <div class="s1-copy">
+    <span class="s1-era in">2023</span>
+    <h2 class="t-big"><span class="line"><span>The junior</span></span><span class="line"><span class="d1">bar.</span></span></h2>
+    <p class="t-lead in d2">Five skills got you hired.</p>
+  </div>
+  <div class="s1-field">
+      <span class="s1-pole"></span><span class="s1-plate">You must be this tall<br>to get hired</span>
+      <span class="s1-bar"><b>2023</b></span>
+      <span class="s1-block " style="--n:0;" data-on="1">One language</span>
+      <span class="s1-block " style="--n:1;" data-on="2">Problem solving (DSA)</span>
+      <span class="s1-block " style="--n:2;" data-on="3">OOP</span>
+      <span class="s1-block " style="--n:3;" data-on="4">Databases</span>
+      <span class="s1-block " style="--n:4;" data-on="5">Soft skills</span>
+      <span class="s1-block is-extra" style="--n:5;" data-on="7">Frameworks · Real projects<em>Extra mile</em></span>
+      <span class="s1-climb">{{< student >}}<b class="s1-verdict is-yes">Hired ✓</b></span>
   </div>
 </div>
 
 {{% note %}}
-**0:05 · 2023 · Six clicks (Space or ↓).**
-- Clicks 1–5 reveal each foundation skill under the `2023 · HIRED` bar: one language, problem solving (DS & Algos), OOP, databases, soft skills.
-- Click 6 drops `Spring / Node · Real projects` *above* the bar. That used to be the extra mile that made you stand out.
-- Next click ↓ animates the shift to 2026.
+**0:06 · 2023 · Plays by itself.** Like the sign at a theme park: you must be this tall.
+- Five skills slide in and lift the student: one language, problem solving (DS & Algos), OOP, databases, soft skills. Hired.
+- Then frameworks and real projects. That used to be the extra mile that made you stand out. ↓
 {{% /note %}}
 
 ---
 
-{{< slide auto-animate="true" auto-animate-id="junior-bar" >}}
+{{< slide >}}
 
-<div class="stage" data-bar-steps>
-  <div class="bar-layout">
-    <div class="bar-copy">
-      <span class="bar-era is-now" data-id="bar-era">2026</span>
-      <h2 class="t-big"><span class="line settled" data-id="bar-h1"><span>The junior</span></span><span class="line"><span>bar <span class="mark" style="--md:0.55s;">moved.</span></span></span></h2>
-      <p class="t-lead" data-id="bar-sub">The foundation stayed.<br>Bonus became baseline.</p>
-    </div>
-    <div class="bar-viz is-now">
-      <div class="bar-line is-now" data-id="the-bar">
-        <span class="bar-rule"></span>
-        <span class="bar-tag">2026 · HIRED</span>
-      </div>
-      <div class="bar-new-stack">
-        <div class="bar-new-block fragment drop" data-fragment-index="3"><span class="bar-num">03</span>Prove it’s right</div>
-        <div class="bar-new-block fragment drop" data-fragment-index="2"><span class="bar-num">02</span>Explain it out loud</div>
-        <div class="bar-new-block fragment drop" data-fragment-index="1"><span class="bar-num">01</span>Use AI on purpose</div>
-      </div>
-      <div class="extra-mile is-expected" data-id="extra-mile">
-        <span class="extra-text">Frameworks · Real projects</span>
-        <span class="extra-tag">Now expected</span>
-      </div>
-      <div class="bar-ghost" aria-hidden="true">
-        <span class="bar-ghost-rule"></span>
-        <span class="bar-ghost-tag">2023 bar</span>
-      </div>
-      <div class="foundation-plinth">
-        <div class="foundation-head">
-          <span class="foundation-name">The Foundation</span>
-          <span class="foundation-note">Still required</span>
-        </div>
-        <div class="foundation-grid">
-          <div class="f-block span-3" data-id="f-lang">One language</div>
-          <div class="f-block span-3" data-id="f-dsa">Problem solving (DSA)</div>
-          <div class="f-block span-2" data-id="f-oop">OOP</div>
-          <div class="f-block span-2" data-id="f-db">Databases</div>
-          <div class="f-block span-2" data-id="f-soft">Soft skills</div>
-        </div>
-      </div>
-    </div>
+<div class="stage s1 s1-tall is-2026" data-play="900 2000 3400 4500 5600 6500">
+  <div class="s1-copy">
+    <span class="s1-era">2026</span>
+    <h2 class="t-big"><span class="s1-l">The junior</span> <span class="s1-l">bar <span class="s1-key">moved.</span></span></h2>
+    <p class="t-lead in d4">The foundation stayed.<br>Bonus became baseline.</p>
+  </div>
+  <div class="s1-field">
+      <span class="s1-pole"></span><span class="s1-plate">You must be this tall<br>to get hired</span>
+      <span class="s1-bar"><b>2026</b></span>
+      <span class="s1-block is-base" style="--n:0;">One language</span>
+      <span class="s1-block is-base" style="--n:1;">Problem solving (DSA)</span>
+      <span class="s1-block is-base" style="--n:2;">OOP</span>
+      <span class="s1-block is-base" style="--n:3;">Databases</span>
+      <span class="s1-block is-base" style="--n:4;">Soft skills</span>
+      <span class="s1-block is-extra" style="--n:5;">Frameworks · Real projects<em>Now expected</em></span>
+      <span class="s1-block is-new" style="--n:6;" data-on="3">Use AI on purpose</span>
+      <span class="s1-block is-new" style="--n:7;" data-on="4">Explain it out loud</span>
+      <span class="s1-block is-new" style="--n:8;" data-on="5">Prove it’s right</span>
+      <span class="s1-climb">{{< student >}}<b class="s1-verdict is-no">Too short</b><b class="s1-verdict is-yes">Hired ✓</b></span>
   </div>
 </div>
 
 {{% note %}}
-**0:05 – 0:06 · Three clicks (Space or ↓) fill the gap.**
-- Those five didn't disappear. They became **the foundation**. Still tested in Amman. Skipping them because "AI writes the code" is the trap.
-- Yesterday's extra mile (Spring, Node, shipping a real project) dropped *below* the bar. AI scaffolds a CRUD app in an afternoon, so having one is no longer a bonus.
-- Each amber block used to be a senior expectation. Now it's the junior bar. Remember these three; they come back near the end.
+**0:07 · 2026 · The bar goes up by itself, and the same student is too short.**
+- The first five didn't disappear. They are **the foundation**. Still tested in Amman. Skipping them because "AI writes the code" is the trap.
+- Yesterday's extra mile (Spring, Node, shipping a real project) is now *below* the bar. AI scaffolds a CRUD app in an afternoon, so having one is no longer a bonus.
+- Three amber blocks close the gap. Each used to be a senior expectation. Remember these three; they come back near the end. ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-<div class="stage">
-  <p class="t-lead in">AI wrote it. Now they ask:</p>
-  <h2 class="t-mega" style="font-size:420px;"><span class="line"><span class="d3"><span class="mark" style="--md:1.1s;">Why?</span></span></span></h2>
+<div class="stage s1 s1-why" data-play="900 1900 2800">
+  <p class="t-lead"><span class="in">AI wrote it.</span> <span class="s1-works" data-on="1">It works.</span> <span data-on="2">Now they ask:</span></p>
+  <h2 class="t-mega"><span class="s1-slam">Why?</span></h2>
 </div>
 
 {{% note %}}
-**0:06 · The punch. Say "Why?" and stop.**
+**0:08 · The punch.** "AI wrote it. It works. Now they ask..." Then let the word land, and stop.
 - Working code used to be proof you understood it. Now AI writes working code, so interviewers and reviewers ask the next question.
-- Bridge ↓: "Let’s test your instincts with four quick hands-up questions."
+- Bridge ↓: "Let’s test your instincts with two quick hands-up questions."
 {{% /note %}}
 
 ---
 
 {{< slide class="amber" >}}
 
-<div class="stage">
+<div class="stage s1 s1-door">
   <p class="t-small in">CHECKPOINT 1 · HANDS UP</p>
   <h2 class="t-huge"><span class="line"><span>Wrong thing,</span></span><span class="line"><span class="d1">or <span class="mark" style="--md:0.8s;">right thing?</span></span></span></h2>
-  <p class="t-lead in d4" style="max-width:none;">Two quick habits now. More as we go.</p>
+  <p class="t-lead in d4" style="max-width:none;">Two quick habits. Don’t trust your first answer.</p>
+  <div class="s1-hostbox in d5">{{< robot-host >}}</div>
 </div>
 
 {{% note %}}
-**0:08 · Checkpoint 1 door (15 sec).** "We will pause three times in this talk for a quick game: two habits each time. Shout WRONG or RIGHT before I click." ↓
+**0:08 · Checkpoint 1 door (15 sec).** "We will pause three times in this talk for a quick game. Shout WRONG or RIGHT before I click." ↓
 {{% /note %}}
 
 ---
@@ -316,18 +244,18 @@ weight = 2
   <div class="poll-wrap is-wrong">
     <div class="poll-card in">
       <span class="poll-kicker">HABIT 01</span>
-      <p class="poll-statement">“Wait until you finish your courses before building something real.”</p>
+      <p class="poll-statement">“Finish the full course first. Then start a real project.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
     </div>
     <div class="poll-foot">
-      <p class="poll-takeaway">Courses teach syntax. Real problems teach engineering.</p>
+      <p class="poll-takeaway fragment" data-fragment-index="1">Courses teach syntax. Real problems teach engineering. Do both at once.</p>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**Checkpoint 1, Round 1 of 2 (1 click).** Classic lost-student trap. Don't wait for graduation to start building something real. ↓
+**Checkpoint 1, Round 1 of 2 (1 click).** Sounds disciplined, so the room shouts RIGHT. But there is always one more course. Start something real in week one, and let the project tell you what to learn next. ↓
 {{% /note %}}
 
 ---
@@ -339,18 +267,19 @@ weight = 2
   <div class="poll-wrap is-right">
     <div class="poll-card in">
       <span class="poll-kicker">HABIT 02</span>
-      <p class="poll-statement">“Use AI to build a real project while you are still in uni.”</p>
+      <p class="poll-statement">“Let AI write code for your graduation project.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
     </div>
     <div class="poll-foot">
-      <p class="poll-takeaway">Using AI is not cheating. Shipping code you cannot explain is.</p>
+      <p class="poll-takeaway fragment" data-fragment-index="1">Using AI is not cheating. Shipping code you cannot explain is.</p>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**Checkpoint 1, Round 2 of 2 (1 click).** Pro-AI twist! Half the room expects Wrong. Smile as RIGHT slams down: "Use AI on purpose."
+**Checkpoint 1, Round 2 of 2 (1 click).** Sounds like cheating, so most of the room shouts WRONG. Smile as RIGHT slams down: "Use AI on purpose."
+- If a professor looks worried: "Follow your course rules. And be ready to explain every line."
 - Bridge → Act 2: "So what are the right basics to build on? Let's look at what university skips."
 {{% /note %}}
 
