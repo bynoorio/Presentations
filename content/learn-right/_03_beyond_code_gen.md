@@ -445,18 +445,31 @@ weight = 5
   <div class="split own-split">
     <div class="own-copy">
       <h2 class="t-big"><span class="line"><span>AI wrote it.</span></span><span class="line"><span class="d2">You <span class="mark" style="--md:0.95s;">own it.</span></span></span></h2>
-      <p class="t-lead in d5">Your name is on the PR. Production pages you, not the model.</p>
+      <p class="t-lead in d5">Solo project or team repo, your name is on the code. Demos, interviews, and 3 AM crashes all come to you.</p>
     </div>
     <div class="own-art" aria-hidden="true">
       <div class="own-pr in d2">
-        <div class="own-pr-head"><span class="own-merged">Merged</span><span>PR #12 · register.js</span></div>
+        <div class="own-pr-head"><div class="own-pr-id"><span class="own-merged">Merged</span><span>PR #12 · register.js</span></div><span class="own-scope">SOLO OR TEAM</span></div>
         <div class="own-row"><b>Author</b><span class="own-swap"><span class="own-was">AI</span><span class="own-you">You</span></span></div>
-        <div class="own-row"><b>Approved by</b><span class="own-you is-late">You</span></div>
+        <div class="own-row"><b>Shipped by</b><span class="own-you is-late">You</span></div>
       </div>
-      <div class="own-pager">
-        <div class="own-pager-body">
-          <div class="own-lcd"><b>3:07 AM</b><span>PROD DOWN · PR #12</span><span>Paging: you</span></div>
-          <div class="own-keys"><i></i><i></i><i></i></div>
+      <div class="own-phone">
+        <div class="own-phone-body">
+          <div class="own-phone-bar"><span class="own-phone-status"><i aria-hidden="true"></i>3 NEW ALERTS</span><span class="own-phone-to">TO: YOU</span></div>
+          <div class="own-pings">
+            <div class="own-ping">
+              <div class="own-ping-head"><span class="own-ping-tag is-demo">LIVE DEMO</span><span class="own-ping-time">10:04 AM</span></div>
+              <p>“Your project crashed on the projector. What broke?”</p>
+            </div>
+            <div class="own-ping">
+              <div class="own-ping-head"><span class="own-ping-tag is-int">INTERVIEW</span><span class="own-ping-time">2:15 PM</span></div>
+              <p>“Open your GitHub repo. Explain line 12.”</p>
+            </div>
+            <div class="own-ping">
+              <div class="own-ping-head"><span class="own-ping-tag is-prod">PROD · 3:07 AM</span><span class="own-ping-time">NOW</span></div>
+              <p>“Site down · register.js · Assigned to: you”</p>
+            </div>
+          </div>
         </div>
         <span class="own-buzz is-l"></span><span class="own-buzz is-r"></span>
       </div>
@@ -466,8 +479,9 @@ weight = 5
 
 {{% note %}}
 **The rule. Say it slowly and let it land.**
-- Git doesn't put the model's name on the commit. Watch the card: "AI" gets crossed out, and your name goes on it.
-- Then the pager goes off. "When it breaks at 3 AM, production pages *you*."
+- Git never puts the model's name on the commit, whether you work alone or on a team. Watch the card: "AI" gets crossed out, and your name goes on it.
+- Even on a solo grad project, side project, or freelance app, ownership is still 100% yours. Nobody else can fix it or explain it for you.
+- Then the phone buzzes with the three moments every student faces: live demo on the projector, technical interview on your GitHub repo, and the 3 AM prod crash at your first job.
 - Bridge ↓: "Final checkpoint before we step outside code."
 {{% /note %}}
 
@@ -475,46 +489,92 @@ weight = 5
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip"></span><span class="pips-label">1 of 2 · CHECKPOINT 3</span></div>
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">1 of 4 · CHECKPOINT 3</span></div>
 <div class="stage poll-stage" data-step-fragments>
   <div class="poll-wrap is-right">
     <div class="poll-card in">
       <span class="poll-kicker">HABIT 07</span>
-      <p class="poll-statement">“Spend 10 minutes arguing with AI about what could break before line 1.”</p>
+      <p class="poll-statement">“Tell AI: ‘Do not write any code yet. Just list 5 ways this feature can fail.’”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
     </div>
     <div class="poll-foot">
-      <p class="poll-takeaway">The cheapest bug to fix is the one you never write.</p>
+      <p class="poll-takeaway">Five minutes of design pushback prevents hours of Day-1 firefighting.</p>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**Checkpoint 3, Round 1 of 2 (1 click).** Wait for hands before slamming RIGHT. ↓
+**Checkpoint 3, Round 1 of 4 (1 click).** Wait for hands before slamming RIGHT. Connects directly to Stage 00 (Before code). ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pips-label">2 of 2 · CHECKPOINT 3</span></div>
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">2 of 4 · CHECKPOINT 3</span></div>
 <div class="stage poll-stage" data-step-fragments>
   <div class="poll-wrap is-wrong">
     <div class="poll-card in">
       <span class="poll-kicker">HABIT 08</span>
-      <p class="poll-statement">“Pick the trendiest mobile stack for a charity’s simple problem.”</p>
+      <p class="poll-statement">“Ask the same AI chat that wrote your feature to review its own code before you merge.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
     </div>
     <div class="poll-foot">
-      <p class="poll-takeaway">Over-engineering dies after demo day. Simple tools survive.</p>
+      <p class="poll-takeaway">The same chat defends its own code. Use a fresh prompt to hunt bugs, then read it.</p>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**Checkpoint 3, Round 2 of 2 (1 click).** SIGHT twist! That brings the total poll to an even 4 WRONG / 4 RIGHT across the talk.
+**Checkpoint 3, Round 2 of 4 (1 click).** Sneaky trap: sounds responsible, so half the room will say RIGHT. Clarify that the same chat defends its own assumptions; you need a fresh prompt plus your own eyes. ↓
+{{% /note %}}
+
+---
+
+{{< slide class="navy" >}}
+
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pips-label">3 of 4 · CHECKPOINT 3</span></div>
+<div class="stage poll-stage" data-step-fragments>
+  <div class="poll-wrap is-right">
+    <div class="poll-card in">
+      <span class="poll-kicker">HABIT 09</span>
+      <p class="poll-statement">“Ask a fresh AI prompt to act like an attacker and try to break your code.”</p>
+      <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
+      <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
+    </div>
+    <div class="poll-foot">
+      <p class="poll-takeaway">Happy-path tests prove it runs. Hostile tests prove it survives real users.</p>
+    </div>
+  </div>
+</div>
+
+{{% note %}}
+**Checkpoint 3, Round 3 of 4 (1 click).** Direct payoff right after Round 2: a fresh prompt acting like an attacker catches real holes. ↓
+{{% /note %}}
+
+---
+
+{{< slide class="navy" >}}
+
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pips-label">4 of 4 · CHECKPOINT 3</span></div>
+<div class="stage poll-stage" data-step-fragments>
+  <div class="poll-wrap is-right">
+    <div class="poll-card in">
+      <span class="poll-kicker">HABIT 10</span>
+      <p class="poll-statement">“Before demo day, close AI and explain your own code out loud line by line.”</p>
+      <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
+      <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
+    </div>
+    <div class="poll-foot">
+      <p class="poll-takeaway">If you cannot explain it without AI open, it fails on the projector and in interviews.</p>
+    </div>
+  </div>
+</div>
+
+{{% note %}}
+**Checkpoint 3, Round 4 of 4 (1 click).** Back-to-back RIGHT (3 RIGHT / 1 WRONG in Checkpoint 3) breaks the alternating pattern so they cannot guess by rhythm. Ties straight back to solo and team ownership.
 - Bridge → Act 4: "You do not need a job to practice this mindset. You can start today, even outside code."
 {{% /note %}}
 

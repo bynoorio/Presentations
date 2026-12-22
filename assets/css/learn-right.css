@@ -6278,34 +6278,52 @@ section:not(.navy):not(.amber) .bc-num {
 }
 
 /* ---------- AI wrote it. You own it. ---------- */
-/* The author gets swapped to "You", then the pager goes off. No clicks. */
+/* The author gets swapped to "You", then the phone alert stack buzzes. No clicks. */
 
-.own-split { grid-template-columns: 1fr 620px; gap: 72px; }
-.own-copy { display: flex; flex-direction: column; gap: 32px; }
+.own-split { grid-template-columns: 1fr 660px; gap: 68px; align-items: center; }
+.own-copy { display: flex; flex-direction: column; gap: 28px; }
+.own-copy .t-lead { font-size: 44px; line-height: 1.24; max-width: 26ch; }
 
-.own-art { display: flex; flex-direction: column; align-items: center; gap: 44px; }
+.own-art { display: flex; flex-direction: column; align-items: stretch; gap: 24px; }
 
 .own-pr {
-  align-self: stretch;
   background: var(--ink);
   color: #fff;
-  border-radius: 10px;
-  padding: 28px 32px;
+  border-radius: 16px;
+  padding: 22px 26px;
   display: flex;
   flex-direction: column;
-  gap: 18px;
-  box-shadow: 0 24px 50px rgba(20, 29, 56, 0.25);
+  gap: 14px;
+  box-shadow: none;
 }
 
 .own-pr-head {
   display: flex;
   align-items: center;
-  gap: 14px;
-  padding-bottom: 16px;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
   font-family: var(--mono);
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 700;
+}
+
+.own-pr-id {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.own-scope {
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.78);
+  padding: 4px 10px;
+  border-radius: 99px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
 }
 
 .own-merged {
@@ -6313,7 +6331,7 @@ section:not(.navy):not(.amber) .bc-num {
   color: #fff;
   padding: 5px 12px;
   border-radius: 999px;
-  font-size: 16px;
+  font-size: 15px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -6322,11 +6340,11 @@ section:not(.navy):not(.amber) .bc-num {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font-size: 34px;
+  font-size: 30px;
   font-weight: 700;
 }
 
-.own-row b { font-weight: 600; color: rgba(255, 255, 255, 0.6); font-size: 28px; }
+.own-row b { font-weight: 600; color: rgba(255, 255, 255, 0.6); font-size: 24px; }
 
 .own-swap { display: inline-flex; align-items: center; gap: 16px; }
 
@@ -6347,51 +6365,113 @@ section:not(.navy):not(.amber) .bc-num {
 .own-you {
   background: var(--amber);
   color: var(--ink);
-  padding: 2px 16px 6px;
+  border-radius: 8px;
+  padding: 2px 14px 4px;
   font-weight: 800;
 }
 
 .reveal .slides section:not(.present) .own-you,
-.reveal .slides section:not(.present) .own-pager { opacity: 0; }
+.reveal .slides section:not(.present) .own-phone { opacity: 0; }
 
-.reveal .slides section.present .own-was::after { animation: sweep 0.45s var(--ease) 1.5s both; }
-.reveal .slides section.present .own-you { animation: pop 0.5s var(--ease) 1.85s both; }
-.reveal .slides section.present .own-you.is-late { animation-delay: 2.1s; }
-.reveal .slides section.present .own-pager { animation: rise 0.7s var(--ease) 2.6s both; }
+.reveal .slides section.present .own-was::after { animation: sweep 0.45s var(--ease) 1.35s both; }
+.reveal .slides section.present .own-you { animation: pop 0.5s var(--ease) 1.7s both; }
+.reveal .slides section.present .own-you.is-late { animation-delay: 1.95s; }
+.reveal .slides section.present .own-phone { animation: rise 0.65s var(--ease) 2.35s both; }
 
-.own-pager { position: relative; }
+.own-phone { position: relative; }
 
-.own-pager-body {
-  width: 400px;
-  padding: 26px 28px 22px;
+.own-phone-body {
   background: var(--ink);
-  border-radius: 26px;
+  color: #fff;
+  border-radius: 20px;
+  padding: 18px 20px;
   display: flex;
   flex-direction: column;
-  gap: 18px;
-  box-shadow: inset 0 -8px 0 rgba(0, 0, 0, 0.25), 0 18px 40px rgba(20, 29, 56, 0.3);
+  gap: 12px;
 }
 
-.reveal .slides section.present .own-pager-body { animation: own-buzz 1.8s linear 3.3s infinite; }
+.reveal .slides section.present .own-phone-body { animation: own-buzz 1.8s linear 3.05s infinite; }
 
-.own-lcd {
-  background: #c9f2d8;
-  border-radius: 10px;
-  padding: 16px 20px;
+.own-phone-bar {
   display: flex;
-  flex-direction: column;
-  gap: 4px;
+  align-items: center;
+  justify-content: space-between;
   font-family: var(--mono);
-  color: var(--ink);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  padding: 0 4px 4px;
 }
 
-.own-lcd b { font-size: 44px; font-weight: 800; letter-spacing: 0.02em; line-height: 1; }
-.own-lcd span { font-size: 20px; font-weight: 700; letter-spacing: 0.04em; }
-.own-lcd span:last-child { color: var(--red); }
+.own-phone-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.8);
+}
 
-.own-keys { display: flex; justify-content: center; gap: 22px; }
-.own-keys i { width: 56px; height: 16px; border-radius: 8px; background: rgba(255, 255, 255, 0.2); }
-.own-keys i:first-child { background: var(--red); }
+.own-phone-status i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--red);
+  display: block;
+}
+
+.own-phone-to {
+  color: var(--amber);
+}
+
+.own-pings {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.own-ping {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.own-ping-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.own-ping-tag {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  padding: 3px 9px;
+  border-radius: 99px;
+}
+
+.own-ping-tag.is-demo { background: rgba(247, 148, 29, 0.22); color: #ffd28a; }
+.own-ping-tag.is-int { background: rgba(147, 197, 253, 0.22); color: #bfdbfe; }
+.own-ping-tag.is-prod { background: var(--red); color: #fff; }
+
+.own-ping-time {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.52);
+}
+
+.reveal .own-ping p {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.24;
+  color: #fff;
+}
 
 .own-buzz {
   position: absolute;
@@ -6404,15 +6484,15 @@ section:not(.navy):not(.amber) .bc-num {
   opacity: 0;
 }
 
-.own-buzz.is-l { left: -62px; border-right-color: transparent; border-top-color: transparent; border-bottom-color: transparent; }
-.own-buzz.is-r { right: -62px; border-left-color: transparent; border-top-color: transparent; border-bottom-color: transparent; }
+.own-buzz.is-l { left: -46px; border-right-color: transparent; border-top-color: transparent; border-bottom-color: transparent; }
+.own-buzz.is-r { right: -46px; border-left-color: transparent; border-top-color: transparent; border-bottom-color: transparent; }
 
-.reveal .slides section.present .own-buzz { animation: own-wave 1.8s linear 3.3s infinite; }
+.reveal .slides section.present .own-buzz { animation: own-wave 1.8s linear 3.05s infinite; }
 
 @keyframes own-buzz {
   0%, 40%, 100% { transform: none; }
-  4%, 12%, 20%, 28%, 36% { transform: translateX(-6px) rotate(-2deg); }
-  8%, 16%, 24%, 32% { transform: translateX(6px) rotate(2deg); }
+  4%, 12%, 20%, 28%, 36% { transform: translateX(-4px) rotate(-1.2deg); }
+  8%, 16%, 24%, 32% { transform: translateX(4px) rotate(1.2deg); }
 }
 
 @keyframes own-wave {
@@ -7056,10 +7136,10 @@ section:not(.navy):not(.amber) .bc-num {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .reveal .slides section.present :is(.own-was, .own-you, .own-pager, .own-pager-body, .own-buzz, .slot-reel, .slot-lever, .slot-top i, .rd-rain, .five-tier, .five-gate, .five-base, .rb-bot, .rb-eyes, .rb-wave, .rb-bob, .rb-icon, .bag-card, .bag-all),
+  .reveal .slides section.present :is(.own-was, .own-you, .own-phone, .own-phone-body, .own-buzz, .slot-reel, .slot-lever, .slot-top i, .rd-rain, .five-tier, .five-gate, .five-base, .rb-bot, .rb-eyes, .rb-wave, .rb-bob, .rb-icon, .bag-card, .bag-all),
   .reveal .slides section.present .own-was::after { animation: none !important; transition: none !important; }
   .reveal .slides section.present .own-was::after { transform: none; }
-  .reveal .slides section.present :is(.own-you, .own-pager, .five-tier, .five-gate, .five-base, .rb-icon) { opacity: 1; }
+  .reveal .slides section.present :is(.own-you, .own-phone, .five-tier, .five-gate, .five-base, .rb-icon) { opacity: 1; }
   .reveal .slides section.present .rb-bot { transform: translate(360px, 120px); }
 }
 
