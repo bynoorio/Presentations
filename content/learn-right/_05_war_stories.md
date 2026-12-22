@@ -60,29 +60,27 @@ weight = 7
 
 {{< slide class="navy" >}}
 
-<div class="stage wr" data-play="1500 3700 5900 8300">
-  <h2 class="t-mid"><span class="line"><span class="j4s-lead-dim">Finding it was $200.</span></span><span class="line"><span class="d2">Fixing it everywhere was <span class="mark" style="--md:0.95s;">the job.</span></span></span></h2>
-  <div class="wr-split">
-    <div class="wr-steps in d3">
-      <div class="wr-step is-1"><b>Audit</b><span>Every service, container, and JDK version.</span></div>
-      <div class="wr-step is-2"><b>Mitigate</b><span>Temporary guards while we wait for the JDK fix.</span></div>
-      <div class="wr-step is-3"><b>Patch &amp; ship</b><span>Rebuild images. Roll out safely.</span></div>
-      <div class="wr-step is-4"><b>At my work</b><span>My team rolled it out across our entire platform.</span></div>
-    </div>
-    <div class="wr-room in d4">
-      <div class="wr-head"><span>WAR ROOM · DAYS OF ROLLOUT</span><span class="wr-state" aria-hidden="true"><i class="is-0">UNKNOWN</i><i class="is-1">EXPOSED</i><i class="is-2">CONTAINED</i><i class="is-3">PATCHED</i><i class="is-4">HUNDREDS OF SERVICES</i></span></div>
-      <div class="wr-map">{{< fleet cols="30" rows="15" >}}</div>
-    </div>
-  </div>
+<div class="stage s1 ev jf" data-play="1300 3400 5500 7600 10000">
+  <h2 class="t-big jf-h"><span class="line"><span class="j4s-lead-dim">Finding it was $200.</span></span><span class="line"><span class="d2">Fixing it everywhere was <span class="mark" style="--md:0.95s;">the job.</span></span></span></h2>
+{{< fix-wall >}}
+  <span class="ev-say is-you" aria-hidden="true" data-on="1" data-off="2">Is our app affected? ...Yes.</span>
+  <span class="ev-say is-you" aria-hidden="true" data-on="2" data-off="3">Java is not fixed yet. Guard it!</span>
+  <span class="ev-say is-you" aria-hidden="true" data-on="3" data-off="4">All patched! Can I go home?</span>
+  <span class="ev-say is-you" aria-hidden="true" data-on="4" data-off="5">...oh.</span>
+  <span class="ev-say is-you" aria-hidden="true" data-on="5">Now I can go home.</span>
+  <b class="jf-state is-red" data-on="1" data-off="2">Exposed</b>
+  <b class="jf-state is-amber" data-on="2" data-off="3">Guarded</b>
+  <b class="jf-state is-green" data-on="3" data-off="4">Patched</b>
+  <b class="jf-state is-red" data-on="4" data-off="5">Hundreds more</b>
+  <b class="jf-state is-green" data-on="5">Days later</b>
 </div>
 
 {{% note %}}
-**0:25 · Story 1, the response (plays itself, about 10 seconds).**
-- **1 AI run under $200** triggered an **emergency war room across hundreds of services and days of rollout**.
-- Every square is one service. Audit (squares turn red): check every service, container, and JDK version.
-- Mitigate first (amber). Because the bug is inside the JDK itself, you can't just edit your own code. You have to put mitigations in place while waiting for the official JDK fix.
-- Patch (green): once the official JDK patch lands, rebuild base images, test, and roll it out safely without breaking live customers.
-- Then the camera pulls back and you see how many there really are: "This isn't theory. My team had to roll this out across our entire Java platform. Not one microservice. Hundreds of them."
+**0:25 · Story 1, the response (plays itself, about 12 seconds).** One AI run under $200 started an emergency war room, hundreds of services, and days of rollout.
+- Every face is one service. **Audit** (red): check every service, container, and JDK version.
+- **Guard** (amber): the bug is inside the JDK itself, so you cannot just edit your own code. You put temporary protection in place and wait for the official fix.
+- **Patch** (green): the JDK fix lands. Rebuild the images, test, roll out without breaking live customers.
+- "Can I go home?" The camera pulls back. "...oh." Let them laugh, then: "This isn't theory. My team rolled this out across our entire Java platform. Hundreds of services."
 - Bridge (→): "That's the job AI doesn't remove. And it's not a one-time thing. Apps fall behind every month."
 {{% /note %}}
 
@@ -157,48 +155,38 @@ weight = 7
 
 {{< slide class="navy" >}}
 
-<div class="stage ag" data-play="1500 3300 5100">
-  <div class="split eg-pain">
-    <div class="eg-pain-copy">
-      <span class="bc-num in">THE PROBLEM</span>
-      <h2 class="t-big"><span class="line"><span>Frameworks</span></span><span class="line"><span class="d1">get old.</span></span></h2>
-      <div class="eg-facts">
-        <div class="eg-fact" data-on="1"><b>Hundreds</b><span>of apps on old versions</span></div>
-        <div class="eg-fact" data-on="2"><b>Weeks</b><span>to upgrade one by hand</span></div>
-        <div class="eg-fact" data-on="3"><b>Every repo</b><span>is a little different</span></div>
-      </div>
+<div class="stage s1 ev jg" data-play="1500 2900 4300 6600 9000">
+  <h2 class="t-big ev-h"><span class="line"><span>Frameworks get old.</span></span></h2>
+  <div class="jg-ver" aria-hidden="true"><span>Latest</span><b><i>v1</i><i data-on="1">v2</i><i data-on="2">v3</i><i data-on="3">v4</i><i data-on="5">v5</i></b></div>
+  <div class="jg-row">
+    <div class="jg-app is-a">
+{{< old-app >}}
+      <p>Orders</p>
     </div>
-    <div class="eg-apps in d2" aria-hidden="true">
-      <div class="ag-ver"><span>LATEST FRAMEWORK</span><b><i class="is-1">v1</i><i class="is-2">v2</i><i class="is-3">v3</i><i class="is-4">v4</i></b></div>
-      <div class="eg-app is-old" style="--i:0;"><span>orders-api</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app is-old" style="--i:7;"><span>payments</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app is-behind" style="--i:14;"><span>auth</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app is-old" style="--i:1;"><span>search</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app is-old" style="--i:8;"><span>billing</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app is-current" style="--i:15;"><span>gateway</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app is-old" style="--i:2;"><span>inventory</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app is-behind" style="--i:9;"><span>checkout</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app is-old" style="--i:16;"><span>reports</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app is-old" style="--i:3;"><span>shipping</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app is-old" style="--i:10;"><span>catalog</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app is-behind" style="--i:17;"><span>pricing</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app is-old" style="--i:4;"><span>admin-ui</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app is-old" style="--i:11;"><span>ledger</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app is-current" style="--i:18;"><span>profile</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app is-old" style="--i:5;"><span>alerts</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app is-old" style="--i:12;"><span>cart</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app is-behind" style="--i:19;"><span>support</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app is-old" style="--i:6;"><span>mobile-bff</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app is-old" style="--i:13;"><span>analytics</span><b><i class="is-ok">CURRENT</i><i class="is-bh">BEHIND</i><i class="is-od">OUTDATED</i></b></div>
-      <div class="eg-app-more">+ hundreds more</div>
+    <div class="jg-app is-b">
+{{< old-app >}}
+      <p>Payments</p>
+    </div>
+    <div class="jg-app is-c">
+{{< old-app >}}
+      <p>Login</p>
+    </div>
+    <div class="jg-app is-d">
+{{< old-app >}}
+      <p>Search</p>
     </div>
   </div>
+{{< student-row >}}
+  <span class="ev-say is-you" aria-hidden="true" data-on="3" data-off="4">I will upgrade them by hand.</span>
+  <span class="ev-say is-you" aria-hidden="true" data-on="4" data-off="5">Weeks later: one is done!</span>
+  <span class="ev-say is-you" aria-hidden="true" data-on="5">v5?! And hundreds to go...</span>
 </div>
 
 {{% note %}}
-**0:26 · The pain (plays itself, about 6 seconds).** Make it relatable first.
+**0:26 · The pain (plays itself, about 10 seconds).** Make it relatable first.
 - "Every app runs on a framework. Frameworks release new versions. Old versions stop getting security fixes."
-- Watch the version number: every time it goes up, more apps turn red. Hundreds of apps, weeks per app by hand, and every repo is a little different, so one script can't do it.
+- Watch the number in the corner. Every time it goes up, your apps get older: glasses, then a beard, then a cane.
+- The student upgrades one by hand. It takes weeks, because every repo is a little different, so one script can't do it. It is young again! Then v5 comes out.
 - "You've all fought dependency hell on a uni project. Now imagine hundreds of them."
 {{% /note %}}
 
@@ -241,67 +229,26 @@ weight = 7
 
 {{< slide class="navy" >}}
 
-<div class="stage wp" data-play="1300 3300 5300 7200 8800 10600 12400">
-  <div class="eg-head">
-    <div class="wp-title">
-      {{< wizard class="wp-wiz pop" >}}
-      <div>
-        <span class="bc-num in">SO WE BUILT</span>
-        <h2 class="t-big in d1">The Wizard.</h2>
-      </div>
-    </div>
-    <div class="eg-modes in d2">
-      <span class="eg-mode">Human in the loop</span>
-      <span class="eg-mode-or">or</span>
-      <span class="eg-mode">Autonomous</span>
-    </div>
-  </div>
-  <p class="t-lead in d2" style="max-width:none;">Upgrades apps to new framework versions. Safely. Consistently.</p>
-  <div class="eg-pipe in d3">
-    <div class="wp-rail" aria-hidden="true"><span class="wp-app"><i>APP</i></span></div>
-    <div class="eg-stage is-s1">
-      <span class="eg-stage-num">01</span>
-      <span class="eg-stage-title">Check</span>
-      <span class="eg-stage-desc">What does this app need? Versions, dependencies, risky code.</span>
-      <span class="eg-stage-tag">MCP · reads team docs</span>
-    </div>
-    <div class="eg-stage is-s2">
-      <span class="eg-stage-num">02</span>
-      <span class="eg-stage-title">Upgrade</span>
-      <span class="eg-stage-desc">Recipes for known changes. AI for the messy, repo-specific parts.</span>
-      <span class="eg-stage-tag">Skills · the playbook</span>
-    </div>
-    <div class="eg-stage is-validate is-s3">
-      <span class="eg-stage-num">03</span>
-      <span class="eg-stage-title">Validate</span>
-      <span class="wp-verdict" aria-hidden="true"><i class="is-no">✕ FAILED</i><i class="is-ok">✓ PASSED</i></span>
-      <span class="eg-stage-desc">Build, tests, checks. Fails? Loops back to fix and retry.</span>
-      <span class="eg-stage-tag">Agent · retry loop</span>
-    </div>
-    <div class="eg-stage is-summarize is-s4">
-      <span class="eg-stage-num">04</span>
-      <span class="eg-stage-title">Summarize</span>
-      <span class="eg-stage-desc">Plain-English report: what changed, what needs a human.</span>
-      <span class="eg-stage-tag">LLM · explains it</span>
-    </div>
-    <div class="eg-loop" aria-hidden="true">
-      <svg class="eg-loop-svg" viewBox="0 0 800 64" fill="none">
-        <path class="eg-loop-path" d="M 600 2 L 600 38 Q 600 50 588 50 L 212 50 Q 200 50 200 38 L 200 10" />
-        <path class="eg-loop-head" d="M 188 20 L 200 6 L 212 20" />
-      </svg>
-      <span class="eg-loop-label">↺ Fails? Fix &amp; retry</span>
-    </div>
-  </div>
-  <div class="eg-rule" data-on="7"><b>Either mode:</b> a human reviews every change before it merges.</div>
+<div class="stage s1 ev jw" data-play="1300 3300 5500 7700 9500 11300 13300">
+  <h2 class="t-big ev-h"><span class="line"><span>So we built <span class="mark" style="--md:0.65s;">The Wizard.</span></span></span></h2>
+{{< wizard-line >}}
+  <span class="ev-say is-bot" aria-hidden="true" data-on="1" data-off="2">You look... old.</span>
+  <span class="ev-say is-bot" aria-hidden="true" data-on="2" data-off="3">Abracadabra!</span>
+  <span class="ev-say is-bot" aria-hidden="true" data-on="3" data-off="4">Hmm. Not yet.</span>
+  <span class="ev-say is-bot" aria-hidden="true" data-on="4" data-off="5">Again!</span>
+  <span class="ev-say is-bot" aria-hidden="true" data-on="5" data-off="6">There we go.</span>
+  <span class="ev-say is-bot" aria-hidden="true" data-on="6" data-off="7">Here is what I changed.</span>
+  <span class="ev-say is-you" aria-hidden="true" data-on="7">I review it. Then we merge.</span>
 </div>
 
 {{% note %}}
-**0:50 · The tool (plays itself, about 13 seconds, then stays). This is where Act 2 pays off.**
-- Follow the APP box as it moves. Point at the small tag under each one: "Remember the AI stack? Here it is in a real product."
-- Check uses MCP to read our docs. Upgrade follows a playbook (Skills): fixed recipes for known changes, AI only for the messy parts.
-- It is not a straight line. The first Validate FAILS. The app goes back to Upgrade, gets fixed, and tries again. Only when it passes does it move on to Summarize.
-- Modes: it can run with a human in the loop, or fully autonomous.
-- Last bar: "But either way, a human reviews before anything merges. Always."
+**0:50 · The tool (plays itself, about 14 seconds, then stays). This is where Act 2 pays off.** It upgrades apps to new framework versions, safely and the same way every time.
+- Follow the old app. Point at the word under each step: "Remember the AI stack? Here it is in a real product."
+- **Check, MCP:** reads our docs. What does this app need? Versions, dependencies, risky code.
+- **Upgrade, Skills:** follows the playbook. Fixed recipes for known changes, AI only for the messy parts.
+- **Validate, Agent:** build, tests, checks. The first try FAILS. It goes back, gets fixed, and tries again. That is the loop.
+- **Summarize, LLM:** a report in plain English: what changed, and what needs a human.
+- It can run with a human in the loop or fully autonomous. "Either way, a human reviews before anything merges. Always."
 {{% /note %}}
 
 ---

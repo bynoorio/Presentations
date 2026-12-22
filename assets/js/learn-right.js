@@ -209,11 +209,17 @@
       return (f.dataset.then || "").split(" ").filter(Boolean).map(function (pair) { return pair.split(":").map(Number); });
     }
 
-    /* Match the scene to the clicks so far. Waits until the timed steps are done.
+    /* Match the scene to the clicks so far. A click before the timed steps are done skips to their end,
+       so what the click brings in never lands on top of what was there before.
        live: the click just happened, so what follows it plays out. Otherwise it is already over. */
     function follow(root, id, live) {
-      if (!root.classList.contains("p" + times(root).length)) return;
       var list = presses(root);
+      if (!root.classList.contains("p" + times(root).length)) {
+        if (!live || !list.some(function (f) { return f.classList.contains("visible"); })) return;
+        timers.forEach(clearTimeout);
+        timers = [];
+        times(root).forEach(function (_, i) { if (!root.classList.contains("p" + (i + 1))) step(root, i + 1, id); });
+      }
       list.forEach(function (f) {
         if (!f.classList.contains("visible") || root.classList.contains("p" + f.dataset.step)) return;
         step(root, Number(f.dataset.step), id);

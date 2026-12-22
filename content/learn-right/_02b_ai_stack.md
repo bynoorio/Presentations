@@ -9,13 +9,17 @@ weight = 4
 
 <div class="stage s1 ai-door" data-play="900 2000 2500 3000 3500 4000" data-step-fragments>
   <p class="t-lead in ai-lead">Five words you hear everywhere.</p>
-  <h1 class="t-huge"><span class="line"><span class="d1">The AI stack.</span></span> <span class="ai-plain fragment" data-fragment-index="1" data-step="7" data-then="8:1900"><span class="s1-key">Plain words.</span></span></h1>
+  <h1 class="t-huge"><span class="line"><span class="d1">The AI stack.</span></span> <span class="ai-plain fragment" data-fragment-index="1" data-step="7" data-then="8:2000"><span class="s1-key">Plain words.</span></span></h1>
   <div class="ai-post">
-    <div class="ai-who" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#141d38"/><path d="M14 92Q18 66 50 66T86 92A50 50 0 0 1 14 92Z" fill="#f7941d"/><circle cx="50" cy="42" r="22" fill="#fff"/><path d="M26 36H74V42Q72 52 62 52T51 41H49Q48 52 38 52T26 42Z" fill="#141d38"/></svg><div><b>AI Guru</b><span>Founder. Visionary. Awake at 4 AM.</span></div></div>
-    <p class="ai-text">Thrilled to announce my <b data-on="2">autonomous</b> multi-<b data-on="3">agent</b> system: powered by <b data-on="4">LLMs</b>, connected with <b data-on="5">MCP</b>, loaded with <b data-on="6">Skills</b>. Agree?</p>
-    <p class="ai-true fragment" data-fragment-index="1">I made a <br>to-do app.</p>
-    <span class="ai-link" aria-hidden="true"><i>See translation</i><i>Translated into plain words</i></span>
-    <div class="ai-likes" aria-hidden="true"><span><em data-counts="1:12847" data-from="0">12,847</em> likes</span><span>Mom likes this.</span></div>
+    <div class="ai-who" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#141d38"/><path d="M14 92Q18 66 50 66T86 92A50 50 0 0 1 14 92Z" fill="#f7941d"/><circle cx="50" cy="42" r="22" fill="#fff"/><path d="M36 45Q40 49 44 45M56 45Q60 49 64 45" fill="none" stroke="#141d38" stroke-width="4" stroke-linecap="round"/><path class="ai-shades" d="M26 36H74V42Q72 52 62 52T51 41H49Q48 52 38 52T26 42Z" fill="#141d38"/></svg><div><b>AI Guru</b><span>Founder. Visionary. Awake at 4 AM.</span><span>Student. Tired. Awake at 4 AM.</span></div></div>
+    <p class="ai-text">Thrilled to announce my <b data-on="2" style="--i:4;">autonomous</b> multi-<b data-on="3" style="--i:3;">agent</b> system: powered by <b data-on="4" style="--i:0;">LLMs</b>, connected with <b data-on="5" style="--i:1;">MCP</b>, loaded with <b data-on="6" style="--i:2;">Skills</b>. Agree?</p>
+    <div class="ai-true fragment" data-fragment-index="1">
+      <p>I made a<br>to-do app.</p>
+      <ul><li class="is-done"><i></i><span>Make a to-do app</span></li><li class="is-done"><i></i><span>Call it autonomous</span></li><li><i></i><span>Make it work</span></li></ul>
+    </div>
+    <span class="ai-link" aria-hidden="true">See translation</span>
+    <div class="ai-hearts" aria-hidden="true"><svg viewBox="0 0 40 36" style="--i:0;--x:0px;"><path d="M20 35C4 24 0 16 2 9C5 0 16 0 20 8C24 0 35 0 38 9C40 16 36 24 20 35Z"/></svg><svg viewBox="0 0 40 36" style="--i:1;--x:-46px;"><path d="M20 35C4 24 0 16 2 9C5 0 16 0 20 8C24 0 35 0 38 9C40 16 36 24 20 35Z"/></svg><svg viewBox="0 0 40 36" style="--i:2;--x:30px;"><path d="M20 35C4 24 0 16 2 9C5 0 16 0 20 8C24 0 35 0 38 9C40 16 36 24 20 35Z"/></svg><svg viewBox="0 0 40 36" style="--i:3;--x:-20px;"><path d="M20 35C4 24 0 16 2 9C5 0 16 0 20 8C24 0 35 0 38 9C40 16 36 24 20 35Z"/></svg><svg viewBox="0 0 40 36" style="--i:4;--x:44px;"><path d="M20 35C4 24 0 16 2 9C5 0 16 0 20 8C24 0 35 0 38 9C40 16 36 24 20 35Z"/></svg><svg viewBox="0 0 40 36" style="--i:5;--x:-60px;"><path d="M20 35C4 24 0 16 2 9C5 0 16 0 20 8C24 0 35 0 38 9C40 16 36 24 20 35Z"/></svg></div>
+    <div class="ai-likes" aria-hidden="true"><span><em data-counts="1:12847" data-from="0">12,847</em> likes</span><span><svg viewBox="0 0 40 36"><path d="M20 35C4 24 0 16 2 9C5 0 16 0 20 8C24 0 35 0 38 9C40 16 36 24 20 35Z"/></svg> Mom likes this.</span></div>
   </div>
   <div class="ai-five" aria-hidden="true"><span style="--i:0;">LLMs</span><span style="--i:1;">MCP</span><span style="--i:2;">Skills</span><span style="--i:3;">Agents</span><span style="--i:4;">Autonomous</span></div>
 </div>
@@ -23,7 +27,7 @@ weight = 4
 {{% note %}}
 **0:18 · New section door (20 sec) · one click (Space or ↓).**
 - The post appears by itself and the five words light up. Read it out loud in your best "thought leader" voice, all in one breath. End on "Agree?" and wait.
-- Click = "See translation": **"I made a to-do app."** Then: "The AI stack. Plain words."
+- Click = "See translation": the five words fall out of the post, and what is left is **"I made a to-do app."** Two things done, one to go: "Make it work." And Mom likes this. Then: "The AI stack. Plain words."
 - The five words land at the bottom, in the order we will take them. "Every day you hear these five like they are magic. Let's fix ONE real bug with them, one step at a time." ↓
 {{% /note %}}
 
