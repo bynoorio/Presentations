@@ -11,14 +11,19 @@
   .rm-toast { position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 12px); z-index: 60; padding: 10px 18px; border-radius: 999px; background: rgba(11, 18, 32, .88); color: #fff; font: 500 15px/1.2 -apple-system, system-ui, sans-serif; opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; }
   .rm-toast.on { opacity: 1; transform: translate(-50%, 0); }
 
-  .rm-mark { position: fixed; top: 1.6vh; right: 1.2vw; z-index: 40; display: flex; gap: .3vw; opacity: 0; pointer-events: none; transition: opacity .2s ease; }
-  .rm-mark.on { opacity: .75; }
-  .rm-mark i { width: .42vw; height: .42vw; min-width: 5px; min-height: 5px; border-radius: 50%; background: #8a93a5; animation: rm-mark 1.2s ease-in-out infinite; }
-  .rm-mark i:nth-child(2) { animation-delay: .15s; }
-  .rm-mark i:nth-child(3) { animation-delay: .3s; }
+  /* Still playing. A navy pill with a light ring, so it reads the same on navy, amber, white, and tint. */
+  .rm-mark { position: fixed; top: max(12px, 1.7vh); right: max(12px, 1.1vw); z-index: 40; display: flex; align-items: center; gap: max(4px, .32vw); padding: max(6px, .5vw) max(8px, .65vw); border-radius: 999px; background: #141d38; box-shadow: 0 0 0 max(1.5px, .1vw) rgba(255, 255, 255, .34), 0 4px 14px rgba(11, 18, 32, .22); opacity: 0; transform: scale(.7); pointer-events: none; transition: opacity .2s ease, transform .3s cubic-bezier(.22, 1, .36, 1); }
+  .rm-mark.on { opacity: 1; transform: none; }
+  .rm-mark i { width: max(6px, .46vw); height: max(6px, .46vw); border-radius: 50%; background: #f7941d; animation: rm-mark 1.1s ease-in-out infinite; }
+  .rm-mark i:nth-child(2) { animation-delay: .14s; }
+  .rm-mark i:nth-child(3) { animation-delay: .28s; }
   .rm-mark:not(.on) i { animation-play-state: paused; }
-  @keyframes rm-mark { 0%, 60%, 100% { opacity: .3; } 30% { opacity: 1; } }
-  @media (prefers-reduced-motion: reduce) { .rm-mark i { animation: none; } }
+  @keyframes rm-mark { 0%, 65%, 100% { transform: scale(.85); opacity: .75; } 30% { transform: translateY(-35%); opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .rm-mark { transition: none; } .rm-mark i { animation: none; } }
+  /* Phone view: sit on the slide, below the top bar. */
+  html.mb-stage .rm-mark { top: calc(var(--mb-top-h) + 6px); right: 8px; gap: 3px; padding: 4px 6px; }
+  html.mb-stage .rm-mark i { width: 4px; height: 4px; }
+  html.mb-stage.mb-landscape .rm-mark, html.mb-stage.mb-cinema .rm-mark { top: calc(64px + env(safe-area-inset-top, 0px)); right: calc(14px + env(safe-area-inset-right, 0px)); }
   @media print { .rm-mark { display: none; } }
 
   html.rm-remote, html.rm-remote body { background: #0b1220; }
@@ -86,7 +91,11 @@
     mode = "deck";
     key = sessionStorage.getItem("rm-deck");
   }
-  if (!mode || !key) return;
+  if (!mode || !key) {
+    // No remote here, but every visitor still sees when a slide is playing.
+    if (!HOME && !/print-pdf|view=print/.test(location.search)) whenReady(playingMark);
+    return;
+  }
 
   var ws, retry = 0, pingTimer, onMessage, onStatus, stopped = false;
 
@@ -202,6 +211,18 @@
     };
   }
 
+  // Three dots in the top right while the slide is still playing. Gone means safe to click.
+  function playingMark() {
+    var mark = document.createElement("div");
+    mark.className = "rm-mark";
+    mark.setAttribute("aria-hidden", "true");
+    mark.innerHTML = "<i></i><i></i><i></i>";
+    document.body.appendChild(mark);
+    var msLeft = watchScene(function () {
+      mark.classList.toggle("on", msLeft() > 0 && !Reveal.isPaused() && !Reveal.isOverview());
+    });
+  }
+
   if (mode === "deck") deck();
   else remote();
 
@@ -273,15 +294,7 @@
         ["slidechanged", "fragmentshown", "fragmenthidden", "paused", "resumed", "overviewshown", "overviewhidden"]
           .forEach(function (ev) { Reveal.on(ev, report); });
 
-        // Three quiet dots in the top right while the slide is still playing. Gone means safe to click.
-        var mark = document.createElement("div");
-        mark.className = "rm-mark";
-        mark.setAttribute("aria-hidden", "true");
-        mark.innerHTML = "<i></i><i></i><i></i>";
-        document.body.appendChild(mark);
-        var msLeft = watchScene(function () {
-          mark.classList.toggle("on", msLeft() > 0 && !Reveal.isPaused() && !Reveal.isOverview());
-        });
+        playingMark();
       }
       connect();
     });
