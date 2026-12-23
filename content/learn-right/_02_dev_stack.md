@@ -111,7 +111,7 @@ weight = 3
   {{< api-restaurant >}}
   <div class="d2-codes">
     <p data-on="3" class="is-ok"><b>200</b> <span>OK</span></p>
-    <p class="fragment" data-fragment-index="1" data-step="4" data-then="5:2000 6:3500 7:5600 8:7000"><b>401</b> <span>Who are you?</span></p>
+    <p class="fragment" data-fragment-index="1" data-step="4" data-then="5:3900 6:6300 7:9300 8:11900"><b>401</b> <span>Who are you?</span></p>
     <p class="d2-c6"><b>404</b> <span>Not here</span></p>
     <p class="d2-c8 is-bad"><b>500</b> <span>We broke it</span></p>
   </div>
@@ -120,7 +120,7 @@ weight = 3
 {{% note %}}
 **02 · APIs · one click (Space or ↓), about a minute.**
 - The first order plays by itself. Your app is the customer, the database is the kitchen, and the **API is the waiter**. You never walk into the kitchen yourself. Order `POST /login`, get `200`.
-- Click when you are ready for the bad days. They play one after the other: `401` (the waiter does not know you, he does not even go to the kitchen), `404` (not on the menu), `500` (the kitchen is on fire, and it is not your fault).
+- Click when you are ready for the bad days. They play one after the other: `401` (the waiter does not know you: he shakes his head, drops your order, and does not even go to the kitchen), `404` (not on the menu), `500` (the kitchen is on fire, and it is not your fault).
 - Why it matters even more now: every AI model, plugin, and MCP tool orders from apps the exact same way. ↓
 {{% /note %}}
 
