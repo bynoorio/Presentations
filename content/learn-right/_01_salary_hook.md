@@ -239,46 +239,22 @@ weight = 2
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip"></span><span class="pips-label">ROUND 0 · CHECKPOINT 0</span></div>
-<div class="stage poll-stage" data-step-fragments>
-  <div class="poll-wrap is-wrong">
-    <div class="poll-card in">
-      <span class="poll-kicker">HABIT 00</span>
-      <p class="poll-statement">“Finish the full course first. Then start a real project.”</p>
-      <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
-      <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
-    </div>
-    <div class="poll-foot">
-      <p class="poll-takeaway fragment" data-fragment-index="1">Courses teach syntax. Real problems teach engineering. Do both at once.</p>
-    </div>
-  </div>
-</div>
+{{< habit n="0" checkpoint="0" i="0" of="2" answer="wrong"
+    take="Courses teach syntax. Real problems teach engineering. Do both at once." >}}“Finish the full course first. Then start a real project.”{{< /habit >}}
 
 {{% note %}}
-**Checkpoint 0, Round 0 (1 click).** Sounds disciplined, so the room shouts RIGHT. But there is always one more course. Start something real in week one, and let the project tell you what to learn next. ↓
+**Checkpoint 0, habits[0] (1 click).** Sounds disciplined, so the room shouts RIGHT. But there is always one more course. Start something real in week one, and let the project tell you what to learn next. ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pips-label">ROUND 1 · CHECKPOINT 0</span></div>
-<div class="stage poll-stage" data-step-fragments>
-  <div class="poll-wrap is-right">
-    <div class="poll-card in">
-      <span class="poll-kicker">HABIT 01</span>
-      <p class="poll-statement">“Let AI write code for your graduation project.”</p>
-      <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
-      <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
-    </div>
-    <div class="poll-foot">
-      <p class="poll-takeaway fragment" data-fragment-index="1">Using AI is not cheating. Shipping code you cannot explain is.</p>
-    </div>
-  </div>
-</div>
+{{< habit n="1" checkpoint="0" i="1" of="2" answer="right"
+    take="Using AI is not cheating. Shipping code you cannot explain is." >}}“Let AI write code for your graduation project.”{{< /habit >}}
 
 {{% note %}}
-**Checkpoint 0, Round 1 (1 click).** Sounds like cheating, so most of the room shouts WRONG. Smile as RIGHT slams down: "Use AI on purpose."
+**Checkpoint 0, habits[1] (1 click).** Sounds like cheating, so most of the room shouts WRONG. Smile as RIGHT slams down: "Use AI on purpose."
 - If a professor looks worried: "Follow your course rules. And be ready to explain every line."
 - Bridge → Act 2: "So what are the right basics to build on? Let's look at what university skips."
 {{% /note %}}

@@ -1549,7 +1549,7 @@ body.is-amber-slide .reveal .controls { color: var(--ink); }
 
 .br-top {
   display: grid;
-  grid-template-columns: 1fr 600px;
+  grid-template-columns: 1fr 580px;
   gap: 64px;
   align-items: end;
 }
@@ -2963,226 +2963,129 @@ body.is-amber-slide .reveal .controls { color: var(--ink); }
 .reveal [tabindex]:focus-visible,
 .reveal a:focus-visible { outline: 5px solid var(--amber); outline-offset: 5px; }
 
-/* ---------- Lightning Poll ("Wrong thing, or right thing?") ---------- */
+/* ---------- Checkpoints ("Wrong thing, or right thing?") ---------- */
+/* The host robot waves both signs while the room votes. On the click it holds up the answer,
+   the whole field turns red or green, and a wrong habit gets the reviewer's strike.
+   Markup: layouts/shortcodes/habit.html */
 
 .stage.poll-stage {
-  padding-top: 140px;
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 580px;
   gap: 0;
+  align-items: start;
+  justify-content: normal;
+  padding: 190px 0 0;
 }
 
-.poll-wrap {
+.poll-text { position: relative; }
+
+.reveal .poll-statement {
   position: relative;
-  display: flex;
-  flex-direction: column;
-  gap: 32px;
-}
-
-.poll-card {
-  position: relative;
-  background: rgba(255, 255, 255, 0.05);
-  border: 2px solid rgba(255, 255, 255, 0.16);
-  border-radius: 12px;
-  padding: 68px 72px 60px;
-  min-height: 390px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 36px;
-  transition: border-color 0.35s var(--ease), background-color 0.35s var(--ease);
-}
-
-.poll-wrap.is-wrong:has(.poll-stamp.visible) .poll-card {
-  border-color: rgba(200, 55, 45, 0.72);
-  background: rgba(200, 55, 45, 0.1);
-}
-
-.poll-wrap.is-right:has(.poll-stamp.visible) .poll-card {
-  border-color: rgba(247, 148, 29, 0.75);
-  background: rgba(247, 148, 29, 0.09);
-}
-
-.poll-kicker {
-  font-family: var(--mono);
-  font-size: 22px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.52);
-}
-
-.poll-statement {
-  font-family: var(--font);
-  font-size: 72px;
+  font-size: 108px;
   font-weight: 800;
-  line-height: 1.1;
-  letter-spacing: -0.035em;
-  color: #fff;
-  max-width: 24ch;
-  margin: 0;
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+  text-indent: -0.44em;
+  text-wrap: balance;
 }
 
-.poll-statement code {
-  font-size: 0.88em;
-  padding: 0.04em 0.22em;
-  border-radius: 6px;
-}
-
-.poll-choices {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  transition: opacity 0.25s var(--ease);
-}
-
-.poll-choice {
-  font-family: var(--mono);
-  font-size: 22px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  padding: 10px 22px;
-  border-radius: 999px;
-  border: 2px solid rgba(255, 255, 255, 0.22);
-  color: rgba(255, 255, 255, 0.6);
-}
-
-.poll-wrap:has(.poll-stamp.visible) .poll-choices {
-  opacity: 0.22;
-}
-
-/* The slamming rubber stamp */
-.poll-stamp {
+.reveal .poll-verdict {
   position: absolute;
-  top: -32px;
-  right: 48px;
-  font-family: var(--font);
-  font-size: 58px;
-  font-weight: 900;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  line-height: 1;
-  padding: 16px 34px;
-  border-radius: 8px;
-  border: 6px solid currentColor;
-  transform: rotate(-7deg);
-  pointer-events: none;
-  user-select: none;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
-.poll-stamp.is-wrong {
-  color: #ff6b60;
-  background: #2a1219;
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4), inset 0 0 0 3px rgba(255, 107, 96, 0.24);
+/* A second, see-through copy of the words carries the line, so it runs over the letters, row by row */
+.poll-strike { position: absolute; inset: 0; color: transparent; }
+.poll-strike > span {
+  background: linear-gradient(var(--ink), var(--ink)) 0 57% / 0 0.07em no-repeat;
+}
+.poll-stage:has(.poll-verdict.visible) .poll-strike > span {
+  background-size: 100% 0.07em;
+  transition: background-size 0.7s cubic-bezier(0.5, 0, 0.3, 1) 0.4s;
 }
 
-.poll-stamp.is-right {
-  color: var(--amber);
-  background: #1e2438;
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4), inset 0 0 0 3px rgba(247, 148, 29, 0.26);
-}
-
-.poll-stamp.fragment {
-  opacity: 0;
-  transition: none;
-}
-
-.poll-stamp.fragment.visible {
-  opacity: 1;
-  animation: poll-slam 0.42s cubic-bezier(0.22, 1.35, 0.36, 1) both;
-}
-
-@keyframes poll-slam {
-  0% { opacity: 0; transform: scale(2.15) rotate(-18deg); }
-  65% { opacity: 1; transform: scale(0.92) rotate(-5deg); }
-  84% { transform: scale(1.04) rotate(-8deg); }
-  100% { opacity: 1; transform: scale(1) rotate(-7deg); }
-}
-
-/* Bottom takeaway slot (fixed height so zero layout jump) */
-.poll-foot {
-  position: relative;
-  min-height: 112px;
-  display: flex;
-  align-items: center;
-}
-
-.poll-takeaway {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  gap: 22px;
-  padding: 24px 32px;
-  border-radius: 10px;
-  background: rgba(255, 255, 255, 0.08);
-  border-left: 6px solid var(--amber);
-  font-size: 36px;
+.reveal .poll-takeaway {
+  margin-top: 44px;
+  font-size: 54px;
   font-weight: 600;
-  line-height: 1.24;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
   color: #fff;
-  opacity: 0;
-  transform: translateY(18px);
-  pointer-events: none;
-  transition: opacity 0.35s var(--ease) 0.14s, transform 0.45s var(--ease) 0.14s;
+  text-wrap: balance;
 }
-
-.poll-wrap.is-wrong .poll-takeaway {
-  border-left-color: #ff6b60;
-}
-
-.poll-wrap:has(.poll-stamp.visible) .poll-takeaway {
+.reveal .poll-takeaway.fragment { opacity: 0; transform: translateY(24px); transition: none; }
+.reveal .poll-takeaway.fragment.visible {
   opacity: 1;
   transform: none;
-  pointer-events: auto;
+  transition: opacity 0.35s var(--ease) 0.5s, transform 0.55s var(--ease) 0.5s;
 }
 
-.poll-ps {
-  position: absolute;
-  top: calc(100% + 18px);
-  right: 0;
-  margin: 0;
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 10px 24px;
-  border-radius: 999px;
-  background: rgba(247, 148, 29, 0.13);
-  border: 1.5px dashed rgba(247, 148, 29, 0.5);
-  color: var(--amber);
+.reveal .poll-ps {
+  margin-top: 28px;
   font-family: var(--mono);
-  font-size: 26px;
-  font-style: italic;
+  font-size: 34px;
   font-weight: 700;
-  letter-spacing: -0.01em;
   line-height: 1.2;
-  white-space: nowrap;
-  pointer-events: none;
+  letter-spacing: -0.02em;
+  color: #fff;
 }
 
-.poll-ps-star {
-  font-style: normal;
-  font-weight: 900;
-  font-size: 30px;
-  line-height: 0.8;
-}
+/* The host */
+.poll-stage .poll-host { position: absolute; right: 0; bottom: 104px; width: 600px; }
+.poll-stage .poll-host :is(.wz-limb, .s1-stick, .s1-sign) { stroke: #fff; }
+.poll-stage .poll-host .wz-core { fill: var(--amber); }
+.poll-stage .poll-host .poll-sign { fill: #fff; }
+.poll-stage .poll-host .poll-up text { font-size: 106px; letter-spacing: -0.045em; }
+.is-wrong .poll-up text { fill: var(--red); }
+.is-right .poll-up text { fill: var(--green); }
+.poll-up { opacity: 0; transform-box: view-box; transform-origin: 0 -48px; }
+.poll-frown { opacity: 0; }
 
-.poll-ps.fragment {
-  opacity: 0;
-  transform: translateY(10px) rotate(1.5deg);
-  transition: opacity 0.3s var(--ease), transform 0.4s cubic-bezier(0.22, 1.35, 0.36, 1);
-}
+.poll-stage:has(.poll-verdict.visible) .poll-host .s1-pad { opacity: 0; animation: none; }
+.poll-stage:has(.poll-verdict.visible) .poll-up { opacity: 1; animation: poll-up 0.45s linear; }
+.poll-stage.is-wrong:has(.poll-verdict.visible) .rb-smile { opacity: 0; }
+.poll-stage.is-wrong:has(.poll-verdict.visible) .poll-frown { opacity: 1; }
+.poll-stage.is-wrong:has(.poll-verdict.visible) .poll-bot { animation: poll-no 0.6s ease-in-out 0.45s; }
+.poll-stage.is-right:has(.poll-verdict.visible) .poll-bot { animation: poll-yes 0.7s ease-in-out 0.45s; }
 
-.poll-ps.fragment.visible {
-  opacity: 1;
-  transform: translateY(0) rotate(-1deg);
+@keyframes poll-up {
+  0% { opacity: 0; transform: scale(0.5); animation-timing-function: cubic-bezier(0.3, 0, 0.3, 1); }
+  55% { opacity: 1; transform: scale(1.06); }
+  78% { transform: scale(0.98); }
+  100% { transform: none; }
 }
+@keyframes poll-no { 20%, 60% { transform: translateX(-14px); } 40%, 80% { transform: translateX(14px); } }
+@keyframes poll-yes { 25% { transform: translateY(-26px); } 50% { transform: none; } 72% { transform: translateY(-14px); } }
+
+/* The field. It sits on the deck background, so it fills the screen at any window shape. */
+.reveal .backgrounds::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  background: var(--red);
+  clip-path: circle(0 at 80% 45%);
+}
+.reveal:not(.overview):has(section.present:not(.stack) .poll-verdict.visible) .backgrounds::after {
+  clip-path: circle(150% at 80% 45%);
+  transition: clip-path 0.6s cubic-bezier(0.5, 0, 0.3, 1) 0.1s;
+}
+.reveal:has(section.present:not(.stack) .is-right .poll-verdict.visible) .backgrounds::after { background: var(--green); }
+
+/* On red and green, amber and gray are too weak */
+.pips:has(~ .poll-stage .poll-verdict.visible) .pip.on { background: #fff; }
+.pips:has(~ .poll-stage .poll-verdict.visible) .pip:not(.on) { opacity: 0.35; }
+.pips:has(~ .poll-stage .poll-verdict.visible) .pips-label { color: #fff; }
+body:has(section.present:not(.stack) .poll-verdict.visible) .slide-meta .slide-path,
+body:has(section.present:not(.stack) .poll-verdict.visible) .slide-meta a { color: rgba(255, 255, 255, 0.9) !important; }
 
 @media (prefers-reduced-motion: reduce) {
-  .poll-stamp.fragment.visible { animation: none; }
-  .poll-card,
-  .poll-choices,
-  .poll-takeaway,
-  .poll-ps.fragment { transition: none; }
+  .poll-stage *, .reveal .backgrounds::after { animation: none !important; transition: none !important; }
 }
 
 /* ---------- Beyond code: self-playing scenes ---------- */
@@ -4318,9 +4221,11 @@ body:has(section.present:not(.stack) .s1-sky:not(.p3)) .bb { color: var(--ink); 
 @keyframes s1-slam { 0% { opacity: 0; transform: scale(1.6) rotate(-5deg); animation-timing-function: cubic-bezier(0.5, 0, 0.8, 0.5); } 55% { opacity: 1; transform: scale(0.97); } 75% { transform: scale(1.015); } }
 
 /* 11. The game host */
-.s1-door > .t-small { position: absolute; left: 0; top: 170px; }
-.s1-door h2 { position: absolute; left: 0; top: 236px; }
-.reveal .s1-door .t-lead { position: absolute; left: 0; top: 660px; }
+.s1-door > .t-small { position: absolute; left: 0; top: 120px; }
+.s1-door h2 { position: absolute; left: 0; top: 186px; }
+.reveal .s1-door h2 { line-height: 1; }
+.s1-door .mark { margin-left: 0.08em; }
+.reveal .s1-door .t-lead { position: absolute; left: 0; top: 656px; }
 .s1-hostbox { position: absolute; right: 0; bottom: 96px; width: 520px; }
 .s1-host { display: block; width: 100%; height: auto; overflow: visible; }
 .s1-host .wz-limb { stroke: var(--ink); }

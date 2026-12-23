@@ -1,0 +1,20 @@
+{{- /* One checkpoint round. The statement goes inside.
+     n: habit number, from 0. checkpoint: which checkpoint. i and of: this round's place in it, i from 0.
+     answer: "wrong" or "right". take: the line that lands with the answer. ps: optional extra line, one more click. */ -}}
+{{- $wrong := eq (.Get "answer") "wrong" -}}
+{{- $i := int (.Get "i") -}}
+<div class="pips" aria-hidden="true">{{ range seq 0 (sub (int (.Get "of")) 1) }}<span class="pip{{ if le . $i }} on{{ end }}"></span>{{ end }}<span class="pips-label">CHECKPOINT {{ .Get "checkpoint" }} · <b>habits[{{ .Get "n" }}]</b></span></div>
+<div class="stage poll-stage {{ if $wrong }}is-wrong{{ else }}is-right{{ end }}" data-step-fragments>
+<div class="poll-text">
+<p class="poll-statement"><span>{{ .Inner | safeHTML }}</span>{{ if $wrong }}<span class="poll-strike" aria-hidden="true"><span>{{ .Inner | safeHTML }}</span></span>{{ end }}</p>
+<p class="poll-verdict fragment" data-fragment-index="1">{{ if $wrong }}Wrong.{{ else }}Right.{{ end }}</p>
+<p class="poll-takeaway fragment" data-fragment-index="1">{{ .Get "take" }}</p>
+{{ with .Get "ps" }}<p class="poll-ps fragment" data-fragment-index="2">{{ . }}</p>{{ end }}
+</div>
+<svg class="s1-host poll-host" viewBox="-250 -430 500 440" aria-hidden="true"><g class="poll-bot">
+<g class="poll-up"><path class="wz-limb" d="M-44-48L-108-214M44-48L108-214"/><rect class="poll-sign" x="-226" y="-400" width="452" height="188" rx="20"/><text x="0" y="-268" text-anchor="middle">{{ if $wrong }}WRONG{{ else }}RIGHT{{ end }}</text></g>
+{{ partial "learn-right/host-body.html" . }}
+<path class="rb-smile poll-frown" d="M-12-87Q0-96 12-87"/>
+</g></svg>
+</div>
+{{- /* Trims the last newline. A blank line here would end the HTML block in Markdown. */ -}}

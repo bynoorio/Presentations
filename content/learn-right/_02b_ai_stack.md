@@ -289,70 +289,33 @@ weight = 4
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">ROUND 0 · CHECKPOINT 1</span></div>
-<div class="stage poll-stage" data-step-fragments>
-  <div class="poll-wrap is-right">
-    <div class="poll-card in">
-      <span class="poll-kicker">HABIT 02</span>
-      <p class="poll-statement">“Open a pull request to yourself. Then approve it.”</p>
-      <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
-      <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
-    </div>
-    <div class="poll-foot">
-      <p class="poll-takeaway fragment" data-fragment-index="1">One clean diff of everything you and AI changed. Read it like a stranger wrote it.</p>
-    </div>
-  </div>
-</div>
+{{< habit n="2" checkpoint="1" i="0" of="4" answer="right"
+    take="One clean diff of everything you and AI changed. Read it like a stranger wrote it." >}}“Open a pull request to yourself. Then approve it.”{{< /habit >}}
 
 {{% note %}}
-**0:23 · Checkpoint 1, Round 0 (1 click). About 40 seconds per round.** Sounds silly: who reviews their own work? That is the point: with AI, you did not write all of it. Connects back to GitHub & PRs in Section 2. ↓
+**0:23 · Checkpoint 1, habits[2] (1 click). About 40 seconds per round.** Sounds silly: who reviews their own work? That is the point: with AI, you did not write all of it. Connects back to GitHub & PRs in Section 2. ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">ROUND 1 · CHECKPOINT 1</span></div>
-<div class="stage poll-stage" data-step-fragments>
-  <div class="poll-wrap is-wrong">
-    <div class="poll-card in">
-      <span class="poll-kicker">HABIT 03</span>
-      <p class="poll-statement">“Give the agent access to everything. More context, better code.”</p>
-      <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
-      <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
-    </div>
-    <div class="poll-foot">
-      <p class="poll-takeaway fragment" data-fragment-index="1">More context, yes. More access, no. Give it only what the task needs.</p>
-    </div>
-  </div>
-</div>
+{{< habit n="3" checkpoint="1" i="1" of="4" answer="wrong"
+    take="More context, yes. More access, no. Give it only what the task needs." >}}“Give the agent access to everything. More context, better code.”{{< /habit >}}
 
 {{% note %}}
-**Checkpoint 1, Round 1 (1 click).** The second sentence is true, and that is the trap. Context is what it reads. Access is what it can break: your database, your keys, your main branch. ↓
+**Checkpoint 1, habits[3] (1 click).** The second sentence is true, and that is the trap. Context is what it reads. Access is what it can break: your database, your keys, your main branch. ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pips-label">ROUND 2 · CHECKPOINT 1</span></div>
-<div class="stage poll-stage" data-step-fragments>
-  <div class="poll-wrap is-wrong">
-    <div class="poll-card in">
-      <span class="poll-kicker">HABIT 04</span>
-      <p class="poll-statement">“One AI writes the PR. A second AI approves it. Merge.”</p>
-      <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
-      <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
-    </div>
-    <div class="poll-foot">
-      <p class="poll-takeaway fragment" data-fragment-index="1">Two AIs agreeing still leaves zero humans who understand what is about to ship.</p>
-    </div>
-    <p class="poll-ps fragment" data-fragment-index="2"><span class="poll-ps-star" aria-hidden="true">*</span><span>well, at least not yet…</span></p>
-  </div>
-</div>
+{{< habit n="4" checkpoint="1" i="2" of="4" answer="wrong"
+    take="Two AIs agreeing still leaves zero humans who understand what is about to ship." ps="* well, at least not yet…" >}}“One AI writes the PR. A second AI approves it. Merge.”{{< /habit >}}
 
 {{% note %}}
-**Checkpoint 1, Round 2 (2 clicks).** Big room splitter right after the PR round: sounds like a clever hack ("Claude writes, Gemini reviews!").
+**Checkpoint 1, habits[4] (2 clicks).** Big room splitter right after the PR round: sounds like a clever hack ("Claude writes, Gemini reviews!").
 - Click 1: slam WRONG and land the explanation. A second AI **review** is useful, and we do one later. The **approval** has to be yours.
 - Click 2: pause half a beat, smile, and pop in `* well, at least not yet…` for an honest laugh before moving on. ↓
 {{% /note %}}
@@ -361,23 +324,11 @@ weight = 4
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pips-label">ROUND 3 · CHECKPOINT 1</span></div>
-<div class="stage poll-stage" data-step-fragments>
-  <div class="poll-wrap is-right">
-    <div class="poll-card in">
-      <span class="poll-kicker">HABIT 05</span>
-      <p class="poll-statement">“The AI code works, but you cannot explain it. Delete it.”</p>
-      <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
-      <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
-    </div>
-    <div class="poll-foot">
-      <p class="poll-takeaway fragment" data-fragment-index="1">Then write it again yourself. While you are learning, understanding beats shipping.</p>
-    </div>
-  </div>
-</div>
+{{< habit n="5" checkpoint="1" i="3" of="4" answer="right"
+    take="Then write it again yourself. While you are learning, understanding beats shipping." >}}“The AI code works, but you cannot explain it. Delete it.”{{< /habit >}}
 
 {{% note %}}
-**Checkpoint 1, Round 3 (1 click).** Delete code that works? Sounds crazy. Let them laugh, then RIGHT. If you cannot explain it, it is not yours yet. Delete it and write it yourself.
+**Checkpoint 1, habits[5] (1 click).** Delete code that works? Sounds crazy. Let them laugh, then RIGHT. If you cannot explain it, it is not yours yet. Delete it and write it yourself.
 - Emphasize on stage: **this is especially for while you are learning now**, when building the mental model matters more than shipping one feature fast.
 - Bridge → Act 3: "Why do these habits matter so much? Because AI is a multiplier."
 {{% /note %}}
