@@ -544,6 +544,16 @@
         return;
       }
 
+      /* Question on the left, answer on the right */
+      if (el.classList.contains("who-row")) {
+        var row = document.createElement("p");
+        row.className = "mb-p";
+        row.setAttribute("dir", "auto");
+        row.textContent = Array.prototype.map.call(el.children, cleanText).filter(Boolean).join(" ");
+        if (row.textContent) box.appendChild(row);
+        return;
+      }
+
       if (tag === "BLOCKQUOTE") {
         var qText = cleanText(el);
         if (!qText) return;
@@ -558,6 +568,7 @@
       if (tag === "UL" || tag === "OL") {
         var list = document.createElement(tag.toLowerCase());
         list.className = "mb-list";
+        if (el.hasAttribute("start")) list.setAttribute("start", el.getAttribute("start"));
         var lis = el.querySelectorAll(":scope > li");
         var lastVisibleLi = null;
         for (var i = 0; i < lis.length; i++) {
@@ -669,7 +680,7 @@
       });
       var empty = document.createElement("p");
       empty.className = "mb-empty";
-      empty.textContent = alts.length ? alts.join(" · ") : "Visual slide — view the live stage above.";
+      empty.textContent = alts.length ? alts.join(" · ") : "Visual slide. View the live stage above.";
       box.appendChild(empty);
     }
 

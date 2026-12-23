@@ -19,11 +19,11 @@ weight = 6
 </div>
 
 {{% note %}}
-**0:38 · Fun energy reset before the real-world climax. (Plays itself. Every slide in this section does.)**
-- Switch tone: smile, drop the serious engineering voice for 6–8 minutes.
+**0:36 · Fun energy reset before the real-world climax. (Plays itself. Every slide in this section does.)**
+- Switch tone: smile, drop the serious engineering voice for about 7 minutes.
 - The robot climbs out of the editor, and the code behind it turns into a list of seven things.
 - "Everything so far was about software engineering. You don't need a job to practice this mindset. Here are seven ways I actually use AI outside coding."
-- If someone asks about number 6: "Wait for it."
+- If someone asks about number 5: "Wait for it."
 {{% /note %}}
 
 ---
@@ -31,7 +31,7 @@ weight = 6
 <div class="stage tu" data-play="1200 2200 3500 4300 5800 6900 7600">
   <div class="split tu-split">
     <div class="bc-copy">
-      <span class="bc-num in">01 · LEARN FASTER</span>
+      <span class="bc-num in">00 · LEARN FASTER</span>
       <h2 class="t-mid in d1">Teach you<br>anything.</h2>
       <p class="t-lead in d2">Do not ask for a lecture. Make AI quiz you until it sticks.</p>
       <div class="tu-prompt in d3">
@@ -45,14 +45,14 @@ weight = 6
         <span class="tu-who"><i class="tu-dot" aria-hidden="true"></i>Gemini · Tutor mode</span>
         <span class="tu-progress">
           <span class="tu-pips" aria-hidden="true"><i class="tu-pip is-1"></i><i class="tu-pip is-2"></i><i class="tu-pip"></i><i class="tu-pip"></i><i class="tu-pip"></i></span>
-          <span class="tu-step tu-step-a">STEP 1 / 5</span>
-          <span class="tu-step tu-step-b">STEP 2 UNLOCKED</span>
+          <span class="tu-step tu-step-a">STEP 0</span>
+          <span class="tu-step tu-step-b">STEP 1 UNLOCKED</span>
         </span>
       </div>
       <div class="tu-thread">
         <div class="tu-turn">
           <div class="tu-msg is-ai">
-            <span class="tu-label">STEP 1 · THE IDEA</span>
+            <span class="tu-label">STEP 0 · THE IDEA</span>
             <p>An index is like the index at the back of a book. <b>Quick check:</b> why is it faster than reading every page?</p>
           </div>
         </div>
@@ -84,10 +84,10 @@ weight = 6
 </div>
 
 {{% note %}}
-**01 · Teach you anything (plays itself, about 8 seconds).**
+**00 · Teach you anything (plays itself, about 8 seconds).**
 - Talk over the chat while it plays: AI teaches one small idea, then asks one question.
 - The student answers wrong. "Do not move on" lights up in the prompt. A lecture would just keep going. A tutor stops.
-- It gives a hint instead of the answer. The student gets it, and only now does Step 2 unlock.
+- It gives a hint instead of the answer. The student gets it, and only now does Step 1 unlock.
 - "Asking 'explain B-trees' gives you a wall of text you skim and forget. This forces you to actually think. That is what makes it stick."
 - Tell students to take a photo of the prompt on the left before you move on.
 {{% /note %}}
@@ -99,7 +99,7 @@ weight = 6
 <div class="stage bs" data-play="2000 4500 7000 9500">
   <div class="bs-top">
     <div>
-      <span class="bc-num in">02 · UNSTUCK IN 60 SECONDS</span>
+      <span class="bc-num in">01 · UNSTUCK IN 60 SECONDS</span>
       <h2 class="t-mid in d1">Brainstorm with you.</h2>
     </div>
     <p class="bs-sub in d2">Not a vending machine.<br><b>A co-founder at a whiteboard.</b></p>
@@ -107,7 +107,7 @@ weight = 6
   <div class="bs-board in d2">
     <div class="bs-bar">
       <span class="bs-bar-title">IEEE SIGHT PROJECT <span class="bs-clock" data-counts="1:15 2:30 3:45 4:60" data-fmt="clock" aria-hidden="true">0:00</span></span>
-      <span class="bs-moves"><i class="bs-move is-1">01 Narrow</i><i class="bs-move is-2">02 Flip</i><i class="bs-move is-3">03 Stress</i><i class="bs-move is-4">04 Scope</i></span>
+      <span class="bs-moves"><i class="bs-move is-1">00 Narrow</i><i class="bs-move is-2">01 Flip</i><i class="bs-move is-3">02 Stress</i><i class="bs-move is-4">03 Scope</i></span>
     </div>
     <div class="bs-body">
       <div class="bs-canvas" aria-hidden="true">
@@ -126,17 +126,17 @@ weight = 6
       </div>
       <div class="bs-panel">
         <div class="bs-say is-0"><span class="bs-say-tag">YOU · MESSY SEED</span><p class="bs-say-q">“Build a community project for IEEE SIGHT. Help us explore angles.”</p><span class="bs-say-res is-bad">8 random ideas. Zero plan.</span></div>
-        <div class="bs-say is-1"><span class="bs-say-tag">GEMINI · 01 NARROW</span><p class="bs-say-q">Which ONE local problem hurts most right now?</p><span class="bs-say-res">→ Free tutoring for kids nearby</span></div>
-        <div class="bs-say is-2"><span class="bs-say-tag">GEMINI · 02 FLIP</span><p class="bs-say-q">What if it needed zero app install?</p><span class="bs-say-res">→ Runs on WhatsApp</span></div>
-        <div class="bs-say is-3"><span class="bs-say-tag">GEMINI · 03 STRESS</span><p class="bs-say-q">Why would they quit by week 2?</p><span class="bs-say-res">→ Weekly reminder, same tutor</span></div>
-        <div class="bs-say is-4"><span class="bs-say-tag">GEMINI · 04 SCOPE</span><p class="bs-say-q">What is the smallest real test you can run?</p><span class="bs-say-res">→ 2 weeks, 10 kids, 3 tutors</span></div>
+        <div class="bs-say is-1"><span class="bs-say-tag">GEMINI · 00 NARROW</span><p class="bs-say-q">Which ONE local problem hurts most right now?</p><span class="bs-say-res">→ Free tutoring for kids nearby</span></div>
+        <div class="bs-say is-2"><span class="bs-say-tag">GEMINI · 01 FLIP</span><p class="bs-say-q">What if it needed zero app install?</p><span class="bs-say-res">→ Runs on WhatsApp</span></div>
+        <div class="bs-say is-3"><span class="bs-say-tag">GEMINI · 02 STRESS</span><p class="bs-say-q">Why would they quit by week 2?</p><span class="bs-say-res">→ Weekly reminder, same tutor</span></div>
+        <div class="bs-say is-4"><span class="bs-say-tag">GEMINI · 03 SCOPE</span><p class="bs-say-q">What is the smallest real test you can run?</p><span class="bs-say-res">→ 2 weeks, 10 kids, 3 tutors</span></div>
       </div>
     </div>
   </div>
 </div>
 
 {{% note %}}
-**02 · Brainstorm with you (plays itself, about 10 seconds, one move every 2.5 seconds).**
+**01 · Brainstorm with you (plays itself, about 10 seconds, one move every 2.5 seconds).**
 - While the notes land: "This is what 'give me project ideas' gets you. Eight random sticky notes. Zero plan."
 - Do not treat AI like a vending machine. Treat it like a co-founder at a whiteboard. Each move is one question it asks you back.
 - Narrow: pick ONE real local pain. Everything else falls off the board.
@@ -149,7 +149,7 @@ weight = 6
 
 <div class="stage ft" data-play="1700 3700 5700 7800">
   <div>
-    <span class="bc-num in">03 · THINK SHARPER</span>
+    <span class="bc-num in">02 · THINK SHARPER</span>
     <h2 class="t-mid in d1">Challenge you on a topic.</h2>
   </div>
   <div class="ft-bars in d2" aria-hidden="true">
@@ -178,16 +178,16 @@ weight = 6
       <span class="burst ft-burst" data-burst="4" aria-hidden="true"></span>
     </div>
     <ul class="ft-punches">
-      <li data-on="1"><span aria-hidden="true">1</span><div>Who maintains iOS &amp; Android after you graduate?</div></li>
-      <li data-on="2"><span aria-hidden="true">2</span><div>Do users even have space for another app?</div></li>
-      <li data-on="3"><span aria-hidden="true">3</span><div>Why not a 1-page web tool or WhatsApp bot?</div></li>
+      <li data-on="1"><span aria-hidden="true">0</span><div>Who maintains iOS &amp; Android after you graduate?</div></li>
+      <li data-on="2"><span aria-hidden="true">1</span><div>Do users even have space for another app?</div></li>
+      <li data-on="3"><span aria-hidden="true">2</span><div>Why not a 1-page web tool or WhatsApp bot?</div></li>
     </ul>
   </div>
   <p class="ft-foot" data-on="4">If your idea survives AI, it survives the real world.</p>
 </div>
 
 {{% note %}}
-**03 · Challenge you (plays itself, about 8 seconds). It is a fighting game.**
+**02 · Challenge you (plays itself, about 8 seconds). It is a fighting game.**
 - AI defaults to agreeing with you ("Great idea!"). Tell it explicitly to argue against you.
 - Three punches land, one every 2 seconds. Read each question out loud as it hits.
 - Then the idea comes back as version 2, stronger. "It did not kill the idea. It killed the weak part."
@@ -200,7 +200,7 @@ weight = 6
 
 <div class="stage hx" data-play="1200 2300 3400 5300 6400 7500">
   <div>
-    <span class="bc-num in">04 · EVERYDAY TECH HACKS</span>
+    <span class="bc-num in">03 · EVERYDAY TECH HACKS</span>
     <h2 class="t-mid in d1">Fix the stuff around you.</h2>
   </div>
   <div class="hx-grid">
@@ -250,7 +250,7 @@ weight = 6
 </div>
 
 {{% note %}}
-**04 · Everyday tech hacks (plays itself, about 8 seconds: Wi-Fi first, then the TV).**
+**03 · Everyday tech hacks (plays itself, about 8 seconds: Wi-Fi first, then the TV).**
 - Fast, relatable crowd laugh in one tight slide! Same router, same TV, $0 new hardware.
 - Wi-Fi: the router was hiding behind a concrete wall. It hops over, and the speed jumps.
 - TV: the junk falls off the screen, then the clean launcher slides in.
@@ -261,7 +261,7 @@ weight = 6
 <div class="stage cvx" data-play="1300 2600 3900 5700 7300">
   <div class="split tu-split">
     <div class="bc-copy">
-      <span class="bc-num in">05 · PREP LIKE A PRO</span>
+      <span class="bc-num in">04 · PREP LIKE A PRO</span>
       <h2 class="t-mid in d1">Mock-interview<br>yourself.</h2>
       <div class="tu-prompt in d3">
         <span class="tu-prompt-tag">COPY THIS PROMPT</span>
@@ -296,7 +296,7 @@ weight = 6
 </div>
 
 {{% note %}}
-**05 · Mock-interview yourself (plays itself, about 8 seconds).**
+**04 · Mock-interview yourself (plays itself, about 8 seconds).**
 - Three lines every student has on their CV. The red pen gets each one. Read the comments out loud, they are the jokes.
 - Then the same three lines, rewritten with proof. The grade goes 3, 6, then 9 after the tough questions.
 - "Do not wait for a real rejection to find the gaps."
@@ -314,7 +314,7 @@ weight = 6
     <p class="cs-msg" data-on="3">Done. Do we tell them?</p>
   </div>
   <div class="cs-slide">
-    <span class="bc-num in">06 · AND ONE MORE THING</span>
+    <span class="bc-num in">05 · AND ONE MORE THING</span>
     <h2 class="t-big in d1">Create slides for your<br>presentations.</h2>
     <p class="t-lead in d2" style="max-width:none;">Outline the story, design custom layouts, iterate in minutes.</p>
     <i class="cs-frame" aria-hidden="true"></i>
@@ -326,7 +326,7 @@ weight = 6
 </div>
 
 {{% note %}}
-**06 · The comedy punchline (plays itself: the deadpan part is only 2.5 seconds).**
+**05 · The comedy punchline (plays itself: the deadpan part is only 2.5 seconds).**
 - Deliver the opening completely serious: "And you can use AI to create slides for your presentations..."
 - Start talking as the slide opens. At 2.5 seconds the slide shrinks and the room sees it is inside a chat with AI.
 - Let them read the chat. At 6 seconds: "Wait... what? You caught me :3"
@@ -340,7 +340,7 @@ weight = 6
 
 <div class="stage hk" data-play="1600 4200 6800 9800 11600">
   <div>
-    <span class="bc-num in">07 · STAY SAFE</span>
+    <span class="bc-num in">06 · STAY SAFE</span>
     <h2 class="t-big in d1">Hack yourself first.</h2>
   </div>
   <div class="hk-grid">
@@ -379,11 +379,11 @@ weight = 6
 </div>
 
 {{% note %}}
-**07 · Hack yourself first (plays itself, about 12 seconds, one scan every 2.5 seconds).**
+**06 · Hack yourself first (plays itself, about 12 seconds, one scan every 2.5 seconds).**
 - Drop the jokes and turn the energy sharp again.
-- Scan 1: your own GitHub for leaked keys. Students push `.env` files all the time.
-- Scan 2: paste a suspicious email and ask if it's real. Phishing aimed at students is everywhere.
-- Scan 3: ask it to attack your own project. Better you find the leak before real people's phone numbers are exposed.
+- Scan 0: your own GitHub for leaked keys. Students push `.env` files all the time.
+- Scan 1: paste a suspicious email and ask if it's real. Phishing aimed at students is everywhere.
+- Scan 2: ask it to attack your own project. Better you find the leak before real people's phone numbers are exposed.
 - Then all three turn green: found and fixed, before anyone else looked.
 - Rule of thumb: **only attack what you own.**
 - Bridge → Act 5: "Think 'hack yourself first' is dramatic? Let me show you what the real job looks like right now, starting with what under $200 of AI did to Java itself."

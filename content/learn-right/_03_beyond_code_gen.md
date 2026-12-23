@@ -16,7 +16,7 @@ weight = 5
 </div>
 
 {{% note %}}
-**0:25 · One idea · one click (Space or ↓).** AI does not replace your habits. It multiplies them.
+**0:26 · One idea · one click (Space or ↓).** AI does not replace your habits. It multiplies them.
 - One student, one habit: "I will start tomorrow." Ask: "Who is this?" Hands go up.
 - Click: ×10. Ten students, ten times "Tomorrow." "Same habit. Just faster." Let them laugh.
 - "So the question is not how good the AI is. It is what you hand it." ↓
@@ -48,7 +48,7 @@ weight = 5
 </div>
 
 {{% note %}}
-**0:18 · 20 seconds (one click for the right side).** Same tool, same ten planks, two outcomes.
+**0:27 · 20 seconds (one click for the right side).** Same tool, same ten planks, two outcomes.
 - Left builds itself: strong foundation, 10× leverage. The student stands on top.
 - Click: paste and pray, 10× the mess. The student is somewhere under there. ↓ for the old rule, updated.
 {{% /note %}}
@@ -63,7 +63,7 @@ weight = 5
 </div>
 
 {{% note %}}
-**0:18 · Laugh line (1 click).**
+**0:27 · Laugh line (1 click).**
 - "Every CS student knows this one. Garbage in, garbage out." Let the sleepy human take one lazy input and drop one ball out.
 - Click: "That is the old 1× version. Swap the human for AI, and it is garbage in, ten times garbage out." Let them laugh as the human rolls away, the AI machine slams down, and the heap explodes.
 - "AI does not clean up a lazy prompt. It scales it." ↓ Let's see what 10× garbage actually looks like in real life.
@@ -99,7 +99,7 @@ weight = 5
 </div>
 
 {{% note %}}
-**0:27 · What 10× garbage looks like · three clicks (Space or ↓).** One lazy prompt, one nice demo. Everyone here has seen this.
+**0:28 · What 10× garbage looks like · three clicks (Space or ↓).** One lazy prompt, one nice demo. Everyone here has seen this.
 - The prompt and the answer play by themselves. Three happy pictures: the list, the seats, the site. "Looks great. Ship it."
 - **Click 1, the list:** anyone can open it and read every phone number. "Your number. Her number. Everyone's."
 - **Click 2, the seats:** two people click at the same second, and it says yes to both. 140 people, 100 seats.
@@ -136,7 +136,7 @@ weight = 5
 </div>
 
 {{% note %}}
-**0:28 · Stage 00, before code (plays by itself, about 10 seconds).**
+**0:29 · Stage 00, before code (plays by itself, about 10 seconds).**
 - Rewind. Same event, same three pictures, but nothing exists yet. That is why they are only drawings.
 - The robot always wants to start typing. You say wait, and ask one question: "What can break on Day 1?"
 - Ask AI to challenge the design, list the edge cases, and agree on a short plan. Three risks, three rules, zero lines of code.
@@ -208,7 +208,7 @@ weight = 5
 </div>
 
 {{% note %}}
-**0:32 · Stage 02, after code · one click (Space or ↓).**
+**0:31 · Stage 02, after code · one click (Space or ↓).**
 - Same robot, new job: now it wears the mask. Open a **fresh** chat and tell it to attack the code.
 - The three attacks play by themselves: a stranger asks for the list (403), two people click the last seat (one gets in), 280 people arrive at once (still smiling). Same three pictures that broke on Day 1.
 - Then stop and ask: "So, can we merge?" Wait for someone to say yes.
@@ -232,10 +232,10 @@ weight = 5
 </div>
 
 {{% note %}}
-**0:23 · The big picture · one click (Space or ↓).**
+**0:32 · The big picture · one click (Space or ↓).**
 - This is how most people see AI: a machine that types code. Look how big that box is.
 - **Click:** the box shrinks, and the two sides grow. Typing is the small middle step. The 10× is in what you ask before and what you check after.
-- This is the subtitle of the whole talk: "Beyond code generation."
+- This is the heart of the whole talk: go beyond code generation.
 - Bridge ↓: "Look at the last words on the right: own it. Because here is the rule..."
 {{% /note %}}
 
@@ -244,7 +244,7 @@ weight = 5
 {{< slide class="amber" >}}
 
 <div class="stage s1 ow" data-play="900 1900" data-step-fragments>
-  <h2 class="t-huge ow-h"><span class="line"><span>AI wrote it.</span></span><span class="ow-own fragment" data-fragment-index="1" data-step="3" data-then="4:1700 5:3900 6:6100 7:8300"><span class="s1-key">You own it.</span></span></h2>
+  <h2 class="t-huge ow-h"><span class="line"><span>AI wrote it.</span></span> <span class="ow-own fragment" data-fragment-index="1" data-step="3" data-then="4:1700 5:3900 6:6100 7:8300"><span class="s1-key">You own it.</span></span></h2>
   <p class="t-lead ow-lead fragment" data-fragment-index="1">Demo day, interviews, 3 AM. They all call you.</p>
   <div class="ow-card" aria-hidden="true" data-on="1"><b>PR #12</b><span>Author: <i class="ow-ai">AI</i><i class="ow-me">You</i></span></div>
   <div class="ow-calls" aria-hidden="true">
@@ -258,7 +258,7 @@ weight = 5
 </div>
 
 {{% note %}}
-**The rule · one click (Space or ↓). Say it slowly and let it land.**
+**0:32 · The rule · one click (Space or ↓). Say it slowly and let it land.**
 - "AI wrote it." The robot is very proud of itself. Pause.
 - **Click:** "You own it." The name on the pull request changes to yours. Your name is on the commit, alone or in a team.
 - Then the calls come by themselves: the projector on demo day, the interview about your GitHub ("Explain line 12"), and the 3 AM crash at your first job. Every call is for you.
@@ -270,11 +270,11 @@ weight = 5
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">1 of 4 · CHECKPOINT 3</span></div>
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">ROUND 0 · CHECKPOINT 2</span></div>
 <div class="stage poll-stage" data-step-fragments>
   <div class="poll-wrap is-wrong">
     <div class="poll-card in">
-      <span class="poll-kicker">HABIT 07</span>
+      <span class="poll-kicker">HABIT 06</span>
       <p class="poll-statement">“Ask the AI that wrote the code to review it. It knows the code best.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
@@ -286,18 +286,18 @@ weight = 5
 </div>
 
 {{% note %}}
-**Checkpoint 3, Round 1 of 4 (1 click).** Sounds responsible, so half the room will say RIGHT. The same chat defends its own assumptions. You need a fresh prompt plus your own eyes. ↓
+**0:33 · Checkpoint 2, Round 0 (1 click). About 40 seconds per round.** Sounds responsible, so half the room will say RIGHT. The same chat defends its own assumptions. You need a fresh prompt plus your own eyes. ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">2 of 4 · CHECKPOINT 3</span></div>
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">ROUND 1 · CHECKPOINT 2</span></div>
 <div class="stage poll-stage" data-step-fragments>
   <div class="poll-wrap is-right">
     <div class="poll-card in">
-      <span class="poll-kicker">HABIT 08</span>
+      <span class="poll-kicker">HABIT 07</span>
       <p class="poll-statement">“Your first prompt should not ask for code.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
@@ -309,18 +309,18 @@ weight = 5
 </div>
 
 {{% note %}}
-**Checkpoint 3, Round 2 of 4 (1 click).** Sounds slow and old-school. RIGHT: first ask it for five ways the feature can fail. It can take two minutes. What matters is the order. Connects to Stage 00 (Before code). ↓
+**Checkpoint 2, Round 1 (1 click).** Sounds slow and old-school. RIGHT: first ask it for five ways the feature can fail. It can take two minutes. What matters is the order. Connects to Stage 00 (Before code). ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pips-label">3 of 4 · CHECKPOINT 3</span></div>
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pips-label">ROUND 2 · CHECKPOINT 2</span></div>
 <div class="stage poll-stage" data-step-fragments>
   <div class="poll-wrap is-right">
     <div class="poll-card in">
-      <span class="poll-kicker">HABIT 09</span>
+      <span class="poll-kicker">HABIT 08</span>
       <p class="poll-statement">“Tell AI to attack your own project.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
@@ -332,18 +332,19 @@ weight = 5
 </div>
 
 {{% note %}}
-**Checkpoint 3, Round 3 of 4 (1 click).** Sounds dangerous. RIGHT: a fresh prompt acting like an attacker finds the holes before a real one does. Your own project only. ↓
+**Checkpoint 2, Round 2 (1 click).** Sounds dangerous. RIGHT: a fresh prompt acting like an attacker finds the holes before a real one does. Your own project only.
+- Running late? Go through this one fast. "Hack yourself first" makes the same point soon. ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pips-label">4 of 4 · CHECKPOINT 3</span></div>
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pips-label">ROUND 3 · CHECKPOINT 2</span></div>
 <div class="stage poll-stage" data-step-fragments>
   <div class="poll-wrap is-wrong">
     <div class="poll-card in">
-      <span class="poll-kicker">HABIT 10</span>
+      <span class="poll-kicker">HABIT 09</span>
       <p class="poll-statement">“Only submit code you wrote yourself.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
@@ -355,7 +356,7 @@ weight = 5
 </div>
 
 {{% note %}}
-**Checkpoint 3, Round 4 of 4 (1 click).** The most honest-sounding one, so it catches the most people. AI typed it, you own it. Before demo day, close AI and explain it out loud, line by line. If you cannot, it fails on the projector and in interviews.
+**Checkpoint 2, Round 3 (1 click).** The most honest-sounding one, so it catches the most people. AI typed it, you own it. Before demo day, close AI and explain it out loud, line by line. If you cannot, it fails on the projector and in interviews.
 - If someone asks about homework: "Follow your course rules. This is about real work."
 - Bridge → Act 4: "You do not need a job to practice this mindset. You can start today, even outside code."
 {{% /note %}}

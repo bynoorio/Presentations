@@ -25,7 +25,7 @@ weight = 4
 </div>
 
 {{% note %}}
-**0:18 · New section door (20 sec) · one click (Space or ↓).**
+**0:16 · New section door (20 sec) · one click (Space or ↓).**
 - The post appears by itself and the five words light up. Read it out loud in your best "thought leader" voice, all in one breath. End on "Agree?" and wait.
 - Click = "See translation": the five words fall out of the post, and what is left is **"I made a to-do app."** Two things done, one to go: "Make it work." And Mom likes this. Then: "The AI stack. Plain words."
 - The five words land at the bottom, in the order we will take them. "Every day you hear these five like they are magic. Let's fix ONE real bug with them, one step at a time." ↓
@@ -80,7 +80,7 @@ weight = 4
 **01 · MCP (30 sec).** Plays by itself. Same room, one new cable.
 - One standard plug, so any AI app connects to your real tools: GitHub, your database, your docs. No more pasting context.
 - It is still in the box. It can see GitHub now. Your files and terminal stay locked.
-- Note for questions: MCP works across many AI apps (web connectors like Claude/ChatGPT, IDEs, CLIs like Gemini CLI), even though plain `gemini.google.com` uses Google's built-in integrations. ↓
+- Note for questions: MCP works across many AI apps (web connectors like Claude/ChatGPT, IDEs, CLIs like Claude Code), even though plain `gemini.google.com` uses Google's built-in integrations. ↓
 {{% /note %}}
 
 ---
@@ -91,7 +91,7 @@ weight = 4
   <div class="ai-rail" aria-hidden="true"><span class="is-done">LLMs</span><span class="is-done">MCP</span><span class="is-now">Skills</span><span class="">CLI / IDE</span><span class="">Agents</span><span class="">Autonomous</span></div>
   <div class="ai-copy">
     <h2 class="t-big">Skills.</h2>
-    <p class="ai-meta">A playbook it always follows.</p>
+    <p class="ai-meta">A playbook it can reuse.</p>
     <p class="t-lead">Write it once, in <code>SKILL.md</code> or <code>AGENTS.md</code>. Never repeat it again.</p>
   </div>
   <div class="ai-scene" aria-hidden="true">
@@ -121,7 +121,7 @@ weight = 4
   <div class="ai-copy">
     <h2 class="t-big">CLI / IDE.</h2>
     <p class="ai-meta">It moves into your project.</p>
-    <p class="t-lead">Claude Code, Gemini CLI, Antigravity, Cursor. It still asks before every step.</p>
+    <p class="t-lead">Claude Code, Antigravity, Cursor. It still asks before every step.</p>
   </div>
   <div class="ai-scene" aria-hidden="true">
     {{< ai-room >}}
@@ -137,8 +137,9 @@ weight = 4
 {{% note %}}
 **2.5 · CLI / IDE (30 sec).** Plays by itself.
 - "What if it could just... come out?" The glass breaks after a second and a half.
-- Not a sixth buzzword: it is the **practical half-step out of the browser**. Claude Code, Gemini CLI, Antigravity, Cursor. All three locks open: GitHub, your files, your terminal.
+- Not a sixth buzzword: it is the **practical half-step out of the browser**. Claude Code, Antigravity, Cursor. All three locks open: GitHub, your files, your terminal.
 - It asks before every step: edit? run? blink? That is the sweet spot for most juniors *today*. You see and approve everything.
+- If someone asks about Gemini CLI: Google replaced it with Antigravity CLI in June 2026.
 - The difference from an agent? **No loop yet.** ↓
 {{% /note %}}
 
@@ -157,9 +158,9 @@ weight = 4
     {{< ai-wheel >}}
     <span class="ai-say is-you" style="left:30px;top:492px;" data-on="1" data-off="2">Make the<br>tests pass.</span>
     <div class="ai-panel">
-      <div data-on="3"><b>Try 1</b><span><i class="is-bad">9 of 12</i></span></div>
-      <div data-on="4"><b>Try 2</b><span><i class="is-bad">11 of 12</i></span></div>
-      <div data-on="5"><b>Try 3</b><span><i class="is-good">12 of 12 ✓</i></span></div>
+      <div data-on="3"><b>Try 0</b><span><i class="is-bad">9 of 12</i></span></div>
+      <div data-on="4"><b>Try 1</b><span><i class="is-bad">11 of 12</i></span></div>
+      <div data-on="5"><b>Try 2</b><span><i class="is-good">12 of 12 ✓</i></span></div>
     </div>
     <span class="ai-say is-bot" style="left:346px;top:192px;" data-on="6">Done. Look!</span>
   </div>
@@ -217,7 +218,7 @@ weight = 4
 </div>
 
 {{% note %}}
-**0:23 · The big picture · one click (Space or ↓).** The ticket rides through all five by itself:
+**0:20 · The big picture · one click (Space or ↓).** The ticket rides through all five by itself:
 - **LLM, the brain:** reads the ticket. **MCP, the plug:** gets the real data. **Skills, the playbook:** follows your rules. **Agent, the loop:** tries until the tests pass. **Autonomous, the night shift:** does it while you sleep, and opens PR #12.
 - It stops in front of **you**. Ask: "And who says yes?"
 - Click: you can only answer if you own the three basics. That is why they came first. ↓
@@ -241,7 +242,7 @@ weight = 4
 </div>
 
 {{% note %}}
-**Pause here.** It builds from the bottom up, and the student climbs with it:
+**0:21 · Pause here.** It builds from the bottom up, and the student climbs with it:
 - **Own first:** the five from uni (one language, DSA, OOP, databases, soft skills), plus real work (Git & GitHub, APIs, SQL, frameworks, real projects).
 - **Use today:** LLMs, and the CLI / IDE in your repo, step by step. You approve one step at a time. The student stops here. So should most of you, tonight.
 - **When ready:** MCP and Skills, as your workflow grows.
@@ -275,24 +276,24 @@ weight = 4
 </div>
 
 {{% note %}}
-**Close the part · The room does the reading (60 sec) · two clicks (Space or ↓).**
+**0:22 · Close the part · The room does the reading (60 sec) · two clicks (Space or ↓).**
 - The gate on the last slide asked "Can you catch its mistakes?" Now they try. 4,812 lines fly by and stop on six.
 - "This code tells you if you passed. AI wrote it. It runs. No errors. Who sees the bug?" **Wait.** Give them ten real seconds and take answers.
 - **Click 1:** the `=` turns red. One `=` does not ask "is it 50?". It **sets** the grade to 50. So 12 becomes 50, and 98 becomes 50. "Half of you want to keep this bug."
 - **Click 2:** `>=` fixes it, the lock opens, and "Read before you write." lands. The 12 is a 12 again. "Sorry, my friend."
 - Weekly habit: open one file you didn't write and explain what it does in five lines, out loud.
-- Bridge ↓: "Before we move on, Checkpoint 2. Four quick habits."
+- Bridge ↓: "Before we move on, Checkpoint 1. Four quick habits."
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">1 of 4 · CHECKPOINT 2</span></div>
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">ROUND 0 · CHECKPOINT 1</span></div>
 <div class="stage poll-stage" data-step-fragments>
   <div class="poll-wrap is-right">
     <div class="poll-card in">
-      <span class="poll-kicker">HABIT 03</span>
+      <span class="poll-kicker">HABIT 02</span>
       <p class="poll-statement">“Open a pull request to yourself. Then approve it.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
@@ -304,18 +305,18 @@ weight = 4
 </div>
 
 {{% note %}}
-**Checkpoint 2, Round 1 of 4 (1 click).** Sounds silly: who reviews their own work? That is the point: with AI, you did not write all of it. Connects back to GitHub & PRs in Section 2. ↓
+**0:23 · Checkpoint 1, Round 0 (1 click). About 40 seconds per round.** Sounds silly: who reviews their own work? That is the point: with AI, you did not write all of it. Connects back to GitHub & PRs in Section 2. ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">2 of 4 · CHECKPOINT 2</span></div>
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pips-label">ROUND 1 · CHECKPOINT 1</span></div>
 <div class="stage poll-stage" data-step-fragments>
   <div class="poll-wrap is-wrong">
     <div class="poll-card in">
-      <span class="poll-kicker">HABIT 04</span>
+      <span class="poll-kicker">HABIT 03</span>
       <p class="poll-statement">“Give the agent access to everything. More context, better code.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
@@ -327,19 +328,19 @@ weight = 4
 </div>
 
 {{% note %}}
-**Checkpoint 2, Round 2 of 4 (1 click).** The second sentence is true, and that is the trap. Context is what it reads. Access is what it can break: your database, your keys, your main branch. ↓
+**Checkpoint 1, Round 1 (1 click).** The second sentence is true, and that is the trap. Context is what it reads. Access is what it can break: your database, your keys, your main branch. ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pips-label">3 of 4 · CHECKPOINT 2</span></div>
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pips-label">ROUND 2 · CHECKPOINT 1</span></div>
 <div class="stage poll-stage" data-step-fragments>
   <div class="poll-wrap is-wrong">
     <div class="poll-card in">
-      <span class="poll-kicker">HABIT 05</span>
-      <p class="poll-statement">“Have one AI write the PR and a second AI review it before you merge.”</p>
+      <span class="poll-kicker">HABIT 04</span>
+      <p class="poll-statement">“One AI writes the PR. A second AI approves it. Merge.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-wrong fragment" data-fragment-index="1">WRONG</span>
     </div>
@@ -351,8 +352,8 @@ weight = 4
 </div>
 
 {{% note %}}
-**Checkpoint 2, Round 3 of 4 (2 clicks).** Big room splitter right after the PR round: sounds like a clever hack ("Claude writes, Gemini reviews!").
-- Click 1: slam WRONG and land the explanation.
+**Checkpoint 1, Round 2 (2 clicks).** Big room splitter right after the PR round: sounds like a clever hack ("Claude writes, Gemini reviews!").
+- Click 1: slam WRONG and land the explanation. A second AI **review** is useful, and we do one later. The **approval** has to be yours.
 - Click 2: pause half a beat, smile, and pop in `* well, at least not yet…` for an honest laugh before moving on. ↓
 {{% /note %}}
 
@@ -360,11 +361,11 @@ weight = 4
 
 {{< slide class="navy" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pips-label">4 of 4 · CHECKPOINT 2</span></div>
+<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pips-label">ROUND 3 · CHECKPOINT 1</span></div>
 <div class="stage poll-stage" data-step-fragments>
   <div class="poll-wrap is-right">
     <div class="poll-card in">
-      <span class="poll-kicker">HABIT 06</span>
+      <span class="poll-kicker">HABIT 05</span>
       <p class="poll-statement">“The AI code works, but you cannot explain it. Delete it.”</p>
       <div class="poll-choices" aria-hidden="true"><span class="poll-choice">Wrong</span><span class="poll-choice">Right</span></div>
       <span class="poll-stamp is-right fragment" data-fragment-index="1">RIGHT</span>
@@ -376,7 +377,7 @@ weight = 4
 </div>
 
 {{% note %}}
-**Checkpoint 2, Round 4 of 4 (1 click).** Delete code that works? Sounds crazy. Let them laugh, then RIGHT. If you cannot explain it, it is not yours yet. Delete it and write it yourself.
+**Checkpoint 1, Round 3 (1 click).** Delete code that works? Sounds crazy. Let them laugh, then RIGHT. If you cannot explain it, it is not yours yet. Delete it and write it yourself.
 - Emphasize on stage: **this is especially for while you are learning now**, when building the mental model matters more than shipping one feature fast.
 - Bridge → Act 3: "Why do these habits matter so much? Because AI is a multiplier."
 {{% /note %}}
