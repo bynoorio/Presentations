@@ -33,7 +33,8 @@
 <meta name="keywords" content="{{ $kw }}">
 {{- end }}
 
-<link rel="icon" href="https://bynoor.io/favicon.ico">
+<link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="32x32">
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="https://bynoor.io/apple-touch-icon.png">
 <link rel="canonical" href="{{ .Permalink }}">
 <link rel="author" href="https://bynoor.io/">
