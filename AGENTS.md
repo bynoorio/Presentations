@@ -8,9 +8,9 @@ Never use em dashes (U+2014) anywhere in this repository: not in slide copy, spe
 
 ## Homepage
 
-The first screen is a dark hall that plays the real slides of each talk (`layouts/index.html`, `assets/js/home.js`, `assets/css/home.css`). Below it is every slide of the latest talk. The talk list comes from the Hugo sections, newest first.
+One navy screen with every talk as a big title, newest first (`layouts/index.html`, `assets/css/home.css`). The robot from the decks (`layouts/partials/home-bot.html`) stands on the line under a talk and marks its title in amber. It hops to the talk you point at (`assets/js/home.js`), and stays on the latest talk on a phone. Keep it to this one idea.
 
-The slide pictures are in `assets/slides/<folder>/` and are committed. After you add a talk or change its slides, take new pictures: `node scripts/capture-slides.mjs <folder>`. It needs Hugo, Node 22 or newer, and Google Chrome. A new talk without pictures still shows up, with a plain cover. Draft talks are skipped.
+The list comes from the Hugo sections, so new talks show up on their own. Draft talks are skipped. A title is cut at its first colon.
 
 ## Phone remote
 
@@ -36,7 +36,7 @@ There is no fullscreen button on purpose. Browsers only allow entering fullscree
 
 | Change | What to do |
 |---|---|
-| Add or edit a talk | `node scripts/capture-slides.mjs <folder>` for the homepage pictures, then push. |
+| Add or edit a talk | Push. The homepage updates on its own. |
 | Change the remote UI or behavior | Edit `layouts/partials/remote.html`, then push. No Cloudflare deploy. |
 | Change the relay code or `wrangler.jsonc` | `cd remote-relay && npx wrangler deploy` |
 | Change the key | `cd remote-relay && npx wrangler secret put PRESENTER_KEY`. Takes effect right away, no deploy. Use the new key in both URLs. |
