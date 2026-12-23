@@ -1,0 +1,29 @@
+{{- /* The audience on the homepage, seen from behind. Each head is drawn twice: once in the light
+       of the slide, then in the dark, a little lower. That leaves a lit edge. The robot is from the decks. */ -}}
+{{- $back := slice "a" "scarf" "curly" "a" "bun" "a" "a" "scarf" "a" "curly" "a" "scarf" "a" "bun" "a" -}}
+{{- $front := slice "scarf" "a" "bun" "curly" "scarf" "a" "robot" "a" "scarf" "a" "curly" "a" -}}
+<svg class="audience" viewBox="0 0 1600 190" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs>
+    <path id="p-a" d="M0 170C0 122 30 108 45 102V88C33 78 29 62 29 46a31 35 0 0 1 62 0C91 62 87 78 75 88v14c15 6 45 20 45 68Z"/>
+    <path id="p-scarf" d="M2 170C4 128 20 114 28 96 22 82 22 60 26 44 32 4 88 4 94 44c4 16 4 38-2 52 8 18 24 32 26 74Z"/>
+    <path id="p-curly" d="M0 170C0 122 30 108 45 102V92C30 92 18 80 21 66 12 56 16 40 27 36 28 20 44 10 58 14 74 6 92 18 92 34c12 5 16 20 7 31 3 15-9 27-24 27v10c15 6 45 20 45 68Z"/>
+    <path id="p-bun" d="M0 170C0 122 30 108 45 102V88C33 78 29 62 29 46 29 30 37 20 47 15a14 14 0 1 1 26 0C83 20 91 30 91 46 91 62 87 78 75 88v14c15 6 45 20 45 68Z"/>
+    <path id="p-robot" d="M6 170V128a14 14 0 0 1 14-14h30V102H30A16 16 0 0 1 14 86V44A16 16 0 0 1 30 28H56V14a9 9 0 1 1 8 0V28H90a16 16 0 0 1 16 16V86a16 16 0 0 1-16 16H70v12h30a14 14 0 0 1 14 14v42Z"/>
+    <path id="p-hand" d="M8 130V44C2 38 0 30 0 22 0 16 5 15 7 20l3 8V6c0-6 7-6 7 0v-2c0-6 7-6 7 0v3c0-5 7-5 7 0v5c0-4 6-4 6 1v17c0 8-3 12-7 16v82Z"/>
+  </defs>
+  {{- range $i, $k := $back }}
+  {{- $x := add (mul $i 108) (index (slice 0 9 -8 5 -4) (mod $i 5)) -15 }}
+  {{- $y := add 38 (index (slice 0 9 3 12 -3 6) (mod $i 6)) }}
+  <g transform="translate({{ $x }} {{ $y }}) scale(.86)">
+    {{- if in (slice 2 5 9 12) $i }}<g class="hand" style="--d:{{ mul $i 45 }}ms"><use href="#p-hand" x="104" y="-20" class="lit"/><use href="#p-hand" x="104" y="-17.5" class="dim"/></g>{{ end -}}
+    <use href="#p-{{ $k }}" class="lit"/><use href="#p-{{ $k }}" y="3" class="dim"/>
+  </g>
+  {{- end }}
+  {{- range $i, $k := $front }}
+  {{- $x := add (mul $i 138) (index (slice 6 -9 4 12 -5) (mod $i 5)) -30 }}
+  {{- $y := add 82 (index (slice 4 0 12 5 9) (mod $i 5)) }}
+  <g transform="translate({{ $x }} {{ $y }}) scale(1.14)">
+    <use href="#p-{{ $k }}" class="lit"/><use href="#p-{{ $k }}" y="2.5" class="dark"/>
+  </g>
+  {{- end }}
+</svg>

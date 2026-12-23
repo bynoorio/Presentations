@@ -6,6 +6,12 @@ Hugo site with reveal.js decks, deployed to GitHub Pages (`present.bynoor.io`) o
 
 Never use em dashes (U+2014) anywhere in this repository: not in slide copy, speaker notes, markdown docs, or code comments. Use periods, commas, colons, parentheses, or short separate sentences instead.
 
+## Homepage
+
+The first screen is a dark hall that plays the real slides of each talk (`layouts/index.html`, `assets/js/home.js`, `assets/css/home.css`). Below it is every slide of the latest talk. The talk list comes from the Hugo sections, newest first.
+
+The slide pictures are in `assets/slides/<folder>/` and are committed. After you add a talk or change its slides, take new pictures: `node scripts/capture-slides.mjs <folder>`. It needs Hugo, Node 22 or newer, and Google Chrome. A new talk without pictures still shows up, with a plain cover. Draft talks are skipped.
+
 ## Phone remote
 
 The iPhone can control the slides on the Mac. Both devices only need internet. They do not need the same Wi-Fi.
@@ -30,7 +36,7 @@ There is no fullscreen button on purpose. Browsers only allow entering fullscree
 
 | Change | What to do |
 |---|---|
-| Add or edit a talk | Nothing extra. Push as usual. |
+| Add or edit a talk | `node scripts/capture-slides.mjs <folder>` for the homepage pictures, then push. |
 | Change the remote UI or behavior | Edit `layouts/partials/remote.html`, then push. No Cloudflare deploy. |
 | Change the relay code or `wrangler.jsonc` | `cd remote-relay && npx wrangler deploy` |
 | Change the key | `cd remote-relay && npx wrangler secret put PRESENTER_KEY`. Takes effect right away, no deploy. Use the new key in both URLs. |

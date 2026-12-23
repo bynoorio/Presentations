@@ -1,149 +1,153 @@
+{{- /* Slides come from scripts/capture-slides.mjs. A talk without pictures still works: it gets a plain cover. */ -}}
+{{- $talks := slice -}}
+{{- $data := slice -}}
+{{- range (where .Site.Sections "Kind" "section").ByDate.Reverse -}}
+  {{- if .Title -}}
+    {{- $dir := printf "slides/%s" .Section -}}
+    {{- $slides := slice -}}
+    {{- with resources.Get (printf "%s/index.json" $dir) }}{{ $slides = . | transform.Unmarshal }}{{ end -}}
+    {{- $list := slice -}}
+    {{- range $slides -}}
+      {{- $s := . -}}
+      {{- with resources.Get (printf "%s/%s" $dir .file) }}{{ $list = $list | append (dict "src" .RelPermalink "hash" $s.hash "title" $s.title) }}{{ end -}}
+    {{- end -}}
+    {{- $data = $data | append (dict "slides" $list) -}}
+    {{- $talks = $talks | append (dict "page" . "dir" $dir "slides" $slides "short" (strings.TrimSuffix "/" .RelPermalink)) -}}
+  {{- end -}}
+{{- end -}}
 <!doctype html>
 <html lang="{{ .Site.Language.Lang | default "en" }}">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta name="theme-color" content="#ffffff">
+    <meta name="theme-color" content="#080c18">
     {{ partial "seo-meta.html" . }}
     <meta name="color-scheme" content="light">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-    {{- $css := resources.Get "css/home.css" | fingerprint -}}
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    {{- $css := resources.Get "css/home.css" | fingerprint }}
     <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+    {{- $js := resources.Get "js/home.js" | fingerprint }}
+    <script src="{{ $js.RelPermalink }}" defer></script>
   </head>
   <body>
-    <main class="page">
-      <header class="head">
-        <div>
-          <h1>Presentations</h1>
-          <p>Mohammad Noor AbuKhleif</p>
-        </div>
-        <a class="site" href="https://bynoor.io/">bynoor.io</a>
+    <div class="room" id="room">
+      <header class="head wrap">
+        <a href="https://bynoor.io/">bynoor.io</a>
+        <a class="head-connect" href="https://bynoor.io/connect/">Connect</a>
       </header>
 
-      <details class="guide">
-        <summary>
-          <span class="guide-line">
-            <span class="guide-q">Reading a presentation yourself?</span>
-            <span class="guide-hint">Here’s a quick guide</span>
-          </span>
-        </summary>
-        <div class="guide-panel">
-          <div class="guide-panel-inner">
-            <div class="guide-desktop">
-              <p class="guide-lead">Same talks as in the room. Click, or press Space, and they play in order.</p>
-              <ul class="guide-keys">
-                <li><kbd>Space</kbd><span>Next step</span></li>
-                <li><kbd><span class="mod">Shift</span> Space</kbd><span>Step back</span></li>
-                <li><kbd>→</kbd><span>Next section</span></li>
-                <li><kbd>↓</kbd><span>Down in this section</span></li>
-                <li><kbd>Esc</kbd><span>See every slide</span></li>
-                <li><kbd>F</kbd><span>Fullscreen</span></li>
-                <li><kbd>S</kbd><span>Speaker notes</span></li>
-                <li><kbd class="ask">?</kbd><span>Every shortcut, inside a talk</span></li>
-              </ul>
-            </div>
-            <div class="guide-mobile">
-              <p class="guide-lead">Designed for your phone. Watch the live slide up top, read or inspect notes below.</p>
-              <ul class="guide-gestures">
-                <li><span class="g-pill">Swipe</span><span>Step through reveals and slides in order</span></li>
-                <li><span class="g-pill">Read / Notes</span><span>Crisp mobile text, links, and speaker notes</span></li>
-                <li><span class="g-pill">Scrub</span><span>Drag the bottom bar or open the chapter map</span></li>
-                <li><span class="g-pill">Rotate</span><span>Turn sideways for full-bleed widescreen</span></li>
-              </ul>
-            </div>
+      <div class="stage wrap">
+        <div class="program">
+          <h1>Talks <span>by Noor</span></h1>
+          <ul class="talks">
+            {{- range $i, $t := $talks }}
+            {{- $parts := split $t.page.Title ": " }}
+            <li>
+              <a class="talk{{ if eq $i 0 }} is-on{{ end }}" href="{{ $t.page.RelPermalink }}" data-desc="{{ $t.page.Description }}" data-url="present.bynoor.io{{ $t.short }}">
+                <span class="talk-title">{{ index $parts 0 }}</span>
+                {{- if gt $t.page.Date.Year 1 }}
+                <time datetime="{{ $t.page.Date.Format "2006-01" }}">{{ $t.page.Date.Format "2006" }}</time>
+                {{- end }}
+              </a>
+            </li>
+            {{- end }}
+          </ul>
+        </div>
+
+        {{- with index $talks 0 }}
+        {{- $t := . }}
+        <div class="show">
+          <a class="screen" id="screen" href="{{ .page.RelPermalink }}" aria-label="Open {{ .page.Title }}">
+            <span class="glow" aria-hidden="true"><img alt=""><img alt=""></span>
+            <span class="frame">
+              <span class="cover">{{ .page.Title }}</span>
+              {{- $first := false }}
+              {{- with index .slides 0 }}{{ $first = resources.Get (printf "%s/%s" $t.dir .file) }}{{ end }}
+              <img{{ with $first }} class="is-on" src="{{ .RelPermalink }}" fetchpriority="high"{{ end }} width="1280" height="720" alt="">
+              <img alt="">
+            </span>
+          </a>
+          <div class="remote">
+            <button class="play" id="play" type="button" aria-label="Pause slides"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path class="i-pause" d="M5 3h3.5v14H5zM11.5 3H15v14h-3.5z"/><path class="i-play" d="M5 2.5 17 10 5 17.5z"/></svg></button>
+            <input class="scrub" id="scrub" type="range" min="1" max="{{ len .slides | default 1 }}" value="1" aria-label="Slide">
+            <span class="count" id="count">1 / {{ len .slides }}</span>
+          </div>
+          <div class="about">
+            <p id="desc">{{ .page.Description }}</p>
+            <a class="button" id="open" href="{{ .page.RelPermalink }}">Open this talk</a>
+            <span class="url" id="url">present.bynoor.io{{ .short }}</span>
           </div>
         </div>
-      </details>
+        {{- end }}
+      </div>
 
-      <ul class="talks">
-        {{- range (where .Site.Sections "Kind" "section").ByDate.Reverse -}}
-          {{- if .Title -}}
-            {{- $path := strings.TrimSuffix "/" .RelPermalink -}}
-        <li>
-          <a href="{{ .RelPermalink }}">
-            <span class="talk">
-              <span class="title">{{ .Title }}</span>
-              {{- with .Description }}<span class="desc">{{ . }}</span>{{ end -}}
-              <span class="url">present.bynoor.io{{ $path }}</span>
-            </span>
-            {{- if gt .Date.Year 1 -}}
-            <time datetime="{{ .Date.Format "2006-01" }}">{{ .Date.Format "January 2006" }}</time>
-            {{- end -}}
-          </a>
-        </li>
-          {{- end -}}
-        {{- end -}}
-      </ul>
+      {{ partial "home-audience.html" . }}
+    </div>
+
+    <main>
+      {{- with index $talks 0 }}
+      {{- $t := . }}
+      {{- if .slides }}
+      <section class="table" aria-labelledby="every">
+        <div class="wrap">
+          <div class="table-head">
+            <h2 id="every">All {{ len .slides }} slides from the latest talk</h2>
+            <p>Pick any slide to open the talk right there.</p>
+          </div>
+          <ul class="tiles">
+            {{- range $n, $s := .slides }}
+            {{- with resources.Get (printf "%s/%s" $t.dir $s.file) }}
+            {{- $small := .Resize "400x webp q78" }}
+            <li><a href="{{ $t.page.RelPermalink }}{{ $s.hash }}"{{ if $n }} tabindex="-1"{{ end }}><img src="{{ $small.RelPermalink }}" width="400" height="225" loading="lazy" decoding="async" alt="Slide {{ add $n 1 }}: {{ $s.title }}"></a></li>
+            {{- end }}
+            {{- end }}
+          </ul>
+        </div>
+      </section>
+      {{- end }}
+      {{- end }}
+
+      <section class="guide wrap" aria-labelledby="guide">
+        <div>
+          <h2 id="guide">Reading a talk yourself?</h2>
+          <p class="on-desktop">Click, or press Space, and it plays just like it did in the room.</p>
+          <p class="on-phone">Talks are made to fit your phone. The live slide is on top, and the notes are below it.</p>
+        </div>
+        <ul class="keys on-desktop">
+          <li><span class="combo"><kbd>Space</kbd></span>Next step</li>
+          <li><span class="combo"><kbd>Shift</kbd><kbd>Space</kbd></span>Step back</li>
+          <li><span class="combo"><kbd>→</kbd></span>Next section</li>
+          <li><span class="combo"><kbd>↓</kbd></span>Down in this section</li>
+          <li><span class="combo"><kbd>Esc</kbd></span>See every slide</li>
+          <li><span class="combo"><kbd>F</kbd></span>Fullscreen</li>
+          <li><span class="combo"><kbd>S</kbd></span>Speaker notes</li>
+          <li><span class="combo"><kbd>?</kbd></span>Every shortcut</li>
+        </ul>
+        <dl class="gestures on-phone">
+          <div><dt>Swipe</dt><dd>Go through the slides in order</dd></div>
+          <div><dt>Read or Notes</dt><dd>Switch between slide text and speaker notes</dd></div>
+          <div><dt>Bottom bar</dt><dd>Drag it to jump, or open the chapter map</dd></div>
+          <div><dt>Rotate</dt><dd>Turn sideways for a full-screen slide</dd></div>
+        </dl>
+      </section>
     </main>
-    <script>
-      (function () {
-        var details = document.querySelector(".guide");
-        var summary = details && details.querySelector("summary");
-        var panel = details && details.querySelector(".guide-panel");
-        if (!details || !summary || !panel) return;
 
-        var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        var closing = false;
-
-        details.classList.add("guide-ready");
-
-        function onHeightEnd(fn) {
-          function done(event) {
-            if (event.target !== panel || event.propertyName !== "height") return;
-            panel.removeEventListener("transitionend", done);
-            fn();
-          }
-          panel.addEventListener("transitionend", done);
-        }
-
-        function open() {
-          closing = false;
-          details.classList.add("is-open");
-          details.open = true;
-          var from = panel.getBoundingClientRect().height;
-          var to = panel.scrollHeight;
-          panel.style.height = from + "px";
-          panel.style.opacity = from > 2 ? "1" : "0";
-          panel.offsetHeight;
-          panel.style.height = to + "px";
-          panel.style.opacity = "1";
-          onHeightEnd(function () {
-            if (!closing) panel.style.height = "auto";
-          });
-        }
-
-        function close() {
-          closing = true;
-          details.classList.remove("is-open");
-          var from = panel.getBoundingClientRect().height;
-          panel.style.height = from + "px";
-          panel.style.opacity = "1";
-          panel.offsetHeight;
-          panel.style.height = "0px";
-          panel.style.opacity = "0";
-          onHeightEnd(function () {
-            if (!closing) return;
-            details.open = false;
-            closing = false;
-            panel.style.height = "";
-            panel.style.opacity = "";
-          });
-        }
-
-        summary.addEventListener("click", function (event) {
-          event.preventDefault();
-          if (reduce) {
-            details.open = !details.open;
-            details.classList.toggle("is-open", details.open);
-            return;
-          }
-          if (details.open && !closing) close();
-          else open();
-        });
-      })();
-    </script>
+    <footer class="invite">
+      <div class="wrap">
+        <div class="invite-text">
+          <h2>Want this in your room?</h2>
+          <p>Talks and hands-on workshops, in English or Arabic.</p>
+          <a class="button" href="https://bynoor.io/connect/">Connect with Noor</a>
+        </div>
+        {{- with resources.Get "images/noor.png" }}
+        {{- $img := .Resize "460x webp" }}
+        <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="Mohammad Noor AbuKhleif, smiling, arms folded on a table" loading="lazy">
+        {{- end }}
+      </div>
+    </footer>
+    <script type="application/json" id="slides">{{ $data | jsonify | safeJS }}</script>
     {{ partial "remote" . }}
   </body>
 </html>
