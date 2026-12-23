@@ -210,18 +210,18 @@ weight = 4
 
 {{< slide >}}
 
-<div class="stage s1 ai-7" data-play="1000 2200 3400 4600 5800 7000" data-step-fragments>
+<div class="stage s1 ai-7" data-play="1000 2200 3400 4600 5800 7000 9400">
   <h2 class="t-big"><span class="line"><span>All five, <span class="mark" style="--md:0.55s;">one pull request.</span></span></span></h2>
   {{< ai-belt >}}
   <span class="ai-say is-you ai-merge" aria-hidden="true">Merge?<br>I decide.</span>
-  <div class="ai-under fragment" data-fragment-index="1" data-step="7"><p><b>You can only decide if you own these:</b> <span>Git &amp; GitHub</span> <span>APIs</span> <span>One language + SQL</span></p></div>
+  <div class="ai-under" data-on="7"><p><b>You can only decide if you own these:</b> <span>Git &amp; GitHub</span> <span>APIs</span> <span>One language + SQL</span></p></div>
 </div>
 
 {{% note %}}
-**0:20 · The big picture · one click (Space or ↓).** The ticket rides through all five by itself:
+**0:20 · The big picture.** Plays by itself. The ticket rides through all five:
 - **LLM, the brain:** reads the ticket. **MCP, the plug:** gets the real data. **Skills, the playbook:** follows your rules. **Agent, the loop:** tries until the tests pass. **Autonomous, the night shift:** does it while you sleep, and opens PR #12.
 - It stops in front of **you**. Ask: "And who says yes?"
-- Click: you can only answer if you own the three basics. That is why they came first. ↓
+- Two seconds later the answer comes in: you can only decide if you own the three basics. That is why they came first. ↓
 {{% /note %}}
 
 ---
