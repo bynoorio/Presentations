@@ -1,0 +1,11 @@
+{{- /* The slide that stays up while we do the step live. One line per span, so it can appear line by line
+       and still copy as text. No blank lines in the output: they would end the HTML block in Markdown. */ -}}
+{{- $lines := split (trim .Inner "\n") "\n" -}}
+<div class="stage s1 fw fw-live" data-play="{{ add 900 (mul 110 (len $lines)) }}">
+<div class="fw-live-top in"><b class="fw-rec"><i></i>Live</b><span>{{ .Get "do" | safeHTML }}</span></div>
+<h2 class="t-mid fw-live-h"><span class="line"><span class="d1">{{ .Get "title" | safeHTML }}</span></span></h2>
+<div class="fw-live-b"><div class="fw-code in d2"><div class="fw-code-top"><i></i><i></i><i></i><b>{{ .Get "file" }}</b></div><pre class="{{ .Get "size" }}">
+{{- range $i, $l := $lines }}<span class="fw-ln" style="--i:{{ $i }};">{{ $l | safeHTML }}&#10;</span>{{ end -}}
+</pre></div>
+{{ with .Get "commit" }}<div class="fw-commit" data-on="1"><i></i><code>git commit -m "{{ . }}"</code></div>{{ end }}</div>
+</div>

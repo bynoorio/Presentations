@@ -1,0 +1,1 @@
+{{- range seq 0 11 }}<path d="M0-330V{{ if eq (mod . 3) 0 }}-282{{ else }}-304{{ end }}" transform="rotate({{ mul . 30 }})"/>{{ end -}}

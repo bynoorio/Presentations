@@ -1,0 +1,7 @@
+{{- /* A character on the floor. kind: bot, you, mom, omar, boss, sami, lina. x = center, s = scale. */ -}}
+{{- $k := .Get "kind" -}}{{- $x := .Get "x" -}}{{- $s := float (.Get "s" | default "1") -}}
+{{- if eq $k "bot" -}}
+<svg class="fw-who is-bot {{ .Get "class" }}" viewBox="-110 -205 220 205" style="left:{{ $x }}px;width:{{ mul 220 $s }}px;height:{{ mul 205 $s }}px;" aria-hidden="true"{{ with .Get "on" }} {{ printf "data-on=%q" . | safeHTMLAttr }}{{ end }}><g class="fw-body">{{ partial "learn-right/robot-body.html" . }}</g></svg>
+{{- else -}}
+<svg class="fw-who is-{{ $k }} {{ .Get "class" }}" viewBox="-50 -142 100 142" style="left:{{ $x }}px;width:{{ mul 100 $s }}px;height:{{ mul 142 $s }}px;" aria-hidden="true"{{ with .Get "on" }} {{ printf "data-on=%q" . | safeHTMLAttr }}{{ end }}><g class="fw-body">{{ partial "first-website/person.html" $k }}</g></svg>
+{{- end -}}
