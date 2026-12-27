@@ -18,6 +18,7 @@ isHTML = true
 
 [params]
 remote_relay = "wss://slide-remote.abukhleif94.workers.dev"
+show_notes = false
 
 [params.reveal_hugo]
 theme = "white"

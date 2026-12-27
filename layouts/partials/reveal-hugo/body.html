@@ -28,7 +28,9 @@
         <h3>In the room</h3>
         <ul>
           <li><kbd>F</kbd><span>Fullscreen.</span></li>
+          {{- if site.Params.show_notes }}
           <li><kbd>S</kbd><span>Speaker notes, in another window.</span></li>
+          {{- end }}
           <li><kbd>B</kbd><kbd>.</kbd><span>Blank the screen. Press again to come back.</span></li>
           <li><kbd>Esc</kbd><kbd>O</kbd><span>See every slide. Esc again to return.</span></li>
           <li><kbd>G</kbd><span>Jump to a slide number.</span></li>
