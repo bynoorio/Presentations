@@ -1,0 +1,10 @@
+{{- /* The cast. kind: you (cap), mom, omar, boss, sami, lina. Same stick body as the learn-right student. */ -}}
+{{- $k := . -}}
+<path class="st-limb" d="M0-84V-42M0-42L-16-4M0-42L16-4"/><path class="st-limb st-arms" d="M0-76L-24-52M0-76L24-52"/><path class="st-limb st-cheer" d="M0-76L-26-104M0-76L26-104"/>
+{{- if eq $k "sami" }}<path class="fw-hood" d="M-27-86Q-34-136 0-138Q34-136 27-86Q14-72 0-72Q-14-72-27-86Z"/><circle class="st-head" cx="0" cy="-103" r="16"/><path class="fw-shade" d="M-15-108H15V-101Q8-96 2-102H-2Q-8-96-15-101Z"/>
+{{- else }}<circle class="st-head" cx="0" cy="-103" r="17"/>{{ end -}}
+{{- if eq $k "you" }}<path class="st-cap" d="M-28-120L0-131L28-120L0-109Z"/><path class="st-tassel" d="M20-120V-102"/>{{ end -}}
+{{- if eq $k "mom" }}<path class="fw-hair" d="M-20-98Q-24-126 0-126Q24-126 20-98Q14-112 0-112Q-14-112-20-98Z"/><circle class="fw-hair" cx="0" cy="-130" r="9"/>{{ end -}}
+{{- if eq $k "lina" }}<path class="fw-hair" d="M-21-82Q-26-126 0-126Q26-126 21-82L14-84Q18-112 0-112Q-18-112-14-84Z"/>{{ end -}}
+{{- if eq $k "omar" }}<path class="fw-hair" d="M-18-106Q-20-126 0-126Q20-126 18-106Q8-114-18-106Z"/>{{ end -}}
+{{- if eq $k "boss" }}<path class="fw-tie" d="M-5-82H5L3-76L7-56L0-48L-7-56L-3-76Z"/><rect class="fw-bag" x="14" y="-52" width="28" height="20" rx="3"/>{{ end -}}

@@ -1,0 +1,7 @@
+{{- /* The live site. Its address is demo_url in content/first-website/_index.md. part: qr or text. */ -}}
+{{- $url := (site.GetPage "/first-website").Params.demo_url -}}
+{{- if eq (.Get "part") "qr" -}}
+{{- with images.QR $url (dict "level" "high" "scale" 12 "targetDir" "images/qr") -}}
+<img class="tk-qr" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="QR code for {{ $url }}" data-qr="12" data-qr-badge="">
+{{- end -}}
+{{- else -}}<a href="{{ $url }}">{{ strings.TrimSuffix "/" (strings.TrimPrefix "https://" $url) }}</a>{{- end -}}

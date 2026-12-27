@@ -12,6 +12,15 @@ One navy screen with every talk as a big title, newest first (`layouts/index.htm
 
 The list comes from the Hugo sections, so new talks show up on their own. Draft talks are skipped. A title is cut at its first colon.
 
+## first-website deck
+
+It shares learn-right's look: `layouts/partials/first-website/reveal-hugo/` loads `learn-right.css` and `learn-right.js`, then `first-website.css` for its own scenes. A change to those two learn-right files changes this deck too.
+
+- One story: Lina's card leaves a laptop and ends on every phone in the room. Scenes use the `fw-` shortcodes and partials. The floor is always at 900px.
+- `demo_url` in `content/first-website/_index.md` is the live site. The "Phones out. Again." slide shows it as text and QR.
+- The robot at the bottom lays a cable from a laptop to a phone. It arrives on the slide with `.fw-ship`.
+- `fw-live` slides hold the exact text to type in class. The step 3 SQL has `GRANT ALL` on purpose. Step 4 is about that mistake, so do not fix it.
+
 ## Phone remote
 
 The iPhone can control the slides on the Mac. Both devices only need internet. They do not need the same Wi-Fi.
@@ -19,7 +28,7 @@ The iPhone can control the slides on the Mac. Both devices only need internet. T
 - Mac: `present.bynoor.io/?deck=KEY`
 - iPhone: `present.bynoor.io/?remote=KEY`
 
-The phone lists every talk, opens the one you pick on both devices, and shows a live slide preview, speaker notes, and a timer. The timer starts on the first Next or Back in a talk. Tap it to pause, hold to reset. A badge on the Next button says what Next will do. The key is not in this repo. It lives as a Cloudflare secret.
+The phone lists every talk, opens the one you pick on both devices, and shows a live slide preview, a timer, and speaker notes when enabled. Speaker notes are hidden from builds by default (`show_notes = false` in `config.toml`); set `show_notes = true` to restore them in the slides, shortcut list, mobile reader, and phone remote. The timer starts on the first Next or Back in a talk. Tap it to pause, hold to reset. A badge on the Next button says what Next will do. The key is not in this repo. It lives as a Cloudflare secret.
 
 ### How it works
 

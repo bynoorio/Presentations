@@ -1,0 +1,11 @@
+{{- /* The prompt slot machine. Every reel is one long strip. The scene moves it to stop 1, 2, then 3. */ -}}
+{{- $pool := slice "bug" "404" "ok" "sad" "q" "fire" -}}
+{{- $stops := slice (slice "bug" "404" "sad") (slice "ok" "ok" "bug") (slice "fire" "fire" "fire") -}}
+<div class="fw-slot" aria-hidden="true"><div class="fw-slot-head"><span class="fw-ant"></span><i></i><i></i><span class="fw-mouth"></span></div><div class="fw-reels">
+{{- range $r := seq 0 2 }}<div class="fw-reel" style="--r:{{ $r }};"><div class="fw-rstrip">
+{{- range $n := seq 0 24 }}{{ $sym := index $pool (mod (add (mul $n 5) (mul $r 2) $n) 6) }}
+{{- if eq $n 0 }}{{ $sym = "q" }}{{ else if eq $n 8 }}{{ $sym = index (index $stops 0) $r }}{{ else if eq $n 16 }}{{ $sym = index (index $stops 1) $r }}{{ else if eq $n 24 }}{{ $sym = index (index $stops 2) $r }}{{ end -}}
+<span class="is-{{ $sym }}">{{ if eq $sym "404" }}404{{ else if eq $sym "sad" }}:({{ else if eq $sym "q" }}?{{ else if eq $sym "ok" }}<svg viewBox="-32 -32 64 64"><path class="fw-tick" d="M-20 2L-6 16L20-14"/></svg>{{ else if eq $sym "bug" }}<svg viewBox="-32 -32 64 64"><path class="fw-legs" d="M-12-6L-26-16M-14 2H-29M-12 10L-24 21M12-6L26-16M14 2H29M12 10L24 21"/><ellipse class="fw-bug" rx="14" ry="18" cy="4"/><circle class="fw-bug" cy="-15" r="8"/></svg>{{ else }}<svg viewBox="-32 -32 64 64"><path class="fw-fire" d="M0-28C4-12 20-6 20 10A20 20 0 0 1-20 10C-20 0-12-4-10-14C-4-8-2-16 0-28Z"/><path class="fw-hot" d="M1-4C3 4 10 6 10 14A10 10 0 0 1-10 14C-10 8-2 6 1-4Z"/></svg>{{ end }}</span>
+{{- end }}</div></div>{{ end -}}
+</div><div class="fw-led"><span class="is-0">Insert prompt</span><span class="is-1">Still broken</span><span class="is-2">So close</span><span class="is-3">Jackpot. New bugs.</span></div><div class="fw-tray"></div><div class="fw-lever"><i></i></div></div>
+{{- "" -}}
