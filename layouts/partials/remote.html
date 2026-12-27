@@ -38,12 +38,17 @@
   .rm-status.err::before { color: #ef4444; }
   .rm-timer { border: 0; background: #16203a; color: #e6ebf5; border-radius: 999px; padding: 4px 12px; font: inherit; }
   .rm-timer.run { background: #1e3a8a; }
+{{- if site.Params.show_notes }}
   .rm-notes { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 12px 14px; border-radius: 16px; background: #111a2e; font-size: 17px; -webkit-user-select: text; user-select: text; }
   .rm-notes:empty::before { content: "No notes on this slide."; color: #5b6784; }
   .rm-notes ul { margin: 6px 0; padding-left: 20px; }
   .rm-notes p { margin: 6px 0; }
+{{- end }}
   .rm-panel button { -webkit-appearance: none; appearance: none; }
   .rm-nav { display: grid; grid-template-columns: 1fr 2fr; gap: 10px; height: 18vh; min-height: 96px; }
+{{- if not site.Params.show_notes }}
+  .rm-nav { flex: 1; height: auto; }
+{{- end }}
   .rm-nav button, .rm-row button, .rm-talk { border: 0; border-radius: 20px; background: #16203a; color: #e6ebf5; font: 600 20px -apple-system, system-ui, sans-serif; transition: transform .08s ease; }
   .rm-nav button:active, .rm-row button:active, .rm-talk:active { transform: scale(.97); }
   .rm-nav .rm-next { background: #3b82f6; font-size: 26px; }
@@ -331,7 +336,9 @@
       panel.innerHTML = bar +
         '<div class="rm-row"><button data-path="/" type="button">Talks</button><button data-a="first" type="button">Start</button><button data-a="overview" type="button">Overview</button><button data-a="black" type="button">Black</button></div>' +
         '<div class="rm-row rm-sections"><button data-a="left" type="button">« Section</button><button data-a="right" type="button">Section »</button></div>' +
+        {{- if site.Params.show_notes }}
         '<div class="rm-notes"></div>' +
+        {{- end }}
         '<div class="rm-nav"><button data-a="prev" type="button">‹ Back</button><button class="rm-next" data-a="next" type="button">Next ›<span class="rm-badge"></span></button></div>';
       var swipe = document.createElement("div");
       swipe.className = "rm-swipe";
@@ -383,8 +390,10 @@
     function follow() {
       if (followPage() || HOME || !last || typeof last.h !== "number" || !Reveal.isReady()) return;
       Reveal.slide(last.h, last.v, last.f);
-      notesEl.innerHTML = Reveal.getSlideNotes() || "";
-      notesEl.scrollTop = 0;
+      if (notesEl) {
+        notesEl.innerHTML = Reveal.getSlideNotes() || "";
+        notesEl.scrollTop = 0;
+      }
       countEl.textContent = last.n + " / " + last.total;
       blackBtn.classList.toggle("on", !!last.paused);
       overviewBtn.classList.toggle("on", !!last.overview);

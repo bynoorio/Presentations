@@ -1,0 +1,4 @@
+{{- $_hugo_config := `{ "version": 1 }` -}}
+{{- if site.Params.show_notes -}}
+<aside class="notes">{{ .Inner }}</aside>
+{{- end -}}
