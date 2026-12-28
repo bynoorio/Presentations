@@ -36,7 +36,7 @@ weight = 8
   <p class="t-lead fw-swap-p in d3">Your course has three.<br>Today we swap two.</p>
   <div class="fw-tower in d2">
     <div class="fw-lv"><em>Page</em><span><b>HTML · CSS · JS</b></span></div>
-    <div class="fw-lv is-1"><em>Server</em><span><b>PHP</b><b>Supabase</b></span></div>
+    <div class="fw-lv is-1"><em>Server</em><span><b>PHP</b><b>Supabase API</b></span></div>
     <div class="fw-lv is-2"><em>Database</em><span><b>MySQL</b><b>PostgreSQL</b></span></div>
   </div>
   <p class="fw-swap-end" data-on="3">Your SQL <span class="s1-key">still works.</span></p>
@@ -44,8 +44,8 @@ weight = 8
 
 {{% note %}}
 **0:48 · The stack (1 min, plays itself).**
-- Your course: PHP and MySQL. Today two boxes flip: Supabase and PostgreSQL. In your course you write the API yourself, in PHP. Supabase gives you one for every table: the waiter comes with the kitchen. The SQL is almost the same SQL.
-- If someone asks "GitHub Pages has no server, so where is the backend?": "Right. GitHub Pages only gives out our files. The page then calls the Supabase API from the browser, and Supabase keeps the data."
+- Your course: PHP and MySQL. Today two boxes flip: Supabase and PostgreSQL. In your course you write the server yourself, in PHP. Today we write none: we only call the API that Supabase gives us for every table. The waiter comes with the kitchen. The SQL is almost the same SQL.
+- If someone asks "GitHub Pages has no server, so where is the backend?": "Right. GitHub Pages only gives out our files. The page then calls the Supabase API from the browser, and PostgreSQL keeps the data. The day you need your own logic, like payments or emails, you write a server."
 - Why these: free to start, nothing to install, and you can see every row on the projector.
 - "With AI, changing the names is cheap. Knowing what each box does is the part that is yours." ↓
 {{% /note %}}
@@ -117,7 +117,7 @@ Read <b>SPEC.md</b>. Use the <b>Supabase</b> connector, project partner-finder.
   </div>
   <span class="fw-floor" aria-hidden="true"></span>
   <div class="fw-box is-page" aria-hidden="true">Your page</div><div class="fw-box is-db" aria-hidden="true">Database</div>
-  <div class="fw-runner" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><em class="is-req">"Campus Eats"</em><em class="is-ok" data-on="2" data-off="3">201</em><em class="is-no" data-on="4" data-off="5">400</em><em class="is-no" data-on="6">404</em></div>
+  <div class="fw-runner" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><em class="is-req">"Campus Eats"</em><em class="is-ok" data-on="2" data-off="3">201</em><em class="is-no" data-on="4" data-off="5">400</em><em class="is-no" data-on="6">404</em><b>API</b></div>
 </div>
 
 {{% note %}}
