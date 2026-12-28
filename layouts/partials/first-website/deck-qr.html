@@ -1,0 +1,4 @@
+{{- /* The small QR that opens these slides. Level low keeps it at few, big squares, so it still scans when it is small. */ -}}
+{{- with images.QR "https://present.bynoor.io/first-website/" (dict "level" "low" "scale" 12 "targetDir" "images/qr") -}}
+<img class="fw-qr" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="QR code for these slides">
+{{- end -}}

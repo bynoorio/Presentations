@@ -1,5 +1,7 @@
 {{- /* The cable at the bottom of every slide, from your laptop to a phone. first-website.js lays it. */ -}}
 <svg class="fw-cable" viewBox="0 0 1320 84" aria-hidden="true"><g class="fw-cb-lap"><rect x="6" y="26" width="62" height="42" rx="6"/><path d="M0 74H74"/></g><path class="fw-cb-todo" d="M80 72H1262"/><path class="fw-cb-done" d="M80 72H1262"/><g class="fw-cb-phone"><rect x="1274" y="8" width="38" height="66" rx="8"/><path d="M1284 42L1291 49L1303 34"/></g><g class="fw-cb-bot"><g class="fw-cb-step">{{ partial "learn-right/robot-body.html" . }}</g></g></svg>
+{{- /* These slides, as a small QR above the address in the corner. */ -}}
+<div class="fw-corner">{{ partial "first-website/deck-qr.html" . }}</div>
 {{- /* learn-right.js runs the self-playing scenes (data-play), clicks, counters, and the QR codes. */ -}}
 {{- $engine := resources.Get "js/learn-right.js" | fingerprint -}}
 <script src="{{ $engine.RelPermalink }}" defer></script>

@@ -90,7 +90,7 @@ weight = 3
     <path class="fw-lp-back" pathLength="1" d="M1430 350V310Q1430 270 1390 270H290Q250 270 250 310V338"/><path class="fw-lp-tip" d="M224 318 250 346 276 318"/>
     <circle class="fw-lp-dot" r="17"/>
   </svg>
-  <p class="fw-lp-say" data-on="4">Not right? Go again.</p>
+  <p class="fw-lp-say" data-on="4">Not right? Fix it.</p><p class="fw-lp-say is-yes" data-on="4">Right? Next piece.</p>
   <span class="fw-floor" aria-hidden="true"></span>
   {{< fw-who kind="you" x="250" s="2.1" class="fw-dv-a" >}}{{< fw-who kind="bot" x="840" s="1.5" class="fw-dv-b" >}}{{< fw-who kind="you" x="1430" s="2.1" class="fw-dv-c" >}}
   <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="4">&nbsp;</span></span>
@@ -99,8 +99,8 @@ weight = 3
 {{% note %}}
 **0:09 · The one idea (1 min, plays itself, then 1 click).** If they remember one slide, it is this one.
 - "That was gambling. This is building. You decide. AI types. You check."
-- "And then we are done, right?" Wait for it. **Click:** the line becomes a loop. "Not right? Go again. You decide what to change, AI types it, you check again. You leave the loop when it is right, not when you are tired."
-- "The slot machine was a loop too. The difference: here, you know why you go again."
+- "And then we are done, right?" Wait for it. **Click:** the line becomes a loop. "Not right? Fix it. Right? Build the next piece. Both ways, you decide again."
+- "The slot machine was a loop too. The difference: here, you know why you go around."
 - "So let us build Lina's page this way." Every step today is one trip around this loop, or a few. ↓
 {{% /note %}}
 
