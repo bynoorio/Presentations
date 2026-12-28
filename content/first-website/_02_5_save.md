@@ -35,6 +35,7 @@ weight = 8
 **12:17 · Step 5, the first pain (1 min) · 4 clicks.** Do it live first if you can: post a project with the form, press refresh, watch it disappear.
 - Click 1: Study Buddy is posted by hand.
 - Click 2: refresh, and only Study Buddy is gone. The other four are written in `app.js`, so they come back.
+- "Is this a bug? No. Look at our plan: Not now: saving. We chose this, and now we feel it."
 - "Where did it go?!" It lived in the memory of one tab. A refresh wipes it, and so does closing the tab. Publishing the site again does not bring it back.
 - Someone will say: "Save it in the browser." Good answer, and it does survive a refresh. But only on that one laptop. Omar would never see it. It is the locked house again.
 - Click 3: a database comes up.
@@ -73,9 +74,10 @@ weight = 8
 
 {{< fw-live step="5" round="By hand." open="true" done="One table." sum="And you carried everything." title="First, by hand." do="Get the SQL. Carry it. Carry the reply back." >}}
 === ai
-Write the SQL for one table called <b>listings</b>:
-project, role_needed, idea, name, contact.
-Visitors cannot open it yet.
+It is time to save projects. Change that in <b>SPEC.md</b> first.
+Then write the Supabase SQL for one table called <b>listings</b>:
+id, project, role_needed, idea, name, contact, posted_at.
+Keep it private for now.
 
 <u>Do not run anything. I will paste it myself.</u>
 === click Supabase
@@ -90,7 +92,9 @@ I ran it. Supabase says: <em>(paste the reply)</em>
 - No connector yet, and do not mention it. Do it the slow way, and walk it slowly: copy the SQL from AI, change window, paste, Run, copy the reply, change window, paste.
 - `CREATE TABLE` is the one they know from class. Open the Table Editor: a real, empty table.
 - Then AI asks for more: the address, a key, the permissions. Do **not** bring them. Look at the room: "Again?" That is the pain, and the next slide names it.
-- Keep the line "Visitors cannot open it yet." It keeps the table closed until the next prompt.
+- The first line matters: our plan says "Not now: saving". Now is the time, so the plan changes first, and then the code.
+- `posted_at` puts the newest first. `id` lets you delete a row in the Table Editor later, if somebody posts something silly.
+- Keep the line "Keep it private for now." It keeps the table closed until the next prompt.
 - If your connector is already on, "Do not run anything" stops AI from using it. ↓
 {{% /note %}}
 
@@ -132,7 +136,7 @@ Use the <b>Supabase</b> connector, project partner-finder.
 1. Look at the table <b>listings</b>. I made it by hand.
     Visitors can read cards and post cards. Nothing else.
 2. Connect <b>app.js</b> to it. Move the 4 fake projects in, then delete the array.
-    Use supabase-js v2, plain script tags. Find the address and publishable key.
+    It must still open with a double click. Find the address and publishable key.
 3. Newest projects first. If it fails, show the error on the page.
 
 <u>Show me the SQL before you run it.</u>

@@ -16,7 +16,7 @@ weight = 10
 
 {{% note %}}
 **12:37 · The payoff (4 min).** Same words as the first slide. Same phones. Now something opens.
-- "Phones out. Again." Smile. Let them scan.
+- "Phones out. Again." Smile. Let them scan. "This page is public, so no phone numbers. Your first name and a university email are enough."
 - Switch to the live board on the projector and refresh every few seconds. Read project names out loud as they arrive, and ask: "Who does backend?" No project yet? Any idea counts.
 - Then, quietly: "Look at the bottom of the screen. That robot has been laying a cable since the first slide. It just arrived."
 - If someone posts something silly, delete the row in the Table Editor. ↓
