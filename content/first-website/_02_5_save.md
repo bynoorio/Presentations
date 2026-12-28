@@ -11,7 +11,7 @@ weight = 8
 {{< fw-chapter step="5" a="lina" say="Will it be here tomorrow?" b="bot" say2="Define tomorrow." goal="Make it remember." >}}
 
 {{% note %}}
-**0:47 · Title: Save (15 sec) · 2 clicks: the answer, then the word.**
+**12:17 · Title: Save (15 sec) · 2 clicks: the answer, then the word.**
 - "I posted my project. Will it be here tomorrow?" AI answers: "Define tomorrow." That is a bad sign. Do not explain it. Let the refresh do it. ↓
 {{% /note %}}
 
@@ -32,7 +32,7 @@ weight = 8
 </div>
 
 {{% note %}}
-**0:47 · Step 5, the first pain (1 min) · 4 clicks.** Do it live first if you can: post a project with the form, press refresh, watch it disappear.
+**12:17 · Step 5, the first pain (1 min) · 4 clicks.** Do it live first if you can: post a project with the form, press refresh, watch it disappear.
 - Click 1: Study Buddy is posted by hand.
 - Click 2: refresh, and only Study Buddy is gone. The other four are written in `app.js`, so they come back.
 - "Where did it go?!" It lived in the memory of one tab. A refresh wipes it, and so does closing the tab. Publishing the site again does not bring it back.
@@ -59,7 +59,7 @@ weight = 8
 </div>
 
 {{% note %}}
-**0:48 · The stack (1 min) · 3 clicks.**
+**12:18 · The stack (1 min) · 3 clicks.**
 - Your course: PHP and MySQL. Clicks 1 and 2: today two boxes flip, Supabase and PostgreSQL. In your course you write the server yourself, in PHP. Today we write none: we only call the API that Supabase gives us for every table. Click 3: the SQL is almost the same SQL.
 - If someone asks "GitHub Pages has no server, so where is the backend?": "Right. GitHub Pages only gives out our files. The page then calls the Supabase API from the browser, and PostgreSQL keeps the data. The day you need your own logic, like payments or emails, you write a server."
 - Why these: free to start, nothing to install, and you can see every row on the projector.
@@ -86,7 +86,7 @@ I ran it. Supabase says: <em>(paste the reply)</em>
 {{< /fw-live >}}
 
 {{% note %}}
-**0:49 · Step 5, live, by hand (3 min) · 1 click when you are back. Suggested tool: Claude, new session.**
+**12:19 · Step 5, live, by hand (3 min) · 1 click when you are back. Suggested tool: Claude, new session.**
 - No connector yet, and do not mention it. Do it the slow way, and walk it slowly: copy the SQL from AI, change window, paste, Run, copy the reply, change window, paste.
 - `CREATE TABLE` is the one they know from class. Open the Table Editor: a real, empty table.
 - Then AI asks for more: the address, a key, the permissions. Do **not** bring them. Look at the room: "Again?" That is the pain, and the next slide names it.
@@ -114,7 +114,7 @@ I ran it. Supabase says: <em>(paste the reply)</em>
 </div>
 
 {{% note %}}
-**0:52 · Connectors (1 min) · 2 clicks.** They just watched you do this.
+**12:22 · Connectors (1 min) · 2 clicks.** They just watched you do this.
 - "That was one table. Who carried the SQL there? Me. Who carried the reply back? Me. And it still wants more." Count your trips with the room.
 - Click 1: plug it in. Now the AI talks to Supabase directly. "Some tools say connector, some say MCP server. MCP is the plug they share."
 - Click 2: "It still asks. You still check. You just stopped carrying paper." ↓
@@ -139,7 +139,7 @@ Use the <b>Supabase</b> connector, project partner-finder.
 {{< /fw-live >}}
 
 {{% note %}}
-**0:53 · Step 5, live, plugged in (7 min) · 1 click when you are back. Suggested tool: Claude, same session.**
+**12:23 · Step 5, live, plugged in (7 min) · 1 click when you are back. Suggested tool: Claude, same session.**
 - "Same job. Now I stay in my chair."
 - Before class: create the Supabase project, add the connector, and log in. Use a practice project with nothing else in it. Each tool needs its own connector and its own login, so set up both and either one can save you.
 - Claude Code: `claude mcp add --transport http supabase https://mcp.supabase.com/mcp`, then `/mcp` to log in.
@@ -168,7 +168,7 @@ Use the <b>Supabase</b> connector, project partner-finder.
 </div>
 
 {{% note %}}
-**1:00 · Read the reply (2 min) · 3 clicks, one for each number.** Running late? Skip this one.
+**12:30 · Read the reply (2 min) · 3 clicks, one for each number.** Running late? Skip this one.
 - "Remember this robot? It is the API from step 1, at work." The page sends a request, and the API always answers with a number. Most people never look.
 - 201: saved. 400: you sent something wrong. 404: that table does not exist, usually a typo.
 - Live: open Network, post a card, click the request.

@@ -1,0 +1,3 @@
+{{- /* The big clock on a slide. first-website.js turns the hands (--h, --m) and swaps it for the small one in the corner. */ -}}
+<svg class="fw-clock {{ .Get "class" }}" viewBox="-400 -400 800 800" aria-hidden="true"><circle class="fw-ck-face" r="372"/><circle class="fw-ck-arc" r="330" pathLength="100"/><g class="fw-ck-ticks">{{ partial "first-website/ticks.html" . }}</g><g class="fw-ck-hour"><path d="M0 24V-190"/></g><g class="fw-ck-min"><path d="M0 36V-286"/></g><circle class="fw-ck-pin" r="24"/></svg>
+{{- "" -}}

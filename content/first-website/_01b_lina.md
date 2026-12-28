@@ -32,7 +32,7 @@ weight = 3
 </div>
 
 {{% note %}}
-**0:06 · The problem (1 min) · 2 clicks.**
+**11:36 · The problem (1 min) · 2 clicks.**
 - Everybody here is in this group. Lina's project, Campus Eats, needs a backend person. She asks. Click 1: the flood starts, and her message is gone. Read a few out loud.
 - Click 2: "Nobody saw it." "Omar does backend. Omar is in this group. Omar wrote +1." They never find each other. Keep that open. We answer it at the end.
 - "That is a real problem. It is small, it is yours, and it fits on one page. That is what a first project should look like." ↓
@@ -53,7 +53,7 @@ weight = 3
 </div>
 
 {{% note %}}
-**0:07 · The project (1 min) · 1 click.**
+**11:37 · The project (1 min) · 1 click.**
 - "One page. Every card is a project: its name, and the role it needs. You post yours, and nobody can bury it under plus ones." Click: Lina says it herself.
 - "I build it here, live. You are the team: you answer AI's questions, you vote on the design, you catch the mistakes. Before one o'clock, you post your own project from your phone."
 - "Laptops can stay closed. Just watch and decide with me. You can build yours tonight." ↓
@@ -75,7 +75,7 @@ weight = 3
 </div>
 
 {{% note %}}
-**0:08 · The slot machine (1 min) · 4 clicks.** Every click pulls the lever.
+**11:38 · The slot machine (1 min) · 4 clicks.** Every click pulls the lever.
 - "We know what to build. So how? Easy. Just ask AI. Right?"
 - "Build it for me." Broken. "Fix it." So close! "Please." Jackpot: three new bugs. Let the wheels stop before you click again.
 - Click 4: "That is not building. That is gambling." Lina still has no partner.
@@ -101,7 +101,7 @@ weight = 3
 </div>
 
 {{% note %}}
-**0:09 · The one idea (1 min) · 3 clicks.** If they remember one slide, it is this one.
+**11:39 · The one idea (1 min) · 3 clicks.** If they remember one slide, it is this one.
 - "That was gambling. This is building. You decide." Click: "AI types." Click: "You check."
 - "And then we are done, right?" Wait for it. Click 3: the line becomes a loop. "Not right? Fix it. Right? Build the next piece. Both ways, you decide again."
 - "The slot machine was a loop too. The difference: here, you know why you go around."
@@ -128,7 +128,7 @@ weight = 3
 </div>
 
 {{% note %}}
-**0:10 · The map (1 min) · 5 clicks, one for each step.**
+**11:40 · The map (1 min) · 5 clicks, one for each step.**
 - "Building, in six steps." Follow one card: Campus Eats, needs backend. It starts as an empty folder and ends on every phone. Six steps, and one Git commit at the end of each.
 - The rhythm is always the same: something hurts, we pick up the tool that fixes it, then we do it live. No tool before the pain.
 - The card stays in the corner of every live slide, so you always know where we are.

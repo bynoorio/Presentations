@@ -22,7 +22,7 @@ weight = 11
 </div>
 
 {{% note %}}
-**1:15 to 1:30 · The ending, then Q&A · 1 click.**
+**12:45 to 1:00 · The ending, then Q&A · 1 click.**
 - "Questions?" Wait one beat.
 - Click: "Me first." The address bar opens and types `https://` and stops. Read it slowly: "What will you put here?"
 - Three seconds of silence. Then smile: "OK. Now you can ask."

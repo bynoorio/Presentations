@@ -11,7 +11,7 @@ weight = 5
 {{< fw-chapter step="2" a="lina" say="Can AI build it now?" b="bot" say2="Yes! All of it!" goal="Decide before it types." >}}
 
 {{% note %}}
-**0:19 · Title: Plan (15 sec) · 2 clicks: the answer, then the word.**
+**11:49 · Title: Plan (15 sec) · 2 clicks: the answer, then the word.**
 - Everybody wants to skip to this moment. "Can AI build it now?" And AI always says yes.
 - "Too fast. You decide first. That is the plan." ↓
 {{% /note %}}
@@ -41,7 +41,7 @@ weight = 5
 </div>
 
 {{% note %}}
-**0:19 · AI in your project (1 min) · 4 clicks.**
+**11:49 · AI in your project (1 min) · 4 clicks.**
 - The pain first: "Our folder is on the laptop. AI is in a chat tab, behind glass. You copy code out, you paste errors in."
 - Click 1: the glass breaks. "We have a way back now, so it is safe to let it in." In your project it sees the files and the terminal. And it asks before it acts.
 - Clicks 2, 3, 4: it asks, you say yes. "Can I blink?" is the laugh. The point: AI types, you check.
@@ -69,7 +69,7 @@ weight = 5
 </div>
 
 {{% note %}}
-**0:20 · Step 2, the pain (1 min) · 4 clicks.**
+**11:50 · Step 2, the pain (1 min) · 4 clicks.**
 - "Build Partner Finder." Click 1: and AI does. All of it. Login, payments, twelve languages, and a pizza menu.
 - Click 2: "I wanted one page." AI is not wrong here. You did not say what you wanted, so it guessed."
 - Click 3: one small page sweeps the pile away. "Plan before you prompt."
@@ -96,7 +96,7 @@ Help me write a short <b>SPEC.md</b> for a site called HTU Partner Finder.
 {{< /fw-live >}}
 
 {{% note %}}
-**0:21 · Step 2, live (4 min) · 1 click when you are back. Suggested tool: Antigravity.**
+**11:51 · Step 2, live (4 min) · 1 click when you are back. Suggested tool: Antigravity.**
 - Introduce the tool by using it, one sentence only: "This is Antigravity. It is an editor with AI inside, and it sees our folder." Then go on. The tool is not the topic.
 - Point at "Ask me 3 questions first". It changes everything: AI asks, you decide, and nothing gets built by accident.
 - One file comes out: `SPEC.md`. Open it. It is plain text, and anybody in the room can change a line.
