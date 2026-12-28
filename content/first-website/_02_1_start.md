@@ -5,6 +5,20 @@ weight = 4
 
 {{% section %}}
 
+{{< slide class="amber" >}}
+
+{{< fw-pips step="1" name="a few essentials" >}}
+{{< fw-chapter step="1" a="lina" say="Where do I start?" goal="A few essentials first." >}}
+
+{{% note %}}
+**0:11 · Title: Start (15 sec, plays itself).** Every step opens with a slide like this one: somebody has a problem, and the word answers it.
+- "Lina has an idea and an empty folder. Where does she start?"
+- The letters are empty boxes, like her card. They change in every step, together with the card.
+- "With a few essentials. Three words, and then we start." Do not list them yet. ↓
+{{% /note %}}
+
+---
+
 {{< slide class="navy" >}}
 
 {{< fw-pips step="1" name="a few essentials" >}}
@@ -23,12 +37,11 @@ weight = 4
 </div>
 
 {{% note %}}
-**0:11 · Step 1, the pain (1 min) · 1 click.**
-- "Step 1 is a few essentials. Three words, and then we start." Do not list them yet.
-- "You know enough to start." HTML, CSS, and JavaScript are the page. PHP and MySQL taught you what a server and a database do. In step 5 those two boxes get new names.
+**0:11 · Step 1, the pain (45 sec) · 1 click.**
+- "First, the good news. You know enough to start." HTML, CSS, and JavaScript are the page. PHP and MySQL taught you what a server and a database do. In step 5 those two boxes get new names.
 - Respect the course: "That is enough to build a real product. I mean it."
 - Click: "Then it is 2 AM. You change one line." The errors slam over the paper.
-- Do not explain. Let the next slide answer it. ↓
+- "So what do we all do, to feel safe?" Let somebody say it: we copy the folder. ↓
 {{% /note %}}
 
 ---
@@ -37,7 +50,7 @@ weight = 4
 
 {{< fw-pips step="1" name="a few essentials" part="1 of 3" >}}
 <div class="stage s1 d2-git" data-play="500" data-step-fragments>
-  <h2 class="t-big d2-ask"><span class="line"><span>Which one is the real one?</span></span></h2>
+  <h2 class="t-big d2-ask"><span class="line"><span>So you keep copies. Which is real?</span></span></h2>
   <div class="d2-mess" aria-hidden="true">
     <span class="d2-folder" style="--x:0px;--y:0px;--r:-3deg;--w:0s;"><svg viewBox="0 0 64 52"><path d="M4 10a4 4 0 0 1 4-4h16l5 6h27a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10Z" fill="#d9820f"/><path d="M4 18h56v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V18Z" fill="#f7941d"/></svg><b>final</b></span>
     <span class="d2-folder" style="--x:840px;--y:30px;--r:2deg;--w:0.7s;"><svg viewBox="0 0 64 52"><path d="M4 10a4 4 0 0 1 4-4h16l5 6h27a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10Z" fill="#d9820f"/><path d="M4 18h56v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V18Z" fill="#f7941d"/></svg><b>final 2</b></span>
@@ -74,9 +87,10 @@ weight = 4
 
 {{% note %}}
 **0:12 · Git (1 min) · 1 click.**
-- The folders multiply by themselves. Ask: "Who has this folder on their laptop right now?" Wait for the laugh.
+- The answer to 2 AM: a copy before every change. The folders multiply by themselves. Ask: "Who has this folder on their laptop right now?" Wait for the laugh.
 - Click: they collapse into one folder. v1, v2 works, then v3, a "small AI fix", breaks everything. The marker slides back to v2.
-- "Every step today ends with one save. If AI breaks something, we are one second away from working code." ↓
+- "Every step today ends with one save. If AI breaks something, we are one second away from working code."
+- Bridge: "Every version is safe now. In one folder. On one laptop." ↓
 {{% /note %}}
 
 ---
@@ -84,10 +98,11 @@ weight = 4
 {{< slide class="navy" >}}
 
 {{< fw-pips step="1" name="a few essentials" part="2 of 3" >}}
-<div class="stage s1 fw fw-hub" data-play="900 2600" data-step-fragments>
-  <h2 class="t-big fw-h2"><span class="line"><span>GitHub.</span></span></h2>
-  <p class="fw-hub-p in d2">Git is on your laptop.<br>GitHub is its home online.</p>
-  <p class="fw-hub-end" data-on="5">Your laptop can die.<br><span class="s1-key">Your code is fine.</span></p>
+<div class="stage s1 fw fw-hub" data-play="900 2700" data-step-fragments>
+  <h2 class="t-big fw-h2 fw-hub-q"><span class="line"><span>Every version.</span></span><span class="line"><span class="d1">On <span class="mark" style="--md:0.7s;">one laptop.</span></span></span></h2>
+  <p class="t-big fw-hub-h" data-on="3">GitHub.</p>
+  <p class="fw-hub-p" data-on="3">Git is on your laptop.<br>GitHub is its home online.</p>
+  <p class="fw-hub-end" data-on="6">Your laptop can die.<br><span class="s1-key">Your code is fine.</span></p>
   <span class="fw-floor" aria-hidden="true"></span>
   <svg class="fw-hub-lap" viewBox="0 0 460 300" aria-hidden="true"><g class="fw-hub-lapg"><rect class="is-frame" x="40" y="6" width="380" height="262" rx="20"/><rect class="is-screen" x="60" y="26" width="340" height="222" rx="8"/><path class="is-base" d="M12 286H448"/><text class="is-sad" x="230" y="172" text-anchor="middle">:(</text></g></svg>
   <svg class="fw-hub-cup" viewBox="0 0 200 180" aria-hidden="true"><path class="is-spill" d="M20 60C-20 90-10 150-14 210M44 66C30 110 36 160 26 220"/><g class="is-mug"><path class="is-ear" d="M146 60C190 56 190 122 142 116"/><path class="is-cup" d="M34 34H150L140 146Q138 156 128 156H56Q46 156 44 146Z"/><path class="is-top" d="M34 34H150"/></g></svg>
@@ -95,17 +110,19 @@ weight = 4
   <div class="fw-saves is-home" aria-hidden="true"><i style="--i:0;">v1</i><i style="--i:1;">v2</i><i style="--i:2;">v3</i></div>
   <div class="fw-saves is-away" aria-hidden="true"><i style="--i:0;">v1</i><i style="--i:1;">v2</i><i style="--i:2;">v3</i></div>
   {{< fw-who kind="you" x="840" s="1.7" >}}
-  <span class="fw-say is-you" style="left:840px;top:560px;" aria-hidden="true" data-on="2" data-off="3">git push</span>
-  <span class="fw-say is-you" style="left:840px;top:560px;" aria-hidden="true" data-on="3" data-off="4">My coffee!!</span>
-  <span class="fw-say is-you" style="left:840px;top:560px;" aria-hidden="true" data-on="4">New laptop. git clone</span>
-  <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="3" data-then="4:2200 5:3800">&nbsp;</span></span>
+  <span class="fw-say is-you" style="left:840px;top:560px;" aria-hidden="true" data-on="3" data-off="4">git push</span>
+  <span class="fw-say is-you" style="left:840px;top:560px;" aria-hidden="true" data-on="2" data-off="3">My coffee!!</span>
+  <span class="fw-say is-you" style="left:840px;top:560px;" aria-hidden="true" data-on="4" data-off="5">Again?!</span>
+  <span class="fw-say is-you" style="left:840px;top:560px;" aria-hidden="true" data-on="5">New laptop. git clone</span>
+  <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="3" data-then="4:2600 5:4600 6:6000">&nbsp;</span></span>
 </div>
 
 {{% note %}}
 **0:13 · GitHub (1 min) · 1 click.**
-- Three saves on the laptop. `git push`: now they are also on GitHub.
-- Click: coffee. The laptop is gone. Pause. Then a new laptop, `git clone`, and everything is back.
-- "Git is the time machine. GitHub is where you park it, so it does not live and die with one laptop." ↓
+- On its own: three saves on one laptop. Then coffee. The laptop is gone, and Git was inside it. Pause.
+- Click: rewind, and do it right. `git push`: now the saves are also on GitHub. The same coffee. A new laptop, `git clone`, and everything is back.
+- "Git is the time machine. GitHub is where you park it, so it does not live and die with one laptop."
+- Bridge: "So our code is safe. But GitHub keeps our code, not what people post on the page. Where does that go?" ↓
 {{% /note %}}
 
 ---
@@ -114,7 +131,7 @@ weight = 4
 
 {{< fw-pips step="1" name="a few essentials" part="3 of 3" >}}
 <div class="stage s1 fw fw-api" data-play="900 2400 3900" data-step-fragments>
-  <h2 class="t-big fw-h2 fw-api-q"><span class="line"><span>Your page is here.</span></span><span class="line"><span class="d1">The projects are <span class="mark" style="--md:0.7s;">there.</span></span></span></h2>
+  <h2 class="t-big fw-h2 fw-api-q"><span class="line"><span>Two people. Two laptops.</span></span><span class="line"><span class="d1">Where do the projects <span class="mark" style="--md:0.7s;">live?</span></span></span></h2>
   <p class="t-big fw-api-h" data-on="4">API.</p>
   <p class="fw-api-p" data-on="4">It takes your question to the server,<br>and brings back the answer.</p>
   <p class="fw-api-end" data-on="7">You ask.<br><span class="s1-key">It answers.</span></p>
@@ -127,11 +144,11 @@ weight = 4
 
 {{% note %}}
 **0:14 · API (1 min) · 1 click.** The third essential.
-- "Our page is in the browser. The projects will be on another computer. So who goes and gets them?" Let the robot make one trip: "Any projects?" "Campus Eats!" And the card shows up on the page.
+- The problem: "Lina posts on her laptop. Omar looks on his. So the projects cannot live on her laptop, or on his. They live on one computer that both can reach. But then somebody has to go and get them." Let the robot make one trip: "Any projects?" "Campus Eats!" And the card shows up on the page.
 - Click: now the real names. The page is the **client**. The other computer is the **server**, and the database lives behind it. The way to ask the server is the **API**. The second trip saves a project, the same way.
 - "The page never touches the database by itself. It always asks the API."
 - They use one every day: the weather app on their phone does not measure the weather. It asks a weather API.
-- "Git, GitHub, API. Those are the essentials. We use the first two right now, and the API when we save our projects." ↓
+- "Git, GitHub, API. Those are the essentials. We use the first two right now, and the API in step 5, when we save our projects. Enough words. Let us start." ↓
 {{% /note %}}
 
 ---
@@ -157,7 +174,8 @@ New repository: <b>partner-finder</b>. Public. Empty.
 **0:15 · Step 1, live (4 min) · 1 click when you are back.**
 - Say the colors once: "Black box: you type it in the terminal. White box: you ask AI. Outlined box: you click." It stays the same all day.
 - An empty folder, one line in a README, one commit, one push. Refresh the repo page on GitHub: there it is.
-- "We have no website yet, and we can already undo and share. That is the right order." →
+- "We have no website yet, and we can already undo and share. That is the right order."
+- Bridge: "The folder is ready. So can AI build it now?" →
 {{% /note %}}
 
 {{% /section %}}

@@ -126,7 +126,8 @@ weight = 3
 **0:10 · The map (1 min, plays itself).**
 - "Building, in six steps." Follow one card: Campus Eats, needs backend. It starts as an empty folder and ends on every phone. Six steps, and one Git commit at the end of each.
 - The rhythm is always the same: something hurts, we pick up the tool that fixes it, then we do it live. No tool before the pain.
-- The card stays in the corner of every live slide, so you always know where we are. →
+- The card stays in the corner of every live slide, so you always know where we are.
+- Bridge: "Six steps. So where does Lina start?" →
 {{% /note %}}
 
 {{% /section %}}

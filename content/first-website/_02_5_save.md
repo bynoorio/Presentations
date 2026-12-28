@@ -8,6 +8,18 @@ weight = 8
 {{< slide class="amber" >}}
 
 {{< fw-pips step="5" >}}
+{{< fw-chapter step="5" a="lina" say="Will it be here tomorrow?" b="bot" say2="Define tomorrow." goal="Make it remember." >}}
+
+{{% note %}}
+**0:47 · Title: Save (15 sec, plays itself).**
+- "I posted my project. Will it be here tomorrow?" AI answers: "Define tomorrow." That is a bad sign. Do not explain it. Let the refresh do it. ↓
+{{% /note %}}
+
+---
+
+{{< slide class="navy" >}}
+
+{{< fw-pips step="5" >}}
 <div class="stage s1 fw fw-refresh is-board" data-play="2000 3900 5000" data-step-fragments>
   <h2 class="t-big fw-h2"><span class="line"><span>Post it. Now</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">refresh.</span></span></span></h2>
   <p class="fw-rf-p" data-on="4">Browser: only you.<br>Database: everyone.</p>
@@ -25,7 +37,8 @@ weight = 8
 - "Where did it go?!" It lived in the memory of one tab. A refresh wipes it, and so does closing the tab. Publishing the site again does not bring it back.
 - Someone will say: "Save it in the browser." Good answer, and it does survive a refresh. But only on that one laptop. Omar would never see it. It is the locked house again.
 - Click: a database comes up. Refresh again. Study Buddy is back, and now it is there for everyone.
-- "That is the whole reason databases exist. Not for the exam." ↓
+- "That is the whole reason databases exist. Not for the exam."
+- Bridge: "So we need a server and a database. You already know both." ↓
 {{% /note %}}
 
 ---
@@ -47,7 +60,8 @@ weight = 8
 - Your course: PHP and MySQL. Today two boxes flip: Supabase and PostgreSQL. In your course you write the server yourself, in PHP. Today we write none: we only call the API that Supabase gives us for every table. The SQL is almost the same SQL.
 - If someone asks "GitHub Pages has no server, so where is the backend?": "Right. GitHub Pages only gives out our files. The page then calls the Supabase API from the browser, and PostgreSQL keeps the data. The day you need your own logic, like payments or emails, you write a server."
 - Why these: free to start, nothing to install, and you can see every row on the projector.
-- "With AI, changing the names is cheap. Knowing what each box does is the part that is yours." ↓
+- "With AI, changing the names is cheap. Knowing what each box does is the part that is yours."
+- Bridge: "New names, new app. So who carries everything between AI and Supabase?" ↓
 {{% /note %}}
 
 ---
@@ -126,7 +140,8 @@ Read <b>SPEC.md</b>. Use the <b>Supabase</b> connector, project partner-finder.
 - "Remember this robot? It is the API from step 1, at work." The page sends a request, and the API always answers with a number. Most people never look.
 - 201: saved. 400: you sent something wrong. 404: that table does not exist, usually a typo.
 - Live: open Network, post a card, click the request.
-- "Paste the number and the message into AI. Not 'it does not work'." →
+- "Paste the number and the message into AI. Not 'it does not work'."
+- Bridge: "It works, it looks good, and it remembers. On my laptop." →
 {{% /note %}}
 
 {{% /section %}}

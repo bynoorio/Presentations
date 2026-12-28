@@ -5,18 +5,32 @@ weight = 5
 
 {{% section %}}
 
+{{< slide class="amber" >}}
+
+{{< fw-pips step="2" >}}
+{{< fw-chapter step="2" a="lina" say="Can AI build it now?" b="bot" say2="Yes! All of it!" goal="Decide before it types." >}}
+
+{{% note %}}
+**0:19 · Title: Plan (15 sec, plays itself).**
+- Everybody wants to skip to this moment. "Can AI build it now?" And AI always says yes.
+- "Too fast. You decide first. That is the plan." ↓
+{{% /note %}}
+
+---
+
 {{< slide class="navy" >}}
 
 {{< fw-pips step="2" >}}
-<div class="stage s1 ai ai-4 fw-ide" data-play="300 1500 2600 4000 5000 6000 7000 8100 9400" data-step-fragments>
+<div class="stage s1 ai ai-4 fw-ide" data-play="600 3200 4300 5700 6700 7700 8700 9800 11100" data-step-fragments>
   <div class="ai-copy">
-    <h2 class="t-big is-long">Now let AI in.</h2>
-    <p class="ai-meta">Out of the chat tab.</p>
-    <p class="t-lead">It sees your real files. It edits them. It asks you first.</p>
+    <h2 class="t-big is-long fw-id-q">AI is stuck in a chat tab.</h2>
+    <h2 class="t-big is-long fw-id-a" data-on="2">So let it in.</h2>
+    <p class="t-lead" data-on="3">It sees your real files. It edits them. It asks you first.</p>
   </div>
   <div class="ai-scene" aria-hidden="true">
     {{< ai-room >}}
-    <span class="ai-say is-bot" style="left:290px;top:226px;" data-on="4" data-off="5">Can I edit app.js?</span>
+    <span class="ai-say is-bot" style="left:290px;top:226px;" data-on="1" data-off="2">I can’t see your files!</span>
+    <span class="ai-say is-bot" style="left:290px;top:226px;" data-on="4" data-off="5">Can I edit README.md?</span>
     <span class="ai-say is-you" style="left:30px;top:540px;" data-on="5" data-off="6">Yes.</span>
     <span class="ai-say is-bot" style="left:290px;top:226px;" data-on="6" data-off="7">Can I run git diff?</span>
     <span class="ai-say is-you" style="left:30px;top:540px;" data-on="7" data-off="8">Yes.</span>
@@ -26,11 +40,11 @@ weight = 5
 </div>
 
 {{% note %}}
-**0:19 · AI in your project (1 min, plays itself, about 9 seconds).**
-- "We have a folder and a way back. Now AI can come in and type."
-- The pain: in a chat tab, AI is behind glass. You copy code out, you paste errors in.
-- In your project it sees the files and the terminal. And it asks before it acts.
-- "Can I blink?" is the laugh. The point: AI types, you check. ↓
+**0:19 · AI in your project (1 min, plays itself, about 11 seconds).**
+- The pain first: "Our folder is on the laptop. AI is in a chat tab, behind glass. You copy code out, you paste errors in."
+- Then the glass breaks. "We have a way back now, so it is safe to let it in." In your project it sees the files and the terminal. And it asks before it acts.
+- "Can I blink?" is the laugh. The point: AI types, you check.
+- Bridge: "Now it can touch everything. So what happens if we just say: build it?" ↓
 {{% /note %}}
 
 ---
@@ -60,6 +74,37 @@ weight = 5
 
 ---
 
+{{< slide class="amber" >}}
+
+{{< fw-pips step="2" >}}
+<div class="stage s1 fw fw-hand" data-play="900 2500 3900 5500 6900">
+  <h2 class="t-big fw-h2"><span class="line"><span>The tool is</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">not the goal.</span></span></span></h2>
+  <p class="fw-ho-end" data-on="5">AI forgets.<br><span class="s1-key">Your folder does not.</span></p>
+  <span class="fw-floor" aria-hidden="true"></span>
+  {{< fw-who kind="you" x="230" s="1.9" >}}
+  <div class="fw-ho-bot is-a" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><b>Antigravity</b></div>
+  <div class="fw-ho-bot is-b" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><b>Claude</b></div>
+  <div class="fw-ho-spec" aria-hidden="true"><b>SPEC.md</b><i></i><i></i><i></i></div>
+  <div class="fw-ho-note" aria-hidden="true"><b>AGENTS.md</b><span>Read SPEC.md first.</span></div>
+  <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="1" data-off="2">Plan is done. Bye!</span>
+  <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="3" data-off="4">Hi! What is this?</span>
+  <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="4" data-off="5">Oh, a note for me.</span>
+  <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="5">Got it. What’s next?</span>
+</div>
+
+{{% note %}}
+**0:21 · The tool is not the goal (1 min, plays itself, about 8 seconds).**
+- Bridge from the plan: "Great, we have a plan. Then you close the chat."
+- "I use Antigravity and Claude today. I also open a new session for each step. On purpose."
+- The pain: a new session knows nothing. "Hi! What is this?"
+- "So the plan cannot live in the chat. It lives in the folder, next to the code." `AGENTS.md` is the note on the door: both tools open it on their own. It points to `SPEC.md`, the plan. Git shows what is done.
+- If someone asks: `AGENTS.md` is a known name that many AI tools look for. `SPEC.md` is just a name we chose, so the note has to point to it.
+- Before class: Claude Code reads `AGENTS.md` from version 2.1.277, and only if there is no `CLAUDE.md` in the project folder or in a folder above it. If there is one, add the line `@AGENTS.md` to it.
+- "So do not ask me which AI is the best. Ask if your plan is good enough for any of them. So let us write one." ↓
+{{% /note %}}
+
+---
+
 {{< slide class="navy" >}}
 
 {{< fw-live step="2" done="Planned." sum="SPEC.md is written. Any AI can follow it." title="Make it ask you first." do="Run the prompt. Answer it. Read the plan together." commit="Write the plan" >}}
@@ -79,40 +124,11 @@ Then add an <b>AGENTS.md</b> with two rules for any AI:
 {{< /fw-live >}}
 
 {{% note %}}
-**0:21 · Step 2, live (4 min) · 1 click when you are back. Suggested tool: Antigravity.**
+**0:22 · Step 2, live (4 min) · 1 click when you are back. Suggested tool: Antigravity.**
 - Point at "Ask me 3 questions first". It changes everything: AI asks, you decide, and nothing gets built by accident.
-- Two files come out. `SPEC.md` is the plan. `AGENTS.md` is a note for any AI that opens this folder. Do not explain more: the next slide does it.
-- Let the room answer AI's three questions. Read the plan out loud. Commit and push. ↓
-{{% /note %}}
-
----
-
-{{< slide class="amber" >}}
-
-{{< fw-pips step="2" >}}
-<div class="stage s1 fw fw-hand" data-play="900 2500 3900 5500 6900">
-  <h2 class="t-big fw-h2"><span class="line"><span>The tool is</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">not the goal.</span></span></span></h2>
-  <p class="fw-ho-end" data-on="5">AI forgets.<br><span class="s1-key">Your folder does not.</span></p>
-  <span class="fw-floor" aria-hidden="true"></span>
-  {{< fw-who kind="you" x="230" s="1.9" >}}
-  <div class="fw-ho-bot is-a" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><b>Antigravity</b></div>
-  <div class="fw-ho-bot is-b" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><b>Claude</b></div>
-  <div class="fw-ho-spec" aria-hidden="true"><b>SPEC.md</b><i></i><i></i><i></i></div>
-  <div class="fw-ho-note" aria-hidden="true"><b>AGENTS.md</b><span>Read SPEC.md first.</span></div>
-  <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="1" data-off="2">Plan is done. Bye!</span>
-  <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="3" data-off="4">Hi! What is this?</span>
-  <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="4" data-off="5">Oh, a note for me.</span>
-  <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="5">Got it. Step 3.</span>
-</div>
-
-{{% note %}}
-**0:25 · The tool is not the goal (1 min, plays itself, about 8 seconds).**
-- "I use Antigravity and Claude today. I also open a new session for each step. On purpose."
-- The pain: a new session knows nothing. "Hi! What is this?"
-- The fix is already in the folder. `AGENTS.md` is the note on the door: both tools open it on their own. It points to `SPEC.md`, the plan. Git shows what is done.
-- If someone asks: `AGENTS.md` is a known name that many AI tools look for. `SPEC.md` is just a name we chose, so the note has to point to it.
-- Before class: Claude Code reads `AGENTS.md` from version 2.1.277, and only if there is no `CLAUDE.md` in the project folder or in a folder above it. If there is one, add the line `@AGENTS.md` to it.
-- "So do not ask me which AI is the best. Ask if your plan is good enough for any of them." Now close this session, for real, in front of them. →
+- Two files come out. `SPEC.md` is the plan. `AGENTS.md` is the note on the door that they just saw.
+- Let the room answer AI's three questions. Read the plan out loud. Commit and push. Then close this session, for real, in front of them.
+- Bridge: "We have a plan, and nothing to click." →
 {{% /note %}}
 
 {{% /section %}}

@@ -5,6 +5,19 @@ weight = 6
 
 {{% section %}}
 
+{{< slide class="amber" >}}
+
+{{< fw-pips step="3" >}}
+{{< fw-chapter step="3" a="lina" say="I can’t click a plan." b="bot" say2="Ready when you are." goal="Make it work. Ugly is fine." >}}
+
+{{% note %}}
+**0:26 · Title: Build (15 sec, plays itself).**
+- "Nice plan. But nobody can click a plan."
+- The letters turn into plain gray buttons. "It will work, and it will be ugly. That is on purpose: one problem at a time." ↓
+{{% /note %}}
+
+---
+
 {{< fw-pips step="3" >}}
 <div class="stage s1 fw fw-three" data-play="900" data-step-fragments>
   <h2 class="t-big fw-h2"><span class="line"><span>Three files.</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">Three jobs.</span></span></span></h2>
@@ -30,6 +43,7 @@ weight = 6
 
 {{% note %}}
 **0:26 · Step 3, the idea (1 min) · 2 clicks.** Talk about each file before the next click.
+- "AI is about to write for us, and you have to check it. You cannot check what you cannot read. So, the plan says three files. Why three?"
 - On its own: `index.html`. The page stands up on its bones. Ugly, but every word is there. Its eyes are closed.
 - Click: `style.css`. Same words, now dressed: colors, shoes, a cap. It looks real, but it is still asleep. Press a button and nothing happens.
 - Click: `app.js`. It wakes up. The cursor presses the Design filter, and the page answers: "Found one!"
@@ -64,7 +78,8 @@ Then tell me what each file does, in one line each.
 - Keep the "no localStorage" rule. Without it, AI often saves in the browser by itself, and then nothing is lost in step 5.
 - Read `app.js` with the room. Pick one function and ask a student to explain it. That is the "you check" part.
 - Keep the `textContent` rule. A whole room will type into this form later. If nobody asks, do not stop on it.
-- Commit and push. →
+- Commit and push.
+- Bridge: "It works. Now let us show it to somebody honest. Like your mother." →
 {{% /note %}}
 
 {{% /section %}}
