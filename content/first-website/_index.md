@@ -34,7 +34,7 @@ draft = true
     <svg class="fw-strip-bot" viewBox="-110 -205 260 210"><g class="fw-body">{{< fw-robot >}}<g class="fw-parcel"><rect x="58" y="-92" width="84" height="62" rx="9"/><circle cx="78" cy="-72" r="8"/><path d="M94-74H128M72-50H124"/></g></g></svg>
     <b class="fw-strip-l is-a">my laptop</b><b class="fw-strip-l is-b">your phone</b>
   </div>
-  <div class="fw-cvp in d4"><div class="fw-cvp-in">{{< fw-qr >}}<b>Scan me.</b><span>All the slides</span></div><i aria-hidden="true"></i></div>
+  <div class="fw-cvp in d4"><div class="fw-cvp-in">{{< fw-qr >}}<b>It’s live.</b></div><i aria-hidden="true"></i></div>
   <div class="cover-foot in d6">
     <div><div class="cover-name">Mohammad Noor Abu Khlaif</div><div class="t-small">bynoor.io</div></div>
     <a class="cover-url" href="https://present.bynoor.io/first-website/">present.bynoor.io/first-website</a>
@@ -43,8 +43,7 @@ draft = true
 
 {{% note %}}
 **0:00 · Opening (30 sec).** Plays alone, in a loop, while people sit down.
-- The robot carries one card from my laptop to your phone. That is the whole session in one picture. The phone is real: its screen is the QR for these slides.
-- The slides are live at the address below, so nobody needs to copy prompts by hand.
+- The robot carries one card from my laptop to your phone. That is the whole session in one picture. The QR on the phone is real, but do not mention it. We say it on the last slide.
 - Do not introduce yourself yet. Go straight → to the phones.
 - Never point at the cable along the bottom of the screen. It pays off on the "Phones out. Again." slide.
 {{% /note %}}
