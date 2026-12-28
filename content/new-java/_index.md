@@ -18,7 +18,7 @@ topics = ["Modern Java", "Java 9 to 13", "JShell", "Java Platform Module System 
 
 # The New Java
 
-##### by: 'Mohammad Noor' AbuKhleif
+##### by: 'Mohammad Noor' Abu Khlaif
 
 ##### [bynoor.io](https://www.bynoor.io)
 ##### [linkedin.com/in/mohnoor94](https://www.linkedin.com/in/mohnoor94/)

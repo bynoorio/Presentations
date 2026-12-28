@@ -19,7 +19,7 @@ topics = ["Technical Interview Preparation", "Data Structures and Algorithms", "
 
 # Cracking the Tech Job Interview
 
-##### by: 'Mohammad Noor' AbuKhleif
+##### by: 'Mohammad Noor' Abu Khlaif
 
 ##### [bynoor.io](https://www.bynoor.io)
 ##### [linkedin.com/in/mohnoor94](https://www.linkedin.com/in/mohnoor94/)

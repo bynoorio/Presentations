@@ -26,7 +26,7 @@ draft = true
     <p class="t-lead in d4" style="margin-top:44px;max-width:none;"><span class="mark" style="--md:0.9s;">Try. Fail. Move on.</span> Then go deep.</p>
   </div>
   <div class="cover-foot in d5">
-    <div><div class="cover-name">Mohammad Noor AbuKhleif</div><div class="t-small">bynoor.io</div></div>
+    <div><div class="cover-name">Mohammad Noor Abu Khlaif</div><div class="t-small">bynoor.io</div></div>
     <a class="cover-url" href="https://present.bynoor.io/path/">present.bynoor.io/path</a>
   </div>
 </div>

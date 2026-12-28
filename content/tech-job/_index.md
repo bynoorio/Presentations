@@ -19,7 +19,7 @@ topics = ["Tech Job Market", "Frontend Engineering", "Backend Engineering", "Sof
 
 # Cracking the Tech Job Market
 
-##### by: 'Mohammad Noor' AbuKhleif
+##### by: 'Mohammad Noor' Abu Khlaif
 
 ##### [bynoor.io](https://www.bynoor.io)
 ##### [linkedin.com/in/mohnoor94](https://www.linkedin.com/in/mohnoor94/)
