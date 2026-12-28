@@ -11,12 +11,14 @@
 {{- $n := int (.Get "step") -}}
 {{- $names := slice "start" "plan" "build" "design" "save" "ship" -}}
 {{- $looks := slice "is-empty" "is-sketch" "is-raw" "is-pin" "is-pin is-row" "is-pin is-live" -}}
+{{- /* round: a step with two live parts names each one. open="true": the step is not finished yet, so the card and the count stay where they were. */ -}}
+{{- $ok := cond (eq (.Get "open") "true") (sub $n 1) $n -}}
 {{- $says := dict "terminal" "You type." "ai" "You ask." "click" "You click." -}}
 {{- $lines := split (trim .Inner "\n") "\n" -}}
 <div class="stage s1 fw fw-live" data-play="{{ add 2900 (mul 110 (len $lines)) }}" data-step-fragments>
 <div class="fw-live-top in"><b class="fw-rec"><i></i>Live</b><code class="fw-live-n">{{ $n }} · {{ index $names (sub $n 1) }}</code><span>{{ .Get "do" | safeHTML }}</span></div>
 <h2 class="t-mid fw-live-h"><span class="line"><span class="d1">{{ .Get "title" | safeHTML }}</span></span></h2>
-<div class="fw-trail in d1" aria-hidden="true">{{ partial "first-website/tile.html" (dict "project" "Campus Eats" "needs" "backend" "by" "Lina · Frontend" "class" (index $looks (sub $n 1))) }}</div>
+<div class="fw-trail in d1" aria-hidden="true">{{ partial "first-website/tile.html" (dict "project" "Campus Eats" "needs" "backend" "by" "Lina · Frontend" "class" (index $looks (sub $ok 1))) }}</div>
 <div class="fw-onair" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{ partial "learn-right/robot-body.html" . }}</g></svg><b>Demo time!</b></div>
 <div class="fw-live-b">
 {{- $i := 0 -}}
@@ -27,7 +29,7 @@
 </pre></div>
 {{- end }}
 {{ with .Get "commit" }}<div class="fw-commit" data-on="1"><b>Terminal</b><code>git add . &amp;&amp; git commit -m "{{ . }}" &amp;&amp; git push</code></div>{{ end }}</div>
-<div class="fw-door fw-go" aria-hidden="true"><svg class="fw-sk" viewBox="-130 -215 260 260"><g class="fw-sk-hop"><g class="fw-body">{{ partial "learn-right/robot-body.html" . }}</g></g><path class="fw-sk-deck" d="M-104 2Q-92 14-78 14H78Q92 14 104 2"/><g class="fw-sk-wh"><circle cx="-56" cy="28" r="13"/><path d="M-56 20V36M-64 28H-48"/></g><g class="fw-sk-wh"><circle cx="56" cy="28" r="13"/><path d="M56 20V36M48 28H64"/></g></svg><p><b>Demo time!</b><span>Step {{ $n }}, live.</span></p></div>
-<div class="fw-door fw-back" data-on="2"><svg class="fw-sk" viewBox="-130 -215 260 260"><g class="fw-sk-hop"><g class="fw-body">{{ partial "learn-right/robot-body.html" . }}</g></g><path class="fw-sk-deck" d="M-104 2Q-92 14-78 14H78Q92 14 104 2"/><g class="fw-sk-wh"><circle cx="-56" cy="28" r="13"/><path d="M-56 20V36M-64 28H-48"/></g><g class="fw-sk-wh"><circle cx="56" cy="28" r="13"/><path d="M56 20V36M48 28H64"/></g></svg><p><em>We’re back.</em><b>{{ .Get "done" }}</b><span>{{ .Get "sum" }}</span><i>{{ range $i, $x := $names }}<u{{ if lt $i $n }} class="is-done"{{ end }}></u>{{ end }}<small>{{ $n }} of 6</small></i></p></div>
+<div class="fw-door fw-go" aria-hidden="true"><svg class="fw-sk" viewBox="-130 -215 260 260"><g class="fw-sk-hop"><g class="fw-body">{{ partial "learn-right/robot-body.html" . }}</g></g><path class="fw-sk-deck" d="M-104 2Q-92 14-78 14H78Q92 14 104 2"/><g class="fw-sk-wh"><circle cx="-56" cy="28" r="13"/><path d="M-56 20V36M-64 28H-48"/></g><g class="fw-sk-wh"><circle cx="56" cy="28" r="13"/><path d="M56 20V36M48 28H64"/></g></svg><p><b>Demo time!</b><span>Step {{ $n }}, live.{{ with .Get "round" }} {{ . }}{{ end }}</span></p></div>
+<div class="fw-door fw-back" data-on="2"><svg class="fw-sk" viewBox="-130 -215 260 260"><g class="fw-sk-hop"><g class="fw-body">{{ partial "learn-right/robot-body.html" . }}</g></g><path class="fw-sk-deck" d="M-104 2Q-92 14-78 14H78Q92 14 104 2"/><g class="fw-sk-wh"><circle cx="-56" cy="28" r="13"/><path d="M-56 20V36M-64 28H-48"/></g><g class="fw-sk-wh"><circle cx="56" cy="28" r="13"/><path d="M56 20V36M48 28H64"/></g></svg><p><em>We’re back.</em><b>{{ .Get "done" }}</b><span>{{ .Get "sum" }}</span><i>{{ range $i, $x := $names }}<u{{ if lt $i $ok }} class="is-done"{{ end }}></u>{{ end }}<small>{{ if lt $ok $n }}Step {{ $n }}, not done yet{{ else }}{{ $n }} of 6{{ end }}</small></i></p></div>
 <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="2">&nbsp;</span></span>
 </div>

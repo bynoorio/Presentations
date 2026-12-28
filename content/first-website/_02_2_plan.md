@@ -11,7 +11,7 @@ weight = 5
 {{< fw-chapter step="2" a="lina" say="Can AI build it now?" b="bot" say2="Yes! All of it!" goal="Decide before it types." >}}
 
 {{% note %}}
-**0:19 · Title: Plan (15 sec, plays itself).**
+**0:19 · Title: Plan (15 sec) · 2 clicks: the answer, then the word.**
 - Everybody wants to skip to this moment. "Can AI build it now?" And AI always says yes.
 - "Too fast. You decide first. That is the plan." ↓
 {{% /note %}}
@@ -21,7 +21,7 @@ weight = 5
 {{< slide class="navy" >}}
 
 {{< fw-pips step="2" >}}
-<div class="stage s1 ai ai-4 fw-ide" data-play="600 3200 4300 5700 6700 7700 8700 9800 11100" data-step-fragments>
+<div class="stage s1 ai ai-4 fw-ide" data-play="600" data-step-fragments>
   <div class="ai-copy">
     <h2 class="t-big is-long fw-id-q">AI is stuck in a chat tab.</h2>
     <h2 class="t-big is-long fw-id-a" data-on="2">So let it in.</h2>
@@ -37,21 +37,23 @@ weight = 5
     <span class="ai-say is-bot" style="left:290px;top:226px;" data-on="8">Can I blink?</span>
     <span class="ai-say is-you" style="left:30px;top:540px;" data-on="9">...yes.</span>
   </div>
+  {{< fw-clicks "2 3:1100" "4 5:1100" "6 7:1100" "8 9:1300" >}}
 </div>
 
 {{% note %}}
-**0:19 · AI in your project (1 min, plays itself, about 11 seconds).**
+**0:19 · AI in your project (1 min) · 4 clicks.**
 - The pain first: "Our folder is on the laptop. AI is in a chat tab, behind glass. You copy code out, you paste errors in."
-- Then the glass breaks. "We have a way back now, so it is safe to let it in." In your project it sees the files and the terminal. And it asks before it acts.
-- "Can I blink?" is the laugh. The point: AI types, you check.
+- Click 1: the glass breaks. "We have a way back now, so it is safe to let it in." In your project it sees the files and the terminal. And it asks before it acts.
+- Clicks 2, 3, 4: it asks, you say yes. "Can I blink?" is the laugh. The point: AI types, you check.
 - Bridge: "Now it can touch everything. So what happens if we just say: build it?" ↓
 {{% /note %}}
 
 ---
 
 {{< fw-pips step="2" >}}
-<div class="stage s1 fw fw-wish" data-play="900 2300 5600" data-step-fragments>
-  <h2 class="t-big fw-h2"><span class="line"><span>Plan before</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">you prompt.</span></span></span></h2>
+<div class="stage s1 fw fw-wish" data-play="900" data-step-fragments>
+  <h2 class="t-big fw-h2 fw-qa" data-off="4"><span class="line"><span>Just say</span></span><span class="line"><span class="d1">“build it.”</span></span></h2>
+  <h2 class="t-big fw-h2" data-on="4"><span class="line"><span>Plan before</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">you prompt.</span></span></span></h2>
   <span class="fw-floor" aria-hidden="true"></span>
   {{< fw-who kind="you" x="170" s="1.9" >}}{{< fw-who kind="bot" x="700" s="1.35" >}}
   <div class="fw-pile" aria-hidden="true"><span style="--x:0px;--y:0px;--r:-2deg;--w:0s;">Login</span><span style="--x:240px;--y:0px;--r:2deg;--w:0.16s;">Payments</span><span style="--x:540px;--y:0px;--r:-1deg;--w:0.32s;">A blog</span><span style="--x:60px;--y:-98px;--r:3deg;--w:0.52s;">Dark mode</span><span style="--x:390px;--y:-98px;--r:-3deg;--w:0.7s;">12 languages</span><span style="--x:10px;--y:-196px;--r:-4deg;--w:0.92s;">Live chat</span><span style="--x:300px;--y:-198px;--r:2deg;--w:1.1s;">Crypto</span><span style="--x:560px;--y:-200px;--r:5deg;--w:1.3s;">Cookies?</span><span style="--x:140px;--y:-294px;--r:4deg;--w:1.55s;">An AI chatbot</span><span style="--x:240px;--y:-392px;--r:-6deg;--w:1.85s;">A pizza menu</span></div>
@@ -62,14 +64,15 @@ weight = 5
   <span class="fw-say is-bot" style="left:640px;top:496px;" aria-hidden="true" data-on="5" data-off="6">What do we leave out?</span>
   <span class="fw-say is-you" style="left:210px;top:520px;" aria-hidden="true" data-on="6" data-off="7">Login. For now.</span>
   <span class="fw-say is-bot" style="left:640px;top:496px;" aria-hidden="true" data-on="7">Three files. Got it.</span>
-  <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="4" data-then="5:1900 6:3700 7:5300">&nbsp;</span></span>
+  {{< fw-clicks "2" "3" "4 5:1900" "6 7:1700" >}}
 </div>
 
 {{% note %}}
-**0:20 · Step 2, the pain (1 min) · 1 click.**
-- "Build Partner Finder." And AI does. All of it. Login, payments, twelve languages, and a pizza menu.
-- "AI is not wrong here. You did not say what you wanted, so it guessed."
-- Click: one small page called SPEC.md sweeps the pile away. The most powerful line is the last one: what we do **not** build. ↓
+**0:20 · Step 2, the pain (1 min) · 4 clicks.**
+- "Build Partner Finder." Click 1: and AI does. All of it. Login, payments, twelve languages, and a pizza menu.
+- Click 2: "I wanted one page." AI is not wrong here. You did not say what you wanted, so it guessed."
+- Click 3: one small page called SPEC.md sweeps the pile away. "Plan before you prompt."
+- Click 4: the most powerful line is the last one: what we do **not** build. ↓
 {{% /note %}}
 
 ---
@@ -77,8 +80,9 @@ weight = 5
 {{< slide class="amber" >}}
 
 {{< fw-pips step="2" >}}
-<div class="stage s1 fw fw-hand" data-play="900 2500 3900 5500 6900">
-  <h2 class="t-big fw-h2"><span class="line"><span>The tool is</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">not the goal.</span></span></span></h2>
+<div class="stage s1 fw fw-hand" data-play="900" data-step-fragments>
+  <h2 class="t-big fw-h2 fw-qa" data-off="5"><span class="line"><span>Every new chat</span></span><span class="line"><span class="d1">starts from zero.</span></span></h2>
+  <h2 class="t-big fw-h2" data-on="5"><span class="line"><span>The tool is</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">not the goal.</span></span></span></h2>
   <p class="fw-ho-end" data-on="5">AI forgets.<br><span class="s1-key">Your folder does not.</span></p>
   <span class="fw-floor" aria-hidden="true"></span>
   {{< fw-who kind="you" x="230" s="1.9" >}}
@@ -90,14 +94,16 @@ weight = 5
   <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="3" data-off="4">Hi! What is this?</span>
   <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="4" data-off="5">Oh, a note for me.</span>
   <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="5">Got it. What’s next?</span>
+  {{< fw-clicks "2 3:1400" "4" "5" >}}
 </div>
 
 {{% note %}}
-**0:21 · The tool is not the goal (1 min, plays itself, about 8 seconds).**
+**0:21 · The tool is not the goal (1 min) · 3 clicks.**
 - Bridge from the plan: "Great, we have a plan. Then you close the chat."
 - "I use Antigravity and Claude today. I also open a new session for each step. On purpose."
-- The pain: a new session knows nothing. "Hi! What is this?"
-- "So the plan cannot live in the chat. It lives in the folder, next to the code." `AGENTS.md` is the note on the door: both tools open it on their own. It points to `SPEC.md`, the plan. Git shows what is done.
+- Click 1, the pain: a new session knows nothing. "Hi! What is this?"
+- Click 2: "So the plan cannot live in the chat. It lives in the folder, next to the code." `AGENTS.md` is the note on the door: both tools open it on their own. It points to `SPEC.md`, the plan. Git shows what is done.
+- Click 3: it reads the note, takes the plan, and it knows. "AI forgets. Your folder does not. So the tool is not the goal."
 - If someone asks: `AGENTS.md` is a known name that many AI tools look for. `SPEC.md` is just a name we chose, so the note has to point to it.
 - Before class: Claude Code reads `AGENTS.md` from version 2.1.277, and only if there is no `CLAUDE.md` in the project folder or in a folder above it. If there is one, add the line `@AGENTS.md` to it.
 - "So do not ask me which AI is the best. Ask if your plan is good enough for any of them. So let us write one." ↓

@@ -11,7 +11,7 @@ weight = 4
 {{< fw-chapter step="1" a="lina" say="Where do I start?" goal="A few essentials first." >}}
 
 {{% note %}}
-**0:11 · Title: Start (15 sec, plays itself).** Every step opens with a slide like this one: somebody has a problem, and the word answers it.
+**0:11 · Title: Start (15 sec) · 1 click.** Every step opens with a slide like this one: somebody has a problem, and the word answers it.
 - "Lina has an idea and an empty folder. Where does she start?"
 - The letters are empty boxes, like her card. They change in every step, together with the card.
 - "With a few essentials. Three words, and then we start." Do not list them yet. ↓
@@ -65,7 +65,7 @@ weight = 4
     <span class="d2-folder" style="--x:420px;--y:490px;--r:2deg;--w:3.1s;"><svg viewBox="0 0 64 52"><path d="M4 10a4 4 0 0 1 4-4h16l5 6h27a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10Z" fill="#d9820f"/><path d="M4 18h56v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V18Z" fill="#f7941d"/></svg><b>final FINAL</b></span>
     <span class="d2-folder" style="--x:1260px;--y:490px;--r:-2deg;--w:3.18s;"><svg viewBox="0 0 64 52"><path d="M4 10a4 4 0 0 1 4-4h16l5 6h27a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10Z" fill="#d9820f"/><path d="M4 18h56v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V18Z" fill="#f7941d"/></svg><b>old (new)</b></span>
   </div>
-  <div class="d2-copy fragment" data-fragment-index="1" data-step="2" data-then="3:1700 4:2900 5:4000 6:5500">
+  <div class="d2-copy fragment" data-fragment-index="1" data-step="2" data-then="3:1900">
     <h2 class="t-mega">Git.</h2>
     <p class="d2-meta"><span class="s1-key">A time machine for code.</span></p>
     <p class="t-lead">One folder. Every version saved.</p>
@@ -83,12 +83,15 @@ weight = 4
     <div class="d2-save is-3"><i></i><b>v3</b><span>“Small AI fix”</span></div>
     <span class="d2-here"><em>You are here</em><em>Back in one second</em></span>
   </div>
+  {{< fw-clicks "4 5:1300" "6" >}}
 </div>
 
 {{% note %}}
-**0:12 · Git (1 min) · 1 click.**
+**0:12 · Git (1 min) · 3 clicks.**
 - The answer to 2 AM: a copy before every change. The folders multiply by themselves. Ask: "Who has this folder on their laptop right now?" Wait for the laugh.
-- Click: they collapse into one folder. v1, v2 works, then v3, a "small AI fix", breaks everything. The marker slides back to v2.
+- Click 1: they collapse into one folder. v1, then v2: cards work.
+- Click 2: v3, a "small AI fix", breaks everything.
+- Click 3: the marker slides back to v2. One second.
 - "Every step today ends with one save. If AI breaks something, we are one second away from working code."
 - Bridge: "Every version is safe now. In one folder. On one laptop." ↓
 {{% /note %}}
@@ -98,7 +101,7 @@ weight = 4
 {{< slide class="navy" >}}
 
 {{< fw-pips step="1" name="a few essentials" part="2 of 3" >}}
-<div class="stage s1 fw fw-hub" data-play="900 2700" data-step-fragments>
+<div class="stage s1 fw fw-hub" data-play="900" data-step-fragments>
   <h2 class="t-big fw-h2 fw-hub-q"><span class="line"><span>Every version.</span></span><span class="line"><span class="d1">On <span class="mark" style="--md:0.7s;">one laptop.</span></span></span></h2>
   <p class="t-big fw-hub-h" data-on="3">GitHub.</p>
   <p class="fw-hub-p" data-on="3">Git is on your laptop.<br>GitHub is its home online.</p>
@@ -114,13 +117,16 @@ weight = 4
   <span class="fw-say is-you" style="left:840px;top:560px;" aria-hidden="true" data-on="2" data-off="3">My coffee!!</span>
   <span class="fw-say is-you" style="left:840px;top:560px;" aria-hidden="true" data-on="4" data-off="5">Again?!</span>
   <span class="fw-say is-you" style="left:840px;top:560px;" aria-hidden="true" data-on="5">New laptop. git clone</span>
-  <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="3" data-then="4:2600 5:4600 6:6000">&nbsp;</span></span>
+  {{< fw-clicks "2" "3" "4" "5 6:1400" >}}
 </div>
 
 {{% note %}}
-**0:13 · GitHub (1 min) · 1 click.**
-- On its own: three saves on one laptop. Then coffee. The laptop is gone, and Git was inside it. Pause.
-- Click: rewind, and do it right. `git push`: now the saves are also on GitHub. The same coffee. A new laptop, `git clone`, and everything is back.
+**0:13 · GitHub (1 min) · 4 clicks.**
+- On its own: three saves on one laptop.
+- Click 1: coffee. The laptop is gone, and Git was inside it. Pause.
+- Click 2: rewind, and do it right. `git push`: now the saves are also on GitHub.
+- Click 3: the same coffee, again.
+- Click 4: a new laptop, `git clone`, and everything is back.
 - "Git is the time machine. GitHub is where you park it, so it does not live and die with one laptop."
 - Bridge: "So our code is safe. But GitHub keeps our code, not what people post on the page. Where does that go?" ↓
 {{% /note %}}
@@ -130,7 +136,7 @@ weight = 4
 {{< slide >}}
 
 {{< fw-pips step="1" name="a few essentials" part="3 of 3" >}}
-<div class="stage s1 fw fw-api" data-play="900 2400 3900" data-step-fragments>
+<div class="stage s1 fw fw-api" data-play="" data-step-fragments>
   <h2 class="t-big fw-h2 fw-api-q"><span class="line"><span>Two people. Two laptops.</span></span><span class="line"><span class="d1">Where do the projects <span class="mark" style="--md:0.7s;">live?</span></span></span></h2>
   <p class="t-big fw-api-h" data-on="4">API.</p>
   <p class="fw-api-p" data-on="4">It takes your question to the server,<br>and brings back the answer.</p>
@@ -139,13 +145,15 @@ weight = 4
   {{< fw-end kind="client" >}}{{< fw-end kind="server" >}}
   <b class="fw-end-l is-client" aria-hidden="true"><span>Your page</span><span>Client</span></b><b class="fw-end-l is-server" aria-hidden="true"><span>Projects</span><span>Server</span></b>
   <div class="fw-runner" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><em class="is-req" data-on="1" data-off="3">Any projects?</em><em class="is-ok" data-on="3" data-off="4">Campus Eats!</em><em class="is-req" data-on="5" data-off="6">Save Book Swap</em><em class="is-ok" data-on="6">Saved</em><b><span>?</span><span>API</span></b></div>
-  <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="4" data-then="5:900 6:2800 7:4000">&nbsp;</span></span>
+  {{< fw-clicks "1 2:1200 3:2700" "4" "5 6:1900 7:3100" >}}
 </div>
 
 {{% note %}}
-**0:14 · API (1 min) · 1 click.** The third essential.
-- The problem: "Lina posts on her laptop. Omar looks on his. So the projects cannot live on her laptop, or on his. They live on one computer that both can reach. But then somebody has to go and get them." Let the robot make one trip: "Any projects?" "Campus Eats!" And the card shows up on the page.
-- Click: now the real names. The page is the **client**. The other computer is the **server**, and the database lives behind it. The way to ask the server is the **API**. The second trip saves a project, the same way.
+**0:14 · API (1 min) · 3 clicks.** The third essential.
+- The problem: "Lina posts on her laptop. Omar looks on his. So the projects cannot live on her laptop, or on his. They live on one computer that both can reach. But then somebody has to go and get them."
+- Click 1: the robot makes one trip: "Any projects?" "Campus Eats!" And the card shows up on the page.
+- Click 2: now the real names. The page is the **client**. The other computer is the **server**, and the database lives behind it. The way to ask the server is the **API**.
+- Click 3: a second trip saves a project, the same way.
 - "The page never touches the database by itself. It always asks the API."
 - They use one every day: the weather app on their phone does not measure the weather. It asks a weather API.
 - "Git, GitHub, API. Those are the essentials. We use the first two right now, and the API in step 5, when we save our projects. Enough words. Let us start." ↓

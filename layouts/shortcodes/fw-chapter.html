@@ -1,8 +1,8 @@
-{{- /* The title slide of a step. Somebody says the problem, then the word changes from the look of the last step to the look of this one.
+{{- /* The title slide of a step. Somebody says the problem. One click brings the answer (say2), the next one changes the word from the look of the last step to the look of this one.
        step: 1 to 6. goal: one line under the word. a, b: who speaks first and second (a fw-who kind). say, say2: what they say. */ -}}
 {{- $n := int (.Get "step") -}}
 {{- $word := index (slice "START" "PLAN" "BUILD" "DESIGN" "SAVE" "SHIP") (sub $n 1) -}}
-<div class="stage s1 fw fw-ch is-{{ $n }}" data-play="500 {{ with .Get "say2" }}1900 3500 4900{{ else }}600 2100 3500{{ end }}">
+<div class="stage s1 fw fw-ch is-{{ $n }}" data-play="500{{ if not (.Get "say2") }} 600{{ end }}" data-step-fragments>
 <h2 class="fw-ch-w" aria-label="{{ title (lower $word) }}">{{ range $i, $l := split $word "" }}<span style="--i:{{ $i }};" aria-hidden="true">{{ if gt $n 1 }}<i class="is-old is-l{{ sub $n 1 }}">{{ $l }}</i>{{ end }}<i class="is-new is-l{{ $n }}">{{ $l }}</i></span>{{ end }}</h2>
 <p class="fw-ch-g" data-on="4">{{ .Get "goal" }}</p>
 <span class="fw-floor" aria-hidden="true"></span>
@@ -16,4 +16,5 @@
 {{ if eq $n 1 }}{{ partial "first-website/tile.html" (dict "project" "Campus Eats" "needs" "backend" "by" "Lina · Frontend" "class" "is-empty") }}
 {{ end }}<span class="fw-say is-you" style="left:330px;" data-on="1">{{ .Get "say" }}</span>
 {{ with .Get "say2" }}<span class="fw-say{{ if eq ($.Get "b") "bot" }} is-bot{{ end }}" style="left:1130px;" data-on="2">{{ . }}</span>{{ end }}
+<span class="step-triggers" aria-hidden="true">{{ with .Get "say2" }}<span class="fragment" data-step="2">&nbsp;</span>{{ end }}<span class="fragment" data-step="3" data-then="4:1100">&nbsp;</span></span>
 </div>

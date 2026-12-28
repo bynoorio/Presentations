@@ -1,0 +1,4 @@
+{{- /* The clicks of a scene, in order. Each argument is one click: the step it plays, then what follows by itself.
+       "2" plays step 2. "3 4:1400" plays step 3, then step 4 after 1.4 seconds. The stage needs data-play and data-step-fragments. */ -}}
+<span class="step-triggers" aria-hidden="true">{{ range .Params }}{{ $p := split . " " }}<span class="fragment" data-step="{{ index $p 0 }}"{{ with after 1 $p }} data-then="{{ delimit . " " }}"{{ end }}>&nbsp;</span>{{ end }}</span>
+{{- "" -}}

@@ -11,7 +11,7 @@ weight = 6
 {{< fw-chapter step="3" a="lina" say="I can’t click a plan." b="bot" say2="Ready when you are." goal="Make it work. Ugly is fine." >}}
 
 {{% note %}}
-**0:26 · Title: Build (15 sec, plays itself).**
+**0:26 · Title: Build (15 sec) · 2 clicks: the answer, then the word.**
 - "Nice plan. But nobody can click a plan."
 - The letters turn into plain gray buttons. "It will work, and it will be ugly. That is on purpose: one problem at a time." ↓
 {{% /note %}}
@@ -19,9 +19,10 @@ weight = 6
 ---
 
 {{< fw-pips step="3" >}}
-<div class="stage s1 fw fw-three" data-play="900" data-step-fragments>
-  <h2 class="t-big fw-h2"><span class="line"><span>Three files.</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">Three jobs.</span></span></span></h2>
-  <dl class="fw-files">
+<div class="stage s1 fw fw-three" data-play="" data-step-fragments>
+  <h2 class="t-big fw-h2 fw-qa" data-off="1"><span class="line"><span>It broke.</span></span><span class="line"><span class="d1">Where do</span></span><span class="line"><span class="d2">you <span class="mark" style="--md:0.7s;">look?</span></span></span></h2>
+  <h2 class="t-big fw-h2" data-on="1"><span class="line"><span>Three files.</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">Three jobs.</span></span></span></h2>
+  <dl class="fw-files" data-on="1">
     <div><dt>index.html</dt><dd>The bones.</dd><dd class="is-code">&lt;h3&gt;Campus Eats&lt;/h3&gt;</dd></div>
     <div><dt>style.css</dt><dd>The looks.</dd><dd class="is-code">.card { border-radius: 14px; }</dd></div>
     <div><dt>app.js</dt><dd>The brain.</dd><dd class="is-code">button.onclick = showDesign;</dd></div>
@@ -38,16 +39,16 @@ weight = 6
     {{< fw-site class="is-big" >}}
   </div>
   <span class="fw-say is-you" style="left:1500px;top:14px;" aria-hidden="true" data-on="4">Found one!</span>
-  <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="2">&nbsp;</span><span class="fragment" data-step="3" data-then="4:1400">&nbsp;</span></span>
+  {{< fw-clicks "1" "2" "3 4:1400" >}}
 </div>
 
 {{% note %}}
-**0:26 · Step 3, the idea (1 min) · 2 clicks.** Talk about each file before the next click.
-- "AI is about to write for us, and you have to check it. You cannot check what you cannot read. So, the plan says three files. Why three?"
-- On its own: `index.html`. The page stands up on its bones. Ugly, but every word is there. Its eyes are closed.
-- Click: `style.css`. Same words, now dressed: colors, shoes, a cap. It looks real, but it is still asleep. Press a button and nothing happens.
-- Click: `app.js`. It wakes up. The cursor presses the Design filter, and the page answers: "Found one!"
-- "When something breaks, ask which of the three it is. That one question saves you an hour."
+**0:26 · Step 3, the idea (1 min) · 3 clicks.** Talk about each file before the next click.
+- The problem first: "In ten minutes AI gives us a lot of code, and something in it is broken. Where do you look?" Let them think. "You cannot check what you cannot read."
+- Click 1: `index.html`. The page stands up on its bones. Ugly, but every word is there. Its eyes are closed.
+- Click 2: `style.css`. Same words, now dressed: colors, shoes, a cap. It looks real, but it is still asleep. Press a button and nothing happens.
+- Click 3: `app.js`. It wakes up. The cursor presses the Design filter, and the page answers: "Found one!"
+- Now answer the question from the start: "When something breaks, ask which of the three it is. That one question saves you an hour."
 - The cards are fake. They are just text in `app.js`. First make the page work, then give it real data. ↓
 {{% /note %}}
 

@@ -26,7 +26,7 @@ weight = 10
 
 {{< slide class="navy" >}}
 
-<div class="stage s1 fw fw-log" data-play="1200 2300 3400 4500 5600 6700 8200">
+<div class="stage s1 fw fw-log" data-play="1200" data-step-fragments>
   <h2 class="t-big fw-h"><span class="line"><span>Six commits. <span class="mark" style="--md:0.7s;">One real site.</span></span></span></h2>
   <div class="fw-term in d2"><p class="fw-cmd"><code>$ git log --reverse</code></p>
     <ol>
@@ -39,17 +39,18 @@ weight = 10
     </ol>
   </div>
   <p class="fw-log-end" data-on="7">Tools will change. <span class="s1-key">Keep these six.</span></p>
+  {{< fw-clicks "2" "3" "4" "5" "6" "7" >}}
 </div>
 
 {{% note %}}
-**1:11 · What you really learned (2 min, plays itself).**
+**1:11 · What you really learned (2 min) · 6 clicks, one for each line.**
 - Read the right side only. Each line is something they saw happen today.
 - "We used two AI tools and many sessions, and the project did not care. Antigravity, Claude, Supabase: the names will change. Do the same six in PHP and MySQL and they still work." ↓
 {{% /note %}}
 
 ---
 
-<div class="stage s1 fw fw-free" data-play="1100 2700 3900">
+<div class="stage s1 fw fw-free" data-play="" data-step-fragments>
   <h2 class="t-big fw-h"><span class="line"><span>Same AI.</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">No lever.</span></span></span></h2>
   <p class="t-lead fw-free-p in d3">You decide. AI types. You check.</p>
   <span class="fw-floor" aria-hidden="true"></span>
@@ -57,11 +58,12 @@ weight = 10
   {{< fw-who kind="you" x="900" s="1.9" class="fw-kicker" >}}{{< fw-who kind="bot" x="1230" s="1.5" class="fw-freed" >}}
   <span class="fw-say is-bot" style="left:1230px;top:476px;" aria-hidden="true" data-on="3">What is the plan?</span>
   <div class="tk-tonight in d5"><b>Tonight</b><span>Put one old project online. Even the ugly one.<br>Then send me the link.</span></div>
+  {{< fw-clicks "1 2:1600" "3" >}}
 </div>
 
 {{% note %}}
-**1:13 · Same AI, no lever (2 min, plays itself).**
-- The slot machine is back. This time it falls over, and the robot that was stuck inside asks: "What is the plan?"
+**1:13 · Same AI, no lever (2 min) · 2 clicks.**
+- The slot machine is back. Click 1: this time it falls over, and the robot that was stuck inside comes out. Click 2: it asks: "What is the plan?"
 - "It was always the same AI. You changed. You decide, AI types, you check."
 - One homework, only one: take an old project, even the ugly one, and put it online tonight. Send me the link on LinkedIn. A link, not a screenshot. →
 {{% /note %}}
