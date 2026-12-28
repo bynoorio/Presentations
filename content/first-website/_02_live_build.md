@@ -110,22 +110,24 @@ weight = 4
 
 {{< slide class="navy" >}}
 
-{{< fw-live step="1" file="terminal" title="Start with a save." do="Make the folder. Make the repo. Push." >}}
+{{< fw-live step="1" title="Start with a save." do="Make the folder. Make the repo. Push." >}}
+=== terminal
 <b>mkdir</b> partner-finder
 <b>cd</b> partner-finder
 <b>git</b> init -b main
-
 <b>echo</b> <u>"# HTU Partner Finder"</u> &gt; README.md
 <b>git</b> add .
 <b>git</b> commit -m <u>"Start the project"</u>
-
-<i># a new, empty, public repo on GitHub</i>
+=== click GitHub
+New repository: <b>partner-finder</b>. Public. Empty.
+=== terminal
 <b>git</b> remote add origin https://github.com/<u>YOU</u>/partner-finder.git
 <b>git</b> push -u origin main
 {{< /fw-live >}}
 
 {{% note %}}
 **0:14 · Step 1, live (5 min).**
+- Say the colors once: "Black box: you type it in the terminal. White box: you ask AI. Outlined box: you click." It stays the same all day.
 - An empty folder, one line in a README, one commit, one push. Refresh the repo page on GitHub: there it is.
 - "We have no website yet, and we can already undo and share. That is the right order." ↓
 {{% /note %}}
@@ -168,7 +170,7 @@ weight = 4
   <span class="fw-floor" aria-hidden="true"></span>
   {{< fw-who kind="you" x="170" s="1.9" >}}{{< fw-who kind="bot" x="700" s="1.35" >}}
   <div class="fw-pile" aria-hidden="true"><span style="--x:0px;--y:0px;--r:-2deg;--w:0s;">Login</span><span style="--x:240px;--y:0px;--r:2deg;--w:0.16s;">Payments</span><span style="--x:540px;--y:0px;--r:-1deg;--w:0.32s;">A blog</span><span style="--x:60px;--y:-98px;--r:3deg;--w:0.52s;">Dark mode</span><span style="--x:390px;--y:-98px;--r:-3deg;--w:0.7s;">12 languages</span><span style="--x:10px;--y:-196px;--r:-4deg;--w:0.92s;">Live chat</span><span style="--x:300px;--y:-198px;--r:2deg;--w:1.1s;">Crypto</span><span style="--x:560px;--y:-200px;--r:5deg;--w:1.3s;">Cookies?</span><span style="--x:140px;--y:-294px;--r:4deg;--w:1.55s;">An AI chatbot</span><span style="--x:240px;--y:-392px;--r:-6deg;--w:1.85s;">A pizza menu</span></div>
-  <div class="fw-spec" aria-hidden="true"><b>SPEC.md</b><span>What: one page of partner cards</span><span>Who: HTU students</span><span>Files: three</span><span>Data: name, role, idea, contact</span><span class="is-out">Not now: login</span></div>
+  <div class="fw-spec" aria-hidden="true"><b>SPEC.md</b><span>What: one page of projects</span><span>Who: HTU students</span><span>Files: three</span><span>Card: project, role needed</span><span class="is-out">Not now: login</span></div>
   <span class="fw-say is-you" style="left:270px;top:520px;" aria-hidden="true" data-on="1" data-off="2">Build Partner Finder.</span>
   <span class="fw-say is-bot" style="left:640px;top:496px;" aria-hidden="true" data-on="2" data-off="3">Done!</span>
   <span class="fw-say is-you" style="left:260px;top:520px;" aria-hidden="true" data-on="3" data-off="4">...I wanted one page.</span>
@@ -189,14 +191,15 @@ weight = 4
 
 {{< slide class="navy" >}}
 
-{{< fw-live step="2" file="prompt" title="Make it ask you first." do="Run the prompt. Answer it. Read the plan together." commit="Write the plan" >}}
+{{< fw-live step="2" title="Make it ask you first." do="Run the prompt. Answer it. Read the plan together." commit="Write the plan" >}}
+=== ai
 Help me write a short <b>SPEC.md</b> for a site called HTU Partner Finder.
 
-<em>What:</em>    one page where students find a project partner
-<em>Stack:</em>   plain HTML, CSS, and JavaScript. A database later.
-<em>Files:</em>   index.html, style.css, app.js
-<em>Card:</em>    name, role, skills, idea, contact
-<em>Can do:</em>  see all cards, filter by role, post a card
+<em>What:</em> one page where students post a project and find a partner
+<em>Card:</em> project name, role needed, idea, your name, contact
+<em>Can do:</em> see all projects, filter by role needed, post a project
+<em>Stack:</em> plain HTML, CSS, and JavaScript. A database later.
+<em>Files:</em> index.html, style.css, app.js
 <em>Not now:</em> login, courses, editing
 
 <u>Ask me 3 questions first. Do not write any code yet.</u>
@@ -265,12 +268,13 @@ Then add an <b>AGENTS.md</b> with two rules for any AI:
 
 {{< slide class="navy" >}}
 
-{{< fw-live step="3" file="prompt" title="Fake the data first." do="Build it. Open it. Click every filter." commit="Build the page with fake cards" >}}
-Follow <b>SPEC.md</b>. Build version 1 with 4 fake cards in an array.
+{{< fw-live step="3" title="Fake the data first." do="Build it. Open it. Click every filter." commit="Build the page with fake cards" >}}
+=== ai
+Follow <b>SPEC.md</b>. Build version 1 with 4 fake projects in an array.
 
-<em>index.html</em>  the page, the filters, and the post form
-<em>style.css</em>   simple cards, phone first
-<em>app.js</em>      show cards, filter by role, add a card
+<em>index.html</em> the page, the filters, and the post form
+<em>style.css</em> simple cards, phone first. Project name big, role needed clear.
+<em>app.js</em> show projects, filter by role needed, add a project
 
 Rules:
 - plain script tags, no frameworks, no build step
@@ -297,7 +301,7 @@ Then tell me what each file does, in one line each.
   <p class="t-big fw-pt-good" data-on="4">Say what <span class="s1-key">you see.</span></p>
   <span class="fw-floor" aria-hidden="true"></span>
   {{< fw-who kind="you" x="170" s="1.9" >}}{{< fw-who kind="bot" x="820" s="1.35" >}}
-  <div class="fw-mini in d2" aria-hidden="true"><div class="fw-mini-s"><strong>Partner Finder</strong><div class="fw-tabs"><a>All</a><a>Frontend</a><a>Backend</a><a>Design</a></div>{{< fw-tile name="Lina" role="Frontend" idea="Needs a backend partner." >}}{{< fw-tile name="Omar" role="Backend" idea="PHP and SQL. Needs a UI person." >}}<span class="fw-star" style="--x:20px;--y:60px;--i:0;">★</span><span class="fw-star" style="--x:300px;--y:20px;--i:1;">★</span><span class="fw-star" style="--x:330px;--y:330px;--i:2;">★</span><span class="fw-star" style="--x:10px;--y:520px;--i:3;">★</span><span class="fw-star" style="--x:210px;--y:600px;--i:4;">★</span></div></div>
+  <div class="fw-mini in d2" aria-hidden="true"><div class="fw-mini-s"><strong>Partner Finder</strong><div class="fw-tabs"><a>All</a><a>Frontend</a><a>Backend</a><a>Design</a></div>{{< fw-tile >}}{{< fw-tile project="Bus Times" needs="frontend" by="Rania · Design" >}}<span class="fw-star" style="--x:20px;--y:60px;--i:0;">★</span><span class="fw-star" style="--x:300px;--y:20px;--i:1;">★</span><span class="fw-star" style="--x:330px;--y:330px;--i:2;">★</span><span class="fw-star" style="--x:10px;--y:520px;--i:3;">★</span><span class="fw-star" style="--x:210px;--y:600px;--i:4;">★</span></div></div>
   <span class="fw-say is-you" style="left:290px;top:520px;" aria-hidden="true" data-on="1" data-off="2">It looks weird. Fix it.</span>
   <span class="fw-say is-bot" style="left:800px;top:496px;" aria-hidden="true" data-on="2" data-off="3">Say no more.</span>
   <span class="fw-say is-you" style="left:170px;top:520px;" aria-hidden="true" data-on="3" data-off="4">...</span>
@@ -332,7 +336,7 @@ Then tell me what each file does, in one line each.
 **0:39 · Skills (1 min, plays itself).**
 - "We fixed a bug with exact words. But how do you say 'make it beautiful' in exact words? You don't. A designer already did."
 - A skill is one file, `SKILL.md`. The AI reads it before it works. This one is called `frontend-design`.
-- Watch the page: same four cards, same data. Now it is a university notice board, because that is where students look for people.
+- Watch the page: same four projects, same data. Now it is a university notice board, because that is where students look for people.
 - "It is somebody's experience, in a file. You can write one too." ↓
 {{% /note %}}
 
@@ -340,13 +344,14 @@ Then tell me what each file does, in one line each.
 
 {{< slide class="navy" >}}
 
-{{< fw-live step="4" file="terminal, then prompt" title="Hand it the playbook." do="Install it. Vote on a direction. Compare." commit="Redesign it with a skill" >}}
+{{< fw-live step="4" title="Hand it the playbook." do="Install it. Vote on a direction. Compare." commit="Redesign it with a skill" >}}
+=== terminal
 <b>npx</b> skills add anthropics/skills --skill <u>frontend-design</u>
-
+=== ai
 Read <b>SPEC.md</b>. Then use the <b>frontend-design</b> skill on this site.
 
-<em>Who:</em>   students who need a teammate before a deadline
-<em>Keep:</em>  the filters, the form, and every card
+<em>Who:</em> students who need a teammate before a deadline
+<em>Keep:</em> the filters, the form, and every project card
 <em>Touch:</em> index.html and style.css only
 
 <u>Describe 2 directions first, in words.</u>
@@ -371,7 +376,7 @@ Read <b>SPEC.md</b>. Then use the <b>frontend-design</b> skill on this site.
   <h2 class="t-big fw-h2"><span class="line"><span>Now press</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">refresh.</span></span></span></h2>
   <p class="fw-rf-p" data-on="4">Memory forgets.<br>A database does not.</p>
   {{< fw-site class="is-big" >}}
-  <span class="fw-say is-you" style="left:400px;top:560px;" aria-hidden="true" data-on="3" data-off="4">Where is Lina?!</span>
+  <span class="fw-say is-you" style="left:400px;top:560px;" aria-hidden="true" data-on="3" data-off="4">Where is my project?!</span>
   {{< fw-who kind="you" x="400" s="1.9" class="fw-rf-you" >}}
   <svg class="fw-drum" viewBox="0 0 360 330" aria-hidden="true"><path class="fw-dr-b" d="M10 60V270A170 50 0 0 0 350 270V60Z"/><path class="fw-dr-l" d="M10 130A170 50 0 0 0 350 130M10 200A170 50 0 0 0 350 200"/><ellipse class="fw-dr-t" cx="180" cy="60" rx="170" ry="50"/><text x="180" y="226" text-anchor="middle">listings</text></svg>
   <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="4" data-then="5:1700 6:3000">&nbsp;</span></span>
@@ -379,7 +384,7 @@ Read <b>SPEC.md</b>. Then use the <b>frontend-design</b> skill on this site.
 
 {{% note %}}
 **0:47 · Step 5, the first pain (1 min) · 1 click.** Do it live first if you can: add a card, press refresh, watch it disappear.
-- "Where is Lina?!" The cards lived in the memory of one tab. Refresh wipes it.
+- "Where is my project?!" The cards lived in the memory of one tab. Refresh wipes it.
 - Click: a database comes up. Refresh again. They are back.
 - "That is the whole reason databases exist. Not for the exam." ↓
 {{% /note %}}
@@ -435,16 +440,16 @@ Read <b>SPEC.md</b>. Then use the <b>frontend-design</b> skill on this site.
 
 {{< slide class="navy" >}}
 
-{{< fw-live step="5" file="connector, then prompt" title="Let it do the carrying." do="Read the SQL. Say yes. Post a card. Refresh." commit="Save cards in Supabase" >}}
-<i># once: add this connector to your AI tool, then log in</i>
-<em>https://mcp.supabase.com/mcp</em>
-
+{{< fw-live step="5" title="Let it do the carrying." do="Read the SQL. Say yes. Post. Refresh." commit="Save cards in Supabase" >}}
+=== click AI settings
+Add this connector once, then log in: <b>https://mcp.supabase.com/mcp</b>
+=== ai
 Read <b>SPEC.md</b>. Use the <b>Supabase</b> connector, project partner-finder.
-1. Create a table <b>listings</b>: name, role, skills, idea, contact.
-   Visitors can read cards and post cards. Nothing else.
+1. Create a table <b>listings</b>: project, role_needed, idea, name, contact.
+    Visitors can read cards and post cards. Nothing else.
 2. Connect <b>app.js</b> to it. Use supabase-js v2, plain script tags.
-   Find the address and the publishable key yourself.
-3. Newest cards first. If it fails, show the error on the page.
+    Find the address and the publishable key yourself.
+3. Newest projects first. If it fails, show the error on the page.
 
 <u>Show me the SQL before you run it.</u>
 {{< /fw-live >}}
@@ -472,7 +477,7 @@ Read <b>SPEC.md</b>. Use the <b>Supabase</b> connector, project partner-finder.
   </div>
   <span class="fw-floor" aria-hidden="true"></span>
   <div class="fw-box is-page" aria-hidden="true">Your page</div><div class="fw-box is-db" aria-hidden="true">Database</div>
-  <div class="fw-runner" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><em class="is-req">{ name: "Lina" }</em><em class="is-ok" data-on="2" data-off="3">201</em><em class="is-no" data-on="4" data-off="5">400</em><em class="is-no" data-on="6">404</em></div>
+  <div class="fw-runner" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><em class="is-req">"Campus Eats"</em><em class="is-ok" data-on="2" data-off="3">201</em><em class="is-no" data-on="4" data-off="5">400</em><em class="is-no" data-on="6">404</em></div>
 </div>
 
 {{% note %}}
@@ -491,7 +496,7 @@ Read <b>SPEC.md</b>. Use the <b>Supabase</b> connector, project partner-finder.
   <div class="fw-count" data-on="3"><b data-counts="3:2 4:3 5:4" data-from="1">4</b><span>visitors.<br>And counting.</span></div>
   <span class="fw-floor" aria-hidden="true"></span>
   {{< fw-house open="true" >}}
-  {{< fw-tile name="Lina" role="Frontend" idea="Needs a backend partner." class="is-pin fw-out" >}}
+  {{< fw-tile class="is-pin fw-out" >}}
   {{< fw-who kind="mom" x="900" s="1.7" >}}{{< fw-who kind="omar" x="1170" s="1.7" >}}{{< fw-who kind="boss" x="1450" s="1.7" >}}
   <span class="fw-say" style="left:900px;top:560px;" aria-hidden="true" data-on="3">So pretty!</span>
   <span class="fw-say" style="left:1190px;top:470px;" aria-hidden="true" data-on="4">Hey, I do backend!</span>
@@ -509,16 +514,16 @@ Read <b>SPEC.md</b>. Use the <b>Supabase</b> connector, project partner-finder.
 
 {{< slide class="navy" >}}
 
-{{< fw-live step="6" file="terminal, then GitHub" title="Flip the switch." do="Push. Turn on Pages. Wait one minute." >}}
+{{< fw-live step="6" title="Flip the switch." do="Push. Turn on Pages. Wait one minute." >}}
+=== terminal
 <b>git</b> add .
 <b>git</b> commit -m <u>"Open the door"</u>
 <b>git</b> push
-
-<i># On GitHub: Settings, then Pages</i>
-<i># Deploy from a branch: main, / (root), Save</i>
-
-<i># One minute later, on any phone in the world:</i>
-<em>https://YOU.github.io/partner-finder/</em>
+=== click GitHub
+Settings, then <b>Pages</b>.
+Deploy from a branch: <b>main</b>, <b>/ (root)</b>, Save.
+=== click Any phone
+One minute later: <b>https://YOU.github.io/partner-finder/</b>
 {{< /fw-live >}}
 
 {{% note %}}

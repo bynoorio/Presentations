@@ -14,7 +14,7 @@ weight = 3
   <div class="fw-gp in d2" aria-hidden="true">
     <div class="fw-gp-top"><i>W</i><b>Web Dev · Section 2</b></div>
     <div class="fw-gp-body"><div class="fw-gp-flow">
-      <p class="is-lina" data-on="1"><b>Lina</b>Anyone need a partner? I do frontend!</p>
+      <p class="is-lina" data-on="1"><b>Lina</b>My project needs a backend person. Anyone?</p>
       <p style="--i:0;"><b>Yousef</b>Is the lecture cancelled?</p>
       <p style="--i:1;"><b>Sara</b>slides pls</p>
       <p style="--i:2;"><b>Ahmad</b>+1</p>
@@ -32,7 +32,7 @@ weight = 3
 
 {{% note %}}
 **0:06 · The problem (1 min, plays itself, about 7 seconds).**
-- Everybody here is in this group. Lina asks for a partner. Then the flood starts, and her message is gone.
+- Everybody here is in this group. Lina's project, Campus Eats, needs a backend person. She asks. Then the flood starts, and her message is gone.
 - "Omar does backend. Omar is in this group. Omar wrote +1." They never find each other. Keep that open. We answer it at the end.
 - "That is a real problem. It is small, it is yours, and it fits on one page. That is what a first project should look like." ↓
 {{% /note %}}
@@ -43,7 +43,7 @@ weight = 3
 
 <div class="stage s1 fw fw-reveal" data-play="700 2600">
   <h2 class="t-big fw-h"><span class="line"><span>So we</span></span><span class="line"><span class="d1">build <span class="mark" style="--md:0.7s;">this.</span></span></span></h2>
-  <p class="t-lead fw-reveal-p in d3">HTU Partner Finder.<br>Post a card. Find a partner.</p>
+  <p class="t-lead fw-reveal-p in d3">Post a project.<br>Find a partner.</p>
   <span class="fw-floor" aria-hidden="true"></span>
   {{< fw-who kind="lina" x="330" s="1.9" >}}
   {{< fw-site class="is-big" >}}
@@ -52,8 +52,8 @@ weight = 3
 
 {{% note %}}
 **0:07 · The project (1 min, plays itself).**
-- "One page. You post a card, and nobody can bury it under plus ones."
-- "I build it here, live. You are the team: you answer AI's questions, you vote on the design, you catch the mistakes. Before one o'clock, you post your own card from your phone."
+- "One page. Every card is a project: its name, and the role it needs. You post yours, and nobody can bury it under plus ones."
+- "I build it here, live. You are the team: you answer AI's questions, you vote on the design, you catch the mistakes. Before one o'clock, you post your own project from your phone."
 - "Laptops can stay closed. Every prompt is on these slides, so you can build yours tonight." ↓
 {{% /note %}}
 
@@ -103,19 +103,19 @@ weight = 3
   <h2 class="t-big fw-h"><span class="line"><span>One card. <span class="mark" style="--md:0.7s;">Six steps.</span></span></span></h2>
   <span class="fw-floor" aria-hidden="true"></span>
   <ol class="fw-stops">
-    <li data-on="1">{{< fw-tile name="Lina" role="Frontend" idea="Needs a backend partner." class="is-empty" >}}<b>Start</b><span>An empty folder.</span></li>
-    <li data-on="2">{{< fw-tile name="Lina" role="Frontend" idea="Needs a backend partner." class="is-sketch" >}}<b>Plan</b><span>An idea on paper.</span></li>
-    <li data-on="3">{{< fw-tile name="Lina" role="Frontend" idea="Needs a backend partner." class="is-raw" >}}<b>Build</b><span>It works. It is ugly.</span></li>
-    <li data-on="4">{{< fw-tile name="Lina" role="Frontend" idea="Needs a backend partner." class="is-pin" >}}<b>Design</b><span>Now you would click it.</span></li>
-    <li data-on="5">{{< fw-tile name="Lina" role="Frontend" idea="Needs a backend partner." class="is-pin is-row" >}}<b>Save</b><span>It survives a refresh.</span></li>
-    <li data-on="6">{{< fw-tile name="Lina" role="Frontend" idea="Needs a backend partner." class="is-pin is-live" >}}<b>Ship</b><span>It is on every phone.</span></li>
+    <li data-on="1">{{< fw-tile class="is-empty" >}}<b>Start</b><span>An empty folder.</span></li>
+    <li data-on="2">{{< fw-tile class="is-sketch" >}}<b>Plan</b><span>An idea on paper.</span></li>
+    <li data-on="3">{{< fw-tile class="is-raw" >}}<b>Build</b><span>It works. It is ugly.</span></li>
+    <li data-on="4">{{< fw-tile class="is-pin" >}}<b>Design</b><span>Now you would click it.</span></li>
+    <li data-on="5">{{< fw-tile class="is-pin is-row" >}}<b>Save</b><span>It survives a refresh.</span></li>
+    <li data-on="6">{{< fw-tile class="is-pin is-live" >}}<b>Ship</b><span>It is on every phone.</span></li>
   </ol>
   {{< fw-who kind="bot" x="130" s="0.62" class="fw-walker" >}}
 </div>
 
 {{% note %}}
 **0:10 · The map (1 min, plays itself).**
-- "Building, in six steps." Follow one card. It starts as an empty folder and ends on every phone. Six steps, and one Git commit at the end of each.
+- "Building, in six steps." Follow one card: Campus Eats, needs backend. It starts as an empty folder and ends on every phone. Six steps, and one Git commit at the end of each.
 - The rhythm is always the same: something hurts, we pick up the tool that fixes it, then we do it live. No tool before the pain.
 - The card stays in the corner of every live slide, so you always know where we are. →
 {{% /note %}}

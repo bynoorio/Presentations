@@ -1,16 +1,26 @@
 {{- /* The slide that stays up while we do the step live. One line per span, so it can appear line by line
        and still copy as text. No blank lines in the output: they would end the HTML block in Markdown. */ -}}
 {{- /* step: 1 to 6. Lina's card sits in the corner, in the state this step gives it. */ -}}
+{{- /* Inside, each block starts with a line that says who gets it:
+         === terminal        black box, "You type." The $ is drawn in CSS, so it is never copied.
+         === ai              white box, "You ask."
+         === click GitHub    outlined box, "You click." The word after click names the place. */ -}}
 {{- $n := int (.Get "step") -}}
 {{- $names := slice "start" "plan" "build" "design" "save" "ship" -}}
 {{- $looks := slice "is-empty" "is-sketch" "is-raw" "is-pin" "is-pin is-row" "is-pin is-live" -}}
+{{- $says := dict "terminal" "You type." "ai" "You ask." "click" "You click." -}}
 {{- $lines := split (trim .Inner "\n") "\n" -}}
 <div class="stage s1 fw fw-live" data-play="{{ add 900 (mul 110 (len $lines)) }}">
 <div class="fw-live-top in"><b class="fw-rec"><i></i>Live</b><code class="fw-live-n">{{ $n }} · {{ index $names (sub $n 1) }}</code><span>{{ .Get "do" | safeHTML }}</span></div>
 <h2 class="t-mid fw-live-h"><span class="line"><span class="d1">{{ .Get "title" | safeHTML }}</span></span></h2>
-<div class="fw-trail in d1" aria-hidden="true">{{ partial "first-website/tile.html" (dict "name" "Lina" "role" "Frontend" "idea" "Needs a backend partner." "class" (index $looks (sub $n 1))) }}</div>
-<div class="fw-live-b"><div class="fw-code in d2"><div class="fw-code-top"><i></i><i></i><i></i><b>{{ .Get "file" }}</b></div><pre class="{{ .Get "size" }}">
-{{- range $i, $l := $lines }}<span class="fw-ln" style="--i:{{ $i }};">{{ $l | safeHTML }}&#10;</span>{{ end -}}
+<div class="fw-trail in d1" aria-hidden="true">{{ partial "first-website/tile.html" (dict "project" "Campus Eats" "needs" "backend" "by" "Lina · Frontend" "class" (index $looks (sub $n 1))) }}</div>
+<div class="fw-live-b">
+{{- $i := 0 -}}
+{{- range $b := after 1 (split (printf "\n%s" (trim .Inner "\n")) "\n=== ") -}}
+{{- $rows := split (trim $b "\n") "\n" -}}{{- $head := split (index $rows 0) " " -}}{{- $kind := index $head 0 -}}
+<div class="fw-to is-{{ $kind }} in d2"><div class="fw-to-who"><svg viewBox="0 0 64 64" aria-hidden="true">{{ if eq $kind "terminal" }}<path d="M10 16L28 32L10 48M34 50H56"/>{{ else if eq $kind "ai" }}<path d="M32 18V6"/><circle cx="32" cy="6" r="5"/><rect x="6" y="18" width="52" height="38" rx="12"/><circle class="is-eye" cx="22" cy="37" r="5"/><circle class="is-eye" cx="42" cy="37" r="5"/>{{ else }}<path d="M14 8V50L25 40L33 58L42 54L34 37H49Z"/>{{ end }}</svg><p><b>{{ if eq $kind "terminal" }}Terminal{{ else if eq $kind "ai" }}AI{{ else }}{{ delimit (after 1 $head) " " }}{{ end }}</b><span>{{ index $says $kind }}</span></p></div><pre>
+{{- range $l := after 1 $rows }}<span class="fw-ln{{ if and (eq $kind "terminal") $l }} is-cmd{{ end }}" style="--i:{{ $i }};">{{ $l | safeHTML }}&#10;</span>{{ $i = add $i 1 }}{{ end -}}
 </pre></div>
-{{ with .Get "commit" }}<div class="fw-commit" data-on="1"><i></i><code>git commit -m "{{ . }}"</code></div>{{ end }}</div>
+{{- end }}
+{{ with .Get "commit" }}<div class="fw-commit" data-on="1"><b>Terminal</b><code>git add . &amp;&amp; git commit -m "{{ . }}"</code></div>{{ end }}</div>
 </div>
