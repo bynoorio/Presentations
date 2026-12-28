@@ -26,7 +26,7 @@ It shares learn-right's look: `layouts/partials/first-website/reveal-hugo/` load
 - `demo_url` in `content/first-website/_index.md` is the live site. The "Phones out. Again." slide shows it as text and QR.
 - The robot at the bottom lays a cable from a laptop to a phone. It arrives on the slide with `.fw-ship`.
 - Every card shows a project name and the role it needs, then who posted it. `fw-tile` with no project is Campus Eats. The prompts and the `listings` table use the same fields.
-- `fw-live` slides hold the exact text to use in class, in blocks. Start each block with `=== terminal` (black, "You type."), `=== ai` (white, "You ask.") or `=== click GitHub` (outlined, "You click."). Never mix two kinds in one block. Keep a slide to 12 lines so the commit line fits.
+- `fw-live` slides hold the exact text to use in class, in blocks. Start each block with `=== terminal` (black, "You type."), `=== ai` (white, "You ask.") or `=== click GitHub` (outlined, "You click."). Never mix two kinds in one block. The robot marks the way in and out: it skates across ("Demo time!"), stands on the first box while you are in the demo, and one click brings "We’re back." before the next slide. Keep a slide to 12 lines so the commit line fits.
 
 ## Phone remote
 

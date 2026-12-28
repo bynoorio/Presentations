@@ -127,7 +127,7 @@ New repository: <b>partner-finder</b>. Public. Empty.
 {{< /fw-live >}}
 
 {{% note %}}
-**0:14 · Step 1, live (5 min).**
+**0:14 · Step 1, live (5 min) · 1 click when you are back.**
 - Say the colors once: "Black box: you type it in the terminal. White box: you ask AI. Outlined box: you click." It stays the same all day.
 - An empty folder, one line in a README, one commit, one push. Refresh the repo page on GitHub: there it is.
 - "We have no website yet, and we can already undo and share. That is the right order." →

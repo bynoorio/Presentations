@@ -43,7 +43,7 @@ A few minutes later: <b>https://YOU.github.io/partner-finder/</b>
 {{< /fw-live >}}
 
 {{% note %}}
-**1:03 · Step 6, live (4 min).**
+**1:03 · Step 6, live (4 min) · 1 click when you are back.**
 - The first line adds the live link to the README, so this commit has something in it. Use your own GitHub name in place of YOU.
 - "The code has been on GitHub since minute fourteen. We only turn on the light."
 - While Pages builds, walk through the six commits on GitHub.

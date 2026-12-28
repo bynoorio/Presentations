@@ -79,7 +79,7 @@ Then add an <b>AGENTS.md</b> with two rules for any AI:
 {{< /fw-live >}}
 
 {{% note %}}
-**0:21 · Step 2, live (4 min). Suggested tool: Antigravity.**
+**0:21 · Step 2, live (4 min) · 1 click when you are back. Suggested tool: Antigravity.**
 - Point at "Ask me 3 questions first". It changes everything: AI asks, you decide, and nothing gets built by accident.
 - Two files come out. `SPEC.md` is the plan. `AGENTS.md` is a note for any AI that opens this folder. Do not explain more: the next slide does it.
 - Let the room answer AI's three questions. Read the plan out loud. Commit and push. ↓
