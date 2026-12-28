@@ -12,6 +12,22 @@ One navy screen with every talk as a big title, newest first (`layouts/index.htm
 
 The list comes from the Hugo sections, so new talks show up on their own. Draft talks are skipped. A title is cut at its first colon.
 
+## Search, AI tools, and shared links
+
+This site and bynoor.io describe one person. Every page uses the same person id (`https://bynoor.io/#person`), and every talk points to its part of `bynoor.io/speaking/` (`#learn-right`, `#java`). bynoor.io uses the same talk ids (`https://present.bynoor.io/java/#talk`).
+
+- `data/person.toml`: name, job, and profiles. If they change on bynoor.io, change them here.
+- `[about]` in a talk's `_index.md`: `summary` (the text under the title in Google, 120 characters at most, " By Mohammad Noor Abu Khlaif." is added), `audience`, `event`, `guide`, and `covers`. `description` stays the short line on the homepage. Write only what the slides really say.
+- `layouts/partials/seo-meta.html`: titles, descriptions, share cards, and structured data for all pages.
+- `/llms.txt` (`layouts/home.llms.txt`) lists every talk, and `/<talk>/index.md` (`layouts/section.talk.md`) is one talk as plain text. Both are built from the same facts, and both link to `bynoor.io/llms.txt` and `bynoor.io/llms-full.txt`, which link back here. A talk needs `outputs = ["Reveal", "Talk"]`.
+- The dates in `sitemap.xml` come from Git: the last commit on any slide of the talk.
+- Share cards are in `static/og/`. After a new talk or a new title, run `node scripts/share-cards.mjs`. A talk with no card uses the homepage card.
+
+When a talk is published (no more `draft`), connect it on bynoor.io too:
+
+- Right away: the slide lists in `src/pages/index.astro` (structured data and the plain list), `src/components/LearnWithMe.astro`, `public/llms.txt`, and `public/llms-full.txt`.
+- After it is given: `publishedTalks` in `src/data/speaking.js` and its Arabic copy. That page says "Talks I Have Given", so it waits for the day, and the photos. Until then the talk has `speaker_page = false` under `[about]` here.
+
 ## first-website deck
 
 It shares learn-right's look: `layouts/partials/first-website/reveal-hugo/` loads `learn-right.css` and `learn-right.js`, then `first-website.css` for its own scenes. A change to those two learn-right files changes this deck too.

@@ -1,202 +1,142 @@
-{{- $isTalk := and (not .IsHome) (eq .Kind "section") (ne .Title "") -}}
-{{- $pageTitle := cond .IsHome "Presentations | Mohammad Noor Abu Khlaif (bynoor.io)" (printf "%s | Mohammad Noor Abu Khlaif" (or .Page.Title .Site.Title)) -}}
-{{- $homeDesc := "Talks by Mohammad Noor Abu Khlaif: AI-augmented software engineering, MCP, tech careers, interviews, and Java. Connect via bynoor.io, LinkedIn & @bynoor.io." -}}
-{{- $talkDesc := "" -}}
-{{- if $isTalk -}}
-  {{- with .Description -}}
-    {{- $talkDesc = printf "%s Talk by Mohammad Noor Abu Khlaif (bynoor.io)." . -}}
-  {{- else -}}
-    {{- $talkDesc = "Talk by Mohammad Noor Abu Khlaif (bynoor.io)." -}}
-  {{- end -}}
-{{- else -}}
-  {{- $talkDesc = or .Description $homeDesc -}}
-{{- end -}}
-{{- $pageDesc := cond .IsHome $homeDesc $talkDesc -}}
-{{- $ogType := cond $isTalk "article" "website" -}}
-{{- $ogAlt := cond .IsHome "Presentations by Mohammad Noor Abu Khlaif (bynoor.io): AI & Tech Speaker" (printf "%s by Mohammad Noor Abu Khlaif" (or .Page.Title .Site.Title)) -}}
+{{- /* Titles, descriptions, share cards, and structured data for the homepage and every talk.
+       The person comes from data/person.toml. A talk's own facts are under [about] in its _index.md. */ -}}
+{{- $me := hugo.Data.person -}}
+{{- $isTalk := and (eq .Kind "section") (ne .Title "") -}}
+{{- $home := site.Home.Permalink -}}
+{{- $about := .Params.about | default dict -}}
 
-<title>{{ $pageTitle }}</title>
-<meta name="description" content="{{ $pageDesc }}">
-<meta name="author" content="Mohammad Noor Abu Khlaif">
-{{- if or .IsHome $isTalk }}
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-{{- else }}
-<meta name="robots" content="noindex, follow">
-{{- end }}
-{{- if .IsHome }}
-<meta name="keywords" content="Mohammad Noor Abu Khlaif, Mohammad Noor AbuKhleif, tech speaker, AI speaker, keynote speaker, AI-augmented software engineering, Model Context Protocol, MCP, AI agents, corporate AI workshops, cracking the tech job market, cracking the tech job interview, modern Java, present.bynoor.io, bynoor.io, @bynoor.io, linkedin.com/in/mohnoor94, Amman Jordan, MENA tech speaker, GCC AI speaker">
-{{- else if $isTalk }}
-  {{- $kw := "Mohammad Noor Abu Khlaif, Mohammad Noor AbuKhleif, tech speaker, bynoor.io, @bynoor.io, present.bynoor.io" -}}
-  {{- with .Params.topics -}}
-    {{- $kw = printf "%s, %s" (delimit . ", ") $kw -}}
-  {{- end }}
-<meta name="keywords" content="{{ $kw }}">
-{{- end }}
+{{- $title := printf "Tech Talks by %s | bynoor.io" $me.name -}}
+{{- $desc := printf "Slides from talks by %s, a software engineer and speaker in Amman, Jordan: AI for engineers, tech careers, interviews, and Java." $me.name -}}
+{{- $slug := "home" -}}
+{{- if $isTalk -}}
+  {{- $title = printf "%s | %s" .Title $me.name -}}
+  {{- $desc = printf "%s By %s." (or $about.summary .Description) $me.name -}}
+  {{- $slug = path.Base .RelPermalink -}}
+{{- end -}}
+
+{{- /* Share cards are made by scripts/share-cards.mjs. */ -}}
+{{- $card := "home" -}}
+{{- if fileExists (printf "static/og/%s.png" $slug) }}{{ $card = $slug }}{{ end -}}
+{{- $image := printf "og/%s.png" $card | absURL -}}
+{{- $imageAlt := cond (eq $card "home") (printf "Talks by %s" $me.name) (printf "%s, a talk by %s" .Title $me.name) }}
+
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+<meta name="author" content="{{ $me.name }}">
+<meta name="robots" content="{{ if or .IsHome $isTalk }}index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1{{ else }}noindex, follow{{ end }}">
 
 <link rel="icon" href="https://bynoor.io/favicon.ico">
 <link rel="apple-touch-icon" href="https://bynoor.io/apple-touch-icon.png">
 <link rel="canonical" href="{{ .Permalink }}">
-<link rel="author" href="https://bynoor.io/">
-<link rel="me" href="https://bynoor.io/">
-<link rel="me" href="https://www.linkedin.com/in/mohnoor94">
-<link rel="me" href="https://www.instagram.com/bynoor.io">
-<link rel="me" href="https://www.youtube.com/c/CodeWithNoor">
-<link rel="me" href="https://github.com/mohnoor94">
-<link rel="me" href="https://x.com/mohnoor94">
-<link rel="alternate" type="text/markdown" href="https://present.bynoor.io/llms.txt" title="Presentations by Mohammad Noor Abu Khlaif: AI Summary">
-<link rel="alternate" type="text/markdown" href="https://bynoor.io/llms.txt" title="Mohammad Noor Abu Khlaif: AI Profile and Speaker Summary">
-<link rel="alternate" type="text/markdown" href="https://bynoor.io/llms-full.txt" title="Mohammad Noor Abu Khlaif: Complete Speaker Dossier">
+<link rel="author" href="{{ $me.url }}">
+<link rel="me" href="{{ $me.url }}">
+{{- range $me.sameAs }}
+<link rel="me" href="{{ . }}">
+{{- end }}
+{{- with .OutputFormats.Get "Talk" }}
+<link rel="alternate" type="text/markdown" href="{{ .Permalink }}" title="This talk as plain text">
+{{- end }}
+<link rel="alternate" type="text/plain" href="{{ "llms.txt" | absURL }}" title="All talks by {{ $me.name }}, as plain text">
+<link rel="alternate" type="text/markdown" href="{{ $me.llms }}" title="{{ $me.name }}: AI Profile and Speaker Summary">
+<link rel="alternate" type="text/markdown" href="{{ $me.llmsFull }}" title="{{ $me.name }}: Complete Speaker Dossier and Knowledge Base">
 
-<meta property="og:type" content="{{ $ogType }}">
-<meta property="og:site_name" content="Presentations | Mohammad Noor Abu Khlaif">
-<meta property="og:title" content="{{ $pageTitle }}">
-<meta property="og:description" content="{{ $pageDesc }}">
+<meta property="og:type" content="{{ cond $isTalk "article" "website" }}">
+<meta property="og:site_name" content="Talks by {{ $me.name }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://bynoor.io/og-image.png">
+<meta property="og:image" content="{{ $image }}">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:alt" content="{{ $ogAlt }}">
-<meta property="og:see_also" content="https://bynoor.io/">
-<meta property="og:see_also" content="https://www.linkedin.com/in/mohnoor94">
-<meta property="og:see_also" content="https://www.instagram.com/bynoor.io">
+<meta property="og:image:alt" content="{{ $imageAlt }}">
+{{- if $isTalk }}
+<meta property="article:author" content="{{ $me.url }}">
+<meta property="article:published_time" content="{{ .Date.Format "2006-01-02" }}">
+{{- end }}
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@mohnoor94">
 <meta name="twitter:creator" content="@mohnoor94">
-<meta name="twitter:title" content="{{ $pageTitle }}">
-<meta name="twitter:description" content="{{ $pageDesc }}">
-<meta name="twitter:image" content="https://bynoor.io/og-image.png">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $desc }}">
+<meta name="twitter:image" content="{{ $image }}">
+<meta name="twitter:image:alt" content="{{ $imageAlt }}">
 
-{{- if .IsHome }}
-  {{- $person := dict
-    "@context" "https://schema.org"
-    "@type" "Person"
-    "@id" "https://bynoor.io/#person"
-    "name" "Mohammad Noor Abu Khlaif"
-    "alternateName" (slice "Mohammad Noor AbuKhleif" "Noor Abu Khlaif" "Noor AbuKhleif" "Code with Noor" "mohnoor94" "bynoor.io" "@bynoor.io")
-    "url" "https://bynoor.io/"
-    "mainEntityOfPage" "https://bynoor.io/"
-    "jobTitle" "Software Development Engineer III | Tech Speaker & AI Advocate"
-    "email" "mailto:hi@bynoor.io"
-    "worksFor" (dict "@type" "Organization" "name" "Expedia Group")
-    "knowsLanguage" (slice "en" "ar")
-    "sameAs" (slice
-      "https://bynoor.io/"
-      "https://www.linkedin.com/in/mohnoor94"
-      "https://www.instagram.com/bynoor.io"
-      "https://present.bynoor.io/"
-      "https://www.youtube.com/c/CodeWithNoor"
-      "https://github.com/mohnoor94"
-      "https://x.com/mohnoor94"
-    )
-    "contactPoint" (slice
-      (dict
-        "@type" "ContactPoint"
-        "contactType" "Speaking, Keynotes & AI Workshop Inquiries"
-        "email" "hi@bynoor.io"
-        "url" "https://bynoor.io/speaking/"
-        "availableLanguage" (slice "en" "ar")
-      )
-      (dict
-        "@type" "ContactPoint"
-        "contactType" "LinkedIn Profile"
-        "url" "https://www.linkedin.com/in/mohnoor94"
-        "availableLanguage" (slice "en" "ar")
-      )
-      (dict
-        "@type" "ContactPoint"
-        "contactType" "Professional Instagram (@bynoor.io)"
-        "url" "https://www.instagram.com/bynoor.io"
-        "availableLanguage" (slice "en" "ar")
-      )
-    )
-  -}}
-  {{- printf "\n<script type=\"application/ld+json\">%s</script>" ($person | jsonify) | safeHTML -}}
+{{- /* Structured data. bynoor.io describes the same person under the same id. */ -}}
+{{- $person := dict
+  "@type" "Person"
+  "@id" $me.id
+  "name" $me.name
+  "alternateName" $me.alternateName
+  "url" $me.url
+  "image" (dict "@type" "ImageObject" "@id" "https://bynoor.io/#portrait" "url" $me.image)
+  "jobTitle" $me.jobTitle
+  "worksFor" (dict "@type" "Organization" "name" $me.employer "url" $me.employerUrl)
+  "knowsLanguage" (slice "ar" "en")
+  "sameAs" $me.sameAs
+-}}
+{{- $ref := dict "@id" $me.id -}}
+{{- $site := dict
+  "@type" "WebSite"
+  "@id" (printf "%s#website" $home)
+  "url" $home
+  "name" (printf "Talks by %s" $me.name)
+  "alternateName" (slice "Talks by Noor" "present.bynoor.io")
+  "inLanguage" "en"
+  "author" $ref
+  "publisher" $ref
+  "isPartOf" (dict "@type" "WebSite" "@id" "https://bynoor.io/#website" "url" $me.url "name" "bynoor.io")
+-}}
+{{- $graph := slice $person $site -}}
 
-  {{- $talkItems := slice -}}
-  {{- $pos := 0 -}}
-  {{- range (where .Site.Sections "Kind" "section").ByDate.Reverse -}}
-    {{- if .Title -}}
-      {{- $pos = add $pos 1 -}}
-      {{- $talkDoc := dict
-        "@type" "PresentationDigitalDocument"
-        "name" .Title
-        "url" .Permalink
-        "description" (or .Description (printf "Talk by Mohammad Noor Abu Khlaif: %s" .Title))
-        "inLanguage" "en"
-        "author" (dict "@id" "https://bynoor.io/#person")
-      -}}
-      {{- if gt .Date.Year 1 -}}
-        {{- $talkDoc = merge $talkDoc (dict "datePublished" (.Date.Format "2006-01-02")) -}}
-      {{- end -}}
-      {{- with .Params.topics -}}
-        {{- $talkDoc = merge $talkDoc (dict "about" .) -}}
-      {{- end -}}
-      {{- $talkItems = $talkItems | append (dict "@type" "ListItem" "position" $pos "item" $talkDoc) -}}
-    {{- end -}}
+{{- if .IsHome -}}
+  {{- $items := slice -}}
+  {{- range $i, $t := partial "talks.html" . -}}
+    {{- $items = $items | append (dict "@type" "ListItem" "position" (add $i 1) "url" $t.Permalink "name" $t.Title) -}}
   {{- end -}}
-
-  {{- $collection := dict
-    "@context" "https://schema.org"
+  {{- $graph = $graph | append (dict
     "@type" "CollectionPage"
-    "@id" "https://present.bynoor.io/#collection"
-    "name" "Presentations | Mohammad Noor Abu Khlaif"
-    "url" "https://present.bynoor.io/"
-    "description" $homeDesc
-    "author" (dict "@id" "https://bynoor.io/#person")
-    "mainEntity" (dict
-      "@type" "ItemList"
-      "name" "Published Talks & Slide Decks"
-      "numberOfItems" (len $talkItems)
-      "itemListElement" $talkItems
-    )
-  -}}
-  {{- printf "\n<script type=\"application/ld+json\">%s</script>" ($collection | jsonify) | safeHTML -}}
-
-{{- else if $isTalk }}
-  {{- $author := dict
-    "@type" "Person"
-    "@id" "https://bynoor.io/#person"
-    "name" "Mohammad Noor Abu Khlaif"
-    "alternateName" (slice "Mohammad Noor AbuKhleif" "@bynoor.io")
-    "url" "https://bynoor.io/"
-    "sameAs" (slice
-      "https://www.linkedin.com/in/mohnoor94"
-      "https://www.instagram.com/bynoor.io"
-    )
-  -}}
-  {{- $doc := dict
-    "@context" "https://schema.org"
-    "@type" "PresentationDigitalDocument"
-    "name" .Title
-    "url" .Permalink
-    "description" $pageDesc
+    "@id" (printf "%s#collection" $home)
+    "url" $home
+    "name" $title
+    "description" $desc
     "inLanguage" "en"
-    "author" $author
-    "isPartOf" (dict
-      "@type" "CollectionPage"
-      "name" "Presentations | Mohammad Noor Abu Khlaif"
-      "url" "https://present.bynoor.io/"
-    )
+    "isPartOf" (dict "@id" (printf "%s#website" $home))
+    "about" $ref
+    "significantLink" (slice $me.speaking $me.url)
+    "mainEntity" (dict "@type" "ItemList" "numberOfItems" (len $items) "itemListElement" $items)
+  ) -}}
+{{- else if $isTalk -}}
+  {{- $topics := slice -}}
+  {{- range .Params.topics }}{{ $topics = $topics | append (dict "@type" "Thing" "name" .) }}{{ end -}}
+  {{- $talk := dict
+    "@type" (slice "PresentationDigitalDocument" "LearningResource")
+    "@id" (printf "%s#talk" .Permalink)
+    "url" .Permalink
+    "name" .Title
+    "description" (or $about.summary .Description)
+    "image" $image
+    "inLanguage" "en"
+    "learningResourceType" "Slides"
+    "isAccessibleForFree" true
+    "author" $ref
+    "datePublished" (.Date.Format "2006-01-02")
+    "dateModified" ((partial "talk-updated.html" .).Format "2006-01-02")
+    "isPartOf" (dict "@id" (printf "%s#website" $home))
   -}}
-  {{- if gt .Date.Year 1 -}}
-    {{- $doc = merge $doc (dict "datePublished" (.Date.Format "2006-01-02")) -}}
-  {{- end -}}
-  {{- with .Params.topics -}}
-    {{- $doc = merge $doc (dict "about" .) -}}
-  {{- end -}}
-  {{- printf "\n<script type=\"application/ld+json\">%s</script>" ($doc | jsonify) | safeHTML -}}
-
-  {{- $breadcrumb := dict
-    "@context" "https://schema.org"
+  {{- if ne $about.speaker_page false }}{{ $talk = merge $talk (dict "subjectOf" (dict "@type" "WebPage" "url" (printf "%s#%s" $me.speaking $slug))) }}{{ end -}}
+  {{- with $topics }}{{ $talk = merge $talk (dict "about" .) }}{{ end -}}
+  {{- with $about.covers }}{{ $talk = merge $talk (dict "teaches" .) }}{{ end -}}
+  {{- with $about.audience }}{{ $talk = merge $talk (dict "audience" (dict "@type" "Audience" "audienceType" .)) }}{{ end -}}
+  {{- $crumbs := dict
     "@type" "BreadcrumbList"
     "itemListElement" (slice
-      (dict "@type" "ListItem" "position" 1 "name" "Home" "item" "https://bynoor.io/")
-      (dict "@type" "ListItem" "position" 2 "name" "Presentations" "item" "https://present.bynoor.io/")
-      (dict "@type" "ListItem" "position" 3 "name" .Title "item" .Permalink)
+      (dict "@type" "ListItem" "position" 1 "name" "Talks" "item" $home)
+      (dict "@type" "ListItem" "position" 2 "name" .Title "item" .Permalink)
     )
   -}}
-  {{- printf "\n<script type=\"application/ld+json\">%s</script>" ($breadcrumb | jsonify) | safeHTML -}}
+  {{- $graph = $graph | append $talk $crumbs -}}
 {{- end }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>

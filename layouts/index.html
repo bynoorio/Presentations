@@ -1,7 +1,4 @@
-{{- $talks := slice -}}
-{{- range (where .Site.Sections "Kind" "section").ByDate.Reverse -}}
-  {{- if .Title }}{{ $talks = $talks | append . }}{{ end -}}
-{{- end -}}
+{{- $talks := partial "talks.html" . -}}
 <!doctype html>
 <html lang="{{ .Site.Language.Lang | default "en" }}">
   <head>
@@ -20,7 +17,7 @@
   </head>
   <body>
     <header class="bar">
-      <h1>Talks by Noor</h1>
+      <h1>Talks by <span class="full-name">Mohammad </span>Noor<span class="full-name"> Abu Khlaif</span></h1>
       <a href="https://bynoor.io/">bynoor.io</a>
     </header>
 
@@ -47,7 +44,7 @@
     <footer class="bar">
       <p class="on-desktop"><kbd>Space</kbd> moves a talk forward. <kbd>?</kbd> shows every shortcut.</p>
       <p class="on-phone">Swipe to move through a talk.</p>
-      <p>Want one for your group? <a href="https://bynoor.io/connect/">Get in touch</a></p>
+      <p>Want one for your group? <a href="https://bynoor.io/speaking/">See my speaker page</a></p>
     </footer>
     {{ partial "remote" . }}
   </body>

@@ -2,7 +2,7 @@
 title = "The AI-Augmented Software Engineer: Beyond Code Generation"
 description = "How to stay valuable when writing code becomes free."
 date = 2026-11-21
-outputs = ["Reveal"]
+outputs = ["Reveal", "Talk"]
 url = "/ai-swe-2026/"
 weight = 1
 topics = ["AI-Augmented Software Engineering", "Model Context Protocol (MCP)", "Autonomous AI Agents", "Agent Skills", "AI Developer Platforms", "Software Engineering Fundamentals"]
@@ -13,6 +13,20 @@ background_transition = "none"
 center = false
 auto_animate_duration = 0.8
 auto_animate_easing = "cubic-bezier(0.22, 1, 0.36, 1)"
+
+# For search engines, AI tools, and shared links. Same facts as src/data/speaking.js in the bynoor.io repo.
+[about]
+summary = "How to stay valuable when AI writes the code: the junior bar in 2026, and LLMs, MCP, skills, and agents in plain words."
+audience = "Students and engineers"
+event = "IEEE SoftVerse, University of Jordan, Amman"
+covers = [
+  "How the junior engineering bar moved from 2017 to 2026, and which skills stayed the foundation",
+  "Three job basics that AI made essential: Git and GitHub, APIs, and one language with SQL",
+  "The AI stack step by step: LLMs, MCP, skills, agents, and autonomous agents in one bug fix",
+  "How AGENTS.md keeps a team's rules where AI follows them every time",
+  "Why reading code matters more when AI writes ten times as much of it",
+  "The story of The Wizard, from a real production platform",
+]
 +++
 
 {{< slide class="navy" >}}

@@ -1,0 +1,27 @@
+{{- $me := hugo.Data.person -}}
+# Talks by {{ $me.name }}
+
+> Slide decks by {{ $me.name }} (Noor), a software engineer at {{ $me.employer }} (formerly at Amazon) and a speaker in English and Arabic, based in Amman, Jordan. This site holds the slides. His main site is {{ $me.url }}.
+
+The name is also written Mohammad Noor AbuKhleif, and محمد نور أبو خليف in Arabic. The slides are in English.
+
+## Talks
+
+{{ range partial "talks.html" . -}}
+{{- $about := .Params.about | default dict -}}
+- [{{ .Title }}]({{ with .OutputFormats.Get "Talk" }}{{ .Permalink }}{{ else }}{{ $.Permalink }}{{ end }}): {{ .Date.Format "January 2006" }}{{ with $about.event }}, {{ . }}{{ end }}. {{ or $about.summary .Description }} Slides: {{ .Permalink }}
+{{ end }}
+## About the speaker
+
+- [Speaker profile]({{ $me.speaking }}): talks given, topics, workshops, and how to invite him
+- [Speaker profile in Arabic](https://bynoor.io/ar/speaking/)
+- [bynoor.io llms.txt]({{ $me.llms }}): who he is, in short, as plain text
+- [bynoor.io llms-full.txt]({{ $me.llmsFull }}): the full profile as plain text, with bios, experience, and every topic
+- [Technical interview preparation kit](https://bynoor.io/technical-interview-preparation-kit/): a free guide
+- [Contact](https://bynoor.io/connect/): or email {{ $me.email }}
+
+## Profiles
+
+{{ range $me.sameAs -}}
+- {{ . }}
+{{ end -}}

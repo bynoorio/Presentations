@@ -1,0 +1,4 @@
+{{- /* The day a talk last changed: the newest commit on any of its slides. */ -}}
+{{- $last := .Lastmod -}}
+{{- range .Pages }}{{ if .Lastmod.After $last }}{{ $last = .Lastmod }}{{ end }}{{ end -}}
+{{- return $last -}}

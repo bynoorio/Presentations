@@ -19,7 +19,7 @@ weight = 9
     </div>
     <div class="fin-foot">
       <div class="outro-links">
-        <a href="https://www.bynoor.io">bynoor.io</a>
+        <a href="https://bynoor.io">bynoor.io</a>
         <a href="https://www.linkedin.com/in/mohnoor94/">linkedin.com/in/mohnoor94</a>
         <a href="https://present.bynoor.io/learn-right/">present.bynoor.io/learn-right</a>
       </div>
