@@ -41,7 +41,7 @@ auto_animate_easing = "cubic-bezier(0.22, 1, 0.36, 1)"
   </div>
   <div class="cover-foot in d6">
     <div><div class="cover-name">Mohammad Noor AbuKhleif</div><div class="t-small">bynoor.io</div></div>
-    <a class="cover-url" href="https://present.bynoor.io/learn-right">present.bynoor.io/learn-right</a>
+    <a class="cover-url" href="https://present.bynoor.io/learn-right/">present.bynoor.io/learn-right</a>
   </div>
 </div>
 
