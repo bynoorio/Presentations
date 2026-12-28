@@ -14,7 +14,7 @@ weight = 6
     <div class="outro-links">
       <a href="https://www.bynoor.io">bynoor.io</a>
       <a href="https://www.linkedin.com/in/mohnoor94/">linkedin.com/in/mohnoor94</a>
-      <a href="https://present.bynoor.io/first-website">present.bynoor.io/first-website</a>
+      <a href="https://present.bynoor.io/first-website/">present.bynoor.io/first-website</a>
     </div>
     <div class="fw-fin-qr">{{< qr url="https://present.bynoor.io/first-website/" class="tk-qr" badge="bynoor.io" >}}</div>
   </div>
@@ -22,9 +22,9 @@ weight = 6
 </div>
 
 {{% note %}}
-**1:20 to 1:30 · The ending, then Q&A · 1 click.**
+**1:15 to 1:30 · The ending, then Q&A · 1 click.**
 - "Questions?" Wait one beat.
 - Click: "Me first." The address bar opens and types `https://` and stops. Read it slowly: "What will you put here?"
 - Three seconds of silence. Then smile: "OK. Now you can ask."
-- This stays up for the whole Q&A. The QR opens these slides: every prompt, every line of SQL, and the two missions.
+- This stays up for the whole Q&A. The QR opens these slides: every prompt and every command.
 {{% /note %}}

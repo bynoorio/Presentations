@@ -1,0 +1,4 @@
+{{- /* The step bar at the top of a build slide. step: 1 to 6. The names live here only. */ -}}
+{{- $n := int (.Get "step") -}}{{- $names := slice "start" "plan" "build" "design" "save" "ship" -}}
+<div class="pips" aria-hidden="true">{{ range $i, $x := $names }}<span class="pip{{ if lt $i $n }} on{{ end }}"></span>{{ end }}<span class="pips-label"><b>step {{ $n }} · {{ index $names (sub $n 1) }}</b></span></div>
+{{- "" -}}
