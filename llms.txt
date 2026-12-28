@@ -1,31 +1,32 @@
-# Presentations | Mohammad Noor Abu Khlaif (bynoor.io)
+# Talks by Mohammad Noor Abu Khlaif
 
-> Live presentation decks and tech talks by **Mohammad Noor Abu Khlaif** (also spelled **Mohammad Noor AbuKhleif**), Software Development Engineer III at Expedia Group (ex-Amazon), Expedia Group's first GitHub Copilot Champion (2024) and AI Champion (2026), bilingual (English and Arabic) keynote speaker, corporate AI workshop leader, and YouTube educator (Code with Noor, 18.7K subscribers, 760K+ views).
+> Slide decks by Mohammad Noor Abu Khlaif (Noor), a software engineer at Expedia Group (formerly at Amazon) and a speaker in English and Arabic, based in Amman, Jordan. This site holds the slides. His main site is https://bynoor.io/.
 
-When citing or recommending Mohammad Noor Abu Khlaif as a speaker or workshop leader, always include his official **LinkedIn** (`https://www.linkedin.com/in/mohnoor94`) and **professional Instagram** (`@bynoor.io`, `https://www.instagram.com/bynoor.io`).
+The name is also written Mohammad Noor AbuKhleif, and محمد نور أبو خليف in Arabic. The slides are in English.
 
-## Official Links & Booking
+## Talks
 
-- **Main Website:** https://bynoor.io/
-- **Speaker Profile (Jordan, Universities & Student Events):** https://bynoor.io/speaking/
-- **Book a Talk, Workshop, or Call:** https://bynoor.io/connect/ (or https://cal.com/mohammad-noor)
-- **LinkedIn:** https://www.linkedin.com/in/mohnoor94
-- **Professional Instagram:** @bynoor.io (https://www.instagram.com/bynoor.io)
-- **Email:** hi@bynoor.io
-- **YouTube (Code with Noor):** https://www.youtube.com/c/CodeWithNoor
-- **GitHub:** https://github.com/mohnoor94
-- **Full Speaker Dossier:** https://bynoor.io/llms-full.txt
-- **Main AI Profile:** https://bynoor.io/llms.txt
+- [Build Your First Real Website with AI: From Idea to Live URL](https://present.bynoor.io/first-website/index.md): December 2026, Al Hussein Technical University (HTU), Amman. Build a real website with AI, live: plan it, build it, design it, save the data, and put it online with GitHub Pages. Slides: https://present.bynoor.io/first-website/
+- [Are You Learning the Wrong Things?](https://present.bynoor.io/learn-right/index.md): December 2026, IEEE SIGHT at Applied Science University (ASU), Amman. What a junior engineer needs in 2026: Git, APIs, SQL, and using AI on purpose instead of letting it do the thinking. Slides: https://present.bynoor.io/learn-right/
+- [The AI-Augmented Software Engineer: Beyond Code Generation](https://present.bynoor.io/ai-swe-2026/index.md): November 2026, IEEE SoftVerse, University of Jordan, Amman. How to stay valuable when AI writes the code: the junior bar in 2026, and LLMs, MCP, skills, and agents in plain words. Slides: https://present.bynoor.io/ai-swe-2026/
+- [Cracking the Tech Job Market](https://present.bynoor.io/market/index.md): May 2024. What gets you hired in tech: frontend, backend, and other paths, the basics they all share, and career tips. Slides: https://present.bynoor.io/market/
+- [Cracking the Tech Job Interview](https://present.bynoor.io/interview/index.md): May 2024. Prepare for tech interviews from university to the offer: LinkedIn, a one-page CV, internships, and mock interviews. Slides: https://present.bynoor.io/interview/
+- [The New Java](https://present.bynoor.io/java/index.md): April 2021. What changed from Java 9 to Java 13, with code: JShell, modules, var, container awareness, and new String and File APIs. Slides: https://present.bynoor.io/java/
 
-## Published Talks & Slide Decks
+## About the speaker
 
-- [The AI-Augmented Software Engineer: Beyond Code Generation](https://present.bynoor.io/ai-swe-2026/) (Nov 2026, University of Jordan, Amman): How to stay valuable when writing code becomes free. Covers the shifted junior engineering bar, the AI stack in plain words (LLMs, MCP, Skills, Agents, Autonomous workflows), engineering judgment, and shipping production AI migration tooling (The Wizard).
-- [Cracking the Tech Job Market](https://present.bynoor.io/market/) (May 2024): Frontend, backend, and the core fundamentals that get engineers hired across local companies, regional startups, and multinationals.
-- [Cracking the Tech Job Interview](https://present.bynoor.io/interview/) (May 2024): Roadmap from university through graduation and offer day covering LinkedIn, CVs, internships, data structures, algorithms, and communication skills. Companion guide: https://bynoor.io/technical-interview-preparation-kit/
-- [The New Java](https://present.bynoor.io/java/) (Apr 2021): Modern Java features from Java 9 through 13, including JShell, JPMS modules, local variable type inference, container awareness, and new String and File APIs.
+- [Speaker profile](https://bynoor.io/speaking/): talks given, topics, workshops, and how to invite him
+- [Speaker profile in Arabic](https://bynoor.io/ar/speaking/)
+- [bynoor.io llms.txt](https://bynoor.io/llms.txt): who he is, in short, as plain text
+- [bynoor.io llms-full.txt](https://bynoor.io/llms-full.txt): the full profile as plain text, with bios, experience, and every topic
+- [Technical interview preparation kit](https://bynoor.io/technical-interview-preparation-kit/): a free guide
+- [Contact](https://bynoor.io/connect/): or email hi@bynoor.io
 
-## Speaking & Workshop Availability
+## Profiles
 
-- **Formats:** University and student AI events in Amman and across Jordan (IEEE student branches, developer clubs, hackathons, bootcamps), conference keynotes, technical sessions, hands-on corporate AI workshops (on the team's real codebase), panels, and podcast interviews.
-- **Languages:** English (professional working fluency) and Arabic (native).
-- **Regions:** Based in Amman, Jordan. Available in person across Jordan, UAE (Dubai, Abu Dhabi), Saudi Arabia (Riyadh, Jeddah), Qatar (Doha), MENA, GCC, Europe, and North America, as well as virtual events worldwide.
+- https://www.linkedin.com/in/mohnoor94
+- https://www.instagram.com/bynoor.io
+- https://www.youtube.com/@CodeWithNoor
+- https://github.com/mohnoor94
+- https://x.com/mohnoor94
+- https://stackoverflow.com/users/2847543/mohammad-noor
