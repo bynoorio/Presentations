@@ -289,14 +289,14 @@
 .fw-fin-foot { position: absolute; left: 0; right: 0; bottom: 110px; display: flex; align-items: flex-end; justify-content: space-between; } .fw-fin-qr { padding: 18px; border-radius: 18px; background: #fff; } .fw-fin-qr .tk-qr { display: block; width: 220px !important; height: 220px !important; margin: 0; }
 .fw-fin .outro-links { font-size: 36px; gap: 44px; }
 
-/* ---------- The small QR above the address ---------- */
-.fw-corner { display: none; } .fw-qr { display: block; box-sizing: border-box; background: #fff; image-rendering: pixelated; }
+/* ---------- The small QR above the address. learn-right.js redraws it as dots, like the big one on the last slide. ---------- */
+.fw-corner { display: none; } .fw-qr { display: block; box-sizing: border-box; width: var(--q); height: var(--q); padding: calc(var(--q) * 0.095); border-radius: calc(var(--q) * 0.17); background: #fff; box-shadow: 0 0 0 2px var(--soft, #d5daea); } body:is(.is-dark-slide, .is-amber-slide) .fw-qr { box-shadow: none; } .fw-qr .qr-dot { stroke: var(--ink); stroke-width: 0.14; }
 @media (min-width: 1000px) {
   html:not(.mb-stage):not(.rm-remote) .fw-corner { display: block; position: fixed; z-index: 8; right: 132px; bottom: 44px; pointer-events: none; }
-  .fw-corner .fw-qr { width: min(5.6vw, 10vh); height: auto; }
+  .fw-corner { --q: max(72px, min(5.6vw, 10vh)); }
 }
 body:has(section.present:not(.stack) :is(.fw-cover, .fw-ship, .fw-fin)) .fw-corner, body:has(.reveal:is(.overview, .paused)) .fw-corner { display: none !important; }
-.fw-cv-go { display: flex; align-items: flex-end; gap: 22px; } .reveal .fw-cv-go .fw-qr { width: 118px; height: 118px; max-width: none; margin: 0; } .mb-stage .fw-cv-go .fw-qr { display: none; }
+.fw-cv-go { --q: 118px; display: flex; align-items: flex-end; gap: 22px; } .reveal .fw-cv-go .fw-qr { flex: none; max-width: none; margin: 0; } .fw-cv-go .cover-url { white-space: nowrap; } .mb-stage .fw-cv-go .fw-qr { display: none; }
 @media print { .fw-corner { display: none !important; } }
 .reveal .s1-chairs { top: 600px; } .reveal .s1-moved { translate: 0 -34px; }
 
@@ -408,19 +408,19 @@ body:has(.reveal.overview) .fw-cable.is-ready, body:has(.reveal.paused) .fw-cabl
 .fw-hand .wz-limb + .wz-core { fill: #fff; stroke: var(--ink); stroke-width: 5; }
 
 /* ---------- To the demo and back ---------- */
-/* Red: we leave the slides. Blue: we are back. The panel is the size of the slide, and its shadow covers the rest of the screen. Do not make it bigger: the slide would count as too tall and start to scroll. */
+/* Red: we leave the slides. Blue: we are back. The panel is the size of the slide, and its shadow covers the rest of the screen, also in a very wide window. A parked panel is hidden, or it would show at the side. Do not make it bigger: the slide would count as too tall and start to scroll. */
 /* Always ".present > .fw-live". The section around a step is .present too, so ".present .fw-go" would play while the slide is still hidden. */
-.fw-door { position: absolute; z-index: 20; inset: 0 -120px; box-shadow: 0 0 0 200px var(--door); background: var(--door); display: flex; align-items: center; justify-content: center; gap: 70px; color: #fff; }
-.fw-go { --door: var(--red); transform: translateX(-130%); } .s1 .fw-back { --door: #1f4fd1; opacity: 1; transform: translateX(130%); }
+.fw-door { position: absolute; z-index: 20; inset: 0 -120px; box-shadow: 0 0 0 1400px var(--door); background: var(--door); display: flex; align-items: center; justify-content: center; gap: 70px; color: #fff; }
+.fw-go { --door: var(--red); visibility: hidden; } .s1 .fw-back { --door: #1f4fd1; opacity: 1; visibility: hidden; transform: translateX(4800px); }
 .reveal .fw-door p { margin: 0; } .fw-door b { display: block; font-size: 190px; line-height: 1; font-weight: 900; letter-spacing: -0.055em; white-space: nowrap; } .fw-door span { display: block; margin-top: 18px; font-size: 62px; line-height: 1.1; font-weight: 700; letter-spacing: -0.03em; }
 .fw-door em { display: block; margin-bottom: 14px; font-style: normal; font-size: 62px; line-height: 1; font-weight: 800; letter-spacing: -0.035em; color: #ffe14d; } .fw-door i { display: flex; align-items: center; gap: 16px; margin-top: 40px; font-style: normal; } .fw-door small { margin-left: 12px; font: 700 34px/1 var(--mono); } .fw-door u { width: 78px; height: 16px; border-radius: 8px; background: rgba(255, 255, 255, 0.28); } .fw-door u.is-done { background: var(--mint); }
 .fw-sk { width: 460px; height: 460px; overflow: visible; } .fw-sk-deck { fill: none; stroke: var(--pen); stroke-width: 13; stroke-linecap: round; } .fw-sk-wh circle { fill: #fff; } .fw-sk-wh path { stroke: var(--pen); stroke-width: 5; stroke-linecap: round; } .fw-sk-wh { transform-box: fill-box; transform-origin: center; }
-.present > .fw-live .fw-go { animation: fw-go 2.6s linear both; } @keyframes fw-go { 0% { transform: translateX(-130%); animation-timing-function: cubic-bezier(0.2, 0.8, 0.3, 1); } 14%, 84% { transform: none; animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.5); } 100% { transform: translateX(130%); } }
+.present > .fw-live .fw-go { animation: fw-go 2.6s linear both; } @keyframes fw-go { 0% { visibility: visible; transform: translateX(-4800px); animation-timing-function: cubic-bezier(0.2, 0.8, 0.3, 1); } 14%, 84% { visibility: visible; transform: none; animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.5); } 99.9% { visibility: visible; } 100% { visibility: hidden; transform: translateX(4800px); } }
 .present > .fw-live .fw-go .fw-sk { animation: fw-skate 2.6s linear both; } @keyframes fw-skate { 0%, 8% { transform: translateX(-1500px) rotate(-8deg); animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1.1); } 34%, 80% { transform: none; } 88%, 100% { transform: rotate(-9deg); } }
 .present > .fw-live .fw-go .fw-sk-wh { animation: fw-spin 0.4s linear 6; } @keyframes fw-spin { to { transform: rotate(360deg); } }
 .present > .fw-live .fw-go .fw-sk-hop { animation: fw-ollie 0.5s ease-out 1.05s 2; } @keyframes fw-ollie { 45% { transform: translateY(-54px) rotate(-5deg); } }
 .present > .fw-live .fw-go p { animation: fw-shout 0.4s cubic-bezier(0.3, 1.7, 0.5, 1) 0.75s both; } @keyframes fw-shout { from { opacity: 0; transform: scale(0.5) rotate(-5deg); } }
-.fw-live.p2 .fw-back { transform: none; transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.3, 1); }
+.fw-live.p2 .fw-back { visibility: visible; transform: none; transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.3, 1); }
 .fw-back .fw-sk { transform: translateX(1500px) scaleX(-1); } .fw-live.p2 .fw-back .fw-sk { transform: scaleX(-1); transition: transform 0.75s cubic-bezier(0.2, 0.7, 0.3, 1.1) 0.15s; }
 .fw-live.p2 .fw-back .fw-sk-wh { animation: fw-spin 0.4s linear 2; } .fw-live.p2 .fw-back .fw-sk-hop { animation: fw-ollie 0.5s ease-out 0.95s 3; } .fw-live.p2 .fw-back p { animation: fw-shout 0.4s cubic-bezier(0.3, 1.7, 0.5, 1) 0.6s both; } .fw-live.p2 .fw-back u.is-done { animation: fw-shout 0.3s ease-out 1.1s both; }
 /* It stands on the first box while the demo is on. */
