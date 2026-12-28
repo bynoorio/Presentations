@@ -6,19 +6,33 @@ weight = 6
 {{% section %}}
 
 {{< fw-pips step="3" >}}
-<div class="stage s1 fw fw-three" data-play="900 2900 4900 6300">
+<div class="stage s1 fw fw-three" data-play="900" data-step-fragments>
   <h2 class="t-big fw-h2"><span class="line"><span>Three files.</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">Three jobs.</span></span></span></h2>
   <dl class="fw-files">
-    <div><dt>index.html</dt><dd>The bones.</dd></div>
-    <div><dt>style.css</dt><dd>The looks.</dd></div>
-    <div><dt>app.js</dt><dd>The brain.</dd></div>
+    <div><dt>index.html</dt><dd>The bones.</dd><dd class="is-code">&lt;h3&gt;Campus Eats&lt;/h3&gt;</dd></div>
+    <div><dt>style.css</dt><dd>The looks.</dd><dd class="is-code">.card { border-radius: 14px; }</dd></div>
+    <div><dt>app.js</dt><dd>The brain.</dd><dd class="is-code">button.onclick = showDesign;</dd></div>
   </dl>
-  {{< fw-site class="is-big" >}}
+  <span class="fw-floor" aria-hidden="true"></span>
+  <div class="fw-alive" aria-hidden="true">
+    <svg class="fw-al-back" viewBox="0 0 1680 940">
+      <g class="is-bones"><path transform="translate(1010 764) rotate(0)" d="M-10 0V96C-34 90-38 118-14 122C-14 140 14 140 14 122C38 118 34 90 10 96V0Z"/><path transform="translate(1384 764) rotate(0)" d="M-10 0V96C-34 90-38 118-14 122C-14 140 14 140 14 122C38 118 34 90 10 96V0Z"/><path transform="translate(718 500) rotate(22)" d="M-10 0V96C-34 90-38 118-14 122C-14 140 14 140 14 122C38 118 34 90 10 96V0Z"/><path transform="translate(1676 500) rotate(-22)" d="M-10 0V96C-34 90-38 118-14 122C-14 140 14 140 14 122C38 118 34 90 10 96V0Z"/></g>
+      <g class="is-limbs"><path d="M1010 760V872"/><path d="M1384 760V872"/><path class="is-down" d="M716 500L672 612"/><path class="is-down" d="M1678 500L1722 612"/><path class="is-up" d="M716 500L668 392"/><path class="is-up is-wave" d="M1678 500L1726 392"/></g>
+      <g class="is-shoes"><path d="M984 900V872Q984 858 998 858H1022Q1030 874 1062 878Q1074 882 1074 900Z"/><path d="M1358 900V872Q1358 858 1372 858H1396Q1404 874 1436 878Q1448 882 1448 900Z"/></g>
+      <g class="is-eyes"><circle cx="1148" cy="100" r="38"/><circle cx="1246" cy="100" r="38"/><path class="is-shut" d="M1126 96Q1148 114 1170 96M1224 96Q1246 114 1268 96"/><g class="is-pupils"><circle cx="1148" cy="96" r="16"/><circle cx="1246" cy="96" r="16"/></g></g>
+      <g class="is-hat"><path class="st-cap" d="M1107 32L1197 0L1287 32L1197 64Z"/><path class="st-tassel" d="M1272 34V84"/></g>
+    </svg>
+    {{< fw-site class="is-big" >}}
+  </div>
+  <span class="fw-say is-you" style="left:1500px;top:14px;" aria-hidden="true" data-on="4">Found one!</span>
+  <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="2">&nbsp;</span><span class="fragment" data-step="3" data-then="4:1400">&nbsp;</span></span>
 </div>
 
 {{% note %}}
-**0:26 · Step 3, the idea (1 min, plays itself).**
-- Only HTML: ugly, but everything is there. CSS lands: now it looks real. JavaScript: now it answers when you click.
+**0:26 · Step 3, the idea (1 min) · 2 clicks.** Talk about each file before the next click.
+- On its own: `index.html`. The page stands up on its bones. Ugly, but every word is there. Its eyes are closed.
+- Click: `style.css`. Same words, now dressed: colors, shoes, a cap. It looks real, but it is still asleep. Press a button and nothing happens.
+- Click: `app.js`. It wakes up. The cursor presses the Design filter, and the page answers: "Found one!"
 - "When something breaks, ask which of the three it is. That one question saves you an hour."
 - The cards are fake. They are just text in `app.js`. First make the page work, then give it real data. ↓
 {{% /note %}}
