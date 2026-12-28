@@ -111,7 +111,7 @@ weight = 4
 
 {{< slide class="navy" >}}
 
-{{< fw-live step="1" title="Start with a save." do="Make the folder. Make the repo. Push." >}}
+{{< fw-live step="1" done="Started." sum="An empty folder, safe on GitHub." title="Start with a save." do="Make the folder. Make the repo. Push." >}}
 === terminal
 <b>mkdir</b> partner-finder
 <b>cd</b> partner-finder

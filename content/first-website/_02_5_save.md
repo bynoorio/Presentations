@@ -79,7 +79,7 @@ weight = 8
 
 {{< slide class="navy" >}}
 
-{{< fw-live step="5" title="Let it do the carrying." do="Read the SQL. Say yes. Post. Refresh." commit="Save cards in Supabase" >}}
+{{< fw-live step="5" done="Saved." sum="Projects survive a refresh, for everyone." title="Let it do the carrying." do="Read the SQL. Say yes. Post. Refresh." commit="Save cards in Supabase" >}}
 === click AI settings
 Add this connector once, then log in: <b>https://mcp.supabase.com/mcp</b>
 === ai

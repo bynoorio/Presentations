@@ -27,7 +27,7 @@ weight = 6
 
 {{< slide class="navy" >}}
 
-{{< fw-live step="3" title="Fake the data first." do="Build it. Open it. Post a project." commit="Build the page with fake cards" >}}
+{{< fw-live step="3" done="Built." sum="The page works. It is still ugly." title="Fake the data first." do="Build it. Open it. Post a project." commit="Build the page with fake cards" >}}
 === ai
 Follow <b>SPEC.md</b>. Build version 1 with 4 fake projects in an array.
 

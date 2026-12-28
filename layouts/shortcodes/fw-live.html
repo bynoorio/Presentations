@@ -1,5 +1,6 @@
 {{- /* The slide that stays up while we do the step live. One line per span, so it can appear line by line
        and still copy as text. No blank lines in the output: they would end the HTML block in Markdown. */ -}}
+{{- /* done and sum: what the "We’re back." screen says this step gave us. */ -}}
 {{- /* step: 1 to 6. Lina's card sits in the corner, in the state this step gives it. */ -}}
 {{- /* Inside, each block starts with a line that says who gets it:
          === terminal        black box, "You type." The $ is drawn in CSS, so it is never copied.
@@ -27,6 +28,6 @@
 {{- end }}
 {{ with .Get "commit" }}<div class="fw-commit" data-on="1"><b>Terminal</b><code>git add . &amp;&amp; git commit -m "{{ . }}" &amp;&amp; git push</code></div>{{ end }}</div>
 <div class="fw-door fw-go" aria-hidden="true"><svg class="fw-sk" viewBox="-130 -215 260 260"><g class="fw-sk-hop"><g class="fw-body">{{ partial "learn-right/robot-body.html" . }}</g></g><path class="fw-sk-deck" d="M-104 2Q-92 14-78 14H78Q92 14 104 2"/><g class="fw-sk-wh"><circle cx="-56" cy="28" r="13"/><path d="M-56 20V36M-64 28H-48"/></g><g class="fw-sk-wh"><circle cx="56" cy="28" r="13"/><path d="M56 20V36M48 28H64"/></g></svg><p><b>Demo time!</b><span>Step {{ $n }}, live.</span></p></div>
-<div class="fw-door fw-back" data-on="2"><svg class="fw-sk" viewBox="-130 -215 260 260"><g class="fw-sk-hop"><g class="fw-body">{{ partial "learn-right/robot-body.html" . }}</g></g><path class="fw-sk-deck" d="M-104 2Q-92 14-78 14H78Q92 14 104 2"/><g class="fw-sk-wh"><circle cx="-56" cy="28" r="13"/><path d="M-56 20V36M-64 28H-48"/></g><g class="fw-sk-wh"><circle cx="56" cy="28" r="13"/><path d="M56 20V36M48 28H64"/></g></svg><p><b>We’re back.</b><span>Step {{ $n }} of 6. Done.</span><i>{{ range $i, $x := $names }}<u{{ if lt $i $n }} class="is-done"{{ end }}></u>{{ end }}</i></p></div>
+<div class="fw-door fw-back" data-on="2"><svg class="fw-sk" viewBox="-130 -215 260 260"><g class="fw-sk-hop"><g class="fw-body">{{ partial "learn-right/robot-body.html" . }}</g></g><path class="fw-sk-deck" d="M-104 2Q-92 14-78 14H78Q92 14 104 2"/><g class="fw-sk-wh"><circle cx="-56" cy="28" r="13"/><path d="M-56 20V36M-64 28H-48"/></g><g class="fw-sk-wh"><circle cx="56" cy="28" r="13"/><path d="M56 20V36M48 28H64"/></g></svg><p><em>We’re back.</em><b>{{ .Get "done" }}</b><span>{{ .Get "sum" }}</span><i>{{ range $i, $x := $names }}<u{{ if lt $i $n }} class="is-done"{{ end }}></u>{{ end }}<small>{{ $n }} of 6</small></i></p></div>
 <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="2">&nbsp;</span></span>
 </div>
