@@ -82,17 +82,26 @@ weight = 3
 
 {{< slide class="navy" >}}
 
-<div class="stage s1 fw fw-drive" data-play="800 2100 3400">
+<div class="stage s1 fw fw-drive" data-play="800 2100 3400" data-step-fragments>
   <h2 class="t-big fw-h"><span class="line"><span>This is <span class="mark" style="--md:0.7s;">building.</span></span></span></h2>
   <p class="fw-dv" style="--i:0;" data-on="1">You decide.</p><p class="fw-dv is-ai" style="--i:1;" data-on="2">AI types.</p><p class="fw-dv" style="--i:2;" data-on="3">You check.</p>
+  <svg class="fw-lp" viewBox="0 0 1680 940" aria-hidden="true">
+    <path class="fw-lp-f is-1" d="M546 420H604m-20-20 20 20-20 20"/><path class="fw-lp-f is-2" d="M1082 420H1140m-20-20 20 20-20 20"/>
+    <path class="fw-lp-back" pathLength="1" d="M1430 350V310Q1430 270 1390 270H290Q250 270 250 310V338"/><path class="fw-lp-tip" d="M224 318 250 346 276 318"/>
+    <circle class="fw-lp-dot" r="17"/>
+  </svg>
+  <p class="fw-lp-say" data-on="4">Not right? Go again.</p>
   <span class="fw-floor" aria-hidden="true"></span>
   {{< fw-who kind="you" x="250" s="2.1" class="fw-dv-a" >}}{{< fw-who kind="bot" x="840" s="1.5" class="fw-dv-b" >}}{{< fw-who kind="you" x="1430" s="2.1" class="fw-dv-c" >}}
+  <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="4">&nbsp;</span></span>
 </div>
 
 {{% note %}}
-**0:09 · The one idea (1 min, plays itself).** If they remember one slide, it is this one.
+**0:09 · The one idea (1 min, plays itself, then 1 click).** If they remember one slide, it is this one.
 - "That was gambling. This is building. You decide. AI types. You check."
-- "So let us build Lina's page this way." Say the rule again at every step today. It is the only one. ↓
+- "And then we are done, right?" Wait for it. **Click:** the line becomes a loop. "Not right? Go again. You decide what to change, AI types it, you check again. You leave the loop when it is right, not when you are tired."
+- "The slot machine was a loop too. The difference: here, you know why you go again."
+- "So let us build Lina's page this way." Every step today is one trip around this loop, or a few. ↓
 {{% /note %}}
 
 ---
