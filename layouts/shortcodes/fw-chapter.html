@@ -1,13 +1,14 @@
-{{- /* The title slide of a step. Somebody says the problem. One click brings the answer (say2), the next one changes the word from the look of the last step to the look of this one.
+{{- /* The title slide of a step. The story comes first and fills the slide: somebody says the problem, and one click brings the answer (say2). The last click brings the word, and the step bar with it. Nothing says the name of the step before that.
        step: 1 to 6. goal: one line under the word. a, b: who speaks first and second (a fw-who kind). say, say2: what they say. */ -}}
 {{- $n := int (.Get "step") -}}
 {{- $word := index (slice "START" "PLAN" "BUILD" "DESIGN" "SAVE" "SHIP") (sub $n 1) -}}
 <div class="stage s1 fw fw-ch is-{{ $n }}" data-play="500{{ if not (.Get "say2") }} 600{{ end }}" data-step-fragments>
-<h2 class="fw-ch-w" aria-label="{{ title (lower $word) }}">{{ range $i, $l := split $word "" }}<span style="--i:{{ $i }};" aria-hidden="true">{{ if gt $n 1 }}<i class="is-old is-l{{ sub $n 1 }}">{{ $l }}</i>{{ end }}<i class="is-new is-l{{ $n }}">{{ $l }}</i></span>{{ end }}</h2>
+<h2 class="fw-ch-w" aria-label="{{ title (lower $word) }}">{{ range $i, $l := split $word "" }}<span style="--i:{{ $i }};" aria-hidden="true"><i class="is-l{{ $n }}">{{ $l }}</i></span>{{ end }}</h2>
 <p class="fw-ch-g" data-on="4">{{ .Get "goal" }}</p>
 <span class="fw-floor" aria-hidden="true"></span>
+<div class="fw-ch-s">
 {{- range $j, $k := slice (.Get "a") (.Get "b") }}{{ with $k }}
-{{- $x := index (slice 330 1130) $j }}{{ $s := cond (eq . "bot") 1.3 1.8 }}
+{{- $x := index (slice 330 1030) $j }}{{ $s := cond (eq . "bot") 1.3 1.8 }}
 {{- if eq . "bot" }}
 <svg class="fw-who is-bot" viewBox="-110 -205 220 205" style="left:{{ $x }}px;width:{{ mul 220 $s }}px;height:{{ mul 205 $s }}px;" aria-hidden="true"><g class="fw-body">{{ partial "learn-right/robot-body.html" $ }}</g></svg>
 {{- else }}
@@ -15,6 +16,7 @@
 {{- end }}{{ end }}{{ end }}
 {{ if eq $n 1 }}{{ partial "first-website/tile.html" (dict "project" "Campus Eats" "needs" "backend" "by" "Lina · Frontend" "class" "is-empty") }}
 {{ end }}<span class="fw-say is-you" style="left:330px;" data-on="1">{{ .Get "say" }}</span>
-{{ with .Get "say2" }}<span class="fw-say{{ if eq ($.Get "b") "bot" }} is-bot{{ end }}" style="left:1130px;" data-on="2">{{ . }}</span>{{ end }}
-<span class="step-triggers" aria-hidden="true">{{ with .Get "say2" }}<span class="fragment" data-step="2">&nbsp;</span>{{ end }}<span class="fragment" data-step="3" data-then="4:1100">&nbsp;</span></span>
+{{ with .Get "say2" }}<span class="fw-say{{ if eq ($.Get "b") "bot" }} is-bot{{ end }}" style="left:1030px;" data-on="2">{{ . }}</span>{{ end }}
+</div>
+<span class="step-triggers" aria-hidden="true">{{ with .Get "say2" }}<span class="fragment" data-step="2">&nbsp;</span>{{ end }}<span class="fragment" data-step="3" data-then="4:1300">&nbsp;</span></span>
 </div>

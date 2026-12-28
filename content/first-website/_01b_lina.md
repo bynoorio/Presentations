@@ -44,7 +44,7 @@ weight = 3
 
 <div class="stage s1 fw fw-reveal" data-play="700" data-step-fragments>
   <h2 class="t-big fw-h"><span class="line"><span>So we</span></span><span class="line"><span class="d1">build <span class="mark" style="--md:0.7s;">this.</span></span></span></h2>
-  <p class="t-lead fw-reveal-p in d3">Post a project.<br>Find a partner.</p>
+  <p class="t-lead fw-reveal-p in d3">One card is one project.<br>Post yours. Find a partner.</p>
   <span class="fw-floor" aria-hidden="true"></span>
   {{< fw-who kind="lina" x="330" s="1.9" >}}
   {{< fw-site class="is-big" >}}
@@ -54,7 +54,7 @@ weight = 3
 
 {{% note %}}
 **11:37 · The project (1 min) · 1 click.**
-- "One page. Every card is a project: its name, and the role it needs. You post yours, and nobody can bury it under plus ones." Click: Lina says it herself.
+- "One page. See these boxes? I will call them cards. One card is one project: its name, and the role it needs. You post yours, and nobody can bury it under plus ones." Click: Lina says it herself.
 - "I build it here, live. You are the team: you answer AI's questions, you vote on the design, you catch the mistakes. Before one o'clock, you post your own project from your phone."
 - "Laptops can stay closed. Just watch and decide with me. You can build yours tonight." ↓
 {{% /note %}}
@@ -105,34 +105,9 @@ weight = 3
 - "That was gambling. This is building. You decide." Click: "AI types." Click: "You check."
 - "And then we are done, right?" Wait for it. Click 3: the line becomes a loop. "Not right? Fix it. Right? Build the next piece. Both ways, you decide again."
 - "The slot machine was a loop too. The difference: here, you know why you go around."
-- "So let us build Lina's page this way." Every step today is one trip around this loop, or a few. ↓
-{{% /note %}}
-
----
-
-{{< slide class="navy" >}}
-
-<div class="stage s1 fw fw-map" data-play="900" data-step-fragments>
-  <h2 class="t-big fw-h"><span class="line"><span>One card. <span class="mark" style="--md:0.7s;">Six steps.</span></span></span></h2>
-  <span class="fw-floor" aria-hidden="true"></span>
-  <ol class="fw-stops">
-    <li data-on="1">{{< fw-tile class="is-empty" >}}<b>Start</b><span>A few essentials.</span></li>
-    <li data-on="2">{{< fw-tile class="is-sketch" >}}<b>Plan</b><span>An idea on paper.</span></li>
-    <li data-on="3">{{< fw-tile class="is-raw" >}}<b>Build</b><span>It works. It is ugly.</span></li>
-    <li data-on="4">{{< fw-tile class="is-pin" >}}<b>Design</b><span>Now you would click it.</span></li>
-    <li data-on="5">{{< fw-tile class="is-pin is-row" >}}<b>Save</b><span>It survives a refresh.</span></li>
-    <li data-on="6">{{< fw-tile class="is-pin is-live" >}}<b>Ship</b><span>It is on every phone.</span></li>
-  </ol>
-  {{< fw-who kind="bot" x="130" s="0.62" class="fw-walker" >}}
-  {{< fw-clicks "2" "3" "4" "5" "6" >}}
-</div>
-
-{{% note %}}
-**11:40 · The map (1 min) · 5 clicks, one for each step.**
-- "Building, in six steps." Follow one card: Campus Eats, needs backend. It starts as an empty folder and ends on every phone. Six steps, and one Git commit at the end of each.
-- The rhythm is always the same: something hurts, we pick up the tool that fixes it, then we do it live. No tool before the pain.
-- The card stays in the corner of every live slide, so you always know where we are.
-- Bridge: "Six steps. So where does Lina start?" →
+- Do not list the steps. They come one at a time, each with its own problem. If somebody asks: there are six, and each one ends with a Git commit.
+- Bridge: "So let us build Lina's page this way. Where does she start?" →
+- You have a spare minute here. Use it, or keep it for the demos.
 {{% /note %}}
 
 {{% /section %}}

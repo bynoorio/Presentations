@@ -45,7 +45,7 @@
 .fw-tile > b { font-size: 1.45em; line-height: 1.05; font-weight: 800; letter-spacing: -0.03em; }
 .fw-tile > em { justify-self: start; margin-top: 0.35em; padding: 0.15em 0.6em; border-radius: 0.4em; background: #ffe2bd; font-style: normal; font-size: 0.95em; font-weight: 800; white-space: nowrap; color: #8a4300; }
 .fw-tile > span { grid-column: 1 / 3; margin-top: 0.7em; font-size: 1.15em; line-height: 1.25; font-weight: 600; color: #44506f; }
-.fw-tile.is-lina > i, .fw-out > i, .fw-stops .fw-tile > i, .fw-trail .fw-tile > i { background: var(--amber); color: var(--pen); }
+.fw-tile.is-lina > i, .fw-out > i, .fw-trail .fw-tile > i { background: var(--amber); color: var(--pen); }
 
 /* The site */
 .fw-win { position: absolute; overflow: hidden; border-radius: 1em; background: #f3f5fa; color: var(--pen); font-size: 24px; box-shadow: 0 0 0 6px var(--ink), 0 26px 50px rgba(20, 29, 56, 0.25); }
@@ -188,17 +188,10 @@
 .fw-three.p4 .fw-tile:not(.is-sara) { opacity: 0.16; transition: opacity 0.3s linear; } .fw-reveal.p2 .fw-tile.is-lina, .fw-three.p4 .fw-tile.is-sara { box-shadow: 0 0 0 0.3em var(--amber); transform: scale(1.04); transition: transform 0.4s cubic-bezier(0.3, 1.6, 0.5, 1); }
 .fw-reveal .fw-say.is-you { z-index: 6; }
 
-/* ---------- One card, six steps ---------- */
-.reveal .fw-stops { position: absolute; left: 0; right: 0; top: 262px; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 24px; margin: 0; padding: 0; list-style: none; }
-.reveal .fw-stops li { margin: 0; } .fw-stops .fw-tile { width: 100%; height: 12.4em; margin-bottom: 44px; font-size: 20px; padding-inline: 1em; } .fw-stops li > b { display: block; font-size: 56px; line-height: 1; font-weight: 800; letter-spacing: -0.035em; } .fw-stops li > span { display: block; margin-top: 12px; font-size: 32px; line-height: 1.2; font-weight: 600; color: rgba(255, 255, 255, 0.72); }
-.fw-walker { transition: left 0.9s cubic-bezier(0.5, 0, 0.3, 1); } .fw-map.p2 .fw-walker { left: 414px !important; } .fw-map.p3 .fw-walker { left: 698px !important; } .fw-map.p4 .fw-walker { left: 982px !important; } .fw-map.p5 .fw-walker { left: 1266px !important; } .fw-map.p6 .fw-walker { left: 1550px !important; }
-.fw-map.p6 .fw-walker .fw-body { animation: fw-hop 0.45s ease-out 0.9s 2; }
-
-/* What each step does to Lina's card. Used by the map, the live slides, and the open door. */
+/* What each step does to Lina's card. Used by the live slides, and the open door. */
 .fw-tile.is-empty, .fw-tile.is-sketch { background: transparent; color: #fff; box-shadow: none; outline: 4px dashed #8b97ba; outline-offset: -4px; }
 .fw-tile.is-empty > * { visibility: hidden; } .fw-tile.is-empty::after { content: "partner-finder/"; position: absolute; inset: 0; display: grid; place-items: center; font: 700 1.25em/1 var(--mono); letter-spacing: -0.05em; color: #b9c3de; }
 .fw-tile.is-sketch > i { background: none !important; box-shadow: inset 0 0 0 3px #8b97ba; color: #fff !important; } .fw-tile.is-sketch > :is(em, span) { color: #b9c3de; } .fw-tile.is-sketch > em { background: none; box-shadow: inset 0 0 0 2px #8b97ba; }
-.fw-stops .is-sketch > i { grid-row: 1; } .fw-stops .is-sketch > em { grid-column: 1 / 3; margin-top: 0.7em; }
 .fw-tile.is-raw { display: block; padding: 0.7em 0.9em; border-radius: 0; box-shadow: none; font-family: "Times New Roman", Times, serif; } .fw-tile.is-raw > i { display: none; } .fw-tile.is-raw > :is(b, em, span) { display: block; margin: 0 0 0.25em; font-size: 1.4em; letter-spacing: 0; color: #000; } .fw-tile.is-raw > em { padding: 0; background: none; font-style: italic; font-weight: 400; } .fw-tile.is-raw > span { font-weight: 400; }
 .fw-tile.is-pin { display: block; padding: 1.3em 1.2em 1em; border-radius: 2px; background: #ffe14d; box-shadow: 0 0.4em 0 rgba(8, 14, 40, 0.35); rotate: -2deg; } .fw-tile.is-pin > i { position: absolute; left: 50%; top: -0.7em; width: 1.4em; height: 1.4em; margin-left: -0.7em; font-size: 1em; color: transparent !important; background: #e5352b !important; box-shadow: inset -0.25em -0.25em 0 rgba(0, 0, 0, 0.2); }
 .fw-tile.is-pin > b { display: block; font-size: 1.85em; line-height: 0.95; font-weight: 900; letter-spacing: -0.05em; color: #10204f; } .fw-tile.is-pin > em { display: inline-block; margin-top: 0.5em; font-size: 1.1em; background: #10204f; color: #fff; } .fw-tile.is-pin > span { display: block; margin-top: 0.4em; font-size: 1em; color: #10204f; }
@@ -474,21 +467,23 @@ body:has(.reveal.overview) .fw-cable.is-ready, body:has(.reveal.paused) .fw-cabl
 @media print { .fw-door { display: none; } }
 
 /* ---------- The title slide of a step ---------- */
-/* Each letter is a small card. It arrives in the look of the last step (is-old) and flips to the look of this one (is-new), the same way Lina's card changes on the map. */
+/* The story fills the slide first (fw-ch-s). On the last click it steps back, and the word lands above it. Each letter is a small card in the look of this step, like Lina's card. */
+.fw-ch-s { position: absolute; inset: 0; transform-origin: 460px 900px; transform: scale(1.5); transition: transform 0.45s cubic-bezier(0.5, 0, 0.2, 1); } .fw-ch.p3 .fw-ch-s { transform: none; }
+.pips { transition: opacity 0.2s linear 0.4s; } section:has(> .fw-ch:not(.p3)) > .pips { opacity: 0; transition: none; }
 .reveal .fw-ch-w { position: absolute; left: 0; top: 118px; margin: 0; display: flex; gap: 24px; } .fw-ch-w span { position: relative; width: 226px; height: 280px; }
 .fw-ch-w i { position: absolute; inset: 0; box-sizing: border-box; display: grid; place-items: center; font-style: normal; font-size: 220px; line-height: 1; font-weight: 900; letter-spacing: 0; color: var(--pen); }
-.fw-ch-w .is-new { transform: scaleY(0); } .fw-ch.p3 .is-old { transform: scaleY(0); transition: transform 0.16s ease-in calc(var(--i) * 0.13s); } .fw-ch.p3 .is-new { transform: none; transition: transform 0.4s cubic-bezier(0.3, 1.7, 0.5, 1) calc(var(--i) * 0.13s + 0.16s); }
+.fw-ch-w i { transform: scaleY(0); } .fw-ch.p3 .fw-ch-w i { transform: none; transition: transform 0.4s cubic-bezier(0.3, 1.7, 0.5, 1) calc(var(--i) * 0.13s + 0.3s); }
 .reveal .fw-ch-g { position: absolute; left: 0; top: 432px; margin: 0; font-size: 64px; line-height: 1.1; font-weight: 800; letter-spacing: -0.04em; white-space: nowrap; }
-.fw-ch .fw-floor { background: var(--ink); } .fw-ch .fw-say { top: 548px; } .fw-ch.p1:not(.p2) .is-lina .fw-body, .fw-ch.p2:not(.p3) .fw-who:not(.is-lina) .fw-body { animation: fw-hop 0.4s ease-out; } .fw-ch .fw-who.is-bot .wz-limb + .wz-core { fill: #fff; stroke: var(--ink); stroke-width: 5; }
+.fw-ch .fw-floor { background: var(--ink); } .fw-ch .fw-say { bottom: 428px; transition: font-size 0.45s cubic-bezier(0.5, 0, 0.2, 1); } .fw-ch:not(.p3) .fw-say { font-size: 38px; } .fw-ch.p1:not(.p2) .is-lina .fw-body, .fw-ch.p2:not(.p3) .fw-who:not(.is-lina) .fw-body { animation: fw-hop 0.4s ease-out; } .fw-ch .fw-who.is-bot .wz-limb + .wz-core { fill: #fff; stroke: var(--ink); stroke-width: 5; }
 .fw-ch-w .is-l1 { border: 7px dashed var(--ink); border-radius: 20px; color: transparent; -webkit-text-stroke: 5px var(--ink); }
 .fw-ch-w .is-l2 { rotate: -1.5deg; background: repeating-linear-gradient(0deg, transparent 0 26px, #cfdcf6 26px 28px), repeating-linear-gradient(90deg, #fff 0 26px, #cfdcf6 26px 28px); box-shadow: 0 0 0 5px var(--ink); color: rgba(31, 79, 209, 0.16); -webkit-text-stroke: 5px #1f4fd1; } .fw-ch-w span:nth-child(even) .is-l2 { rotate: 1.5deg; }
 .fw-ch-w .is-l3 { border: 9px outset #d4d4d4; background: #ececec; color: #000; font-family: "Times New Roman", Times, serif; font-weight: 400; }
 .fw-ch-w .is-l4 { background: #ffe14d; box-shadow: 0 12px 0 rgba(20, 29, 56, 0.35); rotate: -3deg; color: #10204f; } .fw-ch-w span:nth-child(3n + 2) .is-l4 { background: #fff; rotate: 2deg; } .fw-ch-w span:nth-child(3n) .is-l4 { background: #b9f2d0; rotate: -1.4deg; }
 .fw-ch-w .is-l4::before { content: ""; position: absolute; left: 50%; top: -16px; width: 42px; height: 42px; margin-left: -21px; border-radius: 50%; background: #e5352b; box-shadow: inset -7px -7px 0 rgba(0, 0, 0, 0.2); }
 .fw-ch-w .is-l5 { padding-bottom: 52px; border-radius: 16px; background: var(--ink); color: #fff; font-size: 196px; } .fw-ch-w .is-l5::before { content: ""; position: absolute; left: 18px; right: 18px; bottom: 18px; height: 40px; border-radius: 9px; background: linear-gradient(90deg, transparent 88px, #6b7bb0 88px calc(100% - 18px), transparent 0) center / 100% 6px no-repeat, #38466f; }
-.fw-ch-w .is-l5::after { content: ""; position: absolute; left: 36px; bottom: 28px; width: 20px; height: 20px; border-radius: 50%; background: #56628c; box-shadow: 30px 0 0 #56628c; } .fw-ch.p3 .is-new.is-l5::after, .is-old.is-l5::after { background: var(--mint); box-shadow: 30px 0 0 var(--mint); transition: background-color 0.1s linear calc(var(--i) * 0.2s + 0.8s), box-shadow 0.1s linear calc(var(--i) * 0.2s + 0.8s); }
-.fw-ch-w .is-l6 { inset: 0 14px; border: 13px solid var(--ink); border-radius: 38px; background: #fff; font-size: 176px; } .fw-ch-w .is-l6::before { content: ""; position: absolute; left: 50%; top: 10px; width: 52px; height: 12px; margin-left: -26px; border-radius: 6px; background: var(--ink); } .fw-ch.p3 .is-new.is-l6 { background: var(--mint); transition: transform 0.4s cubic-bezier(0.3, 1.7, 0.5, 1) calc(var(--i) * 0.13s + 0.16s), background-color 0.15s linear calc(var(--i) * 0.2s + 0.9s); }
-.fw-ch .fw-tile { position: absolute; left: 930px; top: 632px; height: 264px; width: 400px; font-size: 26px; color: var(--ink); outline-color: var(--ink); } .fw-ch .fw-tile::after { color: var(--ink) !important; }
+.fw-ch-w .is-l5::after { content: ""; position: absolute; left: 36px; bottom: 28px; width: 20px; height: 20px; border-radius: 50%; background: #56628c; box-shadow: 30px 0 0 #56628c; } .fw-ch.p3 .is-l5::after { background: var(--mint); box-shadow: 30px 0 0 var(--mint); transition: background-color 0.1s linear calc(var(--i) * 0.2s + 0.8s), box-shadow 0.1s linear calc(var(--i) * 0.2s + 0.8s); }
+.fw-ch-w .is-l6 { inset: 0 14px; border: 13px solid var(--ink); border-radius: 38px; background: #fff; font-size: 176px; } .fw-ch-w .is-l6::before { content: ""; position: absolute; left: 50%; top: 10px; width: 52px; height: 12px; margin-left: -26px; border-radius: 6px; background: var(--ink); } .fw-ch.p3 .fw-ch-w .is-l6 { background: var(--mint); transition: transform 0.4s cubic-bezier(0.3, 1.7, 0.5, 1) calc(var(--i) * 0.13s + 0.3s), background-color 0.15s linear calc(var(--i) * 0.2s + 0.9s); }
+.fw-ch .fw-tile { position: absolute; left: 830px; top: 632px; height: 264px; width: 400px; font-size: 26px; color: var(--ink); outline-color: var(--ink); } .fw-ch .fw-tile::after { color: var(--ink) !important; }
 .navy .fw-refresh .fw-dr-b { fill: #3b62b8; } .navy .fw-refresh .fw-dr-t { fill: #6ea8ff; }
 
 /* The problem, before the click that answers it. */
