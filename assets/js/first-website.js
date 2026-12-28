@@ -8,13 +8,13 @@
 (function () {
   "use strict";
 
-  /* ?clock=12:20, before or after the # part, also as 12.20 or 12%3A20. Reveal cleans the # part, so look at the address the page was opened with too. */
+  /* ?clock=12:20, before or after the # part, also as 12.20 or 12%3A20. Reveal cleans the # part, so head.html keeps the address the page was opened with (window.fwOpened). */
   function askedIn(url) {
-    var m = /[?&]clock=(\d\d?)(?::|\.|%3A)(\d\d)/i.exec(url);
-    return m ? m[1] + ":" + m[2] : "";
+    var all = url.match(/[?&]clock=\d\d?(?::|\.|%3A)\d\d/gi);
+    /* The last one wins: a new one is typed at the end, after an older one. */
+    return all ? all.pop().replace(/^.*=/, "").replace(/\.|%3A/i, ":") : "";
   }
-  var entry = performance.getEntriesByType("navigation")[0];
-  var opened = askedIn(location.href) || askedIn(entry ? entry.name : "");
+  var opened = askedIn(location.href) || askedIn(window.fwOpened || "");
 
   function boot() {
     var svg = document.querySelector(".fw-cable");
@@ -87,7 +87,7 @@
     if (asked) begin(mins(asked));
     /* Typed after the # in an open page: the page does not load again. */
     window.addEventListener("hashchange", function (ev) {
-      var again = askedIn(ev.newURL);
+      var again = askedIn(ev.newURL.split("#")[1] || "");
       if (again) { asked = again; begin(mins(again)); update(); }
     });
     function pretend() {
@@ -155,7 +155,7 @@
       var i = slides.indexOf(slide);
       if (i < 0) return;
       var t = time();
-      var flat = t === null || innerWidth < 1000 || root.classList.contains("mb-stage") || root.classList.contains("rm-remote");
+      var flat = t === null || innerWidth < 768 || root.classList.contains("mb-stage") || root.classList.contains("rm-remote");
       document.body.classList.toggle("has-clock", !flat);
       if (i === first && !promise.classList.contains("p3") && !asked && real() === null) { sessionStorage.removeItem(KEY); }
       hands(promise, t === null ? START + 4 : t);

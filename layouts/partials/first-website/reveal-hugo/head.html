@@ -7,3 +7,5 @@
 <link rel="stylesheet" href="{{ $base.RelPermalink }}">
 {{- $css := resources.Get "css/first-website.css" | fingerprint -}}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+{{/* The address as it was typed, before Reveal cleans the part after #. The clock looks for ?clock=12:20 in it. */}}
+<script>window.fwOpened = location.href;</script>
