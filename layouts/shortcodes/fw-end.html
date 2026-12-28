@@ -1,0 +1,12 @@
+{{- /* The two ends of an API call. kind: client (a browser with the project cards) or server (a rack with the database in it). */ -}}
+{{- if eq (.Get "kind") "client" -}}
+<svg class="fw-end is-client" viewBox="0 0 380 300" aria-hidden="true"><rect class="is-win" x="5" y="5" width="370" height="291" rx="20"/><path class="is-bar" d="M5 62V25Q5 5 25 5H355Q375 5 375 25V62Z"/><circle cx="34" cy="34" r="8" fill="#ff6b60"/><circle cx="60" cy="34" r="8" fill="#f7941d"/><circle cx="86" cy="34" r="8" fill="#6ee7b7"/><text class="is-url" x="112" y="43">partner-finder</text>
+<g class="is-blank"><rect x="30" y="84" width="320" height="86" rx="14"/><rect x="30" y="188" width="320" height="86" rx="14"/></g>
+{{- range $i, $c := slice (slice "Campus Eats" "needs backend") (slice "Book Swap" "needs design") }}
+<g class="is-card is-{{ add $i 1 }}"><rect x="30" y="{{ add 84 (mul $i 104) }}" width="320" height="86" rx="14"/><circle cx="74" cy="{{ add 127 (mul $i 104) }}" r="24"/><text x="114" y="{{ add 121 (mul $i 104) }}">{{ index $c 0 }}</text><text class="is-role" x="114" y="{{ add 152 (mul $i 104) }}">{{ index $c 1 }}</text></g>
+{{- end }}</svg>
+{{- else -}}
+<svg class="fw-end is-server" viewBox="0 0 380 300" aria-hidden="true"><path class="is-case" d="M0 300V24Q0 0 24 0H356Q380 0 380 24V300Z"/>
+{{- range $i := slice 0 1 }}<g class="is-unit"><rect x="24" y="{{ add 22 (mul $i 54) }}" width="332" height="42" rx="9"/><circle class="is-led" cx="50" cy="{{ add 43 (mul $i 54) }}" r="8"/><circle class="is-led is-b" cx="76" cy="{{ add 43 (mul $i 54) }}" r="8"/><path d="M210 {{ add 43 (mul $i 54) }}H332"/></g>{{ end -}}
+<g class="is-drum"><path d="M90 160V262A100 24 0 0 0 290 262V160Z"/><ellipse cx="190" cy="160" rx="100" ry="24"/><path class="is-ring" d="M90 194A100 24 0 0 0 290 194"/><text x="190" y="250" text-anchor="middle">database</text></g></svg>
+{{- end -}}

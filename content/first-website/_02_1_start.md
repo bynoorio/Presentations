@@ -116,19 +116,20 @@ weight = 4
 <div class="stage s1 fw fw-api" data-play="900 2400 3900" data-step-fragments>
   <h2 class="t-big fw-h2 fw-api-q"><span class="line"><span>Your page is here.</span></span><span class="line"><span class="d1">The projects are <span class="mark" style="--md:0.7s;">there.</span></span></span></h2>
   <p class="t-big fw-api-h" data-on="4">API.</p>
-  <p class="fw-api-p" data-on="4">It takes a question to another app,<br>and brings back the answer.</p>
+  <p class="fw-api-p" data-on="4">It takes your question to the server,<br>and brings back the answer.</p>
   <p class="fw-api-end" data-on="7">You ask.<br><span class="s1-key">It answers.</span></p>
   <span class="fw-floor" aria-hidden="true"></span>
-  <div class="fw-box is-page" aria-hidden="true">Your page</div>
-  <div class="fw-box is-db" aria-hidden="true">Database</div>
-  <div class="fw-runner" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><em class="is-req" data-on="1" data-off="3">Who needs a partner?</em><em class="is-ok" data-on="3" data-off="4">Lina does!</em><em class="is-req" data-on="5" data-off="6">Save Book Swap</em><em class="is-ok" data-on="6">Saved</em><b><span>?</span><span>API</span></b></div>
+  {{< fw-end kind="client" >}}{{< fw-end kind="server" >}}
+  <b class="fw-end-l is-client" aria-hidden="true"><span>Your page</span><span>Client</span></b><b class="fw-end-l is-server" aria-hidden="true"><span>Projects</span><span>Server</span></b>
+  <div class="fw-runner" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><em class="is-req" data-on="1" data-off="3">Any projects?</em><em class="is-ok" data-on="3" data-off="4">Campus Eats!</em><em class="is-req" data-on="5" data-off="6">Save Book Swap</em><em class="is-ok" data-on="6">Saved</em><b><span>?</span><span>API</span></b></div>
   <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="4" data-then="5:900 6:2800 7:4000">&nbsp;</span></span>
 </div>
 
 {{% note %}}
 **0:14 · API (1 min) · 1 click.** The third essential.
-- "Our page is in the browser. The projects will be in a database, somewhere else. So who goes and gets them?" Let the robot make one trip: "Who needs a partner?" "Lina does!"
-- Click: it has a name. **API.** The page asks, the API goes, and the answer comes back. The second trip saves a project, the same way.
+- "Our page is in the browser. The projects will be on another computer. So who goes and gets them?" Let the robot make one trip: "Any projects?" "Campus Eats!" And the card shows up on the page.
+- Click: now the real names. The page is the **client**. The other computer is the **server**, and the database lives behind it. The way to ask the server is the **API**. The second trip saves a project, the same way.
+- "The page never touches the database by itself. It always asks the API."
 - They use one every day: the weather app on their phone does not measure the weather. It asks a weather API.
 - "Git, GitHub, API. Those are the essentials. We use the first two right now, and the API when we save our projects." ↓
 {{% /note %}}

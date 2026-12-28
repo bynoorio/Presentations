@@ -116,7 +116,8 @@ Read <b>SPEC.md</b>. Use the <b>Supabase</b> connector, project partner-finder.
     <div class="fw-tab-r" data-on="6"><code>POST listings</code><b>404</b><span>No such table.</span></div>
   </div>
   <span class="fw-floor" aria-hidden="true"></span>
-  <div class="fw-box is-page" aria-hidden="true">Your page</div><div class="fw-box is-db" aria-hidden="true">Database</div>
+  {{< fw-end kind="client" >}}{{< fw-end kind="server" >}}
+  <b class="fw-end-l is-client" aria-hidden="true">Client</b><b class="fw-end-l is-server" aria-hidden="true">Server</b>
   <div class="fw-runner" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><em class="is-req">"Campus Eats"</em><em class="is-ok" data-on="2" data-off="3">201</em><em class="is-no" data-on="4" data-off="5">400</em><em class="is-no" data-on="6">404</em><b>API</b></div>
 </div>
 
