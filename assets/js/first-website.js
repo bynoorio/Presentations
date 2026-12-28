@@ -2,7 +2,7 @@
  * The cable along the bottom of /first-website/.
  * The robot lays it from the laptop to a phone, a bit on every slide. It arrives on the slide marked
  * with .fw-ship, and the phone turns on. Adding or removing slides needs no change here.
- * The clock in the corner is here too.
+ * The clock in the corner and the copy buttons on the live slides are here too.
  * Everything else (scenes, clicks, counters, QR) comes from learn-right.js.
  */
 (function () {
@@ -188,7 +188,49 @@
     update();
   }
 
-  function start() { boot(); clock(); }
+  /* The copy buttons on the live slides. YOU becomes Noor's GitHub name, but only for Noor: on localhost, or on
+     the Mac opened with ?deck=. Visitors copy YOU, and put their own name. */
+  function copies() {
+    var mine = /^(localhost|127\.|\[::1\])/.test(location.hostname) || !!sessionStorage.getItem("rm-deck");
+
+    function textOf(btn) {
+      var box = btn.parentNode.querySelector("pre, code").cloneNode(true);
+      var hole = box.querySelector(".is-paste");
+      if (hole) hole.remove();
+      var text = box.textContent.trim() + (hole ? " " : "");
+      if (btn.closest(".is-click")) text = text.match(/https:\/\/\S+/)[0];
+      return mine ? text.replace(/\bYOU\b/g, btn.closest(".fw-live").dataset.user) : text;
+    }
+
+    /* http:// addresses on the local network have no navigator.clipboard. */
+    function old(text) {
+      var t = document.createElement("textarea");
+      t.value = text; t.style.cssText = "position:fixed;top:0;opacity:0";
+      document.body.appendChild(t); t.select();
+      var ok = document.execCommand("copy");
+      t.remove();
+      return ok ? Promise.resolve() : Promise.reject();
+    }
+
+    document.addEventListener("click", function (ev) {
+      var btn = ev.target.closest && ev.target.closest(".fw-copy");
+      if (!btn) return;
+      ev.stopPropagation();
+      function show(name, label) {
+        btn.classList.remove("is-done", "is-no");
+        btn.classList.add(name); btn.setAttribute("aria-label", label);
+        clearTimeout(btn.timer);
+        btn.timer = setTimeout(function () { btn.classList.remove(name); btn.setAttribute("aria-label", "Copy"); }, 1800);
+      }
+      var text = textOf(btn);
+      (navigator.clipboard ? navigator.clipboard.writeText(text).catch(function () { return old(text); }) : old(text))
+        .then(function () { show("is-done", "Copied"); }, function () { show("is-no", "Copy failed"); });
+      /* After a mouse click, Space must move the slides again, not press this button. */
+      if (ev.detail) btn.blur();
+    }, true);
+  }
+
+  function start() { boot(); clock(); copies(); }
   if (document.readyState === "complete") start();
   else window.addEventListener("load", start);
 })();

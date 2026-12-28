@@ -180,6 +180,7 @@ New repository: <b>partner-finder</b>. Public. Empty.
 
 {{% note %}}
 **11:45 · Step 1, live (4 min) · 1 click when you are back.**
+- Every box has a small copy button on its right. On your Mac (localhost, or opened with `?deck=`) it puts your GitHub name in place of YOU. The last command waits for you to press Enter.
 - Say the colors once: "Black box: you type it in the terminal. White box: you ask AI. Outlined box: you click." It stays the same all day.
 - An empty folder, one line in a README, one commit, one push. Refresh the repo page on GitHub: there it is.
 - "We have no website yet, and we can already undo and share. That is the right order."

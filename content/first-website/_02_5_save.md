@@ -83,13 +83,14 @@ Keep it private for now.
 === click Supabase
 <b>SQL Editor</b>. Paste. Run. Copy the reply.
 === ai
-I ran it. Supabase says: <em>(paste the reply)</em>
 <u>What else do you need to connect app.js?</u>
+I ran the SQL. Supabase says: <em class="is-paste">(paste the reply)</em>
 {{< /fw-live >}}
 
 {{% note %}}
 **12:19 · Step 5, live, by hand (3 min) · 1 click when you are back. Suggested tool: Claude, new session.**
 - No connector yet, and do not mention it. Do it the slow way, and walk it slowly: copy the SQL from AI, change window, paste, Run, copy the reply, change window, paste.
+- The copy button of the last box leaves out "(paste the reply)". Paste that text first, then go back for the reply, and paste it at the end.
 - `CREATE TABLE` is the one they know from class. Open the Table Editor: a real, empty table.
 - Then AI asks for more: the address, a key, the permissions. Do **not** bring them. Look at the room: "Again?" That is the pain, and the next slide names it.
 - The first line matters: our plan says "Not now: saving". Now is the time, so the plan changes first, and then the code.
