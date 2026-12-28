@@ -13,7 +13,7 @@ weight = 4
 {{% note %}}
 **11:41 · Title: Start (15 sec) · 1 click.** Every step opens with a slide like this one: somebody has a problem, and the word answers it.
 - "Lina has an idea and an empty folder. Where does she start?"
-- The letters are empty boxes, like her card. They change in every step, together with the card.
+- Click: the word. The letters are empty boxes, like her card. Every step has its own look, and the card in the corner of the live slides has the same one.
 - "With a few essentials. Three words, and then we start." Do not list them yet. ↓
 {{% /note %}}
 

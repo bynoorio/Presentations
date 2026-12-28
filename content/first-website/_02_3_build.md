@@ -13,7 +13,7 @@ weight = 6
 {{% note %}}
 **11:55 · Title: Build (15 sec) · 2 clicks: the answer, then the word.**
 - "Nice plan. But nobody can click a plan."
-- The letters turn into plain gray buttons. "It will work, and it will be ugly. That is on purpose: one problem at a time." ↓
+- The letters are plain gray buttons. "It will work, and it will be ugly. That is on purpose: one problem at a time." ↓
 {{% /note %}}
 
 ---
