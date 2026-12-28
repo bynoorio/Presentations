@@ -29,7 +29,7 @@ weight = 9
 
 {{< slide class="navy" >}}
 
-{{< fw-live step="6" title="Flip the switch." do="Push. Turn on Pages. Wait a few minutes." >}}
+{{< fw-live step="6" done="Shipped." sum="One link. It opens on any phone." title="Flip the switch." do="Push. Turn on Pages. Wait a few minutes." >}}
 === terminal
 <b>echo</b> <u>"https://YOU.github.io/partner-finder/"</u> &gt;&gt; README.md
 <b>git</b> add .

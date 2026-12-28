@@ -62,7 +62,7 @@ weight = 5
 
 {{< slide class="navy" >}}
 
-{{< fw-live step="2" title="Make it ask you first." do="Run the prompt. Answer it. Read the plan together." commit="Write the plan" >}}
+{{< fw-live step="2" done="Planned." sum="SPEC.md is written. Any AI can follow it." title="Make it ask you first." do="Run the prompt. Answer it. Read the plan together." commit="Write the plan" >}}
 === ai
 Help me write a short <b>SPEC.md</b> for a site called HTU Partner Finder.
 

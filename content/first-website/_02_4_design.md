@@ -54,7 +54,7 @@ weight = 7
 
 {{< slide class="navy" >}}
 
-{{< fw-live step="4" title="Hand it the playbook." do="Install it. Vote on a direction. Compare." commit="Redesign it with a skill" >}}
+{{< fw-live step="4" done="Designed." sum="Same projects. Now you would click." title="Hand it the playbook." do="Install it. Vote on a direction. Compare." commit="Redesign it with a skill" >}}
 === terminal
 <b>npx</b> skills add anthropics/skills --skill <u>frontend-design</u>
 === ai
