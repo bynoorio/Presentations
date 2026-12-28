@@ -35,19 +35,19 @@ weight = 2
   <div class="fw-count" data-on="6"><b>1</b><span>visitor.<br>It is you.</span></div>
   <span class="fw-floor" aria-hidden="true"></span>
   {{< fw-house >}}
-  {{< fw-who kind="mom" x="900" s="1.7" on="2" >}}{{< fw-who kind="omar" x="1170" s="1.7" on="3" >}}{{< fw-who kind="boss" x="1450" s="1.7" on="4" >}}
-  <span class="fw-say is-you" style="left:230px;top:596px;" aria-hidden="true" data-on="1" data-off="2">It works!</span>
-  <span class="fw-say" style="left:900px;top:560px;" aria-hidden="true" data-on="2" data-off="5">Send me the link!</span>
-  <span class="fw-say" style="left:1175px;top:452px;" aria-hidden="true" data-on="3" data-off="5">Link?</span>
-  <span class="fw-say" style="left:1450px;top:560px;" aria-hidden="true" data-on="4" data-off="5">Got a link?</span>
-  <span class="fw-say is-you" style="left:250px;top:596px;" aria-hidden="true" data-on="5">Come to my house?</span>
+  {{< fw-who kind="mom" x="880" s="1.7" on="2" >}}{{< fw-who kind="omar" x="1200" s="1.7" on="3" >}}{{< fw-who kind="boss" x="1480" s="1.7" on="4" >}}
+  <span class="fw-say is-you" style="left:230px;top:596px;--t:-70px;" aria-hidden="true" data-on="1" data-off="2">It works!</span>
+  <span class="fw-say" style="left:880px;top:560px;" aria-hidden="true" data-on="2" data-off="5">Send me the link!</span>
+  <span class="fw-say" style="left:1200px;top:560px;" aria-hidden="true" data-on="3" data-off="5">Link?</span>
+  <span class="fw-say" style="left:1480px;top:560px;" aria-hidden="true" data-on="4" data-off="5">Got a link?</span>
+  <span class="fw-say is-you" style="left:250px;top:596px;--t:-88px;" aria-hidden="true" data-on="5">Come to my house?</span>
   {{< fw-clicks "2" "3" "4" "5 6:1500" >}}
 </div>
 
 {{% note %}}
 **11:33 · localhost is a house (1 min) · 4 clicks.**
 - Your site works. It is beautiful. It lives in a locked house called `localhost`.
-- One click for each visitor: Mom wants the link. A classmate wants the link. A recruiter wants the link.
+- One click for each visitor, and each one walks up to the locked door: Mom wants the link. A classmate wants the link. A recruiter wants the link.
 - Click 4: "Come to my house?" Let them laugh. Then the count comes in.
 - "One visitor. It is you." Remember this house. At the end, the door opens. ↓
 {{% /note %}}
@@ -94,6 +94,7 @@ weight = 2
 
 {{% note %}}
 **11:35 · Hi (20 sec).**
+- On the next slide this photo flies to its chair.
 - "Quick intro. I'm Noor. Mohammad Noor Abu Khlaif. Software engineer at Expedia Group." Smile. ↓
 {{% /note %}}
 
@@ -117,7 +118,7 @@ weight = 2
 
 {{< slide class="navy" auto-animate="true" auto-animate-id="intro" >}}
 
-<div class="stage s1 s1-path" data-play="" data-step-fragments>
+<div class="stage s1 s1-path" data-play="1500 2900 4300" data-step-fragments>
   <h2 class="t-big"><span class="line"><span class="d1">Nine years.</span></span><span class="line"><span class="d2">Four stops.</span></span></h2>
   <svg class="s1-route" viewBox="0 0 1680 620" aria-hidden="true"><path class="s1-rail" d="M150 400L1500 70"/><path class="s1-ahead" d="M1500 70L1720 16"/><path class="s1-ride" pathLength="1" d="M150 400L1500 70"/></svg>
   <div class="s1-stop is-on" style="--s:0;"><i></i><span>2017</span><b>JU</b><em>Taught Java, C++, OOP</em></div>
@@ -126,14 +127,14 @@ weight = 2
   <div class="s1-stop" style="--s:3;" data-on="3"><i></i><span>2021–now</span><b>Expedia</b><em>SDE III</em></div>
   <div class="s1-me"><div class="me-pic is-small settled" data-id="me-pic"><span class="me-disc"></span><img class="me-photo" src="pics/noor.png" width="460" height="460" alt=""></div></div>
   <p class="t-lead s1-moved" data-on="4">Next stop: <span class="s1-key">your first website.</span></p>
-  {{< fw-clicks "1" "2" "3" "4" >}}
+  {{< fw-clicks "4" >}}
 </div>
 
 {{% note %}}
-**11:36 · My path (30 sec) · 4 clicks, one for each stop.**
+**11:36 · My path (30 sec) · 1 click.** The stops play by themselves, in about 5 seconds. Let the photo ride, and talk over it.
 - Start at JU: "In 2017 I was teaching Java, C++, and OOP on campus."
 - Atypon, intern to full-stack. Amazon. Expedia Group, where I am now. Interned at Samsung R&D along the way.
-- "Next stop: your first website" is the last click. Bridge: "A website needs an idea. Look in your group chat." →
+- Click: "Next stop: your first website." Bridge: "A website needs an idea. Look in your group chat." →
 {{% /note %}}
 
 {{% /section %}}

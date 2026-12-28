@@ -57,7 +57,7 @@ weight = 10
       <li data-on="6"><code>Open the door</code><b>Give people a link.</b></li>
     </ol>
   </div>
-  <p class="fw-log-end" data-on="7">Tools will change. <span class="s1-key">Keep these six.</span></p>
+  <p class="fw-log-end" data-on="7">The tool was never the goal. <span class="s1-key">Keep these six.</span></p>
   {{< fw-clicks "2" "3" "4" "5" "6" "7" >}}
 </div>
 
@@ -76,15 +76,15 @@ weight = 10
   {{< fw-slot >}}
   {{< fw-who kind="you" x="900" s="1.9" class="fw-kicker" >}}{{< fw-who kind="bot" x="1230" s="1.5" class="fw-freed" >}}
   <span class="fw-say is-bot" style="left:1230px;top:476px;" aria-hidden="true" data-on="3">What is the plan?</span>
-  <div class="tk-tonight in d5"><b>Tonight</b><span>Put one old project online. Even the ugly one.<br>Then send me the link.</span></div>
-  {{< fw-clicks "1 2:1600" "3" >}}
+  <div class="tk-tonight" data-on="4"><b>Tonight</b><span>Put one old project online. Even the ugly one.<br>Then send me the link.</span></div>
+  {{< fw-clicks "1 2:1600" "3" "4" >}}
 </div>
 
 {{% note %}}
-**12:43 · Same AI, no lever (2 min) · 2 clicks.**
+**12:43 · Same AI, no lever (2 min) · 3 clicks.**
 - The slot machine is back. Click 1: this time it falls over, and the robot that was stuck inside comes out. Click 2: it asks: "What is the plan?"
 - "It was always the same AI. You changed. You decide, AI types, you check."
-- One homework, only one: take an old project, even the ugly one, and put it online tonight. Send me the link on LinkedIn. A link, not a screenshot. →
+- Click 3: "Tonight." One homework, only one: take an old project, even the ugly one, and put it online tonight. Send me the link on LinkedIn. A link, not a screenshot. →
 {{% /note %}}
 
 {{% /section %}}
