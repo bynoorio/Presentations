@@ -5,6 +5,19 @@ weight = 7
 
 {{% section %}}
 
+{{< slide class="amber" >}}
+
+{{< fw-pips step="4" >}}
+{{< fw-chapter step="4" a="lina" say="It works!" b="mom" say2="Is it supposed to look like that?" goal="Make them want to click." >}}
+
+{{% note %}}
+**0:36 · Title: Design (15 sec, plays itself).**
+- Lina is proud: "It works!" Then Mom looks at it. Give the room a second for this one.
+- "Mom is right. People decide in one look. So what do you tell AI?" ↓
+{{% /note %}}
+
+---
+
 {{< fw-pips step="4" >}}
 <div class="stage s1 fw fw-pretty" data-play="900 2300 4600" data-step-fragments>
   <h2 class="t-big fw-h2"><span class="line"><span class="fw-pt-bad">“Make it prettier.”</span></span></h2>
@@ -74,7 +87,8 @@ Read <b>SPEC.md</b>. Then use the <b>frontend-design</b> skill on this site.
 - The last version is already committed, so there is nothing to be afraid of. Say that out loud.
 - Install the skill. It needs Node.js, and it asks which AI tool gets it: pick the one you use for this step, or both. Open `SKILL.md` and read three lines with the room. It is plain English. That surprises people.
 - Let the room vote on the direction. Then compare: old in one tab, new in the other.
-- The result is different every time, and it will not look like the slide. If it is worse, `git restore .` and keep the old one. That is a good lesson too. →
+- The result is different every time, and it will not look like the slide. If it is worse, `git restore .` and keep the old one. That is a good lesson too.
+- Bridge: "Now people want to post here. So, will their post still be here tomorrow?" →
 {{% /note %}}
 
 {{% /section %}}

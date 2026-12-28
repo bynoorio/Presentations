@@ -5,6 +5,19 @@ weight = 9
 
 {{% section %}}
 
+{{< slide class="amber" >}}
+
+{{< fw-pips step="6" >}}
+{{< fw-chapter step="6" a="lina" say="It works on my laptop!" b="boss" say2="Got a link?" goal="Let everyone in." >}}
+
+{{% note %}}
+**1:02 · Title: Ship (15 sec, plays itself).**
+- The room has heard both lines before. Say nothing, and let them finish it for you: "It works on my laptop!" "Got a link?"
+- The letters are phones now, and they light up one by one. ↓
+{{% /note %}}
+
+---
+
 {{< fw-pips step="6" >}}
 <div class="stage s1 fw fw-home is-day" data-play="1100 2300 3700 4900 6100">
   <h2 class="t-big fw-h2"><span class="line"><span>Now open</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">the door.</span></span></span></h2>
@@ -45,7 +58,7 @@ A few minutes later: <b>https://YOU.github.io/partner-finder/</b>
 {{% note %}}
 **1:03 · Step 6, live (4 min) · 1 click when you are back.**
 - The first line adds the live link to the README, so this commit has something in it. Use your own GitHub name in place of YOU.
-- "The code has been on GitHub since minute fourteen. We only turn on the light."
+- "The code has been on GitHub since step 1. We only turn on the light."
 - While Pages builds, walk through the six commits on GitHub.
 - GitHub says Pages can take up to 10 minutes. Keep talking, and refresh now and then.
 - Before class: put a finished copy online in a repo with a **different name**, and keep its link ready. The name `partner-finder` must stay free, because step 1 creates it live. The QR on the next slide opens `partner-finder`, so if you use the backup, share its link yourself. →
