@@ -73,7 +73,7 @@ weight = 8
 
 {{< fw-live step="5" round="By hand." open="true" done="One table." sum="And you carried everything." title="First, by hand." do="Get the SQL. Carry it. Carry the reply back." >}}
 === ai
-Read <b>SPEC.md</b>. Write the SQL for one table called <b>listings</b>:
+Write the SQL for one table called <b>listings</b>:
 project, role_needed, idea, name, contact.
 Visitors cannot open it yet.
 
@@ -128,7 +128,7 @@ I ran it. Supabase says: <em>(paste the reply)</em>
 === click AI settings
 Add this connector once, then log in: <b>https://mcp.supabase.com/mcp</b>
 === ai
-Read <b>SPEC.md</b>. Use the <b>Supabase</b> connector, project partner-finder.
+Use the <b>Supabase</b> connector, project partner-finder.
 1. Look at the table <b>listings</b>. I made it by hand.
     Visitors can read cards and post cards. Nothing else.
 2. Connect <b>app.js</b> to it. Move the 4 fake projects in, then delete the array.
