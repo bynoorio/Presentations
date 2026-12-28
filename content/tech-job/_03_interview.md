@@ -11,6 +11,6 @@ weight = 4
 
 ---
 
-## [Cracking the Tech Job Interview](https://go.bynoor.io/interview)
+## [Cracking the Tech Job Interview](https://present.bynoor.io/interview/)
 
 {{% /section %}}

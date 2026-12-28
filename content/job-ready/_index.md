@@ -27,7 +27,7 @@ draft = true
   </div>
   <div class="cover-foot in d5">
     <div><div class="cover-name">Mohammad Noor AbuKhleif</div><div class="t-small">bynoor.io</div></div>
-    <a class="cover-url" href="https://present.bynoor.io/ready">present.bynoor.io/ready</a>
+    <a class="cover-url" href="https://present.bynoor.io/ready/">present.bynoor.io/ready</a>
   </div>
 </div>
 

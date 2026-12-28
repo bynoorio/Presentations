@@ -107,7 +107,10 @@
   function connect() {
     if (stopped || (ws && ws.readyState <= 1)) return;
     onStatus("wait", "Connecting");
-    ws = new WebSocket(RELAY + "/ws?role=" + mode + "&key=" + encodeURIComponent(key));
+    var wsUrl = new URL("ws", RELAY);
+    wsUrl.searchParams.set("role", mode);
+    wsUrl.searchParams.set("key", key);
+    ws = new WebSocket(wsUrl.toString());
     ws.onopen = function () {
       retry = 0;
       clearInterval(pingTimer);

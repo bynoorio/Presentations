@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /ws
 
 # AI crawlers and search bots: explicitly welcome them
 User-agent: GPTBot

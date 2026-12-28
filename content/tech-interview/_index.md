@@ -24,4 +24,4 @@ topics = ["Technical Interview Preparation", "Data Structures and Algorithms", "
 ##### [bynoor.io](https://www.bynoor.io)
 ##### [linkedin.com/in/mohnoor94](https://www.linkedin.com/in/mohnoor94/)
 
-### {{% fragment %}} [present.bynoor.io/interview](https://present.bynoor.io/interview) {{% /fragment %}}
+### {{% fragment %}} [present.bynoor.io/interview](https://present.bynoor.io/interview/) {{% /fragment %}}

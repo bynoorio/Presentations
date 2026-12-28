@@ -12,7 +12,7 @@ weight = 9
   <div class="outro-links fragment">
     <a href="https://www.bynoor.io">bynoor.io</a>
     <a href="https://www.linkedin.com/in/mohnoor94/">linkedin.com/in/mohnoor94</a>
-    <a href="https://present.bynoor.io/path">present.bynoor.io/path</a>
+    <a href="https://present.bynoor.io/path/">present.bynoor.io/path</a>
   </div>
 </div>
 
