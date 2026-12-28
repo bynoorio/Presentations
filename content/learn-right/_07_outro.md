@@ -21,7 +21,7 @@ weight = 9
       <div class="outro-links">
         <a href="https://www.bynoor.io">bynoor.io</a>
         <a href="https://www.linkedin.com/in/mohnoor94/">linkedin.com/in/mohnoor94</a>
-        <a href="https://present.bynoor.io/learn-right">present.bynoor.io/learn-right</a>
+        <a href="https://present.bynoor.io/learn-right/">present.bynoor.io/learn-right</a>
       </div>
       <div class="fin-qr">{{< qr url="https://present.bynoor.io/learn-right/" class="tk-qr" badge="bynoor.io" >}}</div>
     </div>

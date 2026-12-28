@@ -24,4 +24,4 @@ topics = ["Tech Job Market", "Frontend Engineering", "Backend Engineering", "Sof
 ##### [bynoor.io](https://www.bynoor.io)
 ##### [linkedin.com/in/mohnoor94](https://www.linkedin.com/in/mohnoor94/)
 
-### {{% fragment %}} [present.bynoor.io/market](https://present.bynoor.io/market) {{% /fragment %}}
+### {{% fragment %}} [present.bynoor.io/market](https://present.bynoor.io/market/) {{% /fragment %}}

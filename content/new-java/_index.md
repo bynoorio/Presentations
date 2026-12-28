@@ -23,4 +23,4 @@ topics = ["Modern Java", "Java 9 to 13", "JShell", "Java Platform Module System 
 ##### [bynoor.io](https://www.bynoor.io)
 ##### [linkedin.com/in/mohnoor94](https://www.linkedin.com/in/mohnoor94/)
 
-### {{% fragment %}} [present.bynoor.io/java](https://present.bynoor.io/java) {{% /fragment %}}
+### {{% fragment %}} [present.bynoor.io/java](https://present.bynoor.io/java/) {{% /fragment %}}
