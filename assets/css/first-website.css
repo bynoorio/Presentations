@@ -8,6 +8,9 @@
 .fw .wz-limb { stroke: currentColor; }
 .fw-body { color: inherit; }
 
+/* No slide here ever scrolls. The site turns on scrolling for a slide taller than the screen, and a scene that starts low, or falls in from above, counts as tall. */
+.reveal .slides section.is-scroll { overflow: visible; }
+
 /* Titles */
 .reveal .fw .fw-h, .reveal .fw .fw-h2 { position: absolute; left: 0; top: 56px; white-space: nowrap; }
 .reveal .fw .fw-h2 { top: 116px; }
