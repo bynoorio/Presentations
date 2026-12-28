@@ -289,6 +289,17 @@
 .fw-fin-foot { position: absolute; left: 0; right: 0; bottom: 110px; display: flex; align-items: flex-end; justify-content: space-between; } .fw-fin-qr { padding: 18px; border-radius: 18px; background: #fff; } .fw-fin-qr .tk-qr { display: block; width: 220px !important; height: 220px !important; margin: 0; }
 .fw-fin .outro-links { font-size: 36px; gap: 44px; }
 
+/* ---------- The small QR above the address ---------- */
+.fw-corner { display: none; } .fw-qr { display: block; box-sizing: border-box; background: #fff; image-rendering: pixelated; }
+@media (min-width: 1000px) {
+  html:not(.mb-stage):not(.rm-remote) .fw-corner { display: block; position: fixed; z-index: 8; right: 132px; bottom: 44px; pointer-events: none; }
+  .fw-corner .fw-qr { width: min(5.6vw, 10vh); height: auto; }
+}
+body:has(section.present:not(.stack) :is(.fw-cover, .fw-ship, .fw-fin)) .fw-corner, body:has(.reveal:is(.overview, .paused)) .fw-corner { display: none !important; }
+.fw-cv-go { display: flex; align-items: flex-end; gap: 22px; } .reveal .fw-cv-go .fw-qr { width: 118px; height: 118px; max-width: none; margin: 0; } .mb-stage .fw-cv-go .fw-qr { display: none; }
+@media print { .fw-corner { display: none !important; } }
+.reveal .s1-chairs { top: 600px; } .reveal .s1-moved { translate: 0 -34px; }
+
 /* ---------- The cable along the bottom ---------- */
 .fw-cable { display: none; }
 @media (min-width: 1000px) {
@@ -345,7 +356,7 @@ body:has(.reveal.overview) .fw-cable.is-ready, body:has(.reveal.paused) .fw-cabl
 .fw-lp-back { stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; } .fw-drive.p4 .fw-lp-back { stroke-dashoffset: 0; opacity: 1; transition: stroke-dashoffset 0.8s cubic-bezier(0.5, 0, 0.3, 1); }
 .fw-lp-tip { opacity: 0; } .fw-drive.p4 .fw-lp-tip { opacity: 1; transition: opacity 0.1s linear 0.75s; }
 .fw-lp-dot { fill: #fff; stroke: none; opacity: 0; offset-path: path("M1430 350V310Q1430 270 1390 270H290Q250 270 250 310V338"); }
-.reveal .fw-lp-say { position: absolute; z-index: 2; left: 840px; top: 270px; translate: -50% -50%; margin: 0; padding: 16px 34px; border-radius: 20px; background: var(--amber); color: var(--pen); font-size: 56px; line-height: 1.1; font-weight: 800; letter-spacing: -0.035em; white-space: nowrap; }
+.reveal .fw-lp-say { position: absolute; z-index: 2; left: 560px; top: 270px; translate: -50% -50%; margin: 0; padding: 16px 32px; border-radius: 20px; background: var(--amber); color: var(--pen); font-size: 52px; line-height: 1.1; font-weight: 800; letter-spacing: -0.035em; white-space: nowrap; } .reveal .fw-lp-say.is-yes { left: 1120px; background: var(--mint); }
 .fw-drive.p4 .fw-dv { animation: fw-lp-turn 4.8s linear calc(var(--i) * 1.2s - 2.8s) infinite; } @keyframes fw-lp-turn { 0%, 25% { opacity: 1; } 29%, 96% { opacity: 0.5; } }
 .fw-drive.p4 :is(.fw-dv-a, .fw-dv-b, .fw-dv-c) .fw-body { animation: fw-lp-hop 4.8s ease-out 2s infinite; } .fw-drive.p4 .fw-dv-b .fw-body { animation-name: fw-lp-buzz; animation-delay: 3.2s; } .fw-drive.p4 .fw-dv-c .fw-body { animation-delay: 4.4s; } .fw-drive.p4 .fw-dv-c .st-arms { opacity: 1; } .fw-drive.p4 .fw-dv-c .st-cheer { opacity: 0; }
 @keyframes fw-lp-hop { 5% { transform: translateY(-24px); } 10%, 100% { transform: none; } } @keyframes fw-lp-buzz { 2%, 6%, 10%, 14% { transform: translateX(-9px) rotate(-1deg); } 4%, 8%, 12% { transform: translateX(9px) rotate(1deg); } 16%, 100% { transform: none; } }
