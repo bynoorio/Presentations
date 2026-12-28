@@ -11,7 +11,7 @@ weight = 9
 {{< fw-chapter step="6" a="lina" say="It works on my laptop!" b="boss" say2="Got a link?" goal="Let everyone in." >}}
 
 {{% note %}}
-**1:02 · Title: Ship (15 sec, plays itself).**
+**1:02 · Title: Ship (15 sec) · 2 clicks: the answer, then the word.**
 - The room has heard both lines before. Say nothing, and let them finish it for you: "It works on my laptop!" "Got a link?"
 - The letters are phones now, and they light up one by one. ↓
 {{% /note %}}
@@ -19,9 +19,9 @@ weight = 9
 ---
 
 {{< fw-pips step="6" >}}
-<div class="stage s1 fw fw-home is-day" data-play="1100 2300 3700 4900 6100">
+<div class="stage s1 fw fw-home is-day" data-play="" data-step-fragments>
   <h2 class="t-big fw-h2"><span class="line"><span>Now open</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">the door.</span></span></span></h2>
-  <div class="fw-count" data-on="3"><b data-counts="3:2 4:3 5:4" data-from="1">4</b><span>visitors.<br>And counting.</span></div>
+  <div class="fw-count" data-on="3"><b data-counts="0:1 3:2 4:3 5:4" data-from="1">4</b><span>visitors.<br>And counting.</span></div>
   <span class="fw-floor" aria-hidden="true"></span>
   {{< fw-house open="true" >}}
   {{< fw-tile class="is-pin fw-out" >}}
@@ -29,12 +29,14 @@ weight = 9
   <span class="fw-say" style="left:900px;top:560px;" aria-hidden="true" data-on="3">So pretty!</span>
   <span class="fw-say" style="left:1190px;top:470px;" aria-hidden="true" data-on="4">Hey, I do backend!</span>
   <span class="fw-say" style="left:1450px;top:560px;" aria-hidden="true" data-on="5">Who built this?</span>
+  {{< fw-clicks "1 2:1200" "3" "4" "5" >}}
 </div>
 
 {{% note %}}
-**1:02 · Step 6, the idea (1 min, plays itself).** The house from the beginning.
-- "Same house. Same people outside." The door opens, the sign changes, and the card walks out.
-- Mom sees it. Omar sees it: "Hey, I do backend!" That is the partner Lina lost in the group chat. The recruiter asks who built it.
+**1:02 · Step 6, the idea (1 min) · 4 clicks.** The house from the beginning.
+- "Same house. Same people outside."
+- Click 1: the door opens, the sign changes, and the card walks out.
+- One click for each visitor. Mom sees it. Omar sees it: "Hey, I do backend!" That is the partner Lina lost in the group chat. The recruiter asks who built it.
 - "Nothing about the code changed. Only the address." ↓
 {{% /note %}}
 

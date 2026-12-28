@@ -489,3 +489,6 @@ body:has(.reveal.overview) .fw-cable.is-ready, body:has(.reveal.paused) .fw-cabl
 .fw-ch-w .is-l6 { inset: 0 14px; border: 13px solid var(--ink); border-radius: 38px; background: #fff; font-size: 176px; } .fw-ch-w .is-l6::before { content: ""; position: absolute; left: 50%; top: 10px; width: 52px; height: 12px; margin-left: -26px; border-radius: 6px; background: var(--ink); } .fw-ch.p3 .is-new.is-l6 { background: var(--mint); transition: transform 0.4s cubic-bezier(0.3, 1.7, 0.5, 1) calc(var(--i) * 0.13s + 0.16s), background-color 0.15s linear calc(var(--i) * 0.2s + 0.9s); }
 .fw-ch .fw-tile { position: absolute; left: 930px; top: 632px; height: 264px; width: 400px; font-size: 26px; color: var(--ink); outline-color: var(--ink); } .fw-ch .fw-tile::after { color: var(--ink) !important; }
 .navy .fw-refresh .fw-dr-b { fill: #3b62b8; } .navy .fw-refresh .fw-dr-t { fill: #6ea8ff; }
+
+/* The problem, before the click that answers it. */
+.fw-qa { transition: opacity 0.15s linear; } .fw .fw-qa.is-off { opacity: 0; }

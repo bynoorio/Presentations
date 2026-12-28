@@ -131,6 +131,7 @@
      - data-burst="7" throws confetti at step 7
      - a fragment with data-step="2" plays step 2 on your click instead of on a timer
        data-then="3:900 4:2000" goes on by itself: step 3 after 0.9s, step 4 after 2s
+     - data-play="" has no timed steps: step 1 already waits for a click
      Reduced motion and PDF export jump straight to the last timed step. */
 
   function initScenes() {
@@ -214,7 +215,7 @@
        live: the click just happened, so what follows it plays out. Otherwise it is already over. */
     function follow(root, id, live) {
       var list = presses(root);
-      if (!root.classList.contains("p" + times(root).length)) {
+      if (times(root).length && !root.classList.contains("p" + times(root).length)) {
         if (!live || !list.some(function (f) { return f.classList.contains("visible"); })) return;
         timers.forEach(clearTimeout);
         timers = [];
@@ -253,7 +254,7 @@
       });
     }
 
-    function times(root) { return root.dataset.play.trim().split(/\s+/).map(Number); }
+    function times(root) { return root.dataset.play.split(/\s+/).filter(Boolean).map(Number); }
 
     function schedule(root, id) {
       /* Coming back to a slide whose clicks are already done: show it finished, don't replay */
@@ -263,6 +264,7 @@
         if (instant || done) go();
         else timers.push(setTimeout(go, ms));
       });
+      if (done && !times(root).length) follow(root, id);
       /* data-loop="ms": start over, for a slide that waits on screen. The class lets CSS play the way back.
          data-rounds="n": each time around is a different round, data-round 0 to n-1. */
       if (root.dataset.loop && !instant) {

@@ -30,7 +30,7 @@ weight = 2
 
 {{< slide class="navy" >}}
 
-<div class="stage s1 fw fw-home" data-play="900 2300 3500 4700 6300 7800">
+<div class="stage s1 fw fw-home" data-play="900" data-step-fragments>
   <h2 class="t-big fw-h"><span class="line"><span>“It works on</span></span><span class="line"><span class="d1">my laptop.”</span></span></h2>
   <div class="fw-count" data-on="6"><b>1</b><span>visitor.<br>It is you.</span></div>
   <span class="fw-floor" aria-hidden="true"></span>
@@ -41,12 +41,14 @@ weight = 2
   <span class="fw-say" style="left:1175px;top:452px;" aria-hidden="true" data-on="3" data-off="5">Link?</span>
   <span class="fw-say" style="left:1450px;top:560px;" aria-hidden="true" data-on="4" data-off="5">Got a link?</span>
   <span class="fw-say is-you" style="left:250px;top:596px;" aria-hidden="true" data-on="5">Come to my house?</span>
+  {{< fw-clicks "2" "3" "4" "5 6:1500" >}}
 </div>
 
 {{% note %}}
-**0:03 · localhost is a house (1 min, plays itself, about 8 seconds).**
+**0:03 · localhost is a house (1 min) · 4 clicks.**
 - Your site works. It is beautiful. It lives in a locked house called `localhost`.
-- Mom wants the link. A classmate wants the link. A recruiter wants the link. "Come to my house?" Let them laugh.
+- One click for each visitor: Mom wants the link. A classmate wants the link. A recruiter wants the link.
+- Click 4: "Come to my house?" Let them laugh. Then the count comes in.
 - "One visitor. It is you." Remember this house. At the end, the door opens. ↓
 {{% /note %}}
 
@@ -110,7 +112,7 @@ weight = 2
 
 {{< slide class="navy" auto-animate="true" auto-animate-id="intro" >}}
 
-<div class="stage s1 s1-path" data-play="1300 2800 4300 6000">
+<div class="stage s1 s1-path" data-play="" data-step-fragments>
   <h2 class="t-big"><span class="line"><span class="d1">Nine years.</span></span><span class="line"><span class="d2">Four stops.</span></span></h2>
   <svg class="s1-route" viewBox="0 0 1680 620" aria-hidden="true"><path class="s1-rail" d="M150 400L1500 70"/><path class="s1-ahead" d="M1500 70L1720 16"/><path class="s1-ride" pathLength="1" d="M150 400L1500 70"/></svg>
   <div class="s1-stop is-on" style="--s:0;"><i></i><span>2017</span><b>JU</b><em>Taught Java, C++, OOP</em></div>
@@ -119,13 +121,14 @@ weight = 2
   <div class="s1-stop" style="--s:3;" data-on="3"><i></i><span>2021–now</span><b>Expedia</b><em>SDE III</em></div>
   <div class="s1-me"><div class="me-pic is-small settled" data-id="me-pic"><span class="me-disc"></span><img class="me-photo" src="pics/noor.png" width="460" height="460" alt=""></div></div>
   <p class="t-lead s1-moved" data-on="4">Next stop: <span class="s1-key">your first website.</span></p>
+  {{< fw-clicks "1" "2" "3" "4" >}}
 </div>
 
 {{% note %}}
-**0:06 · My path (30 sec, plays itself, one stop every 1.5 seconds).**
+**0:06 · My path (30 sec) · 4 clicks, one for each stop.**
 - Start at JU: "In 2017 I was teaching Java, C++, and OOP on campus."
 - Atypon, intern to full-stack. Amazon. Expedia Group, where I am now. Interned at Samsung R&D along the way.
-- "Next stop: your first website" lands last. Bridge: "A website needs an idea. Look in your group chat." →
+- "Next stop: your first website" is the last click. Bridge: "A website needs an idea. Look in your group chat." →
 {{% /note %}}
 
 {{% /section %}}

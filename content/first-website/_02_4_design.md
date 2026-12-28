@@ -11,7 +11,7 @@ weight = 7
 {{< fw-chapter step="4" a="lina" say="It works!" b="mom" say2="Is it supposed to look like that?" goal="Make them want to click." >}}
 
 {{% note %}}
-**0:36 · Title: Design (15 sec, plays itself).**
+**0:36 · Title: Design (15 sec) · 2 clicks: the answer, then the word.**
 - Lina is proud: "It works!" Then Mom looks at it. Give the room a second for this one.
 - "Mom is right. People decide in one look. So what do you tell AI?" ↓
 {{% /note %}}
@@ -19,7 +19,7 @@ weight = 7
 ---
 
 {{< fw-pips step="4" >}}
-<div class="stage s1 fw fw-pretty" data-play="900 2300 4600" data-step-fragments>
+<div class="stage s1 fw fw-pretty" data-play="900" data-step-fragments>
   <h2 class="t-big fw-h2"><span class="line"><span class="fw-pt-bad">“Make it prettier.”</span></span></h2>
   <p class="t-big fw-pt-good" data-on="4">Say what <span class="s1-key">you see.</span></p>
   <span class="fw-floor" aria-hidden="true"></span>
@@ -30,22 +30,23 @@ weight = 7
   <span class="fw-say is-you" style="left:170px;top:520px;" aria-hidden="true" data-on="3" data-off="4">...</span>
   <span class="fw-say is-you is-long" style="left:360px;top:420px;" aria-hidden="true" data-on="4">At 375px, the filters run off<br>the screen. Wrap them.</span>
   <span class="fw-say is-bot" style="left:830px;top:496px;" aria-hidden="true" data-on="5">Easy.</span>
-  <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="4" data-then="5:2200">&nbsp;</span></span>
+  {{< fw-clicks "2 3:2300" "4 5:2200" >}}
 </div>
 
 {{% note %}}
-**0:36 · Step 4, the pain (3 min) · 1 click.**
-- "It looks weird. Fix it." You get stars. You asked for vibes, you got vibes.
-- Click: say **where** (375px), **what** (filters run off the screen), and **what you want** (wrap them).
+**0:36 · Step 4, the pain (3 min) · 2 clicks.**
+- "It looks weird. Fix it." Click 1: you get stars. You asked for vibes, you got vibes.
+- Click 2: say **where** (375px), **what** (filters run off the screen), and **what you want** (wrap them).
 - Do exactly this live: open DevTools, switch to phone size, find one real problem, describe it with numbers. ↓
 {{% /note %}}
 
 ---
 
 {{< fw-pips step="4" >}}
-<div class="stage s1 fw fw-taste" data-play="1000 2700 4500 6600">
+<div class="stage s1 fw fw-taste" data-play="" data-step-fragments>
   <h2 class="t-big fw-h2"><span class="line"><span>Taste is hard</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">to explain.</span></span></span></h2>
-  <p class="fw-ts-p in d3">A <b>skill</b> is a playbook.<br>An expert wrote it once.</p>
+  <span class="fw-say is-you fw-qa" style="left:300px;top:546px;" aria-hidden="true" data-off="1">Make it... you know. Nice.</span>
+  <p class="fw-ts-p" data-on="1">A <b>skill</b> is a playbook.<br>An expert wrote it once.</p>
   <span class="fw-floor" aria-hidden="true"></span>
   {{< fw-who kind="you" x="130" s="1.7" >}}
   <svg class="fw-reader" viewBox="-110 -205 220 205" aria-hidden="true"><g class="fw-body">{{< fw-robot >}}</g></svg>
@@ -53,13 +54,15 @@ weight = 7
   <span class="fw-say is-bot" style="left:430px;top:510px;" aria-hidden="true" data-on="2" data-off="3">Who is this page for?</span>
   <span class="fw-say is-you" style="left:235px;top:546px;" aria-hidden="true" data-on="4">Now I would click that.</span>
   {{< fw-site class="is-big" >}}
+  {{< fw-clicks "1" "2" "3 4:2000" >}}
 </div>
 
 {{% note %}}
-**0:39 · Skills (1 min, plays itself).**
-- "We fixed a bug with exact words. But how do you say 'make it beautiful' in exact words? You don't. A designer already did."
-- A skill is one file, `SKILL.md`. The AI reads it before it works. This one is called `frontend-design`.
-- Watch the page: same four projects, same data. Now it is a university notice board, because that is where students look for people.
+**0:39 · Skills (1 min) · 3 clicks.**
+- The problem first: "We fixed a bug with exact words. But how do you say 'make it beautiful' in exact words?" Ask the room. Wait.
+- Click 1: "You don't. A designer already did." A skill is one file, `SKILL.md`. The AI reads it before it works. This one is called `frontend-design`.
+- Click 2: it asks before it draws.
+- Click 3: watch the page: same four projects, same data. Now it is a university notice board, because that is where students look for people.
 - "It is somebody's experience, in a file. You can write one too." ↓
 {{% /note %}}
 
