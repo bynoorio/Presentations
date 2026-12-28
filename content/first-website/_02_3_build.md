@@ -44,7 +44,7 @@ Then tell me what each file does, in one line each.
 {{< /fw-live >}}
 
 {{% note %}}
-**0:27 · Step 3, live (9 min). Suggested tool: Antigravity, new session.**
+**0:27 · Step 3, live (9 min) · 1 click when you are back. Suggested tool: Antigravity, new session.**
 - The prompt starts with `SPEC.md`, so a fresh session knows everything it needs.
 - Generate, open in the browser, click the filters. Then post one project by hand, with the form. Do not refresh yet: step 5 needs that surprise.
 - Keep the "no localStorage" rule. Without it, AI often saves in the browser by itself, and then nothing is lost in step 5.

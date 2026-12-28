@@ -94,7 +94,7 @@ Read <b>SPEC.md</b>. Use the <b>Supabase</b> connector, project partner-finder.
 {{< /fw-live >}}
 
 {{% note %}}
-**0:50 · Step 5, live (10 min). Suggested tool: Claude, new session.**
+**0:50 · Step 5, live (10 min) · 1 click when you are back. Suggested tool: Claude, new session.**
 - Before class: create the Supabase project, add the connector, and log in. Use a practice project with nothing else in it. Each tool needs its own connector and its own login, so set up both and either one can save you.
 - Claude Code: `claude mcp add --transport http supabase https://mcp.supabase.com/mcp`, then `/mcp` to log in.
 - Antigravity: in the Agent pane, the three dots, MCP Servers, Manage MCP Servers, View raw config. Add `supabase` with `serverUrl` set to the same address, restart, and log in.

@@ -69,7 +69,7 @@ Read <b>SPEC.md</b>. Then use the <b>frontend-design</b> skill on this site.
 {{< /fw-live >}}
 
 {{% note %}}
-**0:40 · Step 4, live (7 min). Suggested tool: Claude, new session.**
+**0:40 · Step 4, live (7 min) · 1 click when you are back. Suggested tool: Claude, new session.**
 - Switch tools out loud: "Same folder, other AI. Watch, it reads the plan."
 - The last version is already committed, so there is nothing to be afraid of. Say that out loud.
 - Install the skill. It needs Node.js, and it asks which AI tool gets it: pick the one you use for this step, or both. Open `SKILL.md` and read three lines with the room. It is plain English. That surprises people.
