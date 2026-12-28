@@ -1,11 +1,11 @@
 +++
 title = "Build Your First Real Website with AI: From Idea to Live URL"
-description = "Plain HTML, CSS, JavaScript, Supabase, and GitHub Pages. Built live, step by step."
+description = "From an empty folder to a live link. Git, GitHub, a plan, a skill, a connector, and one real website, built live."
 date = 2026-12-27
 outputs = ["Reveal"]
 url = "/first-website/"
 weight = 1
-topics = ["AI-Assisted Web Development", "HTML, CSS, and JavaScript", "Supabase PostgreSQL", "Row Level Security", "GitHub Pages", "Developer Workflow"]
+topics = ["AI-Assisted Web Development", "Git and GitHub", "HTML, CSS, and JavaScript", "Agent Skills", "Connectors and MCP", "Supabase", "GitHub Pages"]
 # The live site the room opens. The "Phones out. Again." slide shows this address and its QR code.
 demo_url = "https://mohnoor94.github.io/partner-finder/"
 
@@ -34,14 +34,14 @@ auto_animate_easing = "cubic-bezier(0.22, 1, 0.36, 1)"
   </div>
   <div class="cover-foot in d6">
     <div><div class="cover-name">Mohammad Noor AbuKhleif</div><div class="t-small">bynoor.io</div></div>
-    <a class="cover-url" href="https://present.bynoor.io/first-website">present.bynoor.io/first-website</a>
+    <a class="cover-url" href="https://present.bynoor.io/first-website/">present.bynoor.io/first-website</a>
   </div>
 </div>
 
 {{% note %}}
 **0:00 · Opening (30 sec).** Plays alone, in a loop, while people sit down.
 - The robot carries one card from a laptop to three phones. That is the whole session in one picture.
-- The slides are live at the address below, so nobody needs to copy prompts or SQL by hand.
+- The slides are live at the address below, so nobody needs to copy prompts by hand.
 - Do not introduce yourself yet. Go straight → to the phones.
 - Never point at the cable along the bottom of the screen. It pays off on the "Phones out. Again." slide.
 {{% /note %}}

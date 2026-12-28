@@ -1,9 +1,14 @@
 {{- /* The slide that stays up while we do the step live. One line per span, so it can appear line by line
        and still copy as text. No blank lines in the output: they would end the HTML block in Markdown. */ -}}
+{{- /* step: 1 to 6. Lina's card sits in the corner, in the state this step gives it. */ -}}
+{{- $n := int (.Get "step") -}}
+{{- $names := slice "start" "plan" "build" "design" "save" "ship" -}}
+{{- $looks := slice "is-empty" "is-sketch" "is-raw" "is-pin" "is-pin is-row" "is-pin is-live" -}}
 {{- $lines := split (trim .Inner "\n") "\n" -}}
 <div class="stage s1 fw fw-live" data-play="{{ add 900 (mul 110 (len $lines)) }}">
-<div class="fw-live-top in"><b class="fw-rec"><i></i>Live</b><span>{{ .Get "do" | safeHTML }}</span></div>
+<div class="fw-live-top in"><b class="fw-rec"><i></i>Live</b><code class="fw-live-n">{{ $n }} · {{ index $names (sub $n 1) }}</code><span>{{ .Get "do" | safeHTML }}</span></div>
 <h2 class="t-mid fw-live-h"><span class="line"><span class="d1">{{ .Get "title" | safeHTML }}</span></span></h2>
+<div class="fw-trail in d1" aria-hidden="true">{{ partial "first-website/tile.html" (dict "name" "Lina" "role" "Frontend" "idea" "Needs a backend partner." "class" (index $looks (sub $n 1))) }}</div>
 <div class="fw-live-b"><div class="fw-code in d2"><div class="fw-code-top"><i></i><i></i><i></i><b>{{ .Get "file" }}</b></div><pre class="{{ .Get "size" }}">
 {{- range $i, $l := $lines }}<span class="fw-ln" style="--i:{{ $i }};">{{ $l | safeHTML }}&#10;</span>{{ end -}}
 </pre></div>

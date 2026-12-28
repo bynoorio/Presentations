@@ -16,10 +16,15 @@ The list comes from the Hugo sections, so new talks show up on their own. Draft 
 
 It shares learn-right's look: `layouts/partials/first-website/reveal-hugo/` loads `learn-right.css` and `learn-right.js`, then `first-website.css` for its own scenes. A change to those two learn-right files changes this deck too.
 
-- One story: Lina's card leaves a laptop and ends on every phone in the room. Scenes use the `fw-` shortcodes and partials. The floor is always at 900px.
+- One story: Lina's card starts as an empty folder and ends on every phone in the room. Scenes use the `fw-` shortcodes and partials. The floor is always at 900px.
+- One idea: "You decide. AI types. You check." It is said on slide 6 and again near the end.
+- Six steps, six Git commits: start, plan, build, design, save, ship. Each step goes: something hurts, the tool that fixes it, then we do it live. No tool before the pain (skills come after "Make it prettier", connectors after "You are the cable").
+- The step names live in `fw-pips` and `fw-live`. The card's look in each step is `.fw-tile.is-*` in `first-website.css`. The same looks are on the map, the live slides, and the open door.
+- Security and keys are left out on purpose. They are for another talk. Two prompt lines still protect the live page, so keep them: `textContent` in step 3, and "Visitors can read cards and post cards. Nothing else." in step 5.
+- The tool is not the goal. The talk mixes Antigravity and Claude, with a new session for each step. `AGENTS.md` (both tools open it on their own) points to `SPEC.md`, and with Git they carry the project between sessions. The build prompts still name `SPEC.md`, in case a tool skips the note. Tool names appear only on the `fw-hand` slide and in the notes.
 - `demo_url` in `content/first-website/_index.md` is the live site. The "Phones out. Again." slide shows it as text and QR.
 - The robot at the bottom lays a cable from a laptop to a phone. It arrives on the slide with `.fw-ship`.
-- `fw-live` slides hold the exact text to type in class. The step 3 SQL has `GRANT ALL` on purpose. Step 4 is about that mistake, so do not fix it.
+- `fw-live` slides hold the exact text to type in class. Keep them to 12 lines so the commit line fits.
 
 ## Phone remote
 

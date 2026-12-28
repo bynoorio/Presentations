@@ -7,83 +7,161 @@ weight = 4
 
 {{< slide class="navy" >}}
 
-<div class="stage s1 fw fw-chat" data-play="900 2300 7200">
-  <h2 class="t-big fw-h"><span class="line"><span>The night before</span></span><span class="line"><span class="d1">the project is due.</span></span></h2>
-  <p class="fw-chat-a" data-on="3">Lina needs a partner.<br><span class="s1-key">Nobody saw it.</span></p>
-  <div class="fw-unread" aria-hidden="true" data-on="2"><b data-counts="1:1 2:120 3:214" data-from="0">1</b><span>unread</span></div>
-  <div class="fw-gp in d2" aria-hidden="true">
-    <div class="fw-gp-top"><i>W</i><b>Web Dev · Section 2</b></div>
-    <div class="fw-gp-body"><div class="fw-gp-flow">
-      <p class="is-lina" data-on="1"><b>Lina</b>Anyone need a partner? I do frontend!</p>
-      <p style="--i:0;"><b>Yousef</b>Is the lecture cancelled?</p>
-      <p style="--i:1;"><b>Sara</b>slides pls</p>
-      <p style="--i:2;"><b>Ahmad</b>+1</p>
-      <p style="--i:3;"><b>Dana</b>+1</p>
-      <p style="--i:4;"><b>Sami</b>who has the slides</p>
-      <p style="--i:5;"><b>Yousef</b>+1</p>
-      <p style="--i:6;"><b>Rania</b>Wrong group sorry</p>
-      <p style="--i:7;"><b>Ahmad</b>is it due tomorrow???</p>
-      <p style="--i:8;"><b>Dana</b>WHAT is due tomorrow</p>
-      <p style="--i:9;"><b>Sami</b>+1</p>
-      <p style="--i:10;"><b>Omar</b>+1</p>
-    </div></div>
+{{< fw-pips step="1" >}}
+<div class="stage s1 fw fw-base" data-play="900 1300 1700 2100 2500" data-step-fragments>
+  <h2 class="t-big fw-h"><span class="line"><span>You already</span></span><span class="line"><span class="d1">have <span class="mark" style="--md:0.7s;">the base.</span></span></span></h2>
+  <p class="fw-base-2am fragment" data-step="6">2:00 AM. You change <span class="fw-am">one line.</span></p>
+  <div class="d2-paper fw-paper in d2">
+    <div class="d2-phead"><b>Website Design &amp; Development</b><span>What you bring today</span></div>
+    <div class="d2-row"><span>HTML</span><b data-on="1">Got it</b></div>
+    <div class="d2-row"><span>CSS</span><b data-on="2">Got it</b></div>
+    <div class="d2-row"><span>JavaScript</span><b data-on="3">Got it</b></div>
+    <div class="d2-row"><span>PHP</span><b data-on="4">Got it</b></div>
+    <div class="d2-row"><span>MySQL</span><b data-on="5">Got it</b></div>
   </div>
+  <div class="fw-crash" aria-hidden="true"><b>Everything is broken.</b><span>Uncaught TypeError: line 1</span><span>Uncaught TypeError: line 2</span><span>Uncaught TypeError: also line 3</span></div>
 </div>
 
 {{% note %}}
-**0:14 · The problem (1 min, plays itself, about 7 seconds).**
-- Everybody here is in this group. Lina asks for a partner. Then the flood starts, and her message is gone.
-- "Omar does backend. Omar is in this group. Omar wrote +1." They never find each other.
-- "That is a real problem. It is small, it is yours, and it fits on one page. That is what a first project should look like." ↓
+**0:11 · Step 1, the pain (1 min) · 1 click.**
+- Respect the course. Five things they already have. "That is enough to build a real product. I mean it."
+- Click: "Then it is 2 AM. You change one line." The errors slam over the paper.
+- Do not explain. Let the next slide answer it. ↓
 {{% /note %}}
 
 ---
 
-{{< slide class="amber" >}}
+{{< slide >}}
 
-<div class="stage s1 fw fw-reveal" data-play="700 2900 4300">
-  <h2 class="t-big fw-h"><span class="line"><span>So we</span></span><span class="line"><span class="d1">build <span class="mark" style="--md:0.7s;">this.</span></span></span></h2>
-  <p class="t-lead fw-reveal-p in d3">HTU Partner Finder.<br>Post a card. Find a partner.</p>
-  <span class="fw-floor" aria-hidden="true"></span>
-  {{< fw-who kind="lina" x="330" s="1.9" >}}
-  {{< fw-site class="is-big" >}}
-  <span class="fw-say is-you" style="left:330px;top:526px;" aria-hidden="true" data-on="3">Omar! There you are.</span>
+{{< fw-pips step="1" >}}
+<div class="stage s1 d2-git" data-play="500" data-step-fragments>
+  <h2 class="t-big d2-ask"><span class="line"><span>Which one is the real one?</span></span></h2>
+  <div class="d2-mess" aria-hidden="true">
+    <span class="d2-folder" style="--x:0px;--y:0px;--r:-3deg;--w:0s;"><svg viewBox="0 0 64 52"><path d="M4 10a4 4 0 0 1 4-4h16l5 6h27a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10Z" fill="#d9820f"/><path d="M4 18h56v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V18Z" fill="#f7941d"/></svg><b>final</b></span>
+    <span class="d2-folder" style="--x:840px;--y:30px;--r:2deg;--w:0.7s;"><svg viewBox="0 0 64 52"><path d="M4 10a4 4 0 0 1 4-4h16l5 6h27a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10Z" fill="#d9820f"/><path d="M4 18h56v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V18Z" fill="#f7941d"/></svg><b>final 2</b></span>
+    <span class="d2-folder" style="--x:420px;--y:240px;--r:-2deg;--w:1.2s;"><svg viewBox="0 0 64 52"><path d="M4 10a4 4 0 0 1 4-4h16l5 6h27a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10Z" fill="#d9820f"/><path d="M4 18h56v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V18Z" fill="#f7941d"/></svg><b>final final</b></span>
+    <span class="d2-folder" style="--x:1260px;--y:250px;--r:4deg;--w:1.6s;"><svg viewBox="0 0 64 52"><path d="M4 10a4 4 0 0 1 4-4h16l5 6h27a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10Z" fill="#d9820f"/><path d="M4 18h56v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V18Z" fill="#f7941d"/></svg><b>final 9</b></span>
+    <span class="d2-folder" style="--x:420px;--y:0px;--r:3deg;--w:1.95s;"><svg viewBox="0 0 64 52"><path d="M4 10a4 4 0 0 1 4-4h16l5 6h27a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10Z" fill="#d9820f"/><path d="M4 18h56v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V18Z" fill="#f7941d"/></svg><b>final for real</b></span>
+    <span class="d2-folder" style="--x:0px;--y:250px;--r:2deg;--w:2.25s;"><svg viewBox="0 0 64 52"><path d="M4 10a4 4 0 0 1 4-4h16l5 6h27a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10Z" fill="#d9820f"/><path d="M4 18h56v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V18Z" fill="#f7941d"/></svg><b>finaaall</b></span>
+    <span class="d2-folder" style="--x:1260px;--y:10px;--r:-4deg;--w:2.5s;"><svg viewBox="0 0 64 52"><path d="M4 10a4 4 0 0 1 4-4h16l5 6h27a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10Z" fill="#d9820f"/><path d="M4 18h56v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V18Z" fill="#f7941d"/></svg><b>final (1)</b></span>
+    <span class="d2-folder" style="--x:840px;--y:270px;--r:-3deg;--w:2.7s;"><svg viewBox="0 0 64 52"><path d="M4 10a4 4 0 0 1 4-4h16l5 6h27a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10Z" fill="#d9820f"/><path d="M4 18h56v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V18Z" fill="#f7941d"/></svg><b>use this one</b></span>
+    <span class="d2-folder" style="--x:0px;--y:480px;--r:-4deg;--w:2.87s;"><svg viewBox="0 0 64 52"><path d="M4 10a4 4 0 0 1 4-4h16l5 6h27a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10Z" fill="#d9820f"/><path d="M4 18h56v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V18Z" fill="#f7941d"/></svg><b>NO, this one</b></span>
+    <span class="d2-folder" style="--x:840px;--y:500px;--r:4deg;--w:3.0s;"><svg viewBox="0 0 64 52"><path d="M4 10a4 4 0 0 1 4-4h16l5 6h27a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10Z" fill="#d9820f"/><path d="M4 18h56v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V18Z" fill="#f7941d"/></svg><b>do not touch</b></span>
+    <span class="d2-folder" style="--x:420px;--y:490px;--r:2deg;--w:3.1s;"><svg viewBox="0 0 64 52"><path d="M4 10a4 4 0 0 1 4-4h16l5 6h27a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10Z" fill="#d9820f"/><path d="M4 18h56v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V18Z" fill="#f7941d"/></svg><b>final FINAL</b></span>
+    <span class="d2-folder" style="--x:1260px;--y:490px;--r:-2deg;--w:3.18s;"><svg viewBox="0 0 64 52"><path d="M4 10a4 4 0 0 1 4-4h16l5 6h27a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10Z" fill="#d9820f"/><path d="M4 18h56v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V18Z" fill="#f7941d"/></svg><b>old (new)</b></span>
+  </div>
+  <div class="d2-copy fragment" data-fragment-index="1" data-step="2" data-then="3:1700 4:2900 5:4000 6:5500">
+    <h2 class="t-mega">Git.</h2>
+    <p class="d2-meta"><span class="s1-key">A time machine for code.</span></p>
+    <p class="t-lead">One folder. Every version saved.</p>
+  </div>
+  <div class="d2-app" aria-hidden="true">
+    <div class="d2-bar"><i></i><i></i><i></i><span>partner-finder</span></div>
+    <div class="d2-v is-1">Hello, world.</div>
+    <div class="d2-v is-2">Cards work!<em>Saved ✓</em></div>
+    <div class="d2-v is-3">:(<em>Everything is broken</em></div>
+  </div>
+  <div class="d2-time" aria-hidden="true">
+    <span class="d2-rail"></span>
+    <div class="d2-save is-1"><i></i><b>v1</b><span>Start project</span></div>
+    <div class="d2-save is-2"><i></i><b>v2</b><span>Cards work</span></div>
+    <div class="d2-save is-3"><i></i><b>v3</b><span>“Small AI fix”</span></div>
+    <span class="d2-here"><em>You are here</em><em>Back in one second</em></span>
+  </div>
 </div>
 
 {{% note %}}
-**0:15 · The project (1 min, plays itself).**
-- Four cards. One click on "Backend". There is Omar.
-- "One page, one table, no login. We build this together, right now, and you will post your own card before one o'clock."
-- Login and courses are not in today's version. On purpose. They are your mission at the end. ↓
+**0:12 · Git (1 min) · 1 click.**
+- The folders multiply by themselves. Ask: "Who has this folder on their laptop right now?" Wait for the laugh.
+- Click: they collapse into one folder. v1, v2 works, then v3, a "small AI fix", breaks everything. The marker slides back to v2.
+- "Every step today ends with one save. If AI breaks something, we are one second away from working code." ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-<div class="stage s1 fw fw-map" data-play="900 2100 3300 4500 5700">
-  <h2 class="t-big fw-h"><span class="line"><span>One card. <span class="mark" style="--md:0.7s;">Five steps.</span></span></span></h2>
+{{< fw-pips step="1" >}}
+<div class="stage s1 fw fw-hub" data-play="900 2600" data-step-fragments>
+  <h2 class="t-big fw-h2"><span class="line"><span>GitHub.</span></span></h2>
+  <p class="fw-hub-p in d2">Git is on your laptop.<br>GitHub is its home online.</p>
+  <p class="fw-hub-end" data-on="5">Your laptop can die.<br><span class="s1-key">Your code is fine.</span></p>
   <span class="fw-floor" aria-hidden="true"></span>
-  <ol class="fw-stops">
-    <li data-on="1">{{< fw-tile name="Lina" role="Frontend" idea="Needs a backend partner." class="is-sketch" >}}<b>Plan</b><span>An idea on paper.</span></li>
-    <li data-on="2">{{< fw-tile name="Lina" role="Frontend" idea="Needs a backend partner." >}}<b>Design</b><span>Looks real. Is fake.</span></li>
-    <li data-on="3">{{< fw-tile name="Lina" role="Frontend" idea="Needs a backend partner." class="is-row" >}}<b>Save</b><span>A row in a database.</span></li>
-    <li data-on="4">{{< fw-tile name="Lina" role="Frontend" idea="Needs a backend partner." class="is-locked" >}}<b>Lock</b><span>Nobody can delete it.</span></li>
-    <li data-on="5">{{< fw-tile name="Lina" role="Frontend" idea="Needs a backend partner." class="is-live" >}}<b>Ship</b><span>On every phone.</span></li>
-  </ol>
-  {{< fw-who kind="bot" x="150" s="0.62" class="fw-walker" >}}
+  <svg class="fw-hub-lap" viewBox="0 0 460 300" aria-hidden="true"><g class="fw-hub-lapg"><rect class="is-frame" x="40" y="6" width="380" height="262" rx="20"/><rect class="is-screen" x="60" y="26" width="340" height="222" rx="8"/><path class="is-base" d="M12 286H448"/><text class="is-sad" x="230" y="172" text-anchor="middle">:(</text></g></svg>
+  <svg class="fw-hub-cup" viewBox="0 0 200 180" aria-hidden="true"><path class="is-spill" d="M20 60C-20 90-10 150-14 210M44 66C30 110 36 160 26 220"/><g class="is-mug"><path class="is-ear" d="M146 60C190 56 190 122 142 116"/><path class="is-cup" d="M34 34H150L140 146Q138 156 128 156H56Q46 156 44 146Z"/><path class="is-top" d="M34 34H150"/></g></svg>
+  <div class="fw-box is-hub" aria-hidden="true">GitHub</div>
+  <div class="fw-saves is-home" aria-hidden="true"><i style="--i:0;">v1</i><i style="--i:1;">v2</i><i style="--i:2;">v3</i></div>
+  <div class="fw-saves is-away" aria-hidden="true"><i style="--i:0;">v1</i><i style="--i:1;">v2</i><i style="--i:2;">v3</i></div>
+  {{< fw-who kind="you" x="840" s="1.7" >}}
+  <span class="fw-say is-you" style="left:840px;top:560px;" aria-hidden="true" data-on="2" data-off="3">git push</span>
+  <span class="fw-say is-you" style="left:840px;top:560px;" aria-hidden="true" data-on="3" data-off="4">My coffee!!</span>
+  <span class="fw-say is-you" style="left:840px;top:560px;" aria-hidden="true" data-on="4">New laptop. git clone</span>
+  <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="3" data-then="4:2200 5:3800">&nbsp;</span></span>
 </div>
 
 {{% note %}}
-**0:16 · The map (45 sec, plays itself).**
-- Follow one card. It starts as an idea and ends on every phone. Five steps, and a Git commit every time something works.
-- The rhythm: one slide with the idea, one slide with the exact text to type, then we do it live.
-- "If you fall behind, relax. Everything is on the slides." ↓
+**0:13 · GitHub (1 min) · 1 click.**
+- Three saves on the laptop. `git push`: now they are also on GitHub.
+- Click: coffee. The laptop is gone. Pause. Then a new laptop, `git clone`, and everything is back.
+- "Git is the time machine. GitHub is where you park it, so it does not live and die with one laptop." ↓
 {{% /note %}}
 
 ---
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pips-label"><b>step 1 · plan</b></span></div>
+{{< slide class="navy" >}}
+
+{{< fw-live step="1" file="terminal" title="Start with a save." do="Make the folder. Make the repo. Push." >}}
+<b>mkdir</b> partner-finder
+<b>cd</b> partner-finder
+<b>git</b> init -b main
+
+<b>echo</b> <u>"# HTU Partner Finder"</u> &gt; README.md
+<b>git</b> add .
+<b>git</b> commit -m <u>"Start the project"</u>
+
+<i># a new, empty, public repo on GitHub</i>
+<b>git</b> remote add origin https://github.com/<u>YOU</u>/partner-finder.git
+<b>git</b> push -u origin main
+{{< /fw-live >}}
+
+{{% note %}}
+**0:14 · Step 1, live (5 min).**
+- An empty folder, one line in a README, one commit, one push. Refresh the repo page on GitHub: there it is.
+- "We have no website yet, and we can already undo and share. That is the right order." ↓
+{{% /note %}}
+
+---
+
+{{< slide class="navy" >}}
+
+{{< fw-pips step="2" >}}
+<div class="stage s1 ai ai-4 fw-ide" data-play="300 1500 2600 4000 5000 6000 7000 8100 9400" data-step-fragments>
+  <div class="ai-copy">
+    <h2 class="t-big is-long">Out of the chat tab.</h2>
+    <p class="ai-meta">No more copy-paste.</p>
+    <p class="t-lead">It sees your real files. It edits them. It asks you first.</p>
+  </div>
+  <div class="ai-scene" aria-hidden="true">
+    {{< ai-room >}}
+    <span class="ai-say is-bot" style="left:290px;top:226px;" data-on="4" data-off="5">Can I edit app.js?</span>
+    <span class="ai-say is-you" style="left:30px;top:540px;" data-on="5" data-off="6">Yes.</span>
+    <span class="ai-say is-bot" style="left:290px;top:226px;" data-on="6" data-off="7">Can I run git diff?</span>
+    <span class="ai-say is-you" style="left:30px;top:540px;" data-on="7" data-off="8">Yes.</span>
+    <span class="ai-say is-bot" style="left:290px;top:226px;" data-on="8">Can I blink?</span>
+    <span class="ai-say is-you" style="left:30px;top:540px;" data-on="9">...yes.</span>
+  </div>
+</div>
+
+{{% note %}}
+**0:19 · AI in your project (1 min, plays itself, about 9 seconds).**
+- The pain: in a chat tab, AI is behind glass. You copy code out, you paste errors in.
+- In your project it sees the files and the terminal. And it asks before it acts.
+- "Can I blink?" is the laugh. The point: AI types, you check. ↓
+{{% /note %}}
+
+---
+
+{{< fw-pips step="2" >}}
 <div class="stage s1 fw fw-wish" data-play="900 2300 5600" data-step-fragments>
   <h2 class="t-big fw-h2"><span class="line"><span>Plan before</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">you prompt.</span></span></span></h2>
   <span class="fw-floor" aria-hidden="true"></span>
@@ -100,7 +178,7 @@ weight = 4
 </div>
 
 {{% note %}}
-**0:17 · Step 1, the idea (1 min) · 1 click.**
+**0:20 · Step 2, the pain (1 min) · 1 click.**
 - "Build me a website." And AI does. All of it. Login, payments, twelve languages, and a pizza menu.
 - "AI is not wrong here. You did not say what you wanted, so it guessed."
 - Click: one small page called SPEC.md sweeps the pile away. The most powerful line is the last one: what we do **not** build. ↓
@@ -110,30 +188,61 @@ weight = 4
 
 {{< slide class="navy" >}}
 
-{{< fw-live file="prompt" title="Make it ask you first." do="Run the prompt. Answer it. Read the spec together." commit="Write the plan" >}}
+{{< fw-live step="2" file="prompt" title="Make it ask you first." do="Run the prompt. Answer it. Read the plan together." commit="Write the plan" >}}
 Help me write a short <b>SPEC.md</b> for a site called HTU Partner Finder.
 
 <em>What:</em>    one page where students find a project partner
-<em>Stack:</em>   plain HTML, CSS, and JavaScript, plus Supabase later
+<em>Stack:</em>   plain HTML, CSS, and JavaScript. A database later.
 <em>Files:</em>   index.html, style.css, app.js
 <em>Card:</em>    name, role, skills, idea, contact
 <em>Can do:</em>  see all cards, filter by role, post a card
 <em>Not now:</em> login, courses, editing
 
-<u>Ask me 3 questions first.</u>
-<u>Do not write any code yet.</u>
+<u>Ask me 3 questions first. Do not write any code yet.</u>
+Then add an <b>AGENTS.md</b> with two rules for any AI:
+<u>read SPEC.md first, and ask before you add anything new.</u>
 {{< /fw-live >}}
 
 {{% note %}}
-**0:18 · Step 1, live (5 min).**
-- Point at the last two lines. They change everything: AI asks, you decide, and nothing gets built by accident.
-- Switch to the editor. Run it. Let the room answer AI's three questions. Read the spec out loud.
-- `git init`, then the first commit. ↓
+**0:21 · Step 2, live (4 min). Suggested tool: Antigravity.**
+- Point at "Ask me 3 questions first". It changes everything: AI asks, you decide, and nothing gets built by accident.
+- Two files come out. `SPEC.md` is the plan. `AGENTS.md` is a note for any AI that opens this folder. Do not explain more: the next slide does it.
+- Let the room answer AI's three questions. Read the plan out loud. Commit and push. ↓
 {{% /note %}}
 
 ---
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pips-label"><b>step 2 · design</b></span></div>
+{{< slide class="amber" >}}
+
+{{< fw-pips step="2" >}}
+<div class="stage s1 fw fw-hand" data-play="900 2500 3900 5500 6900">
+  <h2 class="t-big fw-h2"><span class="line"><span>The tool is</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">not the goal.</span></span></span></h2>
+  <p class="fw-ho-end" data-on="5">AI forgets.<br><span class="s1-key">Your folder does not.</span></p>
+  <span class="fw-floor" aria-hidden="true"></span>
+  {{< fw-who kind="you" x="230" s="1.9" >}}
+  <div class="fw-ho-bot is-a" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><b>Antigravity</b></div>
+  <div class="fw-ho-bot is-b" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><b>Claude</b></div>
+  <div class="fw-ho-spec" aria-hidden="true"><b>SPEC.md</b><i></i><i></i><i></i></div>
+  <div class="fw-ho-note" aria-hidden="true"><b>AGENTS.md</b><span>Read SPEC.md first.</span></div>
+  <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="1" data-off="2">Plan is done. Bye!</span>
+  <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="3" data-off="4">Hi! What is this?</span>
+  <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="4" data-off="5">Oh, a note for me.</span>
+  <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="5">Got it. Step 3.</span>
+</div>
+
+{{% note %}}
+**0:25 · The tool is not the goal (1 min, plays itself, about 8 seconds).**
+- "I use Antigravity and Claude today. I also open a new session for each step. On purpose."
+- The pain: a new session knows nothing. "Hi! What is this?"
+- The fix is already in the folder. `AGENTS.md` is the note on the door: both tools open it on their own. It points to `SPEC.md`, the plan. Git shows what is done.
+- If someone asks: `AGENTS.md` is a known name that many AI tools look for. `SPEC.md` is just a name we chose, so the note has to point to it.
+- Before class: Claude Code reads `AGENTS.md` from version 2.1.277, and only if there is no `CLAUDE.md` in the project folder or in a folder above it. If there is one, add the line `@AGENTS.md` to it.
+- "So do not ask me which AI is the best. Ask if your plan is good enough for any of them." Now close this session, for real, in front of them. ↓
+{{% /note %}}
+
+---
+
+{{< fw-pips step="3" >}}
 <div class="stage s1 fw fw-three" data-play="900 2900 4900 6300">
   <h2 class="t-big fw-h2"><span class="line"><span>Three files.</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">Three jobs.</span></span></span></h2>
   <dl class="fw-files">
@@ -145,42 +254,45 @@ Help me write a short <b>SPEC.md</b> for a site called HTU Partner Finder.
 </div>
 
 {{% note %}}
-**0:23 · Step 2, the idea (45 sec, plays itself).**
+**0:26 · Step 3, the idea (1 min, plays itself).**
 - Only HTML: ugly, but everything is there. CSS lands: now it looks real. JavaScript: now it answers when you click.
 - "When something breaks, ask which of the three it is. That one question saves you an hour."
-- The cards are fake. Lina is just text in `app.js`. We design first with fake data, so a design bug never looks like a database bug. ↓
+- The cards are fake. They are just text in `app.js`. First make the page work, then give it real data. ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-{{< fw-live file="prompt" title="Fake the data first." do="Build it. Open it. Click every filter." commit="Build the page with fake cards" >}}
+{{< fw-live step="3" file="prompt" title="Fake the data first." do="Build it. Open it. Click every filter." commit="Build the page with fake cards" >}}
 Follow <b>SPEC.md</b>. Build version 1 with 4 fake cards in an array.
 
 <em>index.html</em>  the page, the filters, and the post form
-<em>style.css</em>   clean cards, phone first
+<em>style.css</em>   simple cards, phone first
 <em>app.js</em>      show cards, filter by role, add a card
 
 Rules:
 - plain script tags, no frameworks, no build step
 - small functions with clear names
-- <u>never put user text in innerHTML</u>
+- show what people type with <u>textContent</u>, as plain text
 
 Then tell me what each file does, in one line each.
 {{< /fw-live >}}
 
 {{% note %}}
-**0:24 · Step 2, live (8 min).**
+**0:27 · Step 3, live (9 min). Suggested tool: Antigravity, new session.**
+- The prompt starts with `SPEC.md`, so a fresh session knows everything it needs.
 - Generate, open in the browser, click the filters, add a card.
-- Read `app.js` with the room. Pick one function and ask a student to explain it.
-- The `innerHTML` rule matters today: in one hour a whole room will type into this form, and someone will try `<script>`. ↓
+- Read `app.js` with the room. Pick one function and ask a student to explain it. That is the "you check" part.
+- Keep the `textContent` rule. A whole room will type into this form later. If nobody asks, do not stop on it.
+- Commit and push. ↓
 {{% /note %}}
 
 ---
 
+{{< fw-pips step="4" >}}
 <div class="stage s1 fw fw-pretty" data-play="900 2300 4600" data-step-fragments>
-  <h2 class="t-big fw-h"><span class="line"><span class="fw-pt-bad">“Make it prettier.”</span></span></h2>
+  <h2 class="t-big fw-h2"><span class="line"><span class="fw-pt-bad">“Make it prettier.”</span></span></h2>
   <p class="t-big fw-pt-good" data-on="4">Say what <span class="s1-key">you see.</span></p>
   <span class="fw-floor" aria-hidden="true"></span>
   {{< fw-who kind="you" x="170" s="1.9" >}}{{< fw-who kind="bot" x="820" s="1.35" >}}
@@ -194,17 +306,18 @@ Then tell me what each file does, in one line each.
 </div>
 
 {{% note %}}
-**0:32 · Talk to AI like an engineer (2 min) · 1 click.**
+**0:36 · Step 4, the pain (3 min) · 1 click.**
 - "It looks weird. Fix it." You get stars. You asked for vibes, you got vibes.
 - Click: say **where** (375px), **what** (filters run off the screen), and **what you want** (wrap them).
-- Do exactly this live: open DevTools, switch to phone size, find one real problem, describe it with numbers. Commit. ↓
+- Do exactly this live: open DevTools, switch to phone size, find one real problem, describe it with numbers. ↓
 {{% /note %}}
 
 ---
 
+{{< fw-pips step="4" >}}
 <div class="stage s1 fw fw-taste" data-play="1000 2700 4500 6600">
-  <h2 class="t-big fw-h"><span class="line"><span>Round two.</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">Give it taste.</span></span></span></h2>
-  <p class="fw-ts-p in d3">A skill is a playbook.<br>A designer wrote it once.</p>
+  <h2 class="t-big fw-h2"><span class="line"><span>Taste is hard</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">to explain.</span></span></span></h2>
+  <p class="fw-ts-p in d3">A <b>skill</b> is a playbook.<br>An expert wrote it once.</p>
   <span class="fw-floor" aria-hidden="true"></span>
   {{< fw-who kind="you" x="130" s="1.7" >}}
   <svg class="fw-reader" viewBox="-110 -205 220 205" aria-hidden="true"><g class="fw-body">{{< fw-robot >}}</g></svg>
@@ -215,21 +328,21 @@ Then tell me what each file does, in one line each.
 </div>
 
 {{% note %}}
-**0:34 · Round two (45 sec, plays itself).**
+**0:39 · Skills (1 min, plays itself).**
 - "We fixed a bug with exact words. But how do you say 'make it beautiful' in exact words? You don't. A designer already did."
-- A skill is one file, `SKILL.md`. The AI reads it before it works. This one is called `frontend-design`. It tells the AI to start from who the page is for, and to avoid the look every AI page has.
-- Watch the page: same four cards, same data. It turned into a real university notice board, because that is where students look for people.
-- "This is not magic. It is somebody's experience, in a file. You can write one too: how your team names things, how you test." ↓
+- A skill is one file, `SKILL.md`. The AI reads it before it works. This one is called `frontend-design`.
+- Watch the page: same four cards, same data. Now it is a university notice board, because that is where students look for people.
+- "It is somebody's experience, in a file. You can write one too." ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-{{< fw-live file="terminal, then prompt" title="Hand it the playbook." do="Install it. Pick a direction. Compare the two." commit="Redesign it with a skill" >}}
+{{< fw-live step="4" file="terminal, then prompt" title="Hand it the playbook." do="Install it. Vote on a direction. Compare." commit="Redesign it with a skill" >}}
 <b>npx</b> skills add anthropics/skills --skill <u>frontend-design</u>
 
-Use the <b>frontend-design</b> skill on HTU Partner Finder.
+Read <b>SPEC.md</b>. Then use the <b>frontend-design</b> skill on this site.
 
 <em>Who:</em>   students who need a teammate before a deadline
 <em>Keep:</em>  the filters, the form, and every card
@@ -240,20 +353,20 @@ Use the <b>frontend-design</b> skill on HTU Partner Finder.
 {{< /fw-live >}}
 
 {{% note %}}
-**0:35 · Round two, live (4 min).**
-- Round one is already committed, so there is nothing to be afraid of. Say that out loud: this is why we commit.
-- Install the skill (it needs Node.js). Open `SKILL.md` and read three lines with the room. It is plain English. That surprises people. The installer says "review skills before use", and it is right: a skill tells your AI what to do, so read it like you read code.
-- Let the room vote on the direction. Then compare: round one in one tab, round two in the other.
-- The result is different every time, and it will not look like the slide. That is fine. If it is worse, `git restore .` and keep round one. That is a good lesson too.
-- **Running late?** Skip the live part. The slide before this one already made the point. ↓
+**0:40 · Step 4, live (7 min). Suggested tool: Claude, new session.**
+- Switch tools out loud: "Same folder, other AI. Watch, it reads the plan."
+- The last version is already committed, so there is nothing to be afraid of. Say that out loud.
+- Install the skill. It needs Node.js, and it asks which AI tool gets it: pick the one you use for this step, or both. Open `SKILL.md` and read three lines with the room. It is plain English. That surprises people.
+- Let the room vote on the direction. Then compare: old in one tab, new in the other.
+- The result is different every time, and it will not look like the slide. If it is worse, `git restore .` and keep the old one. That is a good lesson too. ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="amber" >}}
 
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pip"></span><span class="pips-label"><b>step 3 · save</b></span></div>
-<div class="stage s1 fw fw-refresh" data-play="1300 2300 3400" data-step-fragments>
+{{< fw-pips step="5" >}}
+<div class="stage s1 fw fw-refresh is-board" data-play="1300 2300 3400" data-step-fragments>
   <h2 class="t-big fw-h2"><span class="line"><span>Now press</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">refresh.</span></span></span></h2>
   <p class="fw-rf-p" data-on="4">Memory forgets.<br>A database does not.</p>
   {{< fw-site class="is-big" >}}
@@ -264,209 +377,120 @@ Use the <b>frontend-design</b> skill on HTU Partner Finder.
 </div>
 
 {{% note %}}
-**0:39 · Step 3, the idea (1 min) · 1 click.** Do it live first if you can: add a card, press refresh, watch it disappear.
+**0:47 · Step 5, the first pain (1 min) · 1 click.** Do it live first if you can: add a card, press refresh, watch it disappear.
 - "Where is Lina?!" The cards lived in the memory of one tab. Refresh wipes it.
-- Click: a database comes up. The cards become rows. Refresh again. They are back.
+- Click: a database comes up. Refresh again. They are back.
 - "That is the whole reason databases exist. Not for the exam." ↓
 {{% /note %}}
 
 ---
 
-{{< slide class="navy" >}}
-
-{{< fw-live file="schema.sql" size="is-dense" title="The same SQL you know." do="Run it in Supabase. Look at the empty table." >}}
-<b>CREATE TABLE</b> listings (
-  id         <em>BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY</em>,
-  name       <em>TEXT NOT NULL CHECK</em> (char_length(name) <b>BETWEEN</b> 2 <b>AND</b> 60),
-  role       <em>TEXT NOT NULL CHECK</em> (role <b>IN</b> (<u>'Frontend'</u>, <u>'Backend'</u>, <u>'Full-Stack'</u>, <u>'Design'</u>)),
-  skills     <em>TEXT NOT NULL CHECK</em> (char_length(skills) &lt;= 120),
-  idea       <em>TEXT NOT NULL CHECK</em> (char_length(idea) &lt;= 240),
-  contact    <em>TEXT NOT NULL CHECK</em> (char_length(contact) &lt;= 80),
-  created_at <em>TIMESTAMPTZ NOT NULL DEFAULT now()</em>
-);
-
-<i>-- so the website can use the table</i>
-<b>GRANT ALL ON</b> listings <b>TO</b> anon;
-{{< /fw-live >}}
+{{< fw-pips step="5" >}}
+<div class="stage s1 fw fw-swap" data-play="1100 2300 3500">
+  <h2 class="t-big fw-h"><span class="line"><span>Same boxes.</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">New names.</span></span></span></h2>
+  <p class="t-lead fw-swap-p in d3">Your course has three.<br>Today we swap two.</p>
+  <div class="fw-tower in d2">
+    <div class="fw-lv"><em>Page</em><span><b>HTML · CSS · JS</b></span></div>
+    <div class="fw-lv is-1"><em>Server</em><span><b>PHP</b><b>Supabase</b></span></div>
+    <div class="fw-lv is-2"><em>Database</em><span><b>MySQL</b><b>PostgreSQL</b></span></div>
+  </div>
+  <p class="fw-swap-end" data-on="3">Your SQL <span class="s1-key">still works.</span></p>
+</div>
 
 {{% note %}}
-**0:40 · Step 3, live, part 1 (5 min).**
-- They know this SQL. Only `IDENTITY` is new: it is `AUTO_INCREMENT`.
-- The `CHECK` rules live in the database, so nobody can skip them from the browser.
-- Read the last line quickly and move on: "AI added this so the page can use the table. Fine." **Do not explain it.** It is the plot twist in step 4.
-- Setup: in the Supabase project, automatic RLS for new tables must be **off**, or the twist will not work. If the SQL Editor warns about Row Level Security, run it anyway. ↓
+**0:48 · The stack (1 min, plays itself).**
+- Your course: PHP and MySQL. Today two boxes flip: Supabase and PostgreSQL. The SQL is almost the same SQL.
+- Why these: free to start, nothing to install, and you can see every row on the projector.
+- "With AI, changing the names is cheap. Knowing what each box does is the part that is yours." ↓
 {{% /note %}}
 
 ---
 
 {{< slide class="navy" >}}
 
-{{< fw-live file="prompt" title="Now connect the page." do="Post a card. Find the row in the Table Editor." commit="Save cards in Supabase" >}}
-Replace the fake cards in <b>app.js</b> with my Supabase table <b>listings</b>.
-
-- load supabase-js v2 from the CDN with a plain script tag
-- const db = supabase.createClient(<u>MY_URL</u>, <u>MY_PUBLISHABLE_KEY</u>)
-- on page load: select all cards, newest first
-- on post: insert the card, then show it
-- if Supabase returns an error, <u>show the message on the page</u>
-
-Change only app.js and the script tags.
-Show me the diff before you apply it.
-{{< /fw-live >}}
+{{< fw-pips step="5" >}}
+<div class="stage s1 fw fw-plug" data-play="900 2100 3300 4500" data-step-fragments>
+  <h2 class="t-big fw-h2"><span class="line"><span class="fw-pg-bad">You are the cable.</span></span></h2>
+  <p class="t-big fw-pg-good" data-on="5">So <span class="s1-key">plug it in.</span></p>
+  <p class="fw-pg-p" data-on="5">A <b>connector</b> lets your AI use another app. The plug has a name: <b>MCP</b>.</p>
+  <span class="fw-floor" aria-hidden="true"></span>
+  <svg class="fw-pg-wire" viewBox="0 0 1680 1000" aria-hidden="true"><path class="is-wire" pathLength="1" d="M270 740C560 400 1020 400 1330 740"/><path class="is-flow" d="M270 740C560 400 1020 400 1330 740"/><g class="is-mcp"><rect x="702" y="443" width="196" height="84" rx="18"/><text x="800" y="501" text-anchor="middle">MCP</text></g></svg>
+  {{< fw-who kind="bot" x="160" s="1.45" >}}
+  <div class="fw-box is-supa" aria-hidden="true">Supabase</div>
+  <div class="fw-courier" aria-hidden="true"><svg viewBox="-50 -142 100 142"><g class="fw-body">{{< fw-person kind="you" >}}</g></svg><em data-on="1" data-off="2">SQL</em><em class="is-no" data-on="2" data-off="3">an error</em><em data-on="3" data-off="4">new SQL</em><em class="is-no" data-on="4" data-off="5">another error</em></div>
+  <span class="fw-say is-bot" style="left:196px;top:470px;" aria-hidden="true" data-on="6">Can I make the table?</span>
+  <span class="fw-say is-you" style="left:800px;top:552px;" aria-hidden="true" data-on="7">Show me the SQL.</span>
+  <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="5" data-then="6:1700 7:3300">&nbsp;</span></span>
+</div>
 
 {{% note %}}
-**0:45 · Step 3, live, part 2 (6 min).**
-- Post a card on the page, then open the Table Editor. There it is: a real row in a real database. Let that moment breathe.
-- Press refresh. It is still there. Callback to Lina.
-- Keep `const db` in a plain script. In step 4 you will type `db` in the Console, and that does not work with `type="module"`. ↓
+**0:49 · Connectors (1 min) · 1 click.** The second pain of this step.
+- "The database is in another app. So who carries the SQL there? You. Who carries the error back? You." Let the running go on for a moment.
+- Click: plug it in. Now the AI talks to Supabase directly. "Some tools say connector, some say MCP server. MCP is the plug they share."
+- "It still asks. You still check. You just stopped carrying paper." ↓
 {{% /note %}}
 
 ---
 
+{{< slide class="navy" >}}
+
+{{< fw-live step="5" file="connector, then prompt" title="Let it do the carrying." do="Read the SQL. Say yes. Post a card. Refresh." commit="Save cards in Supabase" >}}
+<i># once: add this connector to your AI tool, then log in</i>
+<em>https://mcp.supabase.com/mcp</em>
+
+Read <b>SPEC.md</b>. Use the <b>Supabase</b> connector, project partner-finder.
+1. Create a table <b>listings</b>: name, role, skills, idea, contact.
+   Visitors can read cards and post cards. Nothing else.
+2. Connect <b>app.js</b> to it. Use supabase-js v2, plain script tags.
+   Find the address and the publishable key yourself.
+3. Newest cards first. If it fails, show the error on the page.
+
+<u>Show me the SQL before you run it.</u>
+{{< /fw-live >}}
+
+{{% note %}}
+**0:50 · Step 5, live (10 min). Suggested tool: Claude, new session.**
+- Before class: create the Supabase project, add the connector, and log in. Use a practice project with nothing else in it. Each tool needs its own connector and its own login, so set up both and either one can save you.
+- Claude Code: `claude mcp add --transport http supabase https://mcp.supabase.com/mcp`, then `/mcp` to log in.
+- Antigravity: in the Agent pane, the three dots, MCP Servers, Manage MCP Servers, View raw config. Add `supabase` with `serverUrl` set to the same address, restart, and log in.
+- Read the SQL out loud before you say yes. `CREATE TABLE` is the one they know from class.
+- Post a card, then open the Table Editor. There it is: a real row in a real database. Let that moment breathe. Press refresh. Still there.
+- Keep the line "Visitors can read cards and post cards. Nothing else." It protects the page when the whole room opens it. If someone asks why, say: "Great question. That is another talk." Then move on.
+- Commit and push. ↓
+{{% /note %}}
+
+---
+
+{{< fw-pips step="5" >}}
 <div class="stage s1 fw fw-net" data-play="700 1700 2900 4100 5300 6500">
-  <h2 class="t-big fw-h"><span class="line"><span>Broken?</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">Read the reply.</span></span></span></h2>
+  <h2 class="t-big fw-h2"><span class="line"><span>Broken?</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">Read the reply.</span></span></span></h2>
   <div class="fw-tab in d2"><div class="fw-tab-top"><span>Elements</span><span>Console</span><b>Network</b></div>
     <div class="fw-tab-r" data-on="2"><code>POST listings</code><b class="is-ok">201</b><span>Saved.</span></div>
     <div class="fw-tab-r" data-on="4"><code>POST listings</code><b>400</b><span>You sent something wrong.</span></div>
-    <div class="fw-tab-r" data-on="6"><code>POST listings</code><b>401</b><span>You are not allowed.</span></div>
+    <div class="fw-tab-r" data-on="6"><code>POST listings</code><b>404</b><span>No such table.</span></div>
   </div>
   <span class="fw-floor" aria-hidden="true"></span>
   <div class="fw-box is-page" aria-hidden="true">Your page</div><div class="fw-box is-db" aria-hidden="true">Database</div>
-  <div class="fw-runner" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><em class="is-req">{ name: "Lina" }</em><em class="is-ok" data-on="2" data-off="3">201</em><em class="is-no" data-on="4" data-off="5">400</em><em class="is-no" data-on="6">401</em></div>
+  <div class="fw-runner" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><em class="is-req">{ name: "Lina" }</em><em class="is-ok" data-on="2" data-off="3">201</em><em class="is-no" data-on="4" data-off="5">400</em><em class="is-no" data-on="6">404</em></div>
 </div>
 
 {{% note %}}
-**0:51 · Read the reply (2 min, plays itself, about 7 seconds).**
+**1:00 · Read the reply (2 min, plays itself, about 7 seconds).** Running late? Skip this one.
 - The page sends a request. The database always answers with a number. Most people never look.
-- 201: saved. 400: you sent something wrong. 401: you are not allowed. (404 usually means a typo in the table name.)
-- Live: open Network, post a card, click the request, show Status, Payload, Response.
-- "Paste the number and the message into AI. Not 'it does not work'. This works in PHP too." ↓
+- 201: saved. 400: you sent something wrong. 404: that table does not exist, usually a typo.
+- Live: open Network, post a card, click the request.
+- "Paste the number and the message into AI. Not 'it does not work'." ↓
 {{% /note %}}
 
 ---
 
-{{< slide class="navy" >}}
-
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip"></span><span class="pips-label"><b>step 4 · lock</b></span></div>
-<div class="stage s1 fw fw-hack" data-play="900 2700 4700 7200 8600">
-  <h2 class="t-big fw-h2"><span class="line"><span>This is Sami.</span></span><span class="line"><span class="d1">Sami is <span class="mark" style="--md:0.7s;">bored.</span></span></span></h2>
-  <p class="fw-hk-end" data-on="5">One line.<br>Every card is gone.</p>
-  <span class="fw-floor" aria-hidden="true"></span>
-  {{< fw-who kind="sami" x="150" s="2" >}}
-  <div class="fw-con" aria-hidden="true" data-on="2"><b>Console</b><code><span style="--n:29;">&gt; await db.from("listings")</span><span style="--n:28;--l:1s;">&nbsp;&nbsp;&nbsp;&nbsp;.delete().gt("id", 0)</span></code></div>
-  <span class="fw-say" style="left:300px;top:500px;" aria-hidden="true" data-on="1" data-off="2">What does F12 do?</span>
-  <span class="fw-say" style="left:150px;top:500px;" aria-hidden="true" data-on="4">Oops.</span>
-  {{< fw-site class="is-big" >}}
-</div>
-
-{{% note %}}
-**0:53 · The plot twist (1 min, plays itself, about 9 seconds).**
-- Say nothing at first. Let them watch Sami type.
-- "Sami is not a hacker. Sami is bored. One line in the Console, and every card in the room is gone."
-- Then do it for real, live: run the same line in **your** Console. Refresh. Empty. Wait for the reaction.
-- "Our site works perfectly. And anyone in this room can destroy it." ↓
-{{% /note %}}
-
----
-
-{{< slide class="navy" >}}
-
-<div class="stage s1 fw fw-line" data-play="1500 3100 4900">
-  <p class="fw-ln-q in">Who let Sami in? Look at step 3.</p>
-  <h2 class="fw-ln-c"><span class="line"><span>GRANT <span class="fw-hot" data-lit="1">ALL</span> ON listings</span></span><span class="line"><span class="d1">TO <span class="fw-hot" data-lit="2">anon</span>;</span></span></h2>
-  <div class="fw-ln-notes"><p data-on="1"><b>ALL</b>Read. Post. Edit. Delete.</p><p data-on="2"><b>anon</b>Everyone on the internet.</p></div>
-  <p class="t-big fw-ln-end" data-on="3">It worked. <span class="s1-key">So nobody read it.</span></p>
-</div>
-
-{{% note %}}
-**0:55 · Remember this line? (1 min, plays itself.)** The most important slide of the day. Slow down.
-- "AI wrote it. I read it out loud to you. I even said 'fine'. And nobody stopped me."
-- ALL means read, post, edit, delete. `anon` means everyone on the internet.
-- "The dangerous code is not the code that breaks. It is the code that works." Pause. ↓
-{{% /note %}}
-
----
-
-{{< slide class="amber" >}}
-
-<div class="stage s1 fw fw-keys" data-play="1000 2600">
-  <h2 class="t-big fw-h"><span class="line"><span>Two keys. <span class="mark" style="--md:0.7s;">One is public.</span></span></span></h2>
-  <div class="fw-key is-pub in d2">
-    <svg viewBox="0 0 300 220" aria-hidden="true"><rect class="fw-bell-p" x="90" y="10" width="120" height="200" rx="26"/><circle class="fw-bell-r" cx="150" cy="110" r="40"/><circle class="fw-bell" cx="150" cy="110" r="28"/><path class="fw-ding" d="M40 70Q14 110 40 150M260 70Q286 110 260 150"/></svg>
-    <h3>The doorbell</h3><code>sb_publishable_...</code><p>Anyone can press it. Fine in <code>app.js</code>, if the door has a lock.</p>
-  </div>
-  <div class="fw-key is-sec in d3">
-    <svg viewBox="0 0 300 220" aria-hidden="true"><g class="fw-mk"><circle cx="78" cy="110" r="48"/><path d="M126 110H280M238 110V156M274 110V146"/></g></svg>
-    <h3>The master key</h3><code>sb_secret_...</code><p>Opens every door. Skips every rule. Never in the page. Never on GitHub.</p>
-  </div>
-</div>
-
-{{% note %}}
-**0:56 · Two keys (2 min, plays itself).**
-- "Did I leak my key? It is right there in `app.js`." Yes, and that one is made to be public.
-- Publishable key: a doorbell. Everyone can press it. What happens next depends on the lock.
-- Secret key: the master key. It skips every rule. If it ever lands on GitHub, rotate it right away.
-- (Older tutorials call them `anon` and `service_role`. Same idea.) ↓
-{{% /note %}}
-
----
-
-{{< slide class="navy" >}}
-
-{{< fw-live file="lock.sql" size="is-dense" title="Lock the door." do="Run it. Then try Sami’s line again." commit="Lock the listings table" >}}
-<i>-- 1. Take everything back</i>
-<b>REVOKE ALL ON</b> listings <b>FROM</b> anon;
-
-<i>-- 2. Give only what the page needs</i>
-<b>GRANT SELECT, INSERT ON</b> listings <b>TO</b> anon;
-
-<i>-- 3. Row Level Security: a guard who checks every row</i>
-<b>ALTER TABLE</b> listings <b>ENABLE ROW LEVEL SECURITY</b>;
-
-<b>CREATE POLICY</b> <u>"anyone can read"</u> <b>ON</b> listings <b>FOR SELECT TO</b> anon <b>USING</b> (true);
-<b>CREATE POLICY</b> <u>"anyone can post"</u> <b>ON</b> listings <b>FOR INSERT TO</b> anon <b>WITH CHECK</b> (true);
-
-<i>-- No rule for UPDATE or DELETE. So nobody can.</i>
-{{< /fw-live >}}
-
-{{% note %}}
-**0:58 · Step 4, live (6 min).**
-- Two locks. `GRANT` decides which actions exist. The policy decides which rows. Once the guard is on, everything is closed until a policy opens it.
-- Post a few cards again. Then run Sami's line again: `permission denied for table listings`, a 401 in Network.
-- Ask: "Where is the rule against deleting?" There is none. Closed is the default. ↓
-{{% /note %}}
-
----
-
-<div class="stage s1 fw fw-guard" data-play="900 2100 3300 4500 6100">
-  <h2 class="t-big fw-h"><span class="line"><span>The database</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">says no.</span></span></span></h2>
-  <span class="fw-floor" aria-hidden="true"></span>
-  {{< fw-who kind="you" x="110" s="1.6" >}}{{< fw-who kind="sami" x="300" s="1.6" >}}
-  <span class="fw-req is-1" aria-hidden="true">READ</span><span class="fw-req is-2" aria-hidden="true">POST</span><span class="fw-req is-3" aria-hidden="true">DELETE</span>
-  <svg class="fw-guardbot" viewBox="-130 -205 290 205" aria-hidden="true"><g class="fw-body">{{< fw-robot >}}<g class="fw-shield"><path d="M96-128Q122-108 150-110V-62Q150-26 96-6Q42-26 42-62V-110Q70-108 96-128Z"/><path class="fw-shl" d="M80-62V-76A16 16 0 0 1 112-76V-62"/><rect x="74" y="-64" width="44" height="34" rx="6"/></g></g></svg>
-  <svg class="fw-drum" viewBox="0 0 360 330" aria-hidden="true"><path class="fw-dr-b" d="M10 60V270A170 50 0 0 0 350 270V60Z"/><path class="fw-dr-l" d="M10 130A170 50 0 0 0 350 130M10 200A170 50 0 0 0 350 200"/><ellipse class="fw-dr-t" cx="180" cy="60" rx="170" ry="50"/><text x="180" y="226" text-anchor="middle">listings</text></svg>
-  <span class="fw-say is-bot" style="left:960px;top:466px;" aria-hidden="true" data-on="1" data-off="2">Read? Sure.</span>
-  <span class="fw-say is-bot" style="left:960px;top:466px;" aria-hidden="true" data-on="2" data-off="3">Post? Welcome.</span>
-  <span class="fw-say is-no" style="left:960px;top:466px;" aria-hidden="true" data-on="4">Delete? No.</span>
-  <span class="fw-say" style="left:300px;top:540px;" aria-hidden="true" data-on="5">Fine. I will post a card.</span>
-</div>
-
-{{% note %}}
-**1:04 · The database says no (45 sec, plays itself).**
-- Read passes. Post passes. Delete bounces off the shield.
-- "We did not hide the button. We did not ask Sami to be nice. The **database** says no. Security that lives in the browser is a suggestion."
-- Sami posts a card. Everybody is happy. ↓
-{{% /note %}}
-
----
-
-<div class="pips" aria-hidden="true"><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pip on"></span><span class="pips-label"><b>step 5 · ship</b></span></div>
+{{< fw-pips step="6" >}}
 <div class="stage s1 fw fw-home is-day" data-play="1100 2300 3700 4900 6100">
   <h2 class="t-big fw-h2"><span class="line"><span>Now open</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">the door.</span></span></span></h2>
-  <div class="fw-count" data-on="2"><b data-counts="2:1 3:2 4:3 5:64" data-from="1">64</b><span>visitors.<br>And counting.</span></div>
+  <div class="fw-count" data-on="3"><b data-counts="3:2 4:3 5:4" data-from="1">4</b><span>visitors.<br>And counting.</span></div>
   <span class="fw-floor" aria-hidden="true"></span>
   {{< fw-house open="true" >}}
-  {{< fw-tile name="Lina" role="Frontend" idea="Needs a backend partner." class="fw-out" >}}
+  {{< fw-tile name="Lina" role="Frontend" idea="Needs a backend partner." class="is-pin fw-out" >}}
   {{< fw-who kind="mom" x="900" s="1.7" >}}{{< fw-who kind="omar" x="1170" s="1.7" >}}{{< fw-who kind="boss" x="1450" s="1.7" >}}
   <span class="fw-say" style="left:900px;top:560px;" aria-hidden="true" data-on="3">So pretty!</span>
   <span class="fw-say" style="left:1190px;top:470px;" aria-hidden="true" data-on="4">Hey, I do backend!</span>
@@ -474,9 +498,9 @@ Show me the diff before you apply it.
 </div>
 
 {{% note %}}
-**1:05 · Step 5, the idea (45 sec, plays itself).** The house from the beginning.
-- "Same house. Same people outside." The door opens and the card walks out.
-- Mom sees it. Omar sees it: "Hey, I do backend!" Lina has a partner. The recruiter asks who built it.
+**1:02 · Step 6, the idea (1 min, plays itself).** The house from the beginning.
+- "Same house. Same people outside." The door opens, the sign changes, and the card walks out.
+- Mom sees it. Omar sees it: "Hey, I do backend!" That is the partner Lina lost in the group chat. The recruiter asks who built it.
 - "Nothing about the code changed. Only the address." ↓
 {{% /note %}}
 
@@ -484,13 +508,10 @@ Show me the diff before you apply it.
 
 {{< slide class="navy" >}}
 
-{{< fw-live file="terminal" title="Ship it." do="Push. Turn on Pages. Wait one minute." >}}
+{{< fw-live step="6" file="terminal, then GitHub" title="Flip the switch." do="Push. Turn on Pages. Wait one minute." >}}
 <b>git</b> add .
 <b>git</b> commit -m <u>"Open the door"</u>
-
-<i># a new, empty, public repo on GitHub</i>
-<b>git</b> remote add origin https://github.com/<u>YOU</u>/partner-finder.git
-<b>git</b> push -u origin main
+<b>git</b> push
 
 <i># On GitHub: Settings, then Pages</i>
 <i># Deploy from a branch: main, / (root), Save</i>
@@ -500,9 +521,10 @@ Show me the diff before you apply it.
 {{< /fw-live >}}
 
 {{% note %}}
-**1:06 · Step 5, live (5 min).**
-- Before you push, check together: is `sb_secret_` anywhere in the code? Search for it live.
-- Push, open Settings, then Pages. While it builds, walk through the six commits.
+**1:03 · Step 6, live (4 min).**
+- First add the live link to the README, so this commit has something in it.
+- "The code has been on GitHub since minute fourteen. We only turn on the light."
+- While Pages builds, walk through the six commits on GitHub.
 - If the campus Wi-Fi stalls, switch to the backup repo that is already live. →
 {{% /note %}}
 
