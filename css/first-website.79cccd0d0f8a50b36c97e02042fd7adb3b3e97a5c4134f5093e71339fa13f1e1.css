@@ -1,0 +1,509 @@
+/**
+ * New scenes for /first-website/. Loaded after learn-right.css, which owns the stage, the type,
+ * the characters, and the self-playing engine (data-play, p1, p2, data-on, data-off).
+ * Every scene here uses the class .fw plus one name of its own. The floor is always at 900px.
+ */
+
+.fw { --rose: #ff6b60; --mint: #6ee7b7; --soft: #d5daea; --pen: #141d38; }
+.fw .wz-limb { stroke: currentColor; }
+.fw-body { color: inherit; }
+
+/* No slide here ever scrolls. The site turns on scrolling for a slide taller than the screen, and a scene that starts low, or falls in from above, counts as tall. */
+.reveal .slides section.is-scroll { overflow: visible; }
+
+/* Titles */
+.reveal .fw .fw-h, .reveal .fw .fw-h2 { position: absolute; left: 0; top: 56px; white-space: nowrap; }
+.reveal .fw .fw-h2 { top: 116px; }
+.reveal section > .pips { top: 48px; }
+.pips { z-index: 2; } .amber .pip.on { background: var(--ink); }
+.reveal :is(.fw-three, .fw-refresh) .fw-h2, .reveal .fw-pretty :is(.fw-h2, .fw-pt-good) { font-size: 114px; } .reveal .fw-net .fw-h2 { font-size: 106px; }
+.fw .s1-key { transition: color 0.2s linear 0.3s; }
+.navy .fw [data-on].is-on .s1-key, .fw [data-on].is-on .s1-key { color: var(--ink); }
+.fw [data-on].is-on .s1-key::before, .fw .fragment.visible .s1-key::before { transform: none; transition: transform 0.6s var(--ease) 0.35s; }
+.amber .fw .s1-key::before { background: var(--ink); }
+.amber .fw [data-on].is-on .s1-key, .amber .fw .fragment.visible .s1-key { color: #fff; }
+
+/* The floor and the cast */
+.fw-floor { position: absolute; left: 0; right: 0; top: 898px; height: 6px; border-radius: 3px; background: #8b97ba; }
+.fw-who { position: absolute; bottom: 164px; translate: -50% 0; overflow: visible; }
+.fw-hair { fill: #8a4b2a; } .fw-tie { fill: var(--red); } .fw-bag { fill: var(--amber); }
+.is-omar .fw-hair { fill: #6b7bb0; }
+.amber .fw .st-cap { fill: #fff; } .amber .fw .st-tassel { stroke: #fff; }
+.fw .rb-smile, .fw .rb-eyes circle { transition: none; }
+.fw-say { position: absolute; z-index: 5; translate: -50% 0; padding: 18px 30px; border-radius: 20px; background: var(--say, var(--ink)); color: var(--say-ink, #fff); font-size: 46px; line-height: 1.12; font-weight: 800; letter-spacing: -0.03em; white-space: nowrap; }
+.fw-say::after { content: ""; position: absolute; left: 50%; top: 100%; margin: -1px 0 0 -15px; border: 15px solid transparent; border-top-color: var(--say, var(--ink)); }
+.navy .fw-say { --say: #fff; --say-ink: var(--pen); }
+.fw .fw-say.is-bot { --say: var(--amber); --say-ink: var(--pen); } .amber .fw .fw-say.is-bot { --say: #fff; }
+.fw .fw-say.is-no { --say: var(--red); --say-ink: #fff; }
+@keyframes fw-hop { 40% { transform: translateY(-24px); } }
+@keyframes fw-step { 50% { transform: translateY(-9px) rotate(-3deg); } }
+@keyframes fw-buzz { 15%, 45%, 75% { transform: translateX(-9px) rotate(-1deg); } 30%, 60%, 90% { transform: translateX(9px) rotate(1deg); } }
+
+/* The card. Everything is in em, so font-size sets the size. */
+.fw-tile { position: relative; display: grid; grid-template-columns: 3em 1fr; column-gap: 0.8em; width: 17em; min-height: 8.6em; box-sizing: border-box; padding: 1.1em 1.2em; align-content: start; border-radius: 0.9em; background: #fff; color: var(--pen); box-shadow: 0 0 0 0.16em var(--soft); font-size: 22px; line-height: 1.2; text-align: left; }
+.fw-tile > i { grid-row: 1 / 3; display: grid; place-items: center; width: 3em; height: 3em; border-radius: 50%; background: var(--ink); color: #fff; font-style: normal; font-weight: 800; }
+.fw-tile > b { font-size: 1.45em; line-height: 1.05; font-weight: 800; letter-spacing: -0.03em; }
+.fw-tile > em { justify-self: start; margin-top: 0.35em; padding: 0.15em 0.6em; border-radius: 0.4em; background: #ffe2bd; font-style: normal; font-size: 0.95em; font-weight: 800; white-space: nowrap; color: #8a4300; }
+.fw-tile > span { grid-column: 1 / 3; margin-top: 0.7em; font-size: 1.15em; line-height: 1.25; font-weight: 600; color: #44506f; }
+.fw-tile.is-lina > i, .fw-out > i, .fw-trail .fw-tile > i { background: var(--amber); color: var(--pen); }
+
+/* The site */
+.fw-win { position: absolute; overflow: hidden; border-radius: 1em; background: #f3f5fa; color: var(--pen); font-size: 24px; box-shadow: 0 0 0 6px var(--ink), 0 26px 50px rgba(20, 29, 56, 0.25); }
+.navy .fw-win { box-shadow: 0 0 0 6px #56628c; }
+.fw-win.is-big { left: 720px; top: 110px; width: 954px; height: 760px; }
+.fw-bar { display: flex; align-items: center; gap: 0.5em; height: 3em; padding: 0 1.1em; background: var(--ink); }
+.fw-bar i { width: 0.75em; height: 0.75em; border-radius: 50%; background: rgba(255, 255, 255, 0.35); }
+.fw-re { width: 1.6em; height: 1.6em; margin-left: 0.8em; fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.fw-bar u { flex: 1; margin-left: 0.6em; padding: 0.35em 0.9em; border-radius: 0.5em; background: rgba(255, 255, 255, 0.12); color: #fff; font: 700 1em/1.3 var(--mono); text-decoration: none; } .fw-bar s { text-decoration: none; }
+.fw-page { padding: 1.3em 1.5em; }
+.fw-top { display: flex; align-items: baseline; justify-content: space-between; } .fw-top strong { font-size: 2em; line-height: 1.1; font-weight: 800; letter-spacing: -0.04em; } .fw-n { quotes: none; font-style: normal; font-weight: 700; color: #5a6480; }
+.fw-tabs { display: flex; gap: 0.6em; margin: 0.9em 0 1.2em; }
+.reveal .fw-tabs a { padding: 0.35em 1em; border: 0; border-radius: 2em; background: #dfe4f0; color: var(--pen); font-weight: 700; white-space: nowrap; } .reveal .fw-tabs a:first-child { background: var(--ink); color: #fff; }
+.fw-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1em; } .fw-grid .fw-tile { width: auto; font-size: 0.95em; }
+.fw-empty { position: absolute; left: 0; right: 0; top: 55%; text-align: center; font-size: 3.4em; font-weight: 800; letter-spacing: -0.04em; color: #9aa4bf; opacity: 0; }
+.fw-cur { position: absolute; z-index: 3; left: 0; top: 0; width: 46px; height: 56px; opacity: 0; } .fw-cur path { fill: #fff; stroke: var(--pen); stroke-width: 4; stroke-linejoin: round; }
+.is-f .fw-tabs a { transition: background-color 0.2s linear; }
+
+/* The slot machine */
+.fw-slot { position: absolute; left: 850px; top: 150px; width: 520px; height: 750px; border-radius: 70px 70px 22px 22px; background: var(--ink); }
+.fw-slot-head { position: absolute; left: 90px; top: 44px; width: 340px; height: 176px; border-radius: 44px; background: #0b1226; }
+.fw-ant { position: absolute; left: 50%; top: -104px; width: 10px; height: 62px; margin-left: -5px; background: var(--ink); } .fw-ant::before { content: ""; position: absolute; left: -13px; top: -26px; width: 36px; height: 36px; border-radius: 50%; background: var(--amber); }
+.fw-slot-head i { position: absolute; top: 48px; width: 44px; height: 44px; border-radius: 50%; background: var(--amber); } .fw-slot-head i:nth-of-type(1) { left: 84px; } .fw-slot-head i:nth-of-type(2) { right: 84px; }
+.fw-mouth { position: absolute; left: 130px; top: 104px; width: 80px; height: 34px; border: 9px solid var(--amber); border-width: 0 0 9px; border-radius: 0 0 60px 60px; }
+.fw-reels { position: absolute; left: 36px; right: 36px; top: 256px; display: flex; gap: 14px; }
+.fw-reel { flex: 1; height: 190px; overflow: hidden; border-radius: 14px; background: #fff; }
+.fw-rstrip span { display: grid; place-items: center; height: 190px; font: 800 58px/1 var(--mono); color: var(--pen); } .fw-rstrip svg { width: 118px; height: 118px; } .fw-rstrip .is-404 { color: var(--red); } .fw-rstrip .is-sad { font-size: 72px; }
+.fw-legs { fill: none; stroke: var(--pen); stroke-width: 4; stroke-linecap: round; } .fw-bug { fill: var(--red); } .fw-tick { fill: none; stroke: var(--green); stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; } .fw-fire { fill: var(--amber); } .fw-hot { fill: #ffd98a; }
+.fw-led { position: absolute; left: 36px; right: 36px; top: 480px; height: 92px; border-radius: 14px; background: #0b1226; } .fw-led span { position: absolute; inset: 0; display: grid; place-items: center; font: 700 37px/1 var(--mono); letter-spacing: -0.03em; color: var(--amber); opacity: 0; }
+.fw-tray { position: absolute; left: 90px; right: 90px; bottom: 44px; height: 76px; border-radius: 14px; background: #0b1226; }
+.fw-lever { position: absolute; left: 512px; top: 250px; width: 20px; height: 220px; border-radius: 10px; background: #8b97ba; transform-origin: 50% 100%; transform: rotate(14deg); } .fw-lever i { position: absolute; left: -22px; top: -40px; width: 64px; height: 64px; border-radius: 50%; background: var(--red); }
+.fw-gamble .fw-rstrip { transition: transform calc(1.1s + var(--r) * 0.3s) cubic-bezier(0.3, 0.6, 0.2, 1); }
+.fw-gamble:not(.p1) .is-0, .fw-gamble.p1:not(.p2) .is-1, .fw-gamble.p2:not(.p3) .is-2, .fw-gamble.p3 .is-3 { opacity: 1; } .fw-gamble :is(.is-1, .is-2, .is-3) { transition: opacity 0.05s linear; } .fw-gamble.p1:not(.p2) .is-1, .fw-gamble.p2:not(.p3) .is-2, .fw-gamble.p3 .is-3 { transition-delay: 1.75s; }
+.fw-gamble.p1 .fw-rstrip { transform: translateY(-1520px); } .fw-gamble.p2 .fw-rstrip { transform: translateY(-3040px); } .fw-gamble.p3 .fw-rstrip { transform: translateY(-4560px); }
+.fw-gamble.p1 .fw-lever { animation: fw-pull1 0.6s ease-in-out; } .fw-gamble.p2 .fw-lever { animation: fw-pull2 0.6s ease-in-out; } .fw-gamble.p3 .fw-lever { animation: fw-pull3 0.6s ease-in-out; }
+@keyframes fw-pull1 { 45% { transform: rotate(78deg); } } @keyframes fw-pull2 { 45% { transform: rotate(78deg); } } @keyframes fw-pull3 { 45% { transform: rotate(88deg); } }
+.fw-gamble.p3 .fw-slot { animation: fw-buzz 0.5s linear 1.8s 2; }
+.fw-gamble.p1 .fw-puller { animation: fw-hop 0.4s ease-out; } .fw-gamble.p3 .fw-puller { animation: fw-buzz 0.5s linear; }
+.reveal .fw-gm-no, .reveal .fw-gm-yes { position: absolute; left: 0; font-size: 92px !important; white-space: nowrap; }
+.reveal .fw-gm-no { top: 400px; color: var(--muted) !important; font-size: 68px !important; } .reveal .fw-gm-yes { top: 480px; } .fw-gamble.p4 .fw-gm-yes { transition-delay: 0.7s; }
+
+/* ---------- Cover ---------- */
+.reveal .fw-cover .cv-title { font-size: 232px; }
+.fw-cover .cv-title .line:nth-child(3) { margin-top: 0.14em; }
+.fw-real { padding: 0 0.07em; background: var(--amber); color: var(--pen); }
+.fw-strip { position: absolute; left: 0; right: 0; top: 640px; height: 240px; color: #fff; }
+.fw-strip-floor { position: absolute; left: 0; right: 370px; bottom: 34px; height: 5px; border-radius: 3px; background: #56628c; }
+.fw-strip-lap { position: absolute; left: 0; bottom: 39px; width: 190px; height: 116px; border: 7px solid #fff; border-radius: 12px; box-sizing: border-box; } .fw-strip-lap::after { content: ""; position: absolute; left: -26px; right: -26px; bottom: -14px; height: 12px; border-radius: 6px; background: #fff; }
+.fw-strip i { position: absolute; background: var(--amber); border-radius: 6px; } .fw-strip-lap i { inset: 18px 38px; transition: opacity 0.2s linear; } .fw-cover.p1 .fw-strip-lap i { opacity: 0.15; }
+.fw-strip-bot { position: absolute; left: 210px; bottom: 32px; width: 236px; height: 190px; overflow: visible; transition: transform 0.9s cubic-bezier(0.5, 0, 0.3, 1); } .fw-cover.p1 .fw-strip-bot { transform: translateX(855px); transition-duration: 1.9s; } .fw-cover.p1:not(.p2) .fw-strip-bot .fw-body { animation: fw-step 0.3s ease-in-out 6; } .fw-cover.p2 .fw-strip-bot .fw-body { animation: fw-hop 0.45s ease-out 3; }
+.fw-parcel rect { fill: var(--amber); stroke: var(--pen); stroke-width: 4; } .fw-parcel circle { fill: var(--pen); } .fw-parcel path { fill: none; stroke: var(--pen); stroke-width: 6; stroke-linecap: round; } .fw-parcel { opacity: 0; } .fw-cover.p1:not(.p2) .fw-parcel { opacity: 1; }
+.fw-strip-l { position: absolute; bottom: -8px; font: 700 26px/1 var(--mono); color: rgba(255, 255, 255, 0.7); } .fw-strip-l.is-b { right: 370px; } .fw-cover .cover-foot { right: 370px; }
+/* The robot brings the site to a phone, and that phone is the QR. It must stay readable the whole time: people scan it while the scene loops. */
+.fw-cvp { position: absolute; z-index: 2; right: 0; bottom: 62px; width: 336px; height: 516px; }
+.fw-cvp-in { position: absolute; inset: 0; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; padding: 44px 0 0; border: 13px solid #7f8cb8; border-radius: 46px; background: #fff; color: var(--pen); transition: border-color 0.2s linear; }
+.fw-cvp-in::before { content: ""; position: absolute; left: 50%; top: 14px; width: 74px; height: 11px; margin-left: -37px; border-radius: 6px; background: var(--pen); }
+.fw-cvp b { margin-top: 44px; font-size: 60px; line-height: 1; font-weight: 800; letter-spacing: -0.045em; opacity: 0; transform: translateY(16px); } .fw-cover.p2 .fw-cvp b { opacity: 1; transform: none; transition: opacity 0.15s linear 0.4s, transform 0.4s cubic-bezier(0.3, 1.6, 0.5, 1) 0.4s; }
+.fw-cvp-in::after { content: ""; position: absolute; left: 24px; bottom: 84px; width: 262px; height: 20px; border-radius: 10px; background: var(--soft); box-shadow: 0 34px 0 #eceff7; } .fw-cover.p2 .fw-cvp-in::after { opacity: 0; transition: opacity 0.15s linear 0.3s; }
+.reveal .fw-cvp .fw-qr { --q: 262px; flex: none; max-width: none; margin: 0; padding: 0; border-radius: 0; }
+.fw-cover.p2 .fw-cvp-in { border-color: var(--mint); animation: fw-buzz 0.4s linear 2; }
+.fw-cvp i { position: absolute; left: -96px; top: 290px; width: 84px; height: 62px; border-radius: 9px; background: var(--amber); opacity: 0; } .fw-cover.p2 .fw-cvp i { animation: fw-hand-over 0.45s cubic-bezier(0.4, 0, 0.7, 0.6); } @keyframes fw-hand-over { from { opacity: 1; } 80% { opacity: 1; } to { opacity: 0; transform: translate(220px, -110px) scale(0.3); } }
+/* The dots draw themselves once. After that they only ripple when the site lands. */
+.reveal .slides section.present:not(.stack) .fw-cover.is-again :is(.qr-dot, .qr-eye-ring, .qr-eye-core) { animation: none; }
+.reveal .slides section.present:not(.stack) .fw-cover.fw.p2 .qr-dot { animation: fw-ripple 0.5s ease-out calc(0.3s + var(--qd, 0s) * 0.6); } @keyframes fw-ripple { 40% { fill: #1f8a5b; transform: scale(1.35); } }
+
+/* ---------- Take out your phones ---------- */
+.reveal .fw-ph h1 { position: absolute; left: 0; top: 200px; font-size: 168px; }
+.reveal .slides section .fw-ph-ask.fragment { position: absolute; left: 0; top: 610px; font-size: 76px; line-height: 1.12; font-weight: 800; letter-spacing: -0.035em; width: 1000px; }
+.fw-phone { position: absolute; right: 40px; top: 70px; width: 470px; height: 880px; box-sizing: border-box; padding: 30px 26px; border: 16px solid var(--ink); border-radius: 66px; background: #fff; color: var(--pen); }
+.fw-url { height: 72px; padding: 0 26px; border-radius: 36px; background: #e8ebf3; font: 700 34px/72px var(--mono); white-space: nowrap; } .fw-url span { display: inline-block; width: 0; overflow: hidden; vertical-align: top; } .fw-url i { display: inline-block; width: 4px; height: 40px; margin: 16px 0 0 3px; background: var(--amber); animation: fw-blink 1s steps(1) infinite; }
+@keyframes fw-blink { 50% { opacity: 0; } }
+.fw-ph.p2 .fw-url span { width: 14ch; transition: width 1.1s steps(14); }
+.fw-spin { position: absolute; left: 50%; top: 400px; width: 100px; height: 100px; margin-left: -50px; box-sizing: border-box; border: 13px solid var(--soft); border-top-color: var(--ink); border-radius: 50%; opacity: 0; animation: fw-turn 0.9s linear infinite; } @keyframes fw-turn { to { transform: rotate(360deg); } }
+.fw-ph.p2:not(.p3) .fw-spin { opacity: 1; transition: opacity 0.1s linear 1.2s; }
+.fw-sad { position: absolute; left: 0; right: 0; top: 220px; text-align: center; opacity: 0; } .fw-sad b { display: block; font: 800 190px/1.1 var(--mono); } .fw-sad strong { display: block; margin: 20px 30px; font-size: 46px; line-height: 1.1; font-weight: 800; letter-spacing: -0.03em; } .fw-sad span { font-size: 32px; font-weight: 600; color: #5a6480; }
+.fw-ph.p3 .fw-sad { opacity: 1; } .fw-ph.p3 .fw-phone { animation: fw-buzz 0.5s linear; }
+
+/* ---------- localhost is a house ---------- */
+.fw-house { position: absolute; left: 0; top: 344px; width: 640px; height: 560px; overflow: visible; color: #fff; }
+.fw-roof { fill: #38466f; } .fw-sign { fill: var(--amber); } .fw-signt { font: 800 34px/1 var(--mono); fill: var(--pen); }
+.fw-wall { fill: #2b3760; } .fw-room { fill: #10172d; } .fw-desk { fill: none; stroke: #8b97ba; stroke-width: 9; stroke-linecap: round; } .fw-lap { fill: #d8dce8; } .fw-lapc { fill: #fff; } .fw-house > circle { fill: var(--amber); } .fw-lapl { fill: none; stroke: var(--pen); stroke-width: 6; stroke-linecap: round; } .fw-lapb { stroke: #d8dce8; stroke-width: 11; stroke-linecap: round; }
+.fw-glow { fill: #ffd98a; } .fw-dr { fill: #56628c; } .fw-knob { fill: #fff; } .fw-pad rect { fill: var(--rose); } .fw-pad path { fill: none; stroke: var(--rose); stroke-width: 7; }
+.fw-doorg { transform-box: fill-box; transform-origin: 0 50%; }
+.fw-home.p1:not(.p2) .fw-host { animation: fw-hop 0.4s ease-out 2; }
+.fw-home:not(.is-day):is(.p2, .p3, .p4) .fw-pad { animation: none; }
+.fw-count { position: absolute; left: 1010px; top: 40px; display: flex; align-items: center; gap: 36px; } .fw-count b { font-size: 280px; line-height: 0.95; font-weight: 800; letter-spacing: -0.05em; color: var(--amber); font-variant-numeric: tabular-nums; } .fw-count span { font-size: 60px; line-height: 1.08; font-weight: 800; letter-spacing: -0.03em; }
+.fw-home .is-mom { color: #ffd2cc; } .fw-home .is-omar { color: #cfe0ff; } .fw-home .is-boss { color: #d9f5e8; }
+.is-day .fw-wall { fill: #d5daea; } .is-day .fw-roof { fill: var(--ink); } .is-day .fw-room { fill: #eef0f5; } .is-day .fw-house { color: var(--ink); } .is-day .fw-dr { fill: #8b97ba; } .is-day :is(.is-mom, .is-omar, .is-boss) { color: var(--ink); } .is-day .fw-count b { color: var(--ink); } .is-day .fw-lap { fill: #8b97ba; }
+.is-day .fw-pad { transition: opacity 0.2s linear; } .is-day.p1 .fw-pad { opacity: 0; } .is-day.p1 .fw-doorg { transform: scaleX(0.14); transition: transform 0.8s cubic-bezier(0.3, 1.2, 0.5, 1) 0.2s; }
+.fw-tile.fw-out { position: absolute; left: 560px; top: 700px; font-size: 19px; opacity: 0; transform: translateX(-150px) scale(0.25); } .is-day.p2 .fw-out { z-index: 3; opacity: 1; transform: translate(56px, -356px); transition: opacity 0.1s linear, transform 1s cubic-bezier(0.3, 1.2, 0.5, 1);  }
+.is-day.p5 :is(.is-mom, .is-omar, .is-boss, .fw-host) .st-arms { opacity: 0; } .is-day.p5 :is(.is-mom, .is-omar, .is-boss, .fw-host) .st-cheer { opacity: 1; }
+.is-day.p4 .is-omar { animation: fw-hop 0.4s ease-out 2; }
+
+/* ---------- Give me until 1:00 ---------- */
+.reveal .fw .fw-ck-h { position: absolute; left: 0; top: 210px; } .reveal .fw .fw-ck-p { position: absolute; left: 0; top: 620px; font-size: 54px; max-width: none; }
+.fw-clock { position: absolute; right: 0; top: 130px; width: 760px; height: 760px; overflow: visible; }
+.fw-ck-face { fill: #fff; stroke: var(--ink); stroke-width: 26; } .fw-ck-ticks path { stroke: var(--ink); stroke-width: 12; stroke-linecap: round; }
+.fw-ck-arc { fill: none; stroke: var(--amber); stroke-width: 34; stroke-dasharray: 0 100; transform: rotate(-90deg); } .fw-clock-s.p1 .fw-ck-arc { stroke-dasharray: 0 100; }
+.fw-ck-hour path { stroke: var(--ink); stroke-width: 30; stroke-linecap: round; } .fw-ck-min path { stroke: var(--red); stroke-width: 18; stroke-linecap: round; } .fw-ck-pin { fill: var(--ink); }
+.fw-ck-hour { transform: rotate(345deg); } .fw-ck-min { transform: rotate(180deg); } .fw-clock-s.p1 .fw-ck-hour { transform: rotate(390deg); transition: transform 2.6s cubic-bezier(0.5, 0, 0.2, 1); } .fw-clock-s.p1 .fw-ck-min { transform: rotate(720deg); transition: transform 2.6s cubic-bezier(0.5, 0, 0.2, 1); }
+.fw-clock-s.p3 .fw-ck-hour { transform: rotate(var(--h, 347deg)); transition: transform 1.3s cubic-bezier(0.5, 0, 0.2, 1); } .fw-clock-s.p3 .fw-ck-min { transform: rotate(var(--m, 204deg)); transition: transform 1.3s cubic-bezier(0.5, 0, 0.2, 1); }
+.fw-ck-tag { position: absolute; right: -10px; top: 700px; padding: 20px 44px; border-radius: 16px; background: var(--green); color: #fff; font-size: 100px; line-height: 1; font-weight: 800; letter-spacing: -0.04em; } .s1 .fw-ck-tag[data-on] { transform: scale(2) rotate(-14deg); } .s1 .fw-ck-tag.is-on { transform: rotate(-6deg); transition: opacity 0.1s linear, transform 0.3s cubic-bezier(0.5, 0, 0.8, 0.5); }
+
+/* ---------- Git ---------- */
+.reveal .d2-git .d2-ask { top: 116px; font-size: 98px; } .d2-git .d2-mess { top: 270px; } .d2-git .d2-app { top: 90px; } .reveal .slides section .d2-git .d2-copy.fragment { top: 112px; }
+.fw-ide :is(.ai-tool.is-1, .ai-cable, .ai-cord, .ai-flow, .ai-mcp) { display: none; }
+
+/* ---------- The base, and the stack ---------- */
+.reveal .fw-base .fw-h, .reveal .fw-swap .fw-h { top: 130px; }
+.fw-paper { height: 712px; top: 110px; color: var(--pen); } .d2-row b[data-on] { transform: scale(1.8); } .d2-row b.is-on { transform: none; }
+.reveal .slides section .fw-base-2am.fragment { position: absolute; left: 0; top: 560px; font-size: 104px; line-height: 1; font-weight: 800; letter-spacing: -0.04em; } .fw-am { color: var(--amber); white-space: nowrap; }
+.reveal .fw-base-2am { width: 900px; }
+.fw-crash { position: absolute; right: 0; top: 420px; width: 760px; box-sizing: border-box; padding: 40px 46px; border-radius: 18px; background: var(--red); color: #fff; opacity: 0; transform: scale(1.8) rotate(8deg); } .fw-crash b { display: block; margin-bottom: 20px; font-size: 74px; line-height: 1; font-weight: 800; letter-spacing: -0.04em; } .fw-crash span { display: block; font: 700 32px/1.6 var(--mono); opacity: 0.9; }
+.fw-base.p6 .fw-crash { opacity: 1; transform: rotate(-4deg); transition: opacity 0.1s linear 0.6s, transform 0.3s cubic-bezier(0.5, 0, 0.8, 0.5) 0.6s; } .fw-base.p6 .fw-paper { animation: fw-buzz 0.4s linear 0.9s; }
+
+.reveal .fw-swap .fw-swap-p { position: absolute; left: 0; top: 440px; }
+.fw-tower { position: absolute; right: 0; top: 190px; width: 760px; } .fw-lv { position: relative; height: 176px; margin-bottom: 14px; }
+.fw-lv em { position: absolute; left: 0; top: 0; width: 210px; line-height: 176px; font-style: normal; font-size: 40px; font-weight: 700; color: #5a6480; } .fw-lv span { position: absolute; left: 220px; right: 0; top: 0; bottom: 0; perspective: 900px; }
+.fw-lv b { position: absolute; inset: 0; display: grid; place-items: center; border-radius: 16px; background: var(--ink); color: #fff; font-size: 56px; font-weight: 800; letter-spacing: -0.03em; backface-visibility: hidden; transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1); } .fw-lv b + b { background: var(--amber); color: var(--pen); transform: rotateX(180deg); }
+.fw-swap.p1 .is-1 b, .fw-swap.p2 .is-2 b { transform: rotateX(-180deg); } .fw-swap.p1 .is-1 b + b, .fw-swap.p2 .is-2 b + b { transform: none; }
+.reveal .fw-swap-end { position: absolute; left: 0; top: 660px; font-size: 70px; line-height: 1.14; font-weight: 800; letter-spacing: -0.035em; width: 760px; }
+
+/* ---------- The group chat ---------- */
+.reveal .fw-chat .fw-h { font-size: 112px; }
+.reveal .fw-chat-a { position: absolute; left: 0; top: 340px; font-size: 80px; line-height: 1.16; font-weight: 800; letter-spacing: -0.035em; white-space: nowrap; }
+.fw-unread { position: absolute; left: 0; top: 640px; display: flex; align-items: baseline; gap: 24px; } .fw-unread b { font-size: 260px; line-height: 1; font-weight: 800; letter-spacing: -0.05em; color: var(--mint); font-variant-numeric: tabular-nums; } .fw-unread span { font-size: 60px; font-weight: 700; color: rgba(255, 255, 255, 0.7); }
+.fw-gp { position: absolute; right: 40px; top: 40px; width: 560px; height: 920px; box-sizing: border-box; overflow: hidden; border: 16px solid #0b1226; border-radius: 62px; background: #e9e4da; color: var(--pen); }
+.fw-gp-top { position: relative; z-index: 2; display: flex; align-items: center; gap: 18px; height: 104px; padding: 0 28px; background: var(--green); color: #fff; font-size: 34px; } .fw-gp-top i { display: grid; place-items: center; width: 60px; height: 60px; border-radius: 50%; background: #fff; color: var(--green); font-style: normal; font-weight: 800; }
+.fw-gp-body { position: absolute; inset: 104px 0 0; overflow: hidden; } .fw-gp-flow { position: absolute; left: 22px; right: 22px; bottom: 26px; display: flex; flex-direction: column; align-items: flex-start; }
+.reveal .fw-gp p { box-sizing: border-box; max-height: 0; margin: 0; padding: 0 24px; overflow: hidden; border-radius: 18px; background: #fff; font-size: 32px; line-height: 1.25; font-weight: 600; opacity: 0; transform: none; } .reveal .fw-gp p b { display: block; font-size: 25px; color: var(--green); }
+.reveal .fw-gp p.is-lina { background: var(--amber); font-size: 40px; font-weight: 800; letter-spacing: -0.02em; } .reveal .fw-gp p.is-lina b { color: var(--pen); }
+.reveal .fw-chat.p1 .fw-gp p.is-lina { animation: fw-msg 0.35s var(--ease) both; } .reveal .fw-chat.p2 .fw-gp p:not(.is-lina) { animation: fw-msg 0.3s var(--ease) calc(var(--i) * 0.38s) both; }
+@keyframes fw-msg { from { max-height: 0; margin-top: 0; padding-top: 0; padding-bottom: 0; opacity: 0; } to { max-height: 190px; margin-top: 14px; padding-top: 14px; padding-bottom: 16px; opacity: 1; } }
+
+/* ---------- So we build this ---------- */
+.reveal .fw-reveal-p { position: absolute; left: 0; top: 340px; width: 660px; max-width: none !important; }
+.fw-reveal .fw-tile { opacity: 0; transform: translateY(-500px) rotate(-8deg); } .fw-reveal.p1 .fw-tile { opacity: 1; transform: none; transition: opacity 0.1s linear calc(var(--i) * 0.2s), transform 0.5s cubic-bezier(0.4, 0, 0.6, 1.25) calc(var(--i) * 0.2s); }
+.fw-three .fw-cur { transform: translate(800px, 640px); }
+.reveal .fw-three.p4 .fw-tabs a.is-de { background: var(--amber); } .reveal .fw-three.p4 .fw-tabs a:first-child { background: #dfe4f0; color: var(--pen); }
+.fw-three.p4 .fw-tile:not(.is-sara) { opacity: 0.16; transition: opacity 0.3s linear; } .fw-reveal.p2 .fw-tile.is-lina, .fw-three.p4 .fw-tile.is-sara { box-shadow: 0 0 0 0.3em var(--amber); transform: scale(1.04); transition: transform 0.4s cubic-bezier(0.3, 1.6, 0.5, 1); }
+.fw-reveal .fw-say.is-you { z-index: 6; }
+
+/* What each step does to Lina's card. Used by the live slides, and the open door. */
+.fw-tile.is-empty, .fw-tile.is-sketch { background: transparent; color: #fff; box-shadow: none; outline: 4px dashed #8b97ba; outline-offset: -4px; }
+.fw-tile.is-empty > * { visibility: hidden; } .fw-tile.is-empty::after { content: "partner-finder/"; position: absolute; inset: 0; display: grid; place-items: center; font: 700 1.25em/1 var(--mono); letter-spacing: -0.05em; color: #b9c3de; }
+.fw-tile.is-sketch > i { background: none !important; box-shadow: inset 0 0 0 3px #8b97ba; color: #fff !important; } .fw-tile.is-sketch > :is(em, span) { color: #b9c3de; } .fw-tile.is-sketch > em { background: none; box-shadow: inset 0 0 0 2px #8b97ba; }
+.fw-tile.is-raw { display: block; padding: 0.7em 0.9em; border-radius: 0; box-shadow: none; font-family: "Times New Roman", Times, serif; } .fw-tile.is-raw > i { display: none; } .fw-tile.is-raw > :is(b, em, span) { display: block; margin: 0 0 0.25em; font-size: 1.4em; letter-spacing: 0; color: #000; } .fw-tile.is-raw > em { padding: 0; background: none; font-style: italic; font-weight: 400; } .fw-tile.is-raw > span { font-weight: 400; }
+.fw-tile.is-pin { display: block; padding: 1.3em 1.2em 1em; border-radius: 2px; background: #ffe14d; box-shadow: 0 0.4em 0 rgba(8, 14, 40, 0.35); rotate: -2deg; } .fw-tile.is-pin > i { position: absolute; left: 50%; top: -0.7em; width: 1.4em; height: 1.4em; margin-left: -0.7em; font-size: 1em; color: transparent !important; background: #e5352b !important; box-shadow: inset -0.25em -0.25em 0 rgba(0, 0, 0, 0.2); }
+.fw-tile.is-pin > b { display: block; font-size: 1.85em; line-height: 0.95; font-weight: 900; letter-spacing: -0.05em; color: #10204f; } .fw-tile.is-pin > em { display: inline-block; margin-top: 0.5em; font-size: 1.1em; background: #10204f; color: #fff; } .fw-tile.is-pin > span { display: block; margin-top: 0.4em; font-size: 1em; color: #10204f; }
+.fw-tile.is-row { box-shadow: 0 0 0 0.3em #6ea8ff; } .fw-tile.is-live { box-shadow: 0 0 0 0.3em var(--mint), 0 0 46px rgba(110, 231, 183, 0.5); }
+.fw-tile.is-row::after, .fw-tile.is-live::after { position: absolute; right: -0.4em; bottom: -0.8em; padding: 0.25em 0.7em; border-radius: 0.5em; font-size: 1.25em; font-weight: 800; color: var(--pen); } .fw-tile.is-row::after { content: "Saved"; background: #6ea8ff; } .fw-tile.is-live::after { content: "Live"; background: var(--mint); }
+
+/* ---------- The live slides ---------- */
+.fw-live-top { position: absolute; left: 0; right: 0; top: 30px; display: flex; align-items: center; gap: 26px; font-size: 38px; font-weight: 700; letter-spacing: -0.02em; color: rgba(255, 255, 255, 0.8); }
+.fw-rec { display: inline-flex; align-items: center; gap: 14px; padding: 10px 22px; border-radius: 999px; background: var(--red); color: #fff; font-size: 32px; line-height: 1.1; font-weight: 800; } .fw-rec i { width: 18px; height: 18px; border-radius: 50%; background: #fff; animation: fw-blink 1.2s steps(1) infinite; }
+.reveal .fw-live-h { position: absolute; left: 0; top: 104px; font-size: 96px !important; }
+/* Who gets this text. Black: the terminal. White: AI. Outlined: something you click. */
+.fw-to { position: relative; display: flex; min-height: 100px; box-sizing: border-box; border-radius: 20px; } .fw-to + .fw-to { margin-top: 18px; }
+.fw-to-who { flex: none; border-radius: 20px 0 0 20px; display: flex; gap: 18px; width: 262px; box-sizing: border-box; padding: 20px 0 0 24px; } .fw-to-who svg { flex: none; width: 48px; height: 48px; overflow: visible; fill: none; stroke: currentColor; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+.reveal .fw-to-who p { margin: 0; line-height: 1; } .fw-to-who b { display: block; font-size: 33px; line-height: 1; font-weight: 800; letter-spacing: -0.04em; white-space: nowrap; } .fw-to-who span { display: block; margin-top: 5px; font-size: 25px; line-height: 1; font-weight: 700; opacity: 0.85; }
+.reveal .fw-to pre { flex: 1; width: auto; max-height: none; margin: 0; padding: 20px 26px 22px; box-sizing: border-box; align-content: center; overflow: visible; border: 0; background: none; box-shadow: none; white-space: pre; }
+.fw-to.is-terminal { background: #050914; box-shadow: inset 0 0 0 4px #2f3b66; } .is-terminal .fw-to-who { background: #2f3b66; color: #fff; } .reveal .is-terminal pre { color: #e6ebf5; font: 500 31px/1.42 var(--mono); font-variant-ligatures: none; }
+.fw-ln.is-cmd::before { content: "$ "; color: var(--mint); }
+.fw-to.is-ai { background: #fff; } .is-ai .fw-to-who { background: var(--amber); color: var(--pen); } .is-ai .fw-to-who :is(rect, circle) { fill: var(--pen); stroke: none; } .is-ai .fw-to-who .is-eye { fill: var(--amber); }
+.reveal .is-ai pre, .reveal .is-click pre { font: 600 37px/1.3 var(--r-main-font); letter-spacing: -0.015em; } .reveal .is-ai pre { color: var(--pen); }
+.fw-to.is-click { box-shadow: inset 0 0 0 4px #8b97ba; } .is-click .fw-to-who { color: #fff; } .reveal .is-click pre { color: #fff; } .is-click .fw-to-who path { fill: currentColor; stroke-width: 4; }
+.fw-ln { display: block; min-height: 1.3em; } .reveal .slides section.present > .fw-live .fw-ln { animation: fw-ln 0.4s var(--ease) calc(2.7s + var(--i) * 0.11s) both; } @keyframes fw-ln { from { opacity: 0; transform: translateX(-26px); } }
+.fw-ln b { font-weight: 700; color: var(--amber); } .fw-ln em { font-style: normal; color: var(--mint); } .fw-ln i { font-style: normal; color: #93a0c4; } .fw-ln u { text-decoration: none; color: #ffd98a; }
+.is-ai .fw-ln b { font-weight: 800; color: #a04c00; } .is-ai .fw-ln em { display: inline-block; min-width: 5.4em; font-weight: 800; color: #33406b; } .is-ai .fw-ln u { padding: 0 0.15em; margin-left: -0.15em; border-radius: 0.2em; background: #ffe2bd; color: var(--pen); }
+.fw-live-b { position: absolute; left: 0; right: 0; top: 222px; } .fw-commit { width: fit-content; margin: 22px 0 0 auto; position: relative; display: flex; align-items: center; border-radius: 14px; background: #050914; box-shadow: inset 0 0 0 4px #2f3b66; } .fw-commit b { padding: 18px 22px; border-radius: 14px 0 0 14px; background: #2f3b66; font-size: 27px; line-height: 1; font-weight: 800; letter-spacing: -0.03em; } .reveal .slides section .fw :is(.fw-commit, .fw-cmd, .fw-term, .fw-tab-r, .fw-fin-bar) code { background: none; }
+.reveal .fw-commit code::before { content: "$ "; color: var(--mint); } .reveal .fw-commit code { padding: 0 26px 0 22px; background: none; font-size: 28px; font-weight: 700; color: #fff; }
+
+/* The copy buttons stand in the right margin, next to their box, so they never cover the text. */
+.fw-copy { position: absolute; left: calc(100% + 18px); top: 18px; width: 64px; height: 64px; margin: 0; padding: 0; border: 0; border-radius: 16px; background: #2f3b66; color: #fff; cursor: pointer; transition: background-color 0.15s linear, transform 0.12s ease-out; } .fw-commit .fw-copy { top: 50%; margin-top: -32px; }
+.fw-copy::before { content: ""; position: absolute; inset: -9px; } .fw-copy svg { display: block; width: 38px; height: 38px; margin: auto; fill: none; stroke: currentColor; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.fw-copy:hover { background: #4a5a92; } .fw-copy:active { transform: scale(0.9); } .fw-copy:focus-visible { outline: 4px solid var(--amber); outline-offset: 4px; }
+.fw-copy .is-ok { opacity: 0; stroke-width: 8; } .fw-copy.is-done { background: var(--mint); color: var(--pen); } .fw-copy.is-done .is-copy { opacity: 0; } .fw-copy.is-done .is-ok { opacity: 1; } .fw-copy.is-no { background: var(--red); }
+.reveal .slides section.present > .fw-live .fw-to .fw-copy { animation: fw-copy 0.3s ease-out 3.1s backwards; } @keyframes fw-copy { from { opacity: 0; } } .mb-stage .fw-copy { display: none; } @media (max-width: 767px), print { .fw-copy { display: none; } }
+
+/* ---------- Step 2: the wish ---------- */
+.fw-pile { position: absolute; left: 930px; top: 806px; } .fw-pile span { position: absolute; left: 0; top: 0; padding: 0 34px; height: 92px; border-radius: 12px; background: var(--ink); color: #fff; font-size: 42px; line-height: 92px; font-weight: 800; letter-spacing: -0.03em; white-space: nowrap; opacity: 0; transform: translate(var(--x), -1000px) rotate(20deg); } .fw-pile span:nth-child(3n) { background: var(--red); } .fw-pile span:nth-child(3n + 1) { background: #56628c; }
+.fw-wish.p2 .fw-pile span { opacity: 1; transform: translate(var(--x), var(--y)) rotate(var(--r)); transition: opacity 0.05s linear var(--w), transform 0.45s cubic-bezier(0.5, 0, 0.8, 0.6) var(--w); }
+.fw-wish.p4 .fw-pile span { opacity: 0; transform: translate(calc(var(--x) + 1100px), calc(var(--y) - 260px)) rotate(160deg); transition: opacity 0.2s linear 0.4s, transform 0.6s cubic-bezier(0.6, 0, 0.9, 0.5); }
+.fw-wish.p3:not(.p4) .is-you .fw-body, .fw-wish.p2:not(.p4) .is-bot .fw-body { animation: fw-hop 0.4s ease-out 2; }
+.fw-spec { position: absolute; left: 1000px; top: 296px; width: 640px; box-sizing: border-box; padding: 40px 46px 46px; background: #fff; box-shadow: 0 0 0 5px var(--ink), 0 26px 50px rgba(20, 29, 56, 0.22); opacity: 0; transform: translateY(-700px) rotate(10deg); } .fw-spec b { display: block; margin-bottom: 20px; font: 800 60px/1 var(--mono); letter-spacing: -0.04em; } .fw-spec span { display: block; padding: 17px 0; border-top: 3px solid var(--soft); font-size: 36px; line-height: 1.2; font-weight: 700; letter-spacing: -0.02em; opacity: 0; } .fw-spec .is-out { color: var(--red); }
+.fw-wish.p4 .fw-spec { opacity: 1; transform: rotate(-1.5deg); transition: opacity 0.1s linear 0.6s, transform 0.6s cubic-bezier(0.4, 0, 0.6, 1.2) 0.6s; } .fw-wish.p4 .fw-spec span:not(.is-out) { opacity: 1; transition: opacity 0.2s linear 1.3s; } .fw-wish.p6 .fw-spec .is-out { opacity: 1; transition: opacity 0.2s linear 0.4s; }
+
+/* ---------- Step 3: three files ---------- */
+.reveal .fw-files { position: absolute; left: 0; top: 368px; width: 620px; margin: 0; } .fw-files div { padding: 22px 28px; margin-bottom: 14px; border-radius: 14px; background: var(--tint); opacity: 0.35; transition: opacity 0.3s linear, background-color 0.3s linear; } .reveal .fw-files dt { font: 700 34px/1.2 var(--mono); } .reveal .fw-files dd { margin: 2px 0 0; font-size: 50px; line-height: 1.1; font-weight: 800; letter-spacing: -0.035em; }
+.fw-three.p1 .fw-files div:nth-child(1), .fw-three.p2 .fw-files div:nth-child(2), .fw-three.p3 .fw-files div:nth-child(3) { opacity: 1; background: var(--amber); }
+.fw-three.p2 .fw-files div:nth-child(1), .fw-three.p3 .fw-files div:nth-child(2) { background: #fff; box-shadow: inset 0 0 0 5px var(--amber); }
+.reveal .fw-files .is-code { max-height: 0; margin: 0; overflow: hidden; font: 700 30px/1.2 var(--mono); letter-spacing: -0.02em; white-space: nowrap; opacity: 0; } .reveal .fw-three.p1:not(.p2) div:nth-child(1) > .is-code, .reveal .fw-three.p2:not(.p3) div:nth-child(2) > .is-code, .reveal .fw-three.p3 div:nth-child(3) > .is-code { max-height: 60px; margin-top: 10px; opacity: 1; transition: max-height 0.3s var(--ease), margin 0.3s var(--ease), opacity 0.2s linear 0.2s; }
+.fw-three .fw-page { opacity: 0; } .fw-three.p1 .fw-page { opacity: 1; }
+.fw-three:not(.p2) .fw-win { background: #fff; } .fw-three:not(.p2) .fw-page, .fw-three:not(.p2) .fw-page * { all: revert; font-family: "Times New Roman", Times, serif; } .fw-three:not(.p2) .fw-page { padding: 10px 24px; font-size: 23px; line-height: 1.22; color: #000; } .fw-three:not(.p2) .fw-page a { color: #0000ee; text-decoration: underline; margin-right: 12px; } .fw-three:not(.p2) :is(.fw-tile > *) { display: block; } .fw-three:not(.p2) .fw-tile { margin: 14px 0; } .fw-three:not(.p2) .fw-empty { display: none !important; } .fw-three:not(.p2):not(.p1) .fw-page { opacity: 0; }
+.fw-three.p2:not(.p3) .fw-tile { animation: fw-land 0.5s cubic-bezier(0.3, 1.5, 0.5, 1) calc(var(--i) * 0.08s) both; } @keyframes fw-land { from { transform: scale(0.7); opacity: 0; } }
+.fw-three.p3 .fw-cur { opacity: 1; transform: translate(545px, 172px); transition: opacity 0.2s linear, transform 0.9s var(--ease) 0.1s; }
+/* The page is alive. index.html: it stands up on bones. style.css: it gets dressed. app.js: it wakes up and answers. */
+.fw-three .fw-floor { left: 690px; } .fw-alive { position: absolute; inset: 0; transform: translateY(124px); } .fw-three.p1 .fw-alive { transform: none; transition: transform 0.6s cubic-bezier(0.3, 1.5, 0.5, 1); } .fw-alive .fw-win.is-big { top: 126px; height: 650px; } .fw-alive .fw-grid { gap: 0.9em; } .fw-alive .fw-tile { min-height: 7.6em; }
+.fw-al-back { position: absolute; left: 0; top: 0; width: 1680px; height: 940px; overflow: visible; fill: none; stroke-linecap: round; stroke-linejoin: round; } .fw-al-back g { opacity: 0; } .fw-al-back :is(.is-eyes, .is-pupils) { opacity: 1; }
+.is-bones path { fill: #fff; stroke: #8b97ba; stroke-width: 6; } .fw-three.p1:not(.p2) .is-bones { opacity: 1; } .fw-three.p2 .is-limbs { opacity: 1; } .is-limbs path { stroke: var(--ink); stroke-width: 24; } .is-limbs .is-up { opacity: 0; } .fw-three.p3 .is-limbs .is-up { opacity: 1; } .fw-three.p3 .is-limbs .is-down { opacity: 0; }
+.is-shoes path { fill: var(--amber); stroke: var(--ink); stroke-width: 6; } .fw-three.p2 .is-shoes { opacity: 1; animation: fw-shoes 0.4s cubic-bezier(0.3, 1.6, 0.5, 1); } @keyframes fw-shoes { from { transform: translateX(-90px); opacity: 0; } }
+.is-hat .st-cap { stroke: var(--ink); stroke-width: 6; } .fw-three.p2 .is-hat { opacity: 1; animation: fw-hat 0.5s cubic-bezier(0.5, 0, 0.6, 1.4); } @keyframes fw-hat { from { transform: translateY(-160px) rotate(-6deg); } }
+.is-eyes > circle { fill: #fff; stroke: var(--ink); stroke-width: 8; } .is-shut { stroke: var(--ink); stroke-width: 8; } .is-pupils circle { fill: var(--ink); } .fw-al-back .is-pupils { opacity: 0; } .fw-three.p3 .is-shut { opacity: 0; } .fw-three.p3 .fw-al-back .is-pupils { opacity: 1; animation: fw-wink 3.4s linear 1s infinite; transform-box: fill-box; transform-origin: 50% 50%; } .fw-three.p4 .is-pupils circle { transform: translate(12px, 10px); transition: transform 0.25s var(--ease); } @keyframes fw-wink { 0%, 4%, 100% { transform: none; } 2% { transform: scaleY(0.1); } }
+.fw-three.p3 .fw-alive { animation: fw-hop 0.45s ease-out 2; } .is-wave { transform-box: fill-box; transform-origin: 0 100%; } .fw-three.p4 .is-wave { animation: fw-wave 0.4s ease-in-out 5; } @keyframes fw-wave { 50% { transform: rotate(22deg); } }
+@media (prefers-reduced-motion: reduce) { .fw-alive, .fw-alive * { animation: none !important; } }
+
+/* ---------- Step 4: make it prettier ---------- */
+.fw-pt-bad { position: relative; } .fw-pt-bad::after { content: ""; position: absolute; left: -0.05em; right: -0.05em; top: 54%; height: 0.11em; background: var(--red); transform: scaleX(0); transform-origin: 0 50%; } .fw-pretty.p4 .fw-pt-bad { color: var(--muted); } .fw-pretty.p4 .fw-pt-bad::after { transform: none; transition: transform 0.45s var(--ease); }
+.reveal .fw-pt-good { position: absolute; left: 0; top: 248px; }
+.fw-mini { position: absolute; left: 1150px; top: 70px; width: 420px; height: 830px; box-sizing: border-box; border: 15px solid var(--ink); border-radius: 58px; background: #f3f5fa; } .fw-mini-s { position: relative; height: 100%; box-sizing: border-box; padding: 44px 22px; border-radius: 42px; } .fw-mini strong { font-size: 46px; font-weight: 800; letter-spacing: -0.04em; } .fw-mini .fw-tabs { font-size: 27px; } .fw-mini .fw-tile { width: 100%; margin-bottom: 20px; font-size: 21px; }
+.fw-pretty:not(.p5) .fw-mini .fw-tabs a:nth-child(n + 4) { box-shadow: 0 0 0 5px var(--red); }
+.fw-star { position: absolute; left: 0; top: 0; z-index: 2; font-size: 80px; line-height: 1; color: #ffe600; -webkit-text-stroke: 3px var(--pen); transform: translate(var(--x), var(--y)) scale(0); }
+.fw-pretty.p2:not(.p4) .fw-star { transform: translate(var(--x), var(--y)); transition: transform 0.4s cubic-bezier(0.3, 1.8, 0.5, 1) calc(var(--i) * 0.12s); animation: fw-star 0.5s linear calc(0.6s + var(--i) * 0.12s) 4; } @keyframes fw-star { 50% { rotate: 24deg; scale: 1.25; } }
+.fw-pretty.p2:not(.p4) .fw-mini-s { background: linear-gradient(135deg, #ff4fd8, #ffe600, #35e0ff, #8a4fff); } .fw-pretty.p2:not(.p4) .fw-mini-s * { font-family: "Comic Sans MS", "Chalkboard SE", cursive; } .fw-pretty.p2:not(.p4) .fw-tile { transform: rotate(-4deg); background: #c6ff00; } .fw-pretty.p2:not(.p4) .fw-tile + .fw-tile { transform: rotate(5deg); background: #ffb3f1; } .fw-pretty.p2:not(.p4) .fw-mini { animation: fw-buzz 0.5s linear 2; }
+.fw-pretty.p5 .fw-mini .fw-tabs { flex-wrap: wrap; } .fw-pretty.p5 .fw-mini { box-shadow: 0 0 0 8px var(--green); transition: box-shadow 0.3s linear; } .fw-pretty.p5 .is-bot .fw-body { animation: fw-hop 0.45s ease-out 2; }
+
+/* ---------- Step 5: refresh ---------- */
+.reveal .fw-rf-p { position: absolute; left: 0; top: 376px; font-size: 66px; line-height: 1.14; font-weight: 800; letter-spacing: -0.035em; white-space: nowrap; }
+.fw-refresh .fw-cur { opacity: 1; z-index: 6; transform: translate(500px, 580px); } .fw-refresh.p1 .fw-cur { transform: translate(134px, 34px); transition: transform 0.7s var(--ease) 1s; } .fw-refresh.p5 .fw-cur { transition: none; }
+.fw-refresh.p2:not(.p5) .fw-re { transform: rotate(360deg); transition: transform 0.6s linear; } .fw-refresh.p6 .fw-re { transform: rotate(720deg); transition: transform 0.6s linear; }
+/* Study Buddy is posted by hand: first in the grid, gone after a refresh, back once the database has it. The four in app.js only blink. */
+.fw-post { position: absolute; z-index: 5; left: 197px; top: 190px; width: 560px; box-sizing: border-box; padding: 34px 38px 38px; border-radius: 18px; background: #fff; box-shadow: 0 0 0 6px var(--ink), 0 30px 60px rgba(8, 14, 40, 0.5); } .fw-post strong { display: block; margin-bottom: 20px; font-size: 48px; line-height: 1; font-weight: 800; letter-spacing: -0.04em; } .reveal .fw-post p { margin: 0 0 16px; font-size: 38px; line-height: 1.1; } .fw-post em { display: block; margin-bottom: 6px; font-style: normal; font-size: 26px; font-weight: 700; color: #5a6480; } .fw-post b { display: block; padding: 12px 18px; border-radius: 10px; background: #eef1f8; font-weight: 800; } .fw-post u { display: block; margin-top: 24px; padding: 16px; border-radius: 10px; background: var(--amber); text-align: center; text-decoration: none; font-size: 38px; line-height: 1; font-weight: 800; }
+.fw-refresh.p1 .fw-post { opacity: 0; transform: scale(0.8); transition: opacity 0.15s linear 0.15s, transform 0.25s ease-in; } .fw-refresh.is-board .fw-grid .is-mine { order: -1; display: none; --rot: 1.4deg; background: #ffd9a8 !important; } .fw-refresh.is-board:is(.p1:not(.p2), .p6) .fw-grid .is-mine { display: block; } .fw-refresh.p1:not(.p2) .is-mine { animation: fw-pin 0.5s cubic-bezier(0.3, 1.5, 0.5, 1) 0.2s both; }
+.fw-refresh.p2:not(.p6) .fw-grid { animation: fw-reload 0.5s linear both; } @keyframes fw-reload { 0%, 60% { opacity: 0; } }
+.fw-refresh.p6 .is-mine { z-index: 2; animation: fw-fromdb 0.8s var(--ease) 0.2s both; } @keyframes fw-fromdb { from { opacity: 0; transform: translate(-760px, 260px) scale(0.1); } }
+.fw-refresh .fw-bar { border-radius: 1em 1em 0 0; }
+.fw-rf-you { left: 580px !important; } .fw-refresh .fw-say { left: 460px !important; } .fw-refresh.p3:not(.p4) .fw-rf-you { animation: fw-buzz 0.5s linear 2; } .fw-refresh.p6 .st-arms { opacity: 0; } .fw-refresh.p6 .st-cheer { opacity: 1; }
+.fw-drum { position: absolute; width: 360px; height: 330px; overflow: visible; } .fw-dr-b { fill: var(--ink); } .fw-dr-t { fill: #38466f; } .fw-dr-l { fill: none; stroke: #6ea8ff; stroke-width: 7; } .fw-drum text { font: 700 40px/1 var(--mono); fill: #fff; }
+.fw-refresh .fw-drum { left: 60px; top: 572px; transform: translateY(520px); opacity: 0; } .fw-refresh.p4 .fw-drum { opacity: 1; transform: none; transition: opacity 0.1s linear, transform 0.7s cubic-bezier(0.3, 1.3, 0.5, 1); }
+
+/* ---------- Read the reply ---------- */
+.fw-tab { position: absolute; right: 0; top: 70px; width: 850px; height: 396px; overflow: hidden; border-radius: 18px; background: #fff; box-shadow: 0 0 0 5px var(--ink); } .fw-tab-top { display: flex; gap: 38px; padding: 0 34px; background: var(--ink); color: rgba(255, 255, 255, 0.6); font-size: 32px; line-height: 78px; font-weight: 600; } .fw-tab-top b { color: var(--amber); box-shadow: inset 0 -6px var(--amber); }
+.fw-tab-r { display: grid; grid-template-columns: 270px 110px 1fr; align-items: center; height: 104px; padding: 0 34px; border-bottom: 3px solid var(--tint); font-size: 34px; font-weight: 700; } .reveal .fw-tab-r code { padding: 0; background: none; font-size: 30px; } .fw-tab-r b { font: 800 42px/1 var(--mono); color: var(--red); } .fw-tab-r .is-ok { color: var(--green); }
+.fw-box { position: absolute; bottom: 164px; width: 300px; height: 250px; display: grid; place-items: center; border-radius: 18px 18px 0 0; background: var(--ink); color: #fff; font-size: 46px; font-weight: 800; letter-spacing: -0.03em; } .fw-box.is-db { right: 0; background: #3b62b8; }
+.fw-runner { position: absolute; left: 440px; bottom: 164px; width: 220px; height: 205px; transition: transform 0.95s cubic-bezier(0.5, 0, 0.4, 1); } .fw-runner svg { width: 220px; height: 205px; overflow: visible; } .fw-net:is(.p1:not(.p2), .p3:not(.p4), .p5:not(.p6)) .fw-runner { transform: translateX(555px); }
+.fw-net:is(.p1:not(.p2), .p3:not(.p4), .p5:not(.p6)) .fw-runner .fw-body { animation: fw-step 0.24s ease-in-out 4; } .fw-net:is(.p2:not(.p3), .p4:not(.p5), .p6) .fw-runner .fw-body { animation: fw-step2 0.24s ease-in-out 4; } @keyframes fw-step2 { 50% { transform: translateY(-9px) rotate(3deg); } }
+.fw-runner em { position: absolute; left: 50%; bottom: 212px; translate: -50% 0; padding: 12px 24px; border-radius: 12px; font: 800 48px/1.1 var(--mono); white-space: nowrap; color: #fff; } .fw-runner .is-req { background: var(--ink); font-size: 32px; opacity: 0; } .fw-net:is(.p1:not(.p2), .p3:not(.p4), .p5:not(.p6)) .is-req { opacity: 1; } .fw-runner .is-ok { background: var(--green); } .fw-runner .is-no { background: var(--red); }
+
+/* ---------- Phones out. Again. ---------- */
+.reveal .fw-ship-p { position: absolute; left: 0; top: 384px; font-size: 72px; font-weight: 800; letter-spacing: -0.035em; }
+.fw-ship-qr { position: absolute; right: 0; top: 56px; width: 560px; box-sizing: border-box; padding: 40px 40px 32px; border-radius: 28px; background: #fff; text-align: center; color: var(--pen); } .fw-ship-qr .tk-qr { display: block; width: 480px !important; height: 480px !important; margin: 0; } .fw-ship-qr b { display: block; margin-top: 26px; } .reveal .fw-ship-qr a { border: 0; font-size: 29px; font-weight: 800; letter-spacing: -0.02em; color: var(--pen); white-space: nowrap; }
+.fw-room { position: absolute; left: 0; bottom: 130px; display: flex; gap: 34px; } .fw-room i { position: relative; width: 150px; height: 270px; box-sizing: border-box; border: 12px solid var(--ink); border-radius: 28px; background: var(--ink); } .fw-room i::before { content: ""; position: absolute; inset: 0; border-radius: 16px; background: #fff; opacity: 0; } .fw-room i::after { content: ""; position: absolute; left: 14px; right: 14px; top: 26px; height: 86px; border-radius: 12px; background: var(--amber); box-shadow: 0 100px 0 var(--soft); transform: scale(0); }
+.fw-ship.p1 .fw-room i { animation: fw-hop 0.4s ease-out calc(var(--i) * 0.26s); } .fw-ship.p1 .fw-room i::before { opacity: 1; transition: opacity 0.1s linear calc(var(--i) * 0.26s); } .fw-ship.p1 .fw-room i::after { transform: none; transition: transform 0.35s cubic-bezier(0.3, 1.6, 0.5, 1) calc(0.15s + var(--i) * 0.26s); }
+
+/* ---------- git log ---------- */
+.fw-term { position: absolute; left: 0; right: 0; top: 216px; padding: 26px 44px 20px; border-radius: 20px; background: #0b1226; box-shadow: 0 0 0 4px #2f3b66; } .reveal .fw-cmd code { padding: 0; background: none; font-size: 34px; color: #93a0c4; }
+.reveal .fw-term ol { margin: 10px 0 0; padding: 0; list-style: none; } .reveal .fw-term li { display: grid; grid-template-columns: 720px 1fr; align-items: center; height: 80px; margin: 0; padding-left: 62px; position: relative; } .fw-term li::before { content: ""; position: absolute; left: 0; top: 25px; width: 30px; height: 30px; box-sizing: border-box; border: 7px solid var(--mint); border-radius: 50%; } .fw-term li + li::after { content: ""; position: absolute; left: 12px; top: -25px; width: 6px; height: 50px; background: var(--mint); }
+.reveal .fw-term li code { padding: 0; background: none; font-size: 34px; color: rgba(255, 255, 255, 0.72); } .fw-term li b { font-size: 50px; font-weight: 800; letter-spacing: -0.03em; }
+.reveal .fw-log-end { position: absolute; left: 0; top: 872px; font-size: 74px; font-weight: 800; letter-spacing: -0.035em; white-space: nowrap; }
+
+/* ---------- Same AI, no lever ---------- */
+.reveal .fw-free-p { position: absolute; left: 0; top: 340px; max-width: none !important; font-size: 56px !important; }
+.fw-free .fw-slot { left: 862px; top: auto; bottom: 164px; transform: scale(0.62); transform-origin: 100% 100%; } .fw-free .fw-slot .is-0 { opacity: 1; } .fw-free.p1 .fw-slot { transform: rotate(90deg) scale(0.62); transition: transform 0.7s cubic-bezier(0.6, 0, 0.9, 0.6) 0.25s; } .fw-free.p1 .fw-slot { animation: none; } .fw-free.p1 .fw-lever { opacity: 0; transition: opacity 0.1s linear 0.7s; }
+.fw-free.p1 .fw-kicker { animation: fw-kick 0.5s ease-out; } @keyframes fw-kick { 40% { transform: translateX(90px) rotate(10deg); } }
+.fw-freed { opacity: 0; transform: translateY(40px) scale(0.4); transform-origin: 50% 100%; } .fw-free.p2 .fw-freed { opacity: 1; transform: none; transition: opacity 0.1s linear, transform 0.6s cubic-bezier(0.3, 1.6, 0.5, 1); }
+.fw-free.p1 .fw-slot-head { opacity: 0.35; transition: opacity 0.3s linear 1s; }
+.reveal .fw-free .tk-tonight { position: absolute; left: 0; top: 460px; margin: 0; font-size: 34px; } .fw-free.p3 .st-arms { opacity: 0; } .fw-free.p3 .st-cheer { opacity: 1; }
+
+/* ---------- Questions? ---------- */
+.reveal .fw-fin-q { position: absolute; left: 0; top: 90px; transition: transform 0.7s var(--ease), opacity 0.3s linear; transform-origin: 0 0; } .fw-fin.p2 .fw-fin-q { opacity: 0.35; transform: scale(0.42); }
+.reveal .fw-fin-me { position: absolute; left: 640px; top: 104px; font-size: 80px; font-weight: 800; letter-spacing: -0.035em; color: var(--amber); opacity: 0; } .fw-fin.p2 .fw-fin-me { opacity: 1; transition: opacity 0.25s linear 0.5s; }
+.fw-fin-bar { position: absolute; left: 0; right: 0; top: 250px; display: flex; align-items: center; gap: 18px; height: 180px; padding: 0 46px; border-radius: 28px; background: #fff; opacity: 0; transform: translateY(60px); } .fw-fin.p2 .fw-fin-bar { opacity: 1; transform: none; transition: opacity 0.2s linear 0.4s, transform 0.7s var(--ease) 0.4s; } .fw-fin-bar i { width: 26px; height: 26px; border-radius: 50%; background: var(--soft); }
+.reveal .fw-fin-bar code { display: flex; align-items: center; margin-left: 26px; padding: 0; background: none; color: var(--pen); font: 700 96px/1 var(--mono); letter-spacing: -0.04em; } .fw-fin-bar code span { width: 10px; height: 104px; margin-left: 16px; background: var(--amber); animation: fw-blink 1s steps(1) infinite; }
+.reveal .fw-fin-end { position: absolute; left: 0; top: 500px; font-size: 150px !important; white-space: nowrap; opacity: 0; transform: translateY(40px); } .fw-fin.p3 .fw-fin-end { opacity: 1; transform: none; transition: opacity 0.2s linear, transform 0.7s var(--ease); } .fw-fin.p4 .s1-key::before { transform: none; transition: transform 0.6s var(--ease); } .fw-fin.p4 .s1-key { color: var(--ink); }
+.fw-fin-foot { position: absolute; left: 0; right: 0; bottom: 110px; display: flex; align-items: flex-end; justify-content: space-between; } .fw-fin-qr { padding: 18px; border-radius: 18px; background: #fff; } .fw-fin-qr .tk-qr { display: block; width: 220px !important; height: 220px !important; margin: 0; }
+.fw-fin .outro-links { font-size: 36px; gap: 44px; }
+
+/* ---------- The small QR above the address. learn-right.js redraws it as dots, like the big one on the last slide. ---------- */
+.fw-corner { display: none; } .fw-qr { display: block; box-sizing: border-box; width: var(--q); height: var(--q); padding: calc(var(--q) * 0.095); border-radius: calc(var(--q) * 0.17); background: #fff; box-shadow: 0 0 0 2px var(--soft, #d5daea); } body:is(.is-dark-slide, .is-amber-slide) .fw-qr { box-shadow: none; } .fw-qr .qr-dot { stroke: var(--ink); stroke-width: 0.14; }
+@media (min-width: 1000px) {
+  html:not(.mb-stage):not(.rm-remote) .fw-corner { display: block; position: fixed; z-index: 8; right: 132px; bottom: 44px; pointer-events: none; }
+  .fw-corner { --q: max(72px, min(5.6vw, 10vh)); }
+}
+body:has(section.present:not(.stack) :is(.fw-cover, .fw-ship, .fw-fin)) .fw-corner, body:has(.reveal:is(.overview, .paused)) .fw-corner { display: none !important; }
+@media print { .fw-corner { display: none !important; } }
+.reveal .s1-chairs { top: 600px; } .reveal .s1-moved { translate: 0 -34px; }
+
+/* ---------- The cable along the bottom ---------- */
+.fw-cable { display: none; }
+@media (min-width: 1000px) {
+  html:not(.mb-stage):not(.rm-remote) .fw-cable.is-ready { display: block; }
+  html:not(.mb-stage):not(.rm-remote) .reveal .progress { display: none !important; }
+}
+@media print { .fw-cable { display: none !important; } }
+body:has(.reveal.overview) .fw-cable.is-ready, body:has(.reveal.paused) .fw-cable.is-ready { display: none !important; }
+.fw-cable { position: fixed; z-index: 7; left: 250px; bottom: 0; width: calc(100vw - 600px); height: auto; overflow: visible; pointer-events: none; color: var(--ink); fill: none; stroke-linecap: round; transition: color 0.3s linear; } body.is-dark-slide .fw-cable { color: #fff; }
+.fw-cb-lap rect, .fw-cb-phone rect { stroke: currentColor; stroke-width: 4; } .fw-cb-lap path { stroke: currentColor; stroke-width: 6; } .fw-cb-todo { stroke: currentColor; stroke-width: 3; stroke-dasharray: 1 12; opacity: 0.35; } .fw-cb-done { stroke: var(--amber); stroke-width: 6; stroke-dasharray: 1182; stroke-dashoffset: 1182; transition: stroke-dashoffset 0.7s cubic-bezier(0.5, 0, 0.3, 1); } body.is-amber-slide .fw-cb-done { stroke: var(--ink); }
+.fw-cb-phone path { stroke: var(--ink); stroke-width: 5; opacity: 0; } .is-live .fw-cb-phone rect { fill: #6ee7b7; transition: fill 0.2s linear 0.7s; } .is-live .fw-cb-phone path { opacity: 1; transition: opacity 0.2s linear 0.8s; } .is-live .fw-cb-done { stroke: #35c08a; } body.is-amber-slide .is-live .fw-cb-done { stroke: var(--ink); }
+.fw-cb-bot { transition: transform 0.7s cubic-bezier(0.5, 0, 0.3, 1); } .fw-cable .wz-limb { stroke: currentColor; } .fw-cable .wz-shell { stroke-width: 9; } .fw-cable :is(.wz-arm, .rb-eyes) { animation: none; } .fw-cable.is-walking .fw-cb-step { animation: bb-walk 0.23s ease-in-out 3; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal .slides section .fw *, .reveal .slides section .fw *::before, .reveal .slides section .fw *::after, .fw-cable, .fw-cable * { transition: none !important; animation-duration: 0.01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; }
+}
+.fw-reveal .fw-floor { right: auto; width: 660px; background: var(--ink); }
+.reveal .fw-log .fw-h { font-size: 120px; }
+.fw-runner em, .s1 .fw-runner em[data-on], .s1 .fw-runner em.is-on { transition: none; transform: none; } .s1 .fw-runner em.is-off { transition: none; }
+.reveal .fw-ship .fw-h { font-size: 164px; }
+.fw-three:not(.p2) .fw-page .fw-n { quotes: none; margin-left: 14px; } .reveal .fw-three:not(.p2) .fw-page a:first-child { background: none; color: #0000ee; }
+.reveal .is-day .fw-h2 { font-size: 116px; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal .fw-chat.p2 .fw-gp p { max-height: 190px; margin-top: 14px; padding-top: 14px; padding-bottom: 16px; opacity: 1; }
+}
+
+/* ---------- Round two: give it taste ---------- */
+.reveal .fw-taste .fw-h2 { font-size: 100px; }
+.reveal .fw-ts-p { position: absolute; left: 0; top: 342px; font-size: 50px; line-height: 1.18; font-weight: 700; letter-spacing: -0.03em; }
+.fw-reader { position: absolute; left: 306px; bottom: 164px; width: 286px; height: 267px; overflow: visible; }
+.fw-book { position: absolute; z-index: 2; left: 319px; top: 802px; width: 260px; height: 92px; display: grid; align-content: center; justify-items: center; gap: 6px; border-radius: 10px; background: var(--amber); box-shadow: 0 0 0 6px var(--ink); opacity: 0; transform: translateY(-760px) rotate(-30deg); } .fw-book b { font: 800 40px/1 var(--mono); letter-spacing: -0.04em; } .fw-book span { font: 700 24px/1 var(--mono); letter-spacing: -0.03em; }
+.fw-taste.p1 .fw-book { opacity: 1; transform: none; transition: opacity 0.1s linear, transform 0.65s cubic-bezier(0.5, 0, 0.7, 1.15); } .fw-taste.p1:not(.p2) .fw-reader .fw-body { animation: fw-hop 0.4s ease-out 0.6s; } .fw-taste.p3 .fw-reader .fw-body { animation: fw-buzz 0.4s linear 2; }
+.fw-taste.p4 .st-arms { opacity: 0; } .fw-taste.p4 .st-cheer { opacity: 1; }
+/* The new look: a university notice board. Same markup, only styles change. */
+.fw-taste .fw-win { transition: background-color 0.4s linear; } :is(.fw-taste.p3, .is-board) .fw-win { background: #1f4fd1; } :is(.fw-taste.p3, .is-board) .fw-page { padding-top: 1em; }
+:is(.fw-taste.p3, .is-board) .fw-top strong { font-size: 0; } :is(.fw-taste.p3, .is-board) .fw-top strong::after { content: "Who is your team missing?"; font-size: 60px; line-height: 1; font-weight: 900; letter-spacing: -0.05em; color: #fff; } :is(.fw-taste.p3, .is-board) .fw-n { display: none; }
+.reveal :is(.fw-taste.p3, .is-board) .fw-tabs a { border-radius: 0; background: none; color: #fff; padding: 0.2em 0; margin-right: 1em; font-size: 1.1em; } .reveal :is(.fw-taste.p3, .is-board) .fw-tabs a:first-child { box-shadow: inset 0 -5px #ffe14d; background: none; }
+:is(.fw-taste.p3, .is-board) .fw-grid { gap: 26px 34px; } :is(.fw-taste.p3, .is-board) .fw-tile { display: block; min-height: 226px; padding: 26px 26px 56px; border-radius: 2px; background: #fff; box-shadow: 0 10px 0 rgba(8, 22, 72, 0.35); --rot: -2deg; rotate: var(--rot); }
+:is(.fw-taste.p3, .is-board) .fw-tile:nth-child(2) { --rot: 1.6deg; background: #ffe14d; } :is(.fw-taste.p3, .is-board) .fw-tile:nth-child(3) { --rot: 1.2deg; background: #ffc2dc; } :is(.fw-taste.p3, .is-board) .fw-tile:nth-child(4) { --rot: -1.4deg; background: #b9f2d0; }
+@keyframes fw-pin { from { opacity: 0; transform: translateY(-120px) scale(1.25); } }
+:is(.fw-taste.p3, .is-board) .fw-tile > i { position: absolute; left: 50%; top: -12px; width: 30px; height: 30px; margin-left: -15px; font-size: 0; background: #e5352b; box-shadow: inset -5px -5px 0 rgba(0, 0, 0, 0.2); }
+:is(.fw-taste.p3, .is-board) .fw-tile > b { display: block; font-size: 54px; line-height: 0.98; font-weight: 900; letter-spacing: -0.05em; color: #10204f; } :is(.fw-taste.p3, .is-board) .fw-tile > em { display: inline-block; margin-top: 14px; font-size: 30px; background: #10204f; color: #fff; } :is(.fw-taste.p3, .is-board) .fw-tile > span { display: block; margin-top: 8px; font-size: 25px; color: #10204f; }
+:is(.fw-taste.p3, .is-board) .fw-tile::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 40px; border-top: 3px dashed rgba(16, 32, 79, 0.55); background: repeating-linear-gradient(90deg, transparent 0 52px, rgba(16, 32, 79, 0.55) 52px 55px); }
+.fw-taste.p3 .fw-tile { animation: fw-pin 0.5s cubic-bezier(0.3, 1.5, 0.5, 1) calc(var(--i) * 0.14s) both; }
+.is-board .fw-empty { color: rgba(255, 255, 255, 0.75); }
+
+/* ---------- This is building ---------- */
+.reveal .fw-dv { position: absolute; left: calc(var(--i) * 590px); top: 370px; width: 500px; text-align: center; font-size: 92px; line-height: 1; font-weight: 800; letter-spacing: -0.045em; white-space: nowrap; } .reveal .fw-dv.is-ai { color: var(--amber); }
+.fw-dv-a, .fw-dv-b, .fw-dv-c { opacity: 0.25; transition: opacity 0.25s linear; } .fw-drive.p1 .fw-dv-a, .fw-drive.p2 .fw-dv-b, .fw-drive.p3 .fw-dv-c { opacity: 1; }
+.fw-drive.p1 .fw-dv-a .fw-body { animation: fw-hop 0.4s ease-out; } .fw-drive.p2 .fw-dv-b .fw-body { animation: fw-buzz 0.4s linear 2; } .fw-drive.p3 .fw-dv-c .fw-body { animation: fw-hop 0.4s ease-out 2; } .fw-drive.p3 .fw-dv-c .st-arms { opacity: 0; } .fw-drive.p3 .fw-dv-c .st-cheer { opacity: 1; }
+/* One click turns the line into a loop. The dot runs back, then the three take turns, 1.2s each. It never ends on purpose. */
+.fw-lp { position: absolute; left: 0; top: 0; width: 1680px; height: 940px; overflow: visible; fill: none; stroke: var(--amber); stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+.fw-lp-f { stroke: #8b97ba; opacity: 0; } .fw-drive.p2 .fw-lp-f.is-1, .fw-drive.p3 .fw-lp-f.is-2 { opacity: 1; transition: opacity 0.2s linear; }
+.fw-lp-back { stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; } .fw-drive.p4 .fw-lp-back { stroke-dashoffset: 0; opacity: 1; transition: stroke-dashoffset 0.8s cubic-bezier(0.5, 0, 0.3, 1); }
+.fw-lp-tip { opacity: 0; } .fw-drive.p4 .fw-lp-tip { opacity: 1; transition: opacity 0.1s linear 0.75s; }
+.fw-lp-dot { fill: #fff; stroke: none; opacity: 0; offset-path: path("M1430 350V310Q1430 270 1390 270H290Q250 270 250 310V338"); }
+.reveal .fw-lp-say { position: absolute; z-index: 2; left: 560px; top: 270px; translate: -50% -50%; margin: 0; padding: 16px 32px; border-radius: 20px; background: var(--amber); color: var(--pen); font-size: 52px; line-height: 1.1; font-weight: 800; letter-spacing: -0.035em; white-space: nowrap; } .reveal .fw-lp-say.is-yes { left: 1120px; background: var(--mint); }
+.fw-drive.p4 .fw-dv { animation: fw-lp-turn 4.8s linear calc(var(--i) * 1.2s - 2.8s) infinite; } @keyframes fw-lp-turn { 0%, 25% { opacity: 1; } 29%, 96% { opacity: 0.5; } }
+.fw-drive.p4 :is(.fw-dv-a, .fw-dv-b, .fw-dv-c) .fw-body { animation: fw-lp-hop 4.8s ease-out 2s infinite; } .fw-drive.p4 .fw-dv-b .fw-body { animation-name: fw-lp-buzz; animation-delay: 3.2s; } .fw-drive.p4 .fw-dv-c .fw-body { animation-delay: 4.4s; } .fw-drive.p4 .fw-dv-c .st-arms { opacity: 1; } .fw-drive.p4 .fw-dv-c .st-cheer { opacity: 0; }
+@keyframes fw-lp-hop { 5% { transform: translateY(-24px); } 10%, 100% { transform: none; } } @keyframes fw-lp-buzz { 2%, 6%, 10%, 14% { transform: translateX(-9px) rotate(-1deg); } 4%, 8%, 12% { transform: translateX(9px) rotate(1deg); } 16%, 100% { transform: none; } }
+.fw-drive.p4 .fw-lp-dot { animation: fw-lp-run 4.8s linear 0.8s infinite; } @keyframes fw-lp-run { 0% { opacity: 1; offset-distance: 0%; animation-timing-function: cubic-bezier(0.5, 0, 0.4, 1); } 24% { opacity: 1; offset-distance: 100%; } 25%, 100% { opacity: 0; offset-distance: 100%; } }
+@media (prefers-reduced-motion: reduce) { .fw-drive.p4 :is(.fw-dv, .fw-body, .fw-lp-dot) { animation: none !important; } }
+
+/* ---------- Lina's card on the live slides ---------- */
+.fw-trail { position: absolute; right: 6px; top: 34px; } .fw-trail .fw-tile { width: 15.5em; min-height: 9.2em; font-size: 16.5px; }
+.reveal .slides section .fw .fw-live-n { padding: 0; background: none; font: 700 34px/1 var(--mono); color: var(--amber); white-space: nowrap; }
+
+/* ---------- GitHub ---------- */
+.reveal .fw-hub-p { position: absolute; left: 0; top: 270px; font-size: 50px; line-height: 1.2; font-weight: 700; letter-spacing: -0.03em; } .reveal .fw-hub-end { position: absolute; right: 0; top: 128px; font-size: 84px; line-height: 1.12; font-weight: 800; letter-spacing: -0.04em; white-space: nowrap; }
+.fw-hub-lap { position: absolute; left: 40px; bottom: 164px; width: 500px; height: 326px; overflow: visible; } .fw-hub-lap .is-frame { fill: #56628c; } .fw-hub-lap .is-screen { fill: #0b1226; } .fw-hub-lap .is-base { stroke: #d8dce8; stroke-width: 22; stroke-linecap: round; } .fw-hub-lap .is-sad { font: 800 120px/1 var(--mono); fill: var(--rose); opacity: 0; }
+.fw-hub:is(.p2:not(.p3), .p4:not(.p5)) .is-sad { opacity: 1; transition: opacity 0.1s linear 0.9s; } .fw-hub:is(.p2:not(.p3), .p4:not(.p5)) .fw-hub-lapg { animation: fw-buzz 0.5s linear 0.8s; } .fw-hub:is(.p3:not(.p4), .p5) .fw-hub-lapg { animation: fw-newlap 0.7s cubic-bezier(0.3, 1.3, 0.5, 1); } @keyframes fw-newlap { from { transform: translateX(-800px); } }
+.fw-hub-cup { position: absolute; z-index: 3; left: 230px; top: 404px; width: 200px; height: 180px; overflow: visible; opacity: 0; } .is-cup { fill: #fff; } .is-ear { fill: none; stroke: #fff; stroke-width: 16; } .is-top { stroke: #8a4b2a; stroke-width: 14; } .is-spill { fill: none; stroke: #a8663f; stroke-width: 20; stroke-linecap: round; opacity: 0; }
+.is-mug { transform-box: fill-box; transform-origin: 30% 60%; } .fw-hub:is(.p2:not(.p3), .p4:not(.p5)) .fw-hub-cup { opacity: 1; } .fw-hub:is(.p2:not(.p3), .p4:not(.p5)) .is-mug { transform: rotate(-62deg); transition: transform 0.45s cubic-bezier(0.5, 0, 0.6, 1) 0.2s; } .fw-hub:is(.p2:not(.p3), .p4:not(.p5)) .is-spill { opacity: 1; transition: opacity 0.1s linear 0.6s; }
+.fw-box.is-hub { right: 0; width: 480px; height: 330px; align-content: start; padding-top: 44px; box-sizing: border-box; background: #38466f; font-size: 60px; }
+.fw-saves { position: absolute; display: flex; gap: 14px; } .fw-saves i { display: grid; place-items: center; width: 96px; height: 96px; border-radius: 50%; background: var(--mint); color: var(--pen); font: 800 36px/1 var(--mono); }
+.fw-saves.is-home { left: 129px; top: 690px; } .fw-saves.is-away { right: 82px; top: 738px; }
+.fw-saves.is-home i { transform: scale(0); } .fw-hub.p1 .is-home i { transform: none; transition: transform 0.35s cubic-bezier(0.3, 1.6, 0.5, 1) calc(var(--i) * 0.3s); } .fw-hub:is(.p2:not(.p3), .p4:not(.p6)) .is-home i { transform: scale(0); transition: transform 0.2s linear 0.9s; } .fw-hub.p6 .is-home i { transform: none; animation: fw-clone 0.9s var(--ease) calc(var(--i) * 0.16s) both; } @keyframes fw-clone { from { transform: translate(1070px, 48px); } }
+.fw-saves.is-away i { opacity: 0; } .fw-hub.p3 .is-away i { opacity: 1; animation: fw-push 0.9s var(--ease) calc(var(--i) * 0.16s) both; } @keyframes fw-push { from { opacity: 1; transform: translate(-1070px, -48px); } }
+.fw-hub:is(.p2:not(.p3), .p4:not(.p5)) .is-you { animation: fw-buzz 0.5s linear 0.9s; } .fw-hub.p6 .fw-who .st-arms { opacity: 0; } .fw-hub.p6 .fw-who .st-cheer { opacity: 1; }
+
+.fw-hub-q { transition: opacity 0.15s linear; } .fw-hub.p3 .fw-hub-q { opacity: 0; } .reveal .fw-hub-h { position: absolute; left: 0; top: 116px; } .fw-hub .fw-box.is-hub { transform: translateY(520px); opacity: 0; } .fw-hub.p3 .fw-box.is-hub { transform: none; opacity: 1; transition: transform 0.5s cubic-bezier(0.3, 1.3, 0.5, 1); }
+.reveal .fw-id-q { transition: opacity 0.15s linear; } .fw-ide.p2 .fw-id-q { opacity: 0; } .reveal .ai-copy .fw-id-a { position: absolute; left: 0; top: 0; } .reveal .ai-copy .fw-id-q { min-height: 200px; }
+
+/* ---------- API ---------- */
+.reveal .fw-api .fw-h2 { font-size: 114px; } .fw-api-q { transition: opacity 0.15s linear; } .fw-api.p4 .fw-api-q { opacity: 0; }
+.reveal .fw-api-h { position: absolute; left: 0; top: 104px; } .reveal .fw-api-p { position: absolute; left: 0; top: 290px; font-size: 50px; line-height: 1.2; font-weight: 700; letter-spacing: -0.03em; } .reveal .fw-api-end { position: absolute; right: 0; top: 128px; font-size: 84px; line-height: 1.12; font-weight: 800; letter-spacing: -0.04em; white-space: nowrap; }
+.fw-runner b { position: absolute; left: 50%; top: 100%; translate: -50% 0; margin-top: 22px; display: grid; justify-items: center; font-size: 40px; line-height: 1; font-weight: 800; letter-spacing: -0.03em; }
+.fw-runner b span { grid-area: 1 / 1; } .fw-api:not(.p4) .fw-runner b span:last-child, .fw-api.p4 .fw-runner b span:first-child { opacity: 0; }
+.fw-api .fw-runner em { font-size: 34px; } .fw-api .fw-runner .is-req.is-on:not(.is-off) { opacity: 1; }
+.fw-api:is(.p2:not(.p3), .p5:not(.p6)) .fw-runner { transform: translateX(555px); } .fw-api:is(.p2:not(.p3), .p5:not(.p6)) .fw-runner .fw-body { animation: fw-step 0.24s ease-in-out 4; } .fw-api:is(.p3:not(.p4), .p6) .fw-runner .fw-body { animation: fw-step2 0.24s ease-in-out 4; }
+/* The two ends: a browser with our cards, and a server with the database in it. Also on "Read the reply". */
+.fw-end { position: absolute; bottom: 164px; width: 380px; height: 300px; overflow: visible; } .fw-end.is-client { left: 0; } .fw-end.is-server { right: 0; } .fw-end text { font: 800 29px/1 var(--font); letter-spacing: -0.03em; fill: var(--pen); }
+.fw-end .is-win { fill: #fff; stroke: var(--pen); stroke-width: 9; } .fw-end .is-bar { fill: var(--pen); } .fw-end .is-url { font: 700 24px/1 var(--mono); letter-spacing: 0; fill: #c4cbe0; } .fw-end .is-blank rect { fill: #eceff7; }
+.fw-end .is-card { opacity: 0; transform: translateY(14px); } .fw-end .is-card rect { fill: #fff; stroke: var(--soft); stroke-width: 4; } .fw-end .is-card circle { fill: var(--amber); } .fw-end .is-role { font-size: 23px; font-weight: 700; fill: #8a4300; }
+.fw-api.p3 .is-card.is-1, .fw-api.p6 .is-card.is-2, .fw-net.p2 .is-card.is-1 { opacity: 1; transform: none; transition: opacity 0.15s linear 0.85s, transform 0.4s cubic-bezier(0.3, 1.6, 0.5, 1) 0.85s; }
+.fw-end .is-case { fill: var(--pen); } .fw-end .is-unit rect { fill: #2d3b68; } .fw-end .is-unit path { stroke: #56628c; stroke-width: 8; stroke-linecap: round; stroke-dasharray: 1 20; } .fw-end .is-led { fill: var(--mint); } .fw-end .is-led.is-b { fill: var(--amber); }
+.fw-end .is-drum path, .fw-end .is-drum ellipse { fill: #3b62b8; } .fw-end .is-drum ellipse { fill: #7ea2f0; } .fw-end .is-drum .is-ring { fill: none; stroke: #7ea2f0; stroke-width: 5; } .fw-end .is-drum text { font-size: 32px; fill: #fff; } .is-drum { transform-box: fill-box; transform-origin: 50% 100%; }
+.fw-api:is(.p2:not(.p3), .p5:not(.p6)) .is-led, .fw-net:is(.p1:not(.p2), .p3:not(.p4), .p5:not(.p6)) .is-led { animation: fw-led 0.2s steps(2) 0.8s 4; } @keyframes fw-led { 50% { opacity: 0.15; } } .fw-api:is(.p2:not(.p3), .p5:not(.p6)) .is-drum { animation: fw-gulp 0.4s ease-out 0.95s; } @keyframes fw-gulp { 40% { transform: scale(1.07, 0.93); } }
+.fw-end-l { position: absolute; top: 922px; display: grid; justify-items: center; width: 380px; text-align: center; font-size: 40px; line-height: 1; font-weight: 800; letter-spacing: -0.03em; } .fw-end-l.is-client { left: 0; } .fw-end-l.is-server { right: 0; } .fw-end-l span { grid-area: 1 / 1; } .fw-api:not(.p4) .fw-end-l span:last-child, .fw-api.p4 .fw-end-l span:first-child { opacity: 0; }
+.fw-api.p4 :is(.fw-end-l, .fw-runner b) span:last-child { animation: fw-shout 0.4s cubic-bezier(0.3, 1.7, 0.5, 1) both; }
+
+/* ---------- You are the cable ---------- */
+.fw-pg-bad { position: relative; } .fw-pg-bad::after { content: ""; position: absolute; left: -0.05em; right: -0.05em; top: 54%; height: 0.1em; background: var(--red); transform: scaleX(0); transform-origin: 0 50%; } .fw-plug.p5 .fw-pg-bad { color: rgba(255, 255, 255, 0.45); } .fw-plug.p5 .fw-pg-bad::after { transform: none; transition: transform 0.45s var(--ease); }
+.reveal .fw-plug .fw-h2, .reveal .fw-pg-good { font-size: 108px !important; } .reveal .fw-pg-good { position: absolute; left: 0; top: 232px; white-space: nowrap; } .reveal .fw-pg-p { position: absolute; right: 0; top: 126px; width: 640px; font-size: 46px; line-height: 1.24; font-weight: 600; letter-spacing: -0.02em; } .fw-pg-p b { color: var(--amber); font-weight: 800; }
+.fw-box.is-supa { right: 0; width: 350px; height: 310px; background: #56628c; transition: background-color 0.3s linear, color 0.3s linear; font-size: 58px; } .fw-plug.p5 .is-supa { background: var(--mint); color: var(--pen); transition-delay: 0.8s; }
+.fw-courier { position: absolute; left: 350px; bottom: 164px; width: 170px; height: 241px; transition: transform 0.95s cubic-bezier(0.5, 0, 0.4, 1); } .fw-courier svg { width: 170px; height: 241px; overflow: visible; } .fw-plug:is(.p1:not(.p2), .p3:not(.p4)) .fw-courier { transform: translateX(780px); } .fw-plug.p5 .fw-courier { transform: translateX(365px); }
+.fw-plug:is(.p1, .p2, .p3, .p4):not(.p5) .fw-courier .fw-body { animation: fw-step 0.24s ease-in-out infinite; } .fw-plug.p4:not(.p5) .fw-courier .fw-body { animation: fw-step2 0.24s ease-in-out 4; }
+.fw-courier em { position: absolute; left: 50%; bottom: 256px; translate: -50% 0; padding: 14px 26px; border-radius: 12px; background: var(--amber); color: var(--pen); font: 800 42px/1.1 var(--mono); letter-spacing: -0.04em; white-space: nowrap; } .fw-courier .is-no { background: var(--red); color: #fff; } .s1 .fw-courier em[data-on], .s1 .fw-courier em.is-on, .s1 .fw-courier em.is-off { transition: none; transform: none; }
+.fw-pg-wire { position: absolute; left: 0; top: 0; width: 1680px; height: 1000px; overflow: visible; fill: none; stroke-linecap: round; } .fw-pg-wire .is-wire { stroke: var(--amber); stroke-width: 16; stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; } .fw-plug.p5 .is-wire { opacity: 1; stroke-dashoffset: 0; transition: stroke-dashoffset 0.8s cubic-bezier(0.6, 0, 0.8, 0.6), opacity 0.01s; }
+.fw-pg-wire .is-flow { stroke: #fff; stroke-width: 6; stroke-dasharray: 2 46; opacity: 0; } .fw-plug.p5 .is-flow { opacity: 1; animation: fw-flow 0.8s linear infinite; transition: opacity 0.2s linear 0.9s; } @keyframes fw-flow { to { stroke-dashoffset: -48; } }
+.is-mcp { opacity: 0; } .is-mcp rect { fill: var(--amber); stroke: var(--ink); stroke-width: 8; } .is-mcp text { font: 800 46px/1 var(--font); fill: var(--pen); } .fw-plug.p5 .is-mcp { opacity: 1; transition: opacity 0.15s linear 0.6s; }
+
+/* ---------- The sign on the open house ---------- */
+.fw-signt.is-new { opacity: 0; } .is-day .fw-sign { transition: fill 0.2s linear; } .is-day.p1 .fw-sign { fill: var(--mint); } .is-day.p1 .fw-signt { opacity: 0; } .is-day.p1 .fw-signt.is-new { opacity: 1; }
+
+/* ---------- The tool is not the goal ---------- */
+.fw-hand .fw-floor { background: var(--ink); }
+.fw-ho-bot { position: absolute; left: 1124px; bottom: 164px; width: 352px; height: 328px; transition: transform 1.1s cubic-bezier(0.5, 0, 0.3, 1); } .fw-ho-bot svg { width: 352px; height: 328px; overflow: visible; }
+.fw-ho-bot b { position: absolute; left: 50%; top: 100%; translate: -50% 0; margin-top: 16px; font: 800 40px/1 var(--mono); letter-spacing: -0.04em; white-space: nowrap; }
+.fw-ho-bot.is-b { transform: translateX(900px); } .fw-hand.p2 .fw-ho-bot.is-a { transform: translateX(900px); } .fw-hand.p2 .fw-ho-bot.is-b { transform: none; transition-delay: 0.5s; }
+.fw-hand.p2:not(.p3) .fw-ho-bot .fw-body { animation: fw-step 0.26s ease-in-out 6; } .fw-hand.p6 .is-b .fw-body { animation: fw-hop 0.45s ease-out 2; }
+.fw-ho-spec { position: absolute; z-index: 3; left: 390px; top: 660px; width: 200px; height: 236px; box-sizing: border-box; padding: 24px 22px; background: #fff; color: var(--pen); box-shadow: 0 0 0 5px var(--ink); rotate: -3deg; } .fw-ho-spec b { display: block; margin-bottom: 20px; font: 800 38px/1 var(--mono); letter-spacing: -0.06em; } .fw-ho-spec i { display: block; height: 9px; margin-bottom: 20px; border-radius: 5px; background: var(--soft); } .fw-ho-spec i:last-child { width: 60%; background: var(--red); }
+.fw-ho-note { position: absolute; z-index: 4; left: 640px; top: 690px; width: 206px; height: 206px; box-sizing: border-box; padding: 24px 20px; background: #ffe14d; color: var(--pen); box-shadow: 0 0 0 5px var(--ink); rotate: 2deg; } .fw-ho-note b { display: block; margin-bottom: 16px; font: 800 31px/1 var(--mono); letter-spacing: -0.06em; } .fw-ho-note span { display: block; font-size: 31px; line-height: 1.16; font-weight: 700; letter-spacing: -0.02em; }
+.fw-hand:not(.p4) .fw-ho-note { opacity: 0; transform: translateY(-420px) rotate(-14deg); } .fw-hand.p4 .fw-ho-note { transition: opacity 0.1s linear, transform 0.5s cubic-bezier(0.5, 0, 0.7, 1.2); } .fw-hand.p5 .fw-ho-note { transform: translateX(270px); transition: transform 0.7s cubic-bezier(0.5, 0, 0.3, 1); } .fw-hand.p6 .fw-ho-spec { transform: translateX(290px); transition: transform 0.7s cubic-bezier(0.5, 0, 0.3, 1); }
+.fw-hand.p6 .fw-who .st-arms { opacity: 0; } .fw-hand.p6 .fw-who .st-cheer { opacity: 1; }
+.reveal .fw-ho-end { position: absolute; right: 0; top: 132px; font-size: 80px; line-height: 1.14; font-weight: 800; letter-spacing: -0.04em; white-space: nowrap; }
+.fw-hand .wz-limb + .wz-core { fill: #fff; stroke: var(--ink); stroke-width: 5; }
+
+/* ---------- To the demo and back ---------- */
+/* Red: we leave the slides. Blue: we are back. The panel is the size of the slide, and its shadow covers the rest of the screen, also in a very wide window. A parked panel is hidden, or it would show at the side. Do not make it bigger: the slide would count as too tall and start to scroll. */
+/* Always ".present > .fw-live". The section around a step is .present too, so ".present .fw-go" would play while the slide is still hidden. */
+.fw-door { position: absolute; z-index: 20; inset: 0 -120px; box-shadow: 0 0 0 1400px var(--door); background: var(--door); display: flex; align-items: center; justify-content: center; gap: 70px; color: #fff; }
+.fw-go { --door: var(--red); visibility: hidden; } .s1 .fw-back { --door: #1f4fd1; opacity: 1; visibility: hidden; transform: translateX(4800px); }
+.reveal .fw-door p { margin: 0; } .fw-door b { display: block; font-size: 190px; line-height: 1; font-weight: 900; letter-spacing: -0.055em; white-space: nowrap; } .fw-door span { display: block; margin-top: 18px; font-size: 62px; line-height: 1.1; font-weight: 700; letter-spacing: -0.03em; }
+.fw-door em { display: block; margin-bottom: 14px; font-style: normal; font-size: 62px; line-height: 1; font-weight: 800; letter-spacing: -0.035em; color: #ffe14d; } .fw-door i { display: flex; align-items: center; gap: 16px; margin-top: 40px; font-style: normal; } .fw-door small { margin-left: 12px; font: 700 34px/1 var(--mono); } .fw-door u { width: 78px; height: 16px; border-radius: 8px; background: rgba(255, 255, 255, 0.28); } .fw-door u.is-done { background: var(--mint); }
+.fw-sk { width: 460px; height: 460px; overflow: visible; } .fw-sk-deck { fill: none; stroke: var(--pen); stroke-width: 13; stroke-linecap: round; } .fw-sk-wh circle { fill: #fff; } .fw-sk-wh path { stroke: var(--pen); stroke-width: 5; stroke-linecap: round; } .fw-sk-wh { transform-box: fill-box; transform-origin: center; }
+.present > .fw-live .fw-go { animation: fw-go 2.6s linear both; } @keyframes fw-go { 0% { visibility: visible; transform: translateX(-4800px); animation-timing-function: cubic-bezier(0.2, 0.8, 0.3, 1); } 14%, 84% { visibility: visible; transform: none; animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.5); } 99.9% { visibility: visible; } 100% { visibility: hidden; transform: translateX(4800px); } }
+.present > .fw-live .fw-go .fw-sk { animation: fw-skate 2.6s linear both; } @keyframes fw-skate { 0%, 8% { transform: translateX(-1500px) rotate(-8deg); animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1.1); } 34%, 80% { transform: none; } 88%, 100% { transform: rotate(-9deg); } }
+.present > .fw-live .fw-go .fw-sk-wh { animation: fw-spin 0.4s linear 6; } @keyframes fw-spin { to { transform: rotate(360deg); } }
+.present > .fw-live .fw-go .fw-sk-hop { animation: fw-ollie 0.5s ease-out 1.05s 2; } @keyframes fw-ollie { 45% { transform: translateY(-54px) rotate(-5deg); } }
+.present > .fw-live .fw-go p { animation: fw-shout 0.4s cubic-bezier(0.3, 1.7, 0.5, 1) 0.75s both; } @keyframes fw-shout { from { opacity: 0; transform: scale(0.5) rotate(-5deg); } }
+.fw-live.p2 .fw-back { visibility: visible; transform: none; transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.3, 1); }
+.fw-back .fw-sk { transform: translateX(1500px) scaleX(-1); } .fw-live.p2 .fw-back .fw-sk { transform: scaleX(-1); transition: transform 0.75s cubic-bezier(0.2, 0.7, 0.3, 1.1) 0.15s; }
+.fw-live.p2 .fw-back .fw-sk-wh { animation: fw-spin 0.4s linear 2; } .fw-live.p2 .fw-back .fw-sk-hop { animation: fw-ollie 0.5s ease-out 0.95s 3; } .fw-live.p2 .fw-back p { animation: fw-shout 0.4s cubic-bezier(0.3, 1.7, 0.5, 1) 0.6s both; } .fw-live.p2 .fw-back u.is-done { animation: fw-shout 0.3s ease-out 1.1s both; }
+/* It stands on the first box while the demo is on. */
+.fw-onair { position: absolute; z-index: 4; left: 946px; top: 86px; display: flex; align-items: center; gap: 14px; } .fw-onair svg { width: 146px; height: 136px; overflow: visible; } .fw-onair b { position: relative; padding: 14px 22px; border-radius: 16px; background: var(--red); color: #fff; font-size: 40px; line-height: 1; font-weight: 800; letter-spacing: -0.035em; white-space: nowrap; } .fw-onair b::before { content: ""; position: absolute; right: 100%; top: 50%; margin: -11px -1px 0 0; border: 11px solid transparent; border-right-color: var(--red); }
+.present > .fw-live .fw-onair { animation: fw-drop 0.5s cubic-bezier(0.4, 0, 0.6, 1.3) 2.6s both; } @keyframes fw-drop { from { opacity: 0; transform: translateY(-300px); } } .present > .fw-live .fw-onair .fw-body { transform-box: fill-box; transform-origin: 50% 100%; animation: fw-sway 1.6s ease-in-out 3.2s infinite; } @keyframes fw-sway { 25% { transform: rotate(-5deg); } 50% { transform: translateY(-8px); } 75% { transform: rotate(5deg); } }
+@media (prefers-reduced-motion: reduce) { .fw-go { display: none; } .present > .fw-live :is(.fw-onair, .fw-onair .fw-body), .fw-back * { animation: none !important; } .fw-live.p2 :is(.fw-back, .fw-back .fw-sk) { transition: none; } }
+@media print { .fw-door { display: none; } }
+
+/* ---------- The title slide of a step ---------- */
+/* The story fills the slide first (fw-ch-s). On the last click it steps back, and the word lands above it. Each letter is a small card in the look of this step, like Lina's card. */
+.fw-ch-s { position: absolute; inset: 0; transform-origin: 460px 900px; transform: scale(1.5); transition: transform 0.45s cubic-bezier(0.5, 0, 0.2, 1); } .fw-ch.p3 .fw-ch-s { transform: none; }
+.pips { transition: opacity 0.2s linear 0.4s; } section:has(> .fw-ch:not(.p3)) > .pips { opacity: 0; transition: none; }
+.reveal .fw-ch-w { position: absolute; left: 0; top: 118px; margin: 0; display: flex; gap: 24px; } .fw-ch-w span { position: relative; width: 226px; height: 280px; }
+.fw-ch-w i { position: absolute; inset: 0; box-sizing: border-box; display: grid; place-items: center; font-style: normal; font-size: 220px; line-height: 1; font-weight: 900; letter-spacing: 0; color: var(--pen); }
+.fw-ch-w i { transform: scaleY(0); } .fw-ch.p3 .fw-ch-w i { transform: none; transition: transform 0.4s cubic-bezier(0.3, 1.7, 0.5, 1) calc(var(--i) * 0.13s + 0.3s); }
+.reveal .fw-ch-g { position: absolute; left: 0; top: 432px; margin: 0; font-size: 64px; line-height: 1.1; font-weight: 800; letter-spacing: -0.04em; white-space: nowrap; }
+.fw-ch .fw-floor { background: var(--ink); } .fw-ch .fw-say { bottom: 428px; transition: font-size 0.45s cubic-bezier(0.5, 0, 0.2, 1); } .fw-ch:not(.p3) .fw-say { font-size: 38px; } .fw-ch.p1:not(.p2) .is-lina .fw-body, .fw-ch.p2:not(.p3) .fw-who:not(.is-lina) .fw-body { animation: fw-hop 0.4s ease-out; } .fw-ch .fw-who.is-bot .wz-limb + .wz-core { fill: #fff; stroke: var(--ink); stroke-width: 5; }
+.fw-ch-w .is-l1 { border: 7px dashed var(--ink); border-radius: 20px; color: transparent; -webkit-text-stroke: 5px var(--ink); }
+.fw-ch-w .is-l2 { rotate: -1.5deg; background: repeating-linear-gradient(0deg, transparent 0 26px, #cfdcf6 26px 28px), repeating-linear-gradient(90deg, #fff 0 26px, #cfdcf6 26px 28px); box-shadow: 0 0 0 5px var(--ink); color: rgba(31, 79, 209, 0.16); -webkit-text-stroke: 5px #1f4fd1; } .fw-ch-w span:nth-child(even) .is-l2 { rotate: 1.5deg; }
+.fw-ch-w .is-l3 { border: 9px outset #d4d4d4; background: #ececec; color: #000; font-family: "Times New Roman", Times, serif; font-weight: 400; }
+.fw-ch-w .is-l4 { background: #ffe14d; box-shadow: 0 12px 0 rgba(20, 29, 56, 0.35); rotate: -3deg; color: #10204f; } .fw-ch-w span:nth-child(3n + 2) .is-l4 { background: #fff; rotate: 2deg; } .fw-ch-w span:nth-child(3n) .is-l4 { background: #b9f2d0; rotate: -1.4deg; }
+.fw-ch-w .is-l4::before { content: ""; position: absolute; left: 50%; top: -16px; width: 42px; height: 42px; margin-left: -21px; border-radius: 50%; background: #e5352b; box-shadow: inset -7px -7px 0 rgba(0, 0, 0, 0.2); }
+.fw-ch-w .is-l5 { padding-bottom: 52px; border-radius: 16px; background: var(--ink); color: #fff; font-size: 196px; } .fw-ch-w .is-l5::before { content: ""; position: absolute; left: 18px; right: 18px; bottom: 18px; height: 40px; border-radius: 9px; background: linear-gradient(90deg, transparent 88px, #6b7bb0 88px calc(100% - 18px), transparent 0) center / 100% 6px no-repeat, #38466f; }
+.fw-ch-w .is-l5::after { content: ""; position: absolute; left: 36px; bottom: 28px; width: 20px; height: 20px; border-radius: 50%; background: #56628c; box-shadow: 30px 0 0 #56628c; } .fw-ch.p3 .is-l5::after { background: var(--mint); box-shadow: 30px 0 0 var(--mint); transition: background-color 0.1s linear calc(var(--i) * 0.2s + 0.8s), box-shadow 0.1s linear calc(var(--i) * 0.2s + 0.8s); }
+.fw-ch-w .is-l6 { inset: 0 14px; border: 13px solid var(--ink); border-radius: 38px; background: #fff; font-size: 176px; } .fw-ch-w .is-l6::before { content: ""; position: absolute; left: 50%; top: 10px; width: 52px; height: 12px; margin-left: -26px; border-radius: 6px; background: var(--ink); } .fw-ch.p3 .fw-ch-w .is-l6 { background: var(--mint); transition: transform 0.4s cubic-bezier(0.3, 1.7, 0.5, 1) calc(var(--i) * 0.13s + 0.3s), background-color 0.15s linear calc(var(--i) * 0.2s + 0.9s); }
+.fw-ch .fw-tile { position: absolute; left: 830px; top: 632px; height: 264px; width: 400px; font-size: 26px; color: var(--ink); outline-color: var(--ink); } .fw-ch .fw-tile::after { color: var(--ink) !important; }
+.navy .fw-refresh .fw-dr-b { fill: #3b62b8; } .navy .fw-refresh .fw-dr-t { fill: #6ea8ff; }
+
+/* The problem, before the click that answers it. */
+.fw-qa { transition: opacity 0.15s linear; } .fw .fw-qa.is-off { opacity: 0; }
+.reveal .fw-wish-p { position: absolute; left: 0; top: 410px; margin: 0; font-size: 46px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em; white-space: nowrap; }
+
+/* ---------- The real time, in the corner ---------- */
+/* first-website.js sets the place (left, top, width), the hands, the slice of time left, and data-mood, one color for every part of the talk. */
+.fw-now { --left: #35c08a; position: fixed; z-index: 9; left: 0; top: 0; overflow: visible; pointer-events: none; opacity: 0; filter: drop-shadow(0 3px 8px rgba(11, 18, 32, 0.22)); } .fw-now.is-on { opacity: 1; }
+.fw-now.is-moving { transition: left 0.9s cubic-bezier(0.5, 0, 0.2, 1), top 0.9s cubic-bezier(0.5, 0, 0.2, 1), width 0.9s cubic-bezier(0.5, 0, 0.2, 1), height 0.9s cubic-bezier(0.5, 0, 0.2, 1); }
+.fw-now-left { fill: var(--left); transition: fill 0.6s linear; } .fw-now .fw-ck-min path { stroke: var(--ink); stroke-width: 24; } .fw-now .fw-ck-hour path { stroke-width: 40; } .fw-now.is-small .fw-ck-face { stroke-width: 36; } .fw-now.is-small .fw-ck-ticks path:not(:nth-child(3n + 1)) { opacity: 0; } .fw-now.is-small .fw-ck-ticks path { stroke-width: 24; }
+.fw-now[data-mood="lime"] { --left: #b4d93a; } .fw-now[data-mood="yellow"] { --left: #ffd53d; } .fw-now[data-mood="orange"] { --left: #f7941d; } .fw-now[data-mood="red"] { --left: #ef4a3c; } .fw-now[data-mood="talk"] { --left: #8fb8ff; }
+.fw-now.is-new { animation: fw-now-new 0.7s ease-in-out 2; } @keyframes fw-now-new { 40% { transform: scale(1.22); } }
+body.has-clock :is(.fw-clock-s.p4, .fw-kept:not(.p1)) .fw-clock { visibility: hidden; }
+body:has(.reveal:is(.overview, .paused)) .fw-now { opacity: 0 !important; } @media print { .fw-now { display: none !important; } } @media (prefers-reduced-motion: reduce) { .fw-now.is-moving { transition: none; } .fw-now.is-new { animation: none; } }
+.fw-kept .fw-ck-hour { transform: rotate(var(--h, 382.5deg)); } .fw-kept .fw-ck-min { transform: rotate(var(--m, 270deg)); } .reveal .fw .fw-kp-p { position: absolute; left: 0; top: 350px; font-size: 50px; max-width: none; } .reveal .fw .fw-kp-left { position: absolute; left: 0; top: 560px; margin: 0; } .fw-kp-left b { font-weight: inherit; }
