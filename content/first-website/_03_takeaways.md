@@ -1,6 +1,6 @@
 +++
 outputs = ["Reveal"]
-weight = 5
+weight = 10
 +++
 
 {{% section %}}
