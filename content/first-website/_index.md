@@ -2,7 +2,7 @@
 title = "Build Your First Real Website with AI: From Idea to Live URL"
 description = "From an empty folder to a live link. Git, GitHub, a plan, a skill, a connector, and one real website, built live."
 date = 2026-12-27
-outputs = ["Reveal"]
+outputs = ["Reveal", "Talk"]
 url = "/first-website/"
 weight = 1
 topics = ["AI-Assisted Web Development", "Git and GitHub", "HTML, CSS, and JavaScript", "Agent Skills", "Connectors and MCP", "Supabase", "GitHub Pages"]
@@ -22,6 +22,24 @@ background_transition = "none"
 center = false
 auto_animate_duration = 0.8
 auto_animate_easing = "cubic-bezier(0.22, 1, 0.36, 1)"
+
+# For search engines, AI tools, and shared links. Same facts as src/data/speaking.js in the bynoor.io repo.
+[about]
+summary = "Build a real website with AI, live: plan it, build it, design it, save the data, and put it online with GitHub Pages."
+audience = "Students"
+event = "Al Hussein Technical University (HTU), Amman"
+# Remove this line when the talk is on bynoor.io/speaking/.
+speaker_page = false
+covers = [
+  "You decide, AI types, you check: how to build with AI without gambling",
+  "Git and GitHub from the first empty folder, with one commit for each step",
+  "A short written plan before any code, so AI builds what you asked for",
+  "Three files, three jobs: where to look when the page breaks",
+  "Switching AI tools in the middle, because SPEC.md and AGENTS.md carry the project",
+  "A skill for the design, and a connector for the database",
+  "Saving data in Supabase, so everyone sees the same page",
+  "Going live on GitHub Pages, on every phone in the room",
+]
 +++
 
 {{< slide class="navy" >}}

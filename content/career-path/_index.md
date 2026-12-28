@@ -2,7 +2,7 @@
 title = "Find Your Career Path"
 description = "Every tech path you can try while you study. Try, fail, move on."
 date = 2026-11-24T12:00:00
-outputs = ["Reveal"]
+outputs = ["Reveal", "Talk"]
 url = "/path/"
 weight = 1
 

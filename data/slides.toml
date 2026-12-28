@@ -14,7 +14,7 @@ outro = '''
 
 <p><br><br><br></p>
 
-{{% fragment %}} [bynoor.io](https://www.bynoor.io) {{% /fragment %}}
+{{% fragment %}} [bynoor.io](https://bynoor.io) {{% /fragment %}}
 
 
 '''

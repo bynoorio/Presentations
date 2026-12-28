@@ -2,9 +2,10 @@
 title = "Are You Learning the Wrong Things?"
 description = "Use AI like an engineer. Build skills and solutions that actually matter."
 date = 2026-12-19
-outputs = ["Reveal"]
+outputs = ["Reveal", "Talk"]
 url = "/learn-right/"
 weight = 1
+topics = ["AI-Augmented Software Engineering", "Learning to Code with AI", "Software Engineering Careers", "Git and GitHub", "Model Context Protocol (MCP)"]
 
 [reveal_hugo]
 transition = "none"
@@ -12,6 +13,21 @@ background_transition = "none"
 center = false
 auto_animate_duration = 0.8
 auto_animate_easing = "cubic-bezier(0.22, 1, 0.36, 1)"
+
+# For search engines, AI tools, and shared links. Same facts as src/data/speaking.js in the bynoor.io repo.
+[about]
+summary = "What a junior engineer needs in 2026: Git, APIs, SQL, and using AI on purpose instead of letting it do the thinking."
+audience = "Students"
+event = "IEEE SIGHT at Applied Science University (ASU), Amman"
+covers = [
+  "What a junior engineer needs in 2026: the same foundation as before, plus using AI on purpose, explaining the result, and proving it is right",
+  "Three basics university skips: Git and pull requests, APIs, and one language learned deeply with SQL",
+  "LLMs, MCP, skills, agents, and autonomous agents in plain words, following one bug to one pull request",
+  "Why AI multiplies the habits you already have, good or bad",
+  "A sign-up site that breaks on day one, then the right way to build it: before, during, and after the code",
+  "Ten habits the room votes on: wrong thing, or right thing?",
+  "AI beyond code: learning faster, brainstorming, mock interviews, and checking your own project for security holes",
+]
 +++
 
 {{< slide class="navy" >}}

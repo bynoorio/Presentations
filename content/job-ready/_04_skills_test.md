@@ -203,7 +203,7 @@ weight = 5
       <h2 class="t-big"><span class="line"><span>Problem</span></span><span class="line"><span class="d1">solving.</span></span></h2>
       <p class="t-lead in d3">A little every week beats a lot the night before.</p>
       <ul class="bk-kits in d4">
-        <li><a href="https://www.bynoor.io/technical-interview-preparation-kit/">Technical Interview Preparation Kit</a><span>bynoor.io</span></li>
+        <li><a href="https://bynoor.io/technical-interview-preparation-kit/">Technical Interview Preparation Kit</a><span>bynoor.io</span></li>
         <li><a href="https://www.hackerrank.com/interview/interview-preparation-kit">Interview Preparation Kit</a><span>HackerRank</span></li>
       </ul>
     </div>

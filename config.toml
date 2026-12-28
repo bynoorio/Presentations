@@ -2,6 +2,8 @@ baseURL = "https://present.bynoor.io/"
 title = "Noor | Presentations"
 theme = "reveal-hugo"
 defaultContentLanguage = "en"
+enableGitInfo = true
+disableKinds = ["taxonomy", "term"]
 
 [languages.en]
 locale = "en-US"
@@ -15,6 +17,19 @@ unsafe = true
 baseName = "index"
 mediaType = "text/html"
 isHTML = true
+
+# /llms.txt: every talk, for AI tools
+[outputFormats.LLMS]
+baseName = "llms"
+mediaType = "text/plain"
+isPlainText = true
+root = true
+
+# /<talk>/index.md: one talk as plain text, for AI tools
+[outputFormats.Talk]
+baseName = "index"
+mediaType = "text/markdown"
+isPlainText = true
 
 [params]
 remote_relay = "wss://slide-remote.abukhleif94.workers.dev"

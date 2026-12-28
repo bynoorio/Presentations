@@ -6,6 +6,8 @@ Slide decks hosted at **[present.bynoor.io](https://present.bynoor.io/)**, built
 
 | Talk | URL |
 |---|---|
+| Build Your First Real Website with AI: From Idea to Live URL | [`/first-website/`](https://present.bynoor.io/first-website/) |
+| Are You Learning the Wrong Things? | [`/learn-right/`](https://present.bynoor.io/learn-right/) |
 | The AI-Augmented Software Engineer: Beyond Code Generation | [`/ai-swe-2026/`](https://present.bynoor.io/ai-swe-2026/) |
 | Cracking the Tech Job Interview | [`/interview/`](https://present.bynoor.io/interview/) |
 | Cracking the Tech Job Market | [`/market/`](https://present.bynoor.io/market/) |

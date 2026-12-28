@@ -12,7 +12,7 @@ weight = 11
   <p class="t-big fw-fin-end">What will you <span class="s1-key">put here?</span></p>
   <div class="fw-fin-foot in d4">
     <div class="outro-links">
-      <a href="https://www.bynoor.io">bynoor.io</a>
+      <a href="https://bynoor.io">bynoor.io</a>
       <a href="https://www.linkedin.com/in/mohnoor94/">linkedin.com/in/mohnoor94</a>
       <a href="https://present.bynoor.io/first-website/">present.bynoor.io/first-website</a>
     </div>

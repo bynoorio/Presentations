@@ -1,0 +1,22 @@
+# Who gives the talks. Same facts as bynoor.io (src/data/identity.js there), so search
+# engines see one person on both sites. The id is the one bynoor.io uses.
+id = "https://bynoor.io/#person"
+name = "Mohammad Noor Abu Khlaif"
+alternateName = ["محمد نور أبو خليف", "Noor Abu Khlaif", "Mohammad Noor AbuKhleif", "Mohammad Noor Abu Khleif", "Noor AbuKhleif", "Code with Noor", "mohnoor94", "bynoor.io", "@bynoor.io"]
+url = "https://bynoor.io/"
+speaking = "https://bynoor.io/speaking/"
+llms = "https://bynoor.io/llms.txt"
+llmsFull = "https://bynoor.io/llms-full.txt"
+image = "https://bynoor.io/profile-pic.webp"
+jobTitle = "Software Development Engineer III"
+employer = "Expedia Group"
+employerUrl = "https://www.expediagroup.com"
+email = "hi@bynoor.io"
+sameAs = [
+  "https://www.linkedin.com/in/mohnoor94",
+  "https://www.instagram.com/bynoor.io",
+  "https://www.youtube.com/@CodeWithNoor",
+  "https://github.com/mohnoor94",
+  "https://x.com/mohnoor94",
+  "https://stackoverflow.com/users/2847543/mohammad-noor",
+]

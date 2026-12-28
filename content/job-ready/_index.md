@@ -2,7 +2,7 @@
 title = "Ready Before You Graduate: Cracking the Tech Job Market (Draft)"
 description = "How students get job-ready, starting now."
 date = 2026-11-24
-outputs = ["Reveal"]
+outputs = ["Reveal", "Talk"]
 url = "/ready/"
 weight = 1
 

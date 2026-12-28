@@ -1,0 +1,6 @@
+{{- /* Every published talk, newest first. */ -}}
+{{- $talks := slice -}}
+{{- range (where site.Sections "Kind" "section").ByDate.Reverse -}}
+  {{- if .Title }}{{ $talks = $talks | append . }}{{ end -}}
+{{- end -}}
+{{- return $talks -}}
