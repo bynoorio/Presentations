@@ -54,7 +54,7 @@ weight = 3
 **0:07 · The project (1 min, plays itself).**
 - "One page. Every card is a project: its name, and the role it needs. You post yours, and nobody can bury it under plus ones."
 - "I build it here, live. You are the team: you answer AI's questions, you vote on the design, you catch the mistakes. Before one o'clock, you post your own project from your phone."
-- "Laptops can stay closed. Every prompt is on these slides, so you can build yours tonight." ↓
+- "Laptops can stay closed. Just watch and decide with me. You can build yours tonight." ↓
 {{% /note %}}
 
 ---
