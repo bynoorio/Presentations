@@ -118,14 +118,14 @@ weight = 2
     </div>
     <div class="me-pic" data-id="me-pic">
       <span class="me-disc pop d2" aria-hidden="true"></span>
-      <img class="me-photo" src="pics/noor.png" width="460" height="460" alt="Mohammad Noor AbuKhleif">
+      <img class="me-photo" src="pics/noor.png" width="460" height="460" alt="Mohammad Noor Abu Khlaif">
     </div>
   </div>
 </div>
 
 {{% note %}}
 **0:07 · Hi (20 sec).**
-- "Quick intro. I'm Noor. Mohammad Noor AbuKhleif. Software engineer at Expedia Group." Smile. ↓
+- "Quick intro. I'm Noor. Mohammad Noor Abu Khlaif. Software engineer at Expedia Group." Smile. ↓
 {{% /note %}}
 
 ---

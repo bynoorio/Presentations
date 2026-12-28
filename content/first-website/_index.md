@@ -36,7 +36,7 @@ draft = true
     <b class="fw-strip-l is-a">your laptop</b><b class="fw-strip-l is-b">every phone</b>
   </div>
   <div class="cover-foot in d6">
-    <div><div class="cover-name">Mohammad Noor AbuKhleif</div><div class="t-small">bynoor.io</div></div>
+    <div><div class="cover-name">Mohammad Noor Abu Khlaif</div><div class="t-small">bynoor.io</div></div>
     <a class="cover-url" href="https://present.bynoor.io/first-website/">present.bynoor.io/first-website</a>
   </div>
 </div>
