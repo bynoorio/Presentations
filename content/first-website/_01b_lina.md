@@ -31,7 +31,7 @@ weight = 3
 </div>
 
 {{% note %}}
-**0:08 · The problem (1 min, plays itself, about 7 seconds).**
+**0:06 · The problem (1 min, plays itself, about 7 seconds).**
 - Everybody here is in this group. Lina asks for a partner. Then the flood starts, and her message is gone.
 - "Omar does backend. Omar is in this group. Omar wrote +1." They never find each other. Keep that open. We answer it at the end.
 - "That is a real problem. It is small, it is yours, and it fits on one page. That is what a first project should look like." ↓
@@ -51,10 +51,48 @@ weight = 3
 </div>
 
 {{% note %}}
-**0:09 · The project (1 min, plays itself).**
+**0:07 · The project (1 min, plays itself).**
 - "One page. You post a card, and nobody can bury it under plus ones."
 - "I build it here, live. You are the team: you answer AI's questions, you vote on the design, you catch the mistakes. Before one o'clock, you post your own card from your phone."
 - "Laptops can stay closed. Every prompt is on these slides, so you can build yours tonight." ↓
+{{% /note %}}
+
+---
+
+<div class="stage s1 fw fw-gamble" data-play="1000 3400 5900 8600">
+  <h2 class="t-big fw-h"><span class="line"><span>Easy.</span></span><span class="line"><span class="d1">Just ask AI.</span></span></h2>
+  <p class="t-big fw-gm-no" data-on="4">That is not building.</p>
+  <p class="t-big fw-gm-yes" data-on="4">That is <span class="s1-key">gambling.</span></p>
+  <span class="fw-floor" aria-hidden="true"></span>
+  {{< fw-slot >}}
+  {{< fw-who kind="you" x="1600" s="1.9" class="fw-puller" >}}
+  <span class="fw-say is-you" style="left:1600px;top:530px;" aria-hidden="true" data-on="1" data-off="2">“Build it for me.”</span>
+  <span class="fw-say is-you" style="left:1600px;top:530px;" aria-hidden="true" data-on="2" data-off="3">“Fix it.”</span>
+  <span class="fw-say is-you" style="left:1600px;top:530px;" aria-hidden="true" data-on="3" data-off="4">“PLEASE.”</span>
+</div>
+
+{{% note %}}
+**0:08 · The slot machine (1 min, plays itself, about 9 seconds).**
+- "We know what to build. So how? Easy. Just ask AI. Right?"
+- "Build it for me." Broken. "Fix it." So close! "Please." Jackpot: three new bugs. Lina still has no partner.
+- Ask: "Who did this last night?" Hands go up. Yours too. ↓
+{{% /note %}}
+
+---
+
+{{< slide class="navy" >}}
+
+<div class="stage s1 fw fw-drive" data-play="800 2100 3400">
+  <h2 class="t-big fw-h"><span class="line"><span>This is <span class="mark" style="--md:0.7s;">building.</span></span></span></h2>
+  <p class="fw-dv" style="--i:0;" data-on="1">You decide.</p><p class="fw-dv is-ai" style="--i:1;" data-on="2">AI types.</p><p class="fw-dv" style="--i:2;" data-on="3">You check.</p>
+  <span class="fw-floor" aria-hidden="true"></span>
+  {{< fw-who kind="you" x="250" s="2.1" class="fw-dv-a" >}}{{< fw-who kind="bot" x="840" s="1.5" class="fw-dv-b" >}}{{< fw-who kind="you" x="1430" s="2.1" class="fw-dv-c" >}}
+</div>
+
+{{% note %}}
+**0:09 · The one idea (1 min, plays itself).** If they remember one slide, it is this one.
+- "That was gambling. This is building. You decide. AI types. You check."
+- "So let us build Lina's page this way." Say the rule again at every step today. It is the only one. ↓
 {{% /note %}}
 
 ---
@@ -77,7 +115,7 @@ weight = 3
 
 {{% note %}}
 **0:10 · The map (1 min, plays itself).**
-- Follow one card. It starts as an empty folder and ends on every phone. Six steps, and one Git commit at the end of each.
+- "Building, in six steps." Follow one card. It starts as an empty folder and ends on every phone. Six steps, and one Git commit at the end of each.
 - The rhythm is always the same: something hurts, we pick up the tool that fixes it, then we do it live. No tool before the pain.
 - The card stays in the corner of every live slide, so you always know where we are. →
 {{% /note %}}

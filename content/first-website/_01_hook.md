@@ -64,45 +64,7 @@ weight = 2
 {{% note %}}
 **0:04 · The promise (20 sec).**
 - "It is 11:30. Give me until one o'clock. We start from an empty folder, and we end with a link that opens on the phone in your hand."
-- Say it like a bet. ↓
-{{% /note %}}
-
----
-
-<div class="stage s1 fw fw-gamble" data-play="1000 3400 5900 8600">
-  <h2 class="t-big fw-h"><span class="line"><span>So you</span></span><span class="line"><span class="d1">ask AI.</span></span></h2>
-  <p class="t-big fw-gm-no" data-on="4">That is not building.</p>
-  <p class="t-big fw-gm-yes" data-on="4">That is <span class="s1-key">gambling.</span></p>
-  <span class="fw-floor" aria-hidden="true"></span>
-  {{< fw-slot >}}
-  {{< fw-who kind="you" x="1600" s="1.9" class="fw-puller" >}}
-  <span class="fw-say is-you" style="left:1600px;top:530px;" aria-hidden="true" data-on="1" data-off="2">“Fix it.”</span>
-  <span class="fw-say is-you" style="left:1600px;top:530px;" aria-hidden="true" data-on="2" data-off="3">“Fix it again.”</span>
-  <span class="fw-say is-you" style="left:1600px;top:530px;" aria-hidden="true" data-on="3" data-off="4">“PLEASE.”</span>
-</div>
-
-{{% note %}}
-**0:05 · The slot machine (1 min, plays itself, about 9 seconds).**
-- "AI can help us get there. But most people use it like this."
-- "Fix it." Still broken. "Fix it again." So close! "Please." Jackpot: three new bugs.
-- Ask: "Who did this last night?" Hands go up. Yours too. ↓
-{{% /note %}}
-
----
-
-{{< slide class="navy" >}}
-
-<div class="stage s1 fw fw-drive" data-play="800 2100 3400">
-  <h2 class="t-big fw-h"><span class="line"><span>This is <span class="mark" style="--md:0.7s;">building.</span></span></span></h2>
-  <p class="fw-dv" style="--i:0;" data-on="1">You decide.</p><p class="fw-dv is-ai" style="--i:1;" data-on="2">AI types.</p><p class="fw-dv" style="--i:2;" data-on="3">You check.</p>
-  <span class="fw-floor" aria-hidden="true"></span>
-  {{< fw-who kind="you" x="250" s="2.1" class="fw-dv-a" >}}{{< fw-who kind="bot" x="840" s="1.5" class="fw-dv-b" >}}{{< fw-who kind="you" x="1430" s="2.1" class="fw-dv-c" >}}
-</div>
-
-{{% note %}}
-**0:06 · The one idea (1 min, plays itself).** If they remember one slide, it is this one.
-- "That was gambling. This is building. You decide. AI types. You check."
-- Say it again at every step today. It is the only rule. ↓
+- Say it like a bet. Bridge: "That is a big promise. So who is asking?" ↓
 {{% /note %}}
 
 ---
@@ -112,7 +74,7 @@ weight = 2
 <div class="stage">
   <div class="split me-split">
     <div class="me-copy">
-      <span class="bc-num in">BEFORE WE BUILD</span>
+      <span class="bc-num in">WHO IS ASKING?</span>
       <h2 class="t-mega" data-id="me-name"><span class="line"><span class="d1">Hi, I’m</span></span><span class="line"><span class="d2"><span class="mark" style="--md:1s;">Noor.</span></span></span></h2>
       <p class="t-lead in d4" style="max-width:none;">Software engineer at Expedia Group.</p>
     </div>
@@ -124,7 +86,7 @@ weight = 2
 </div>
 
 {{% note %}}
-**0:07 · Hi (20 sec).**
+**0:05 · Hi (20 sec).**
 - "Quick intro. I'm Noor. Mohammad Noor Abu Khlaif. Software engineer at Expedia Group." Smile. ↓
 {{% /note %}}
 
@@ -139,7 +101,7 @@ weight = 2
 </div>
 
 {{% note %}}
-**0:07 · The chairs (30 sec) · 1 click.**
+**0:05 · The chairs (30 sec) · 1 click.**
 - Say "I sat in these chairs" completely deadpan. Stop. Look at the chairs.
 - Click: "Well, not these exact chairs." My chair rolls away down the road to JU. ↓
 {{% /note %}}
@@ -160,10 +122,10 @@ weight = 2
 </div>
 
 {{% note %}}
-**0:08 · My path (30 sec, plays itself, one stop every 1.5 seconds).**
+**0:06 · My path (30 sec, plays itself, one stop every 1.5 seconds).**
 - Start at JU: "In 2017 I was teaching Java, C++, and OOP on campus."
 - Atypon, intern to full-stack. Amazon. Expedia Group, where I am now. Interned at Samsung R&D along the way.
-- "Next stop: your first website" lands last. →
+- "Next stop: your first website" lands last. Bridge: "A website needs an idea. Look in your group chat." →
 {{% /note %}}
 
 {{% /section %}}

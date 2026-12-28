@@ -17,7 +17,8 @@ The list comes from the Hugo sections, so new talks show up on their own. Draft 
 It shares learn-right's look: `layouts/partials/first-website/reveal-hugo/` loads `learn-right.css` and `learn-right.js`, then `first-website.css` for its own scenes. A change to those two learn-right files changes this deck too.
 
 - One story: Lina's card starts as an empty folder and ends on every phone in the room. Scenes use the `fw-` shortcodes and partials. The floor is always at 900px.
-- One idea: "You decide. AI types. You check." It is said on slide 6 and again near the end.
+- One idea: "You decide. AI types. You check." It answers the slot machine, just before the map, and comes back near the end.
+- The order is the story, so each slide must answer the one before it: phones, "it works on my laptop", the promise, who is asking (Noor), Lina's lost message, "So we build this", "Easy. Just ask AI" (gambling), "This is building", six steps. Do not talk about AI before the room knows what we are building.
 - Six steps, six Git commits: start, plan, build, design, save, ship. Each step goes: something hurts, the tool that fixes it, then we do it live. No tool before the pain (skills come after "Make it prettier", connectors after "You are the cable").
 - The step names live in `fw-pips` and `fw-live`. The card's look in each step is `.fw-tile.is-*` in `first-website.css`. The same looks are on the map, the live slides, and the open door.
 - Security and keys are left out on purpose. They are for another talk. Two prompt lines still protect the live page, so keep them: `textContent` in step 3, and "Visitors can read cards and post cards. Nothing else." in step 5.
