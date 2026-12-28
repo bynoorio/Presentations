@@ -22,5 +22,5 @@
 {{- range $l := after 1 $rows }}<span class="fw-ln{{ if and (eq $kind "terminal") $l }} is-cmd{{ end }}" style="--i:{{ $i }};">{{ $l | safeHTML }}&#10;</span>{{ $i = add $i 1 }}{{ end -}}
 </pre></div>
 {{- end }}
-{{ with .Get "commit" }}<div class="fw-commit" data-on="1"><b>Terminal</b><code>git add . &amp;&amp; git commit -m "{{ . }}"</code></div>{{ end }}</div>
+{{ with .Get "commit" }}<div class="fw-commit" data-on="1"><b>Terminal</b><code>git add . &amp;&amp; git commit -m "{{ . }}" &amp;&amp; git push</code></div>{{ end }}</div>
 </div>
