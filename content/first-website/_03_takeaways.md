@@ -9,7 +9,7 @@ weight = 5
 
 <div class="stage s1 fw fw-ship" data-play="900">
   <h1 class="t-huge fw-h"><span class="line"><span>Phones out.</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.8s;">Again.</span></span></span></h1>
-  <p class="fw-ship-p in d4">Open it. Post your card.</p>
+  <p class="fw-ship-p in d4">Open it. Post your project.</p>
   <div class="fw-ship-qr in d3">{{< fw-demo part="qr" >}}<b>{{< fw-demo >}}</b></div>
   <div class="fw-room" aria-hidden="true"><i style="--i:0;"></i><i style="--i:3;"></i><i style="--i:1;"></i><i style="--i:5;"></i><i style="--i:2;"></i><i style="--i:6;"></i></div>
 </div>
@@ -17,7 +17,7 @@ weight = 5
 {{% note %}}
 **1:07 · The payoff (4 min).** Same words as the first slide. Same phones. Now something opens.
 - "Phones out. Again." Smile. Let them scan.
-- Switch to the live board on the projector and refresh every few seconds. Read names out loud as cards arrive.
+- Switch to the live board on the projector and refresh every few seconds. Read project names out loud as they arrive, and ask: "Who does backend?" No project yet? Any idea counts.
 - Then, quietly: "Look at the bottom of the screen. That robot has been laying a cable since the first slide. It just arrived."
 - If someone posts something silly, delete the row in the Table Editor. ↓
 {{% /note %}}

@@ -1,2 +1,2 @@
-{{- /* One partner card. Its size comes from font-size. dict: name role idea class style on off */ -}}
-<div class="fw-tile {{ .class }}"{{ with .style }} style="{{ . | safeCSS }}"{{ end }}><i>{{ substr .name 0 1 }}</i><b>{{ .name }}</b><em>{{ .role }}</em><span>{{ .idea }}</span></div>
+{{- /* One project card: the project's name, the role it needs, and who posted it. Its size comes from font-size. dict: project needs by class style */ -}}
+<div class="fw-tile {{ .class }}"{{ with .style }} style="{{ . | safeCSS }}"{{ end }}><i>{{ substr .project 0 1 }}</i><b>{{ .project }}</b><em>Needs {{ .needs }}</em><span>{{ .by }}</span></div>

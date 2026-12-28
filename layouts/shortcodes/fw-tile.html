@@ -1,1 +1,2 @@
-{{- partial "first-website/tile.html" (dict "name" (.Get "name") "role" (.Get "role") "idea" (.Get "idea") "class" (.Get "class") "style" (.Get "style")) -}}
+{{- /* With no project it is Campus Eats, Lina's card. That is the one the story follows. */ -}}
+{{- partial "first-website/tile.html" (dict "project" (.Get "project" | default "Campus Eats") "needs" (.Get "needs" | default "backend") "by" (.Get "by" | default "Lina · Frontend") "class" (.Get "class") "style" (.Get "style")) -}}

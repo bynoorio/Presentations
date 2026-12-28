@@ -16,7 +16,7 @@ The list comes from the Hugo sections, so new talks show up on their own. Draft 
 
 It shares learn-right's look: `layouts/partials/first-website/reveal-hugo/` loads `learn-right.css` and `learn-right.js`, then `first-website.css` for its own scenes. A change to those two learn-right files changes this deck too.
 
-- One story: Lina's card starts as an empty folder and ends on every phone in the room. Scenes use the `fw-` shortcodes and partials. The floor is always at 900px.
+- One story: Lina's project card (Campus Eats, needs backend) starts as an empty folder and ends on every phone in the room. Scenes use the `fw-` shortcodes and partials. The floor is always at 900px.
 - One idea: "You decide. AI types. You check." It answers the slot machine, just before the map, and comes back near the end.
 - The order is the story, so each slide must answer the one before it: phones, "it works on my laptop", the promise, who is asking (Noor), Lina's lost message, "So we build this", "Easy. Just ask AI" (gambling), "This is building", six steps. Do not talk about AI before the room knows what we are building.
 - Six steps, six Git commits: start, plan, build, design, save, ship. Each step goes: something hurts, the tool that fixes it, then we do it live. No tool before the pain (skills come after "Make it prettier", connectors after "You are the cable").
@@ -25,7 +25,8 @@ It shares learn-right's look: `layouts/partials/first-website/reveal-hugo/` load
 - The tool is not the goal. The talk mixes Antigravity and Claude, with a new session for each step. `AGENTS.md` (both tools open it on their own) points to `SPEC.md`, and with Git they carry the project between sessions. The build prompts still name `SPEC.md`, in case a tool skips the note. Tool names appear only on the `fw-hand` slide and in the notes.
 - `demo_url` in `content/first-website/_index.md` is the live site. The "Phones out. Again." slide shows it as text and QR.
 - The robot at the bottom lays a cable from a laptop to a phone. It arrives on the slide with `.fw-ship`.
-- `fw-live` slides hold the exact text to type in class. Keep them to 12 lines so the commit line fits.
+- Every card shows a project name and the role it needs, then who posted it. `fw-tile` with no project is Campus Eats. The prompts and the `listings` table use the same fields.
+- `fw-live` slides hold the exact text to use in class, in blocks. Start each block with `=== terminal` (black, "You type."), `=== ai` (white, "You ask.") or `=== click GitHub` (outlined, "You click."). Never mix two kinds in one block. Keep a slide to 12 lines so the commit line fits.
 
 ## Phone remote
 
