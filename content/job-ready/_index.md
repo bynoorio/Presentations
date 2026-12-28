@@ -26,7 +26,7 @@ draft = true
     <p class="t-lead in d4" style="margin-top:44px;max-width:none;"><span class="mark" style="--md:0.9s;">The job hunt starts now.</span> Not after.</p>
   </div>
   <div class="cover-foot in d5">
-    <div><div class="cover-name">Mohammad Noor AbuKhleif</div><div class="t-small">bynoor.io</div></div>
+    <div><div class="cover-name">Mohammad Noor Abu Khlaif</div><div class="t-small">bynoor.io</div></div>
     <a class="cover-url" href="https://present.bynoor.io/ready/">present.bynoor.io/ready</a>
   </div>
 </div>
