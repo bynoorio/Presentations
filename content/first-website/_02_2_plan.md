@@ -29,12 +29,12 @@ weight = 5
   </div>
   <div class="ai-scene" aria-hidden="true">
     {{< ai-room >}}
-    <span class="ai-say is-bot" style="left:290px;top:226px;" data-on="1" data-off="2">I can’t see your files!</span>
-    <span class="ai-say is-bot" style="left:290px;top:226px;" data-on="4" data-off="5">Can I edit README.md?</span>
+    <span class="ai-say is-bot" style="left:90px;top:226px;" data-on="1" data-off="2">I can’t see your files!</span>
+    <span class="ai-say is-bot" style="left:290px;top:346px;" data-on="4" data-off="5">Can I edit README.md?</span>
     <span class="ai-say is-you" style="left:30px;top:540px;" data-on="5" data-off="6">Yes.</span>
-    <span class="ai-say is-bot" style="left:290px;top:226px;" data-on="6" data-off="7">Can I run git diff?</span>
+    <span class="ai-say is-bot" style="left:290px;top:346px;" data-on="6" data-off="7">Can I run git diff?</span>
     <span class="ai-say is-you" style="left:30px;top:540px;" data-on="7" data-off="8">Yes.</span>
-    <span class="ai-say is-bot" style="left:290px;top:226px;" data-on="8">Can I blink?</span>
+    <span class="ai-say is-bot" style="left:290px;top:346px;" data-on="8">Can I blink?</span>
     <span class="ai-say is-you" style="left:30px;top:540px;" data-on="9">...yes.</span>
   </div>
   {{< fw-clicks "2 3:1100" "4 5:1100" "6 7:1100" "8 9:1300" >}}
@@ -59,12 +59,12 @@ weight = 5
   <p class="fw-wish-p" data-on="4">SPEC.md: one text file. <b>Your decisions.</b></p>
   <div class="fw-pile" aria-hidden="true"><span style="--x:0px;--y:0px;--r:-2deg;--w:0s;">Login</span><span style="--x:240px;--y:0px;--r:2deg;--w:0.16s;">Payments</span><span style="--x:540px;--y:0px;--r:-1deg;--w:0.32s;">A blog</span><span style="--x:60px;--y:-98px;--r:3deg;--w:0.52s;">Dark mode</span><span style="--x:390px;--y:-98px;--r:-3deg;--w:0.7s;">12 languages</span><span style="--x:10px;--y:-196px;--r:-4deg;--w:0.92s;">Live chat</span><span style="--x:300px;--y:-198px;--r:2deg;--w:1.1s;">Crypto</span><span style="--x:560px;--y:-200px;--r:5deg;--w:1.3s;">Cookies?</span><span style="--x:140px;--y:-294px;--r:4deg;--w:1.55s;">An AI chatbot</span><span style="--x:240px;--y:-392px;--r:-6deg;--w:1.85s;">A pizza menu</span></div>
   <div class="fw-spec" aria-hidden="true"><b>SPEC.md</b><span>What: one page of projects</span><span>Who: HTU students</span><span>Files: three</span><span>Card: project, role needed</span><span class="is-out">Not now: login, saving</span></div>
-  <span class="fw-say is-you" style="left:270px;top:520px;" aria-hidden="true" data-on="1" data-off="2">Build Partner Finder.</span>
-  <span class="fw-say is-bot" style="left:640px;top:496px;" aria-hidden="true" data-on="2" data-off="3">Done!</span>
-  <span class="fw-say is-you" style="left:260px;top:520px;" aria-hidden="true" data-on="3" data-off="4">...I wanted one page.</span>
-  <span class="fw-say is-bot" style="left:640px;top:496px;" aria-hidden="true" data-on="5" data-off="6">What do we leave out?</span>
-  <span class="fw-say is-you" style="left:210px;top:520px;" aria-hidden="true" data-on="6" data-off="7">Login. And saving.</span>
-  <span class="fw-say is-bot" style="left:640px;top:496px;" aria-hidden="true" data-on="7">Three files. Got it.</span>
+  <span class="fw-say is-you" style="left:270px;top:520px;--t:-96px;" aria-hidden="true" data-on="1" data-off="2">Build Partner Finder.</span>
+  <span class="fw-say is-bot" style="left:640px;top:496px;--t:60px;" aria-hidden="true" data-on="2" data-off="3">Done!</span>
+  <span class="fw-say is-you" style="left:260px;top:520px;--t:-88px;" aria-hidden="true" data-on="3" data-off="4">...I wanted one page.</span>
+  <span class="fw-say is-bot" style="left:640px;top:496px;--t:60px;" aria-hidden="true" data-on="5" data-off="6">What do we leave out?</span>
+  <span class="fw-say is-you" style="left:210px;top:520px;--t:-38px;" aria-hidden="true" data-on="6" data-off="7">Login. And saving.</span>
+  <span class="fw-say is-bot" style="left:640px;top:496px;--t:60px;" aria-hidden="true" data-on="7">Three files. Got it.</span>
   {{< fw-clicks "2" "3" "4 5:1900" "6 7:1700" >}}
 </div>
 

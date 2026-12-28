@@ -25,10 +25,10 @@ weight = 9
   <span class="fw-floor" aria-hidden="true"></span>
   {{< fw-house open="true" >}}
   {{< fw-tile class="is-pin fw-out" >}}
-  {{< fw-who kind="mom" x="900" s="1.7" >}}{{< fw-who kind="omar" x="1170" s="1.7" >}}{{< fw-who kind="boss" x="1450" s="1.7" >}}
-  <span class="fw-say" style="left:900px;top:560px;" aria-hidden="true" data-on="3">So pretty!</span>
-  <span class="fw-say" style="left:1190px;top:470px;" aria-hidden="true" data-on="4">Hey, I do backend!</span>
-  <span class="fw-say" style="left:1450px;top:560px;" aria-hidden="true" data-on="5">Who built this?</span>
+  {{< fw-who kind="mom" x="880" s="1.7" >}}{{< fw-who kind="omar" x="1200" s="1.7" >}}{{< fw-who kind="boss" x="1480" s="1.7" >}}
+  <span class="fw-say" style="left:880px;top:560px;" aria-hidden="true" data-on="3">So pretty!</span>
+  <span class="fw-say is-high" style="left:1200px;top:462px;" aria-hidden="true" data-on="4">Hey, I do backend!</span>
+  <span class="fw-say" style="left:1480px;top:560px;" aria-hidden="true" data-on="5">Who built this?</span>
   {{< fw-clicks "1 2:1200" "3" "4" "5" >}}
 </div>
 
@@ -36,7 +36,7 @@ weight = 9
 **12:32 · Step 6, the idea (1 min) · 4 clicks.** The house from the beginning.
 - "Same house. Same people outside."
 - Click 1: the door opens, the sign changes, and the card walks out.
-- One click for each visitor. Mom sees it. Omar sees it: "Hey, I do backend!" That is the partner Lina lost in the group chat. The recruiter asks who built it.
+- One click for each visitor. Mom sees it. Omar sees it: "Hey, I do backend!" Her card changes too: "Omar is in!" Pause here. That is the partner Lina lost in the group chat, and the story started with that. The recruiter asks who built it.
 - "Nothing about the code changed. Only the address." ↓
 {{% /note %}}
 

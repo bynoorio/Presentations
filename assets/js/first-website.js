@@ -2,7 +2,7 @@
  * The cable along the bottom of /first-website/.
  * The robot lays it from the laptop to a phone, a bit on every slide. It arrives on the slide marked
  * with .fw-ship, and the phone turns on. Adding or removing slides needs no change here.
- * The clock in the corner and the copy buttons on the live slides are here too.
+ * The clock in the corner, the copy buttons on the live slides, and the photo that travels between the intro slides are here too.
  * Everything else (scenes, clicks, counters, QR) comes from learn-right.js.
  */
 (function () {
@@ -230,7 +230,27 @@
     }, true);
   }
 
-  function start() { boot(); clock(); copies(); }
+  /**
+   * One photo, three slides: "Hi, I'm Noor", the chairs, and the four stops. Auto-animate moves it, but it finds the
+   * start with offsetLeft, which is wrong inside a chair. So we measure where the photo really is on the screen.
+   */
+  function photo() {
+    if (!window.Reveal) return;
+    function where(el) { return el.getBoundingClientRect(); }
+    Reveal.configure({ autoAnimateMatcher: function (from, to) {
+      var a = from.querySelector(".me-pic");
+      var b = to.querySelector(".me-pic");
+      if (!a || !b) return [];
+      /* After the joke the chair is out on the right, so the photo rolls back in from the left. */
+      var gone = from.querySelector(".s1-chairs") && from.querySelector(".fragment.visible") && to.querySelector(".s1-route");
+      return [{ from: a, to: b, options: { measure: function (el) {
+        var r = where(el);
+        return gone && el === a ? { x: -r.width * 1.5, y: r.top, width: r.width, height: r.height } : r;
+      } } }];
+    } });
+  }
+
+  function start() { boot(); photo(); clock(); copies(); }
   if (document.readyState === "complete") start();
   else window.addEventListener("load", start);
 })();

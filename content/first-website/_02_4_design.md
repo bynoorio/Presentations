@@ -25,10 +25,10 @@ weight = 7
   <span class="fw-floor" aria-hidden="true"></span>
   {{< fw-who kind="you" x="170" s="1.9" >}}{{< fw-who kind="bot" x="820" s="1.35" >}}
   <div class="fw-mini in d2" aria-hidden="true"><div class="fw-mini-s"><strong>Partner Finder</strong><div class="fw-tabs"><a>All</a><a>Frontend</a><a>Backend</a><a>Design</a></div>{{< fw-tile >}}{{< fw-tile project="Bus Times" needs="frontend" by="Rania · Design" >}}<span class="fw-star" style="--x:20px;--y:60px;--i:0;">★</span><span class="fw-star" style="--x:300px;--y:20px;--i:1;">★</span><span class="fw-star" style="--x:330px;--y:330px;--i:2;">★</span><span class="fw-star" style="--x:10px;--y:520px;--i:3;">★</span><span class="fw-star" style="--x:210px;--y:600px;--i:4;">★</span></div></div>
-  <span class="fw-say is-you" style="left:290px;top:520px;" aria-hidden="true" data-on="1" data-off="2">It looks weird. Fix it.</span>
+  <span class="fw-say is-you" style="left:290px;top:520px;--t:-115px;" aria-hidden="true" data-on="1" data-off="2">It looks weird. Fix it.</span>
   <span class="fw-say is-bot" style="left:800px;top:496px;" aria-hidden="true" data-on="2" data-off="3">Say no more.</span>
   <span class="fw-say is-you" style="left:170px;top:520px;" aria-hidden="true" data-on="3" data-off="4">...</span>
-  <span class="fw-say is-you is-long" style="left:360px;top:420px;" aria-hidden="true" data-on="4">At 375px, the filters run off<br>the screen. Wrap them.</span>
+  <span class="fw-say is-you is-long" style="left:360px;top:456px;--t:-182px;" aria-hidden="true" data-on="4">At 375px, the filters run off<br>the screen. Wrap them.</span>
   <span class="fw-say is-bot" style="left:830px;top:496px;" aria-hidden="true" data-on="5">Easy.</span>
   {{< fw-clicks "2 3:2300" "4 5:2200" >}}
 </div>
@@ -45,14 +45,14 @@ weight = 7
 {{< fw-pips step="4" >}}
 <div class="stage s1 fw fw-taste" data-play="" data-step-fragments>
   <h2 class="t-big fw-h2"><span class="line"><span>Taste is hard</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">to explain.</span></span></span></h2>
-  <span class="fw-say is-you fw-qa" style="left:300px;top:546px;" aria-hidden="true" data-off="1">Make it... you know. Nice.</span>
+  <span class="fw-say is-you fw-qa" style="left:300px;top:546px;--t:-165px;" aria-hidden="true" data-off="1">Make it... you know. Nice.</span>
   <p class="fw-ts-p" data-on="1">A <b>skill</b> is a playbook.<br>An expert wrote it once.</p>
   <span class="fw-floor" aria-hidden="true"></span>
   {{< fw-who kind="you" x="130" s="1.7" >}}
   <svg class="fw-reader" viewBox="-110 -205 220 205" aria-hidden="true"><g class="fw-body">{{< fw-robot >}}</g></svg>
   <div class="fw-book" aria-hidden="true"><b>SKILL.md</b><span>frontend-design</span></div>
   <span class="fw-say is-bot" style="left:430px;top:510px;" aria-hidden="true" data-on="2" data-off="3">Who is this page for?</span>
-  <span class="fw-say is-you" style="left:235px;top:546px;" aria-hidden="true" data-on="4">Now I would click that.</span>
+  <span class="fw-say is-you" style="left:235px;top:546px;--t:-101px;" aria-hidden="true" data-on="4">Now I would click that.</span>
   {{< fw-site class="is-big" >}}
   {{< fw-clicks "1" "2" "3 4:2000" >}}
 </div>
@@ -64,7 +64,7 @@ weight = 7
 - Click 2: it asks before it draws.
 - Click 3: watch the page: same four projects, same data. Now it is a university notice board, because that is where students look for people.
 - "It is somebody's experience, in a file. You can write one too."
-- Bridge: "So the skill tells AI how to design. Who tells it what our project is?" ↓
+- Bridge: "So the skill knows design. Now, who do we give it to? I want to try another AI for this." ↓
 {{% /note %}}
 
 ---
@@ -73,30 +73,31 @@ weight = 7
 
 {{< fw-pips step="4" >}}
 <div class="stage s1 fw fw-hand" data-play="900" data-step-fragments>
-  <h2 class="t-big fw-h2 fw-qa" data-off="6"><span class="line"><span>Every new chat</span></span><span class="line"><span class="d1">starts from zero.</span></span></h2>
-  <h2 class="t-big fw-h2" data-on="6"><span class="line"><span>The tool is</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">not the goal.</span></span></span></h2>
-  <p class="fw-ho-end" data-on="6">AI forgets.<br><span class="s1-key">Your folder does not.</span></p>
+  <h2 class="t-big fw-h2 fw-qa" data-off="3"><span class="line"><span>Can another AI</span></span><span class="line"><span class="d1">take over?</span></span></h2>
+  <h2 class="t-big fw-h2" data-on="3" data-off="6"><span class="line"><span>Every new chat</span></span><span class="line"><span class="d1">starts from zero.</span></span></h2>
+  <h2 class="t-big fw-h2" data-on="6"><span class="line"><span>AI forgets.</span></span><span class="line"><span class="d1">Your folder <span class="mark" style="--md:0.7s;">does not.</span></span></span></h2>
+  <p class="fw-ho-end" data-on="6">So any AI can take over.</p>
   <span class="fw-floor" aria-hidden="true"></span>
   {{< fw-who kind="you" x="230" s="1.9" >}}
   <div class="fw-ho-bot is-a" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><b>Antigravity</b></div>
   <div class="fw-ho-bot is-b" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><b>Claude</b></div>
   <div class="fw-ho-spec" aria-hidden="true"><b>SPEC.md</b><i></i><i></i><i></i></div>
   <div class="fw-ho-note" aria-hidden="true"><b>AGENTS.md</b><span>Read SPEC.md first.</span></div>
-  <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="1" data-off="2">The page works. Bye!</span>
+  <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="1" data-off="2">My part is done. Bye!</span>
   <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="3" data-off="4">Hi! What is this?</span>
   <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="5" data-off="6">Oh, a note for me.</span>
   <span class="fw-say is-bot" style="left:1300px;top:474px;" aria-hidden="true" data-on="6">Got it. Let’s design.</span>
-  <span class="fw-say is-you" style="left:330px;top:474px;" aria-hidden="true" data-on="4" data-off="5">I’ll leave a note.</span>
+  <span class="fw-say is-you" style="left:330px;top:516px;--t:-96px;" aria-hidden="true" data-on="4" data-off="5">I’ll leave a note.</span>
   {{< fw-clicks "2 3:1400" "4" "5" "6" >}}
 </div>
 
 {{% note %}}
 **12:09 · The note (1 min) · 4 clicks.** This is where we really switch tools.
-- "The skill knows design. It does not know our project. And I want Claude for this step. So Antigravity goes home."
+- The question first: "Antigravity planned it and built it. For design I like another one, Claude. You may like a third one. Or your free messages are finished, and you have to switch. Can another AI take over in the middle of a project?"
 - Click 1, the pain: "Hi! What is this?" A new chat knows nothing, in any tool. "The plan is right there in the folder. But nobody told it to look. In step 3 I had to say it myself."
 - Click 2: "So I leave a note on the door, one time." That is `AGENTS.md`. One line of text: read `SPEC.md` first.
 - Click 3: "Oh, a note for me." Wait for the laugh. Both tools open this file on their own, before you say anything.
-- Click 4: it takes the plan, and it knows. "AI forgets. Your folder does not. So the tool is not the goal."
+- Click 4: it takes the plan, and it knows. "AI forgets. Your folder does not. So any AI can take over: this one, or the one that comes out next month."
 - Say the difference once: "`SPEC.md` is about the project. `AGENTS.md` is for the AI."
 - If someone asks: `AGENTS.md` is a known name that many AI tools look for. `SPEC.md` is just a name we chose, so the note has to point to it.
 - Before class: Claude Code reads `AGENTS.md` from version 2.1.277, and only if there is no `CLAUDE.md` in the project folder or in a folder above it. If there is one, add the line `@AGENTS.md` to it.

@@ -102,7 +102,7 @@ weight = 4
 
 {{< fw-pips step="1" name="a few essentials" part="2 of 3" >}}
 <div class="stage s1 fw fw-hub" data-play="900" data-step-fragments>
-  <h2 class="t-big fw-h2 fw-hub-q"><span class="line"><span>Every version.</span></span><span class="line"><span class="d1">On <span class="mark" style="--md:0.7s;">one laptop.</span></span></span></h2>
+  <h2 class="t-big fw-h2 fw-hub-q"><span class="line"><span>Three saves.</span></span><span class="line"><span class="d1">On <span class="mark" style="--md:0.7s;">one laptop.</span></span></span></h2>
   <p class="t-big fw-hub-h" data-on="3">GitHub.</p>
   <p class="fw-hub-p" data-on="3">Git is on your laptop.<br>GitHub is its home online.</p>
   <p class="fw-hub-end" data-on="6">Your laptop can die.<br><span class="s1-key">Your code is fine.</span></p>

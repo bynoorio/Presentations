@@ -24,8 +24,8 @@ weight = 8
   <h2 class="t-big fw-h2"><span class="line"><span>Post it. Now</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">refresh.</span></span></span></h2>
   <p class="fw-rf-p" data-on="4">Browser: only you.<br>Database: everyone.</p>
   {{< fw-site class="is-big has-form" >}}
-  <span class="fw-say is-you" style="left:400px;top:560px;" aria-hidden="true" data-on="1" data-off="2">Posted!</span>
-  <span class="fw-say is-you" style="left:400px;top:560px;" aria-hidden="true" data-on="3" data-off="4">Where did it go?!</span>
+  <span class="fw-say is-you" style="left:400px;top:538px;--t:115px;" aria-hidden="true" data-on="1" data-off="2">Posted!</span>
+  <span class="fw-say is-you" style="left:400px;top:538px;--t:115px;" aria-hidden="true" data-on="3" data-off="4">Where did it go?!</span>
   {{< fw-who kind="you" x="400" s="1.9" class="fw-rf-you" >}}
   <svg class="fw-drum" viewBox="0 0 360 330" aria-hidden="true"><path class="fw-dr-b" d="M10 60V270A170 50 0 0 0 350 270V60Z"/><path class="fw-dr-l" d="M10 130A170 50 0 0 0 350 130M10 200A170 50 0 0 0 350 200"/><ellipse class="fw-dr-t" cx="180" cy="60" rx="170" ry="50"/><text x="180" y="226" text-anchor="middle">listings</text></svg>
   {{< fw-clicks "1" "2 3:1200" "4" "5 6:1300" >}}
@@ -113,7 +113,7 @@ I ran the SQL. Supabase says: <em class="is-paste">(paste the reply)</em>
   {{< fw-who kind="bot" x="160" s="1.45" >}}
   <div class="fw-box is-supa" aria-hidden="true">Supabase</div>
   <div class="fw-courier" aria-hidden="true"><svg viewBox="-50 -142 100 142"><g class="fw-body">{{< fw-person kind="you" >}}</g></svg><em data-on="1" data-off="2">SQL</em><em data-on="2" data-off="3">the reply</em><em data-on="3" data-off="4">more SQL</em><em class="is-no" data-on="4" data-off="5">an error</em></div>
-  <span class="fw-say is-bot" style="left:196px;top:470px;" aria-hidden="true" data-on="6">Can I let visitors in?</span>
+  <span class="fw-say is-bot" style="left:196px;top:496px;--t:-32px;" aria-hidden="true" data-on="6">Can I let visitors in?</span>
   <span class="fw-say is-you" style="left:800px;top:552px;" aria-hidden="true" data-on="7">Show me the SQL.</span>
   {{< fw-clicks "5" "6 7:1700" >}}
 </div>
