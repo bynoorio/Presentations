@@ -109,6 +109,33 @@ weight = 4
 
 ---
 
+{{< slide >}}
+
+{{< fw-pips step="1" >}}
+<div class="stage s1 fw fw-api" data-play="900 2400 3900" data-step-fragments>
+  <h2 class="t-big fw-h2 fw-api-q"><span class="line"><span>You are hungry. Who</span></span><span class="line"><span class="d1">goes to <span class="mark" style="--md:0.7s;">the kitchen?</span></span></span></h2>
+  <p class="t-big fw-api-h" data-on="4">API.</p>
+  <p class="fw-api-p" data-on="4">It takes your question to another app,<br>and brings back the answer.</p>
+  <p class="fw-api-end" data-on="7">You ask.<br><span class="s1-key">It answers.</span></p>
+  <span class="fw-floor" aria-hidden="true"></span>
+  {{< fw-who kind="you" x="150" s="1.7" class="fw-api-you" >}}
+  <div class="fw-box is-page" aria-hidden="true">Your page</div>
+  <div class="fw-box is-db" aria-hidden="true"><span>Kitchen</span><span>Database</span></div>
+  <div class="fw-runner" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><em class="is-req">1 shawarma</em><em class="is-ok" data-on="3" data-off="4">Shawarma!</em><em class="is-req is-2">All projects?</em><em class="is-ok" data-on="6">4 projects</em><b><span>Waiter</span><span>API</span></b></div>
+  <span class="fw-say is-you" style="left:286px;top:548px;" aria-hidden="true" data-on="1" data-off="2">One shawarma, please.</span>
+  <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="4" data-then="5:1000 6:2500 7:3700">&nbsp;</span></span>
+</div>
+
+{{% note %}}
+**0:14 · API (1 min) · 1 click.** The third word they need today.
+- "You are hungry. Do you walk into the kitchen? No. You tell the waiter. The waiter goes, and comes back with your food."
+- Click: same picture, new names. You are the page. The kitchen is the database. The waiter is the **API**. The page asks, the API goes, and the answer comes back.
+- Real ones they use every day: a weather app asks a weather API. A map inside a delivery app comes from a map API.
+- "Git, GitHub, API. We use the first two right now. The waiter comes back when we save our projects." ↓
+{{% /note %}}
+
+---
+
 {{< slide class="navy" >}}
 
 {{< fw-live step="1" done="Started." sum="An empty folder, safe on GitHub." title="Start with a save." do="Make the folder. Make the repo. Push." >}}
@@ -127,7 +154,7 @@ New repository: <b>partner-finder</b>. Public. Empty.
 {{< /fw-live >}}
 
 {{% note %}}
-**0:14 · Step 1, live (5 min) · 1 click when you are back.**
+**0:15 · Step 1, live (4 min) · 1 click when you are back.**
 - Say the colors once: "Black box: you type it in the terminal. White box: you ask AI. Outlined box: you click." It stays the same all day.
 - An empty folder, one line in a README, one commit, one push. Refresh the repo page on GitHub: there it is.
 - "We have no website yet, and we can already undo and share. That is the right order." →
