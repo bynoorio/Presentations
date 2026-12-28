@@ -388,15 +388,13 @@ body:has(.reveal.overview) .fw-cable.is-ready, body:has(.reveal.paused) .fw-cabl
 .fw-saves.is-away i { opacity: 0; } .fw-hub.p2 .is-away i { opacity: 1; animation: fw-push 0.9s var(--ease) calc(var(--i) * 0.16s) both; } @keyframes fw-push { from { opacity: 1; transform: translate(-1070px, -48px); } }
 .fw-hub.p3:not(.p4) .is-you { animation: fw-buzz 0.5s linear 0.9s; } .fw-hub.p5 .fw-who .st-arms { opacity: 0; } .fw-hub.p5 .fw-who .st-cheer { opacity: 1; }
 
-/* ---------- API: the waiter ---------- */
+/* ---------- API ---------- */
 .reveal .fw-api .fw-h2 { font-size: 114px; } .fw-api-q { transition: opacity 0.15s linear; } .fw-api.p4 .fw-api-q { opacity: 0; }
 .reveal .fw-api-h { position: absolute; left: 0; top: 104px; } .reveal .fw-api-p { position: absolute; left: 0; top: 290px; font-size: 50px; line-height: 1.2; font-weight: 700; letter-spacing: -0.03em; } .reveal .fw-api-end { position: absolute; right: 0; top: 128px; font-size: 84px; line-height: 1.12; font-weight: 800; letter-spacing: -0.04em; white-space: nowrap; }
-.fw-api-you { transition: opacity 0.15s linear; } .fw-api.p4 .fw-api-you { opacity: 0; } .fw-api.p3:not(.p4) .fw-api-you .st-arms { opacity: 0; } .fw-api.p3:not(.p4) .fw-api-you .st-cheer { opacity: 1; } .fw-api.p3:not(.p4) .fw-api-you .fw-body { animation: fw-hop 0.4s ease-out 0.9s 2; }
-.fw-api .is-page { transform: scaleY(0); transform-origin: 50% 100%; } .fw-api.p4 .is-page { transform: none; transition: transform 0.35s cubic-bezier(0.3, 1.4, 0.5, 1); }
-.fw-api .is-db { background: #c2571a; transition: background-color 0.2s linear; } .fw-api.p4 .is-db { background: #3b62b8; } .fw-api :is(.is-db, .fw-runner b) span { grid-area: 1 / 1; } .fw-api:not(.p4) :is(.is-db, .fw-runner b) span:last-child, .fw-api.p4 :is(.is-db, .fw-runner b) span:first-child { opacity: 0; }
 .fw-runner b { position: absolute; left: 50%; top: 100%; translate: -50% 0; margin-top: 22px; display: grid; justify-items: center; font-size: 40px; line-height: 1; font-weight: 800; letter-spacing: -0.03em; }
+.fw-runner b span { grid-area: 1 / 1; } .fw-api:not(.p4) .fw-runner b span:last-child, .fw-api.p4 .fw-runner b span:first-child { opacity: 0; }
+.fw-api .fw-runner em { bottom: 268px; font-size: 40px; } .fw-api .fw-runner .is-req.is-on:not(.is-off) { opacity: 1; }
 .fw-api:is(.p2:not(.p3), .p5:not(.p6)) .fw-runner { transform: translateX(800px); } .fw-api:is(.p2:not(.p3), .p5:not(.p6)) .fw-runner .fw-body { animation: fw-step 0.24s ease-in-out 4; } .fw-api:is(.p3:not(.p4), .p6) .fw-runner .fw-body { animation: fw-step2 0.24s ease-in-out 4; }
-.fw-api .is-req { font-size: 40px; } .fw-api.p2:not(.p3) .is-req:not(.is-2), .fw-api.p5:not(.p6) .is-req.is-2 { opacity: 1; }
 
 /* ---------- You are the cable ---------- */
 .fw-pg-bad { position: relative; } .fw-pg-bad::after { content: ""; position: absolute; left: -0.05em; right: -0.05em; top: 54%; height: 0.1em; background: var(--red); transform: scaleX(0); transform-origin: 0 50%; } .fw-plug.p5 .fw-pg-bad { color: rgba(255, 255, 255, 0.45); } .fw-plug.p5 .fw-pg-bad::after { transform: none; transition: transform 0.45s var(--ease); }

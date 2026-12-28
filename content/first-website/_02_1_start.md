@@ -7,7 +7,7 @@ weight = 4
 
 {{< slide class="navy" >}}
 
-{{< fw-pips step="1" >}}
+{{< fw-pips step="1" name="a few essentials" >}}
 <div class="stage s1 fw fw-base" data-play="900 1300 1700 2100 2500" data-step-fragments>
   <h2 class="t-big fw-h"><span class="line"><span>You can</span></span><span class="line"><span class="d1">build <span class="mark" style="--md:0.7s;">this.</span></span></span></h2>
   <p class="fw-base-2am fragment" data-step="6">2:00 AM. You change <span class="fw-am">one line.</span></p>
@@ -24,6 +24,7 @@ weight = 4
 
 {{% note %}}
 **0:11 · Step 1, the pain (1 min) · 1 click.**
+- "Step 1 is a few essentials. Three words, and then we start." Do not list them yet.
 - "You know enough to start." HTML, CSS, and JavaScript are the page. PHP and MySQL taught you what a server and a database do. In step 5 those two boxes get new names.
 - Respect the course: "That is enough to build a real product. I mean it."
 - Click: "Then it is 2 AM. You change one line." The errors slam over the paper.
@@ -34,7 +35,7 @@ weight = 4
 
 {{< slide >}}
 
-{{< fw-pips step="1" >}}
+{{< fw-pips step="1" name="a few essentials" part="1 of 3" >}}
 <div class="stage s1 d2-git" data-play="500" data-step-fragments>
   <h2 class="t-big d2-ask"><span class="line"><span>Which one is the real one?</span></span></h2>
   <div class="d2-mess" aria-hidden="true">
@@ -82,7 +83,7 @@ weight = 4
 
 {{< slide class="navy" >}}
 
-{{< fw-pips step="1" >}}
+{{< fw-pips step="1" name="a few essentials" part="2 of 3" >}}
 <div class="stage s1 fw fw-hub" data-play="900 2600" data-step-fragments>
   <h2 class="t-big fw-h2"><span class="line"><span>GitHub.</span></span></h2>
   <p class="fw-hub-p in d2">Git is on your laptop.<br>GitHub is its home online.</p>
@@ -111,27 +112,25 @@ weight = 4
 
 {{< slide >}}
 
-{{< fw-pips step="1" >}}
+{{< fw-pips step="1" name="a few essentials" part="3 of 3" >}}
 <div class="stage s1 fw fw-api" data-play="900 2400 3900" data-step-fragments>
-  <h2 class="t-big fw-h2 fw-api-q"><span class="line"><span>You are hungry. Who</span></span><span class="line"><span class="d1">goes to <span class="mark" style="--md:0.7s;">the kitchen?</span></span></span></h2>
+  <h2 class="t-big fw-h2 fw-api-q"><span class="line"><span>Your page is here.</span></span><span class="line"><span class="d1">The projects are <span class="mark" style="--md:0.7s;">there.</span></span></span></h2>
   <p class="t-big fw-api-h" data-on="4">API.</p>
-  <p class="fw-api-p" data-on="4">It takes your question to another app,<br>and brings back the answer.</p>
+  <p class="fw-api-p" data-on="4">It takes a question to another app,<br>and brings back the answer.</p>
   <p class="fw-api-end" data-on="7">You ask.<br><span class="s1-key">It answers.</span></p>
   <span class="fw-floor" aria-hidden="true"></span>
-  {{< fw-who kind="you" x="150" s="1.7" class="fw-api-you" >}}
   <div class="fw-box is-page" aria-hidden="true">Your page</div>
-  <div class="fw-box is-db" aria-hidden="true"><span>Kitchen</span><span>Database</span></div>
-  <div class="fw-runner" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><em class="is-req">1 shawarma</em><em class="is-ok" data-on="3" data-off="4">Shawarma!</em><em class="is-req is-2">All projects?</em><em class="is-ok" data-on="6">4 projects</em><b><span>Waiter</span><span>API</span></b></div>
-  <span class="fw-say is-you" style="left:286px;top:548px;" aria-hidden="true" data-on="1" data-off="2">One shawarma, please.</span>
-  <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="4" data-then="5:1000 6:2500 7:3700">&nbsp;</span></span>
+  <div class="fw-box is-db" aria-hidden="true">Database</div>
+  <div class="fw-runner" aria-hidden="true"><svg viewBox="-110 -205 220 205"><g class="fw-body">{{< fw-robot >}}</g></svg><em class="is-req" data-on="1" data-off="3">Who needs a partner?</em><em class="is-ok" data-on="3" data-off="4">Lina does!</em><em class="is-req" data-on="5" data-off="6">Save Book Swap</em><em class="is-ok" data-on="6">Saved</em><b><span>?</span><span>API</span></b></div>
+  <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="4" data-then="5:900 6:2800 7:4000">&nbsp;</span></span>
 </div>
 
 {{% note %}}
-**0:14 · API (1 min) · 1 click.** The third word they need today.
-- "You are hungry. Do you walk into the kitchen? No. You tell the waiter. The waiter goes, and comes back with your food."
-- Click: same picture, new names. You are the page. The kitchen is the database. The waiter is the **API**. The page asks, the API goes, and the answer comes back.
-- Real ones they use every day: a weather app asks a weather API. A map inside a delivery app comes from a map API.
-- "Git, GitHub, API. We use the first two right now. The waiter comes back when we save our projects." ↓
+**0:14 · API (1 min) · 1 click.** The third essential.
+- "Our page is in the browser. The projects will be in a database, somewhere else. So who goes and gets them?" Let the robot make one trip: "Who needs a partner?" "Lina does!"
+- Click: it has a name. **API.** The page asks, the API goes, and the answer comes back. The second trip saves a project, the same way.
+- They use one every day: the weather app on their phone does not measure the weather. It asks a weather API.
+- "Git, GitHub, API. Those are the essentials. We use the first two right now, and the API when we save our projects." ↓
 {{% /note %}}
 
 ---

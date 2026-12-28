@@ -44,7 +44,7 @@ weight = 8
 
 {{% note %}}
 **0:48 · The stack (1 min, plays itself).**
-- Your course: PHP and MySQL. Today two boxes flip: Supabase and PostgreSQL. In your course you write the server yourself, in PHP. Today we write none: we only call the API that Supabase gives us for every table. The waiter comes with the kitchen. The SQL is almost the same SQL.
+- Your course: PHP and MySQL. Today two boxes flip: Supabase and PostgreSQL. In your course you write the server yourself, in PHP. Today we write none: we only call the API that Supabase gives us for every table. The SQL is almost the same SQL.
 - If someone asks "GitHub Pages has no server, so where is the backend?": "Right. GitHub Pages only gives out our files. The page then calls the Supabase API from the browser, and PostgreSQL keeps the data. The day you need your own logic, like payments or emails, you write a server."
 - Why these: free to start, nothing to install, and you can see every row on the projector.
 - "With AI, changing the names is cheap. Knowing what each box does is the part that is yours." ↓
@@ -122,7 +122,7 @@ Read <b>SPEC.md</b>. Use the <b>Supabase</b> connector, project partner-finder.
 
 {{% note %}}
 **1:00 · Read the reply (2 min, plays itself, about 7 seconds).** Running late? Skip this one.
-- "Remember the waiter? This is the API at work." The page sends a request, and the API always answers with a number. Most people never look.
+- "Remember this robot? It is the API from step 1, at work." The page sends a request, and the API always answers with a number. Most people never look.
 - 201: saved. 400: you sent something wrong. 404: that table does not exist, usually a typo.
 - Live: open Network, post a card, click the request.
 - "Paste the number and the message into AI. Not 'it does not work'." →
