@@ -9,7 +9,7 @@ weight = 4
 
 {{< fw-pips step="1" >}}
 <div class="stage s1 fw fw-base" data-play="900 1300 1700 2100 2500" data-step-fragments>
-  <h2 class="t-big fw-h"><span class="line"><span>You already</span></span><span class="line"><span class="d1">have <span class="mark" style="--md:0.7s;">the base.</span></span></span></h2>
+  <h2 class="t-big fw-h"><span class="line"><span>You can</span></span><span class="line"><span class="d1">build <span class="mark" style="--md:0.7s;">this.</span></span></span></h2>
   <p class="fw-base-2am fragment" data-step="6">2:00 AM. You change <span class="fw-am">one line.</span></p>
   <div class="d2-paper fw-paper in d2">
     <div class="d2-phead"><b>Website Design &amp; Development</b><span>What you bring today</span></div>
@@ -24,7 +24,7 @@ weight = 4
 
 {{% note %}}
 **0:11 · Step 1, the pain (1 min) · 1 click.**
-- Respect the course. Five things they already have. "That is enough to build a real product. I mean it."
+- "Lina's page needs five things. You have all five." Respect the course. "That is enough to build a real product. I mean it."
 - Click: "Then it is 2 AM. You change one line." The errors slam over the paper.
 - Do not explain. Let the next slide answer it. ↓
 {{% /note %}}
@@ -137,8 +137,8 @@ weight = 4
 {{< fw-pips step="2" >}}
 <div class="stage s1 ai ai-4 fw-ide" data-play="300 1500 2600 4000 5000 6000 7000 8100 9400" data-step-fragments>
   <div class="ai-copy">
-    <h2 class="t-big is-long">Out of the chat tab.</h2>
-    <p class="ai-meta">No more copy-paste.</p>
+    <h2 class="t-big is-long">Now let AI in.</h2>
+    <p class="ai-meta">Out of the chat tab.</p>
     <p class="t-lead">It sees your real files. It edits them. It asks you first.</p>
   </div>
   <div class="ai-scene" aria-hidden="true">
@@ -154,6 +154,7 @@ weight = 4
 
 {{% note %}}
 **0:19 · AI in your project (1 min, plays itself, about 9 seconds).**
+- "We have a folder and a way back. Now AI can come in and type."
 - The pain: in a chat tab, AI is behind glass. You copy code out, you paste errors in.
 - In your project it sees the files and the terminal. And it asks before it acts.
 - "Can I blink?" is the laugh. The point: AI types, you check. ↓
@@ -168,7 +169,7 @@ weight = 4
   {{< fw-who kind="you" x="170" s="1.9" >}}{{< fw-who kind="bot" x="700" s="1.35" >}}
   <div class="fw-pile" aria-hidden="true"><span style="--x:0px;--y:0px;--r:-2deg;--w:0s;">Login</span><span style="--x:240px;--y:0px;--r:2deg;--w:0.16s;">Payments</span><span style="--x:540px;--y:0px;--r:-1deg;--w:0.32s;">A blog</span><span style="--x:60px;--y:-98px;--r:3deg;--w:0.52s;">Dark mode</span><span style="--x:390px;--y:-98px;--r:-3deg;--w:0.7s;">12 languages</span><span style="--x:10px;--y:-196px;--r:-4deg;--w:0.92s;">Live chat</span><span style="--x:300px;--y:-198px;--r:2deg;--w:1.1s;">Crypto</span><span style="--x:560px;--y:-200px;--r:5deg;--w:1.3s;">Cookies?</span><span style="--x:140px;--y:-294px;--r:4deg;--w:1.55s;">An AI chatbot</span><span style="--x:240px;--y:-392px;--r:-6deg;--w:1.85s;">A pizza menu</span></div>
   <div class="fw-spec" aria-hidden="true"><b>SPEC.md</b><span>What: one page of partner cards</span><span>Who: HTU students</span><span>Files: three</span><span>Data: name, role, idea, contact</span><span class="is-out">Not now: login</span></div>
-  <span class="fw-say is-you" style="left:270px;top:520px;" aria-hidden="true" data-on="1" data-off="2">Build me a website.</span>
+  <span class="fw-say is-you" style="left:270px;top:520px;" aria-hidden="true" data-on="1" data-off="2">Build Partner Finder.</span>
   <span class="fw-say is-bot" style="left:640px;top:496px;" aria-hidden="true" data-on="2" data-off="3">Done!</span>
   <span class="fw-say is-you" style="left:260px;top:520px;" aria-hidden="true" data-on="3" data-off="4">...I wanted one page.</span>
   <span class="fw-say is-bot" style="left:640px;top:496px;" aria-hidden="true" data-on="5" data-off="6">What do we leave out?</span>
@@ -179,7 +180,7 @@ weight = 4
 
 {{% note %}}
 **0:20 · Step 2, the pain (1 min) · 1 click.**
-- "Build me a website." And AI does. All of it. Login, payments, twelve languages, and a pizza menu.
+- "Build Partner Finder." And AI does. All of it. Login, payments, twelve languages, and a pizza menu.
 - "AI is not wrong here. You did not say what you wanted, so it guessed."
 - Click: one small page called SPEC.md sweeps the pile away. The most powerful line is the last one: what we do **not** build. ↓
 {{% /note %}}
