@@ -141,7 +141,29 @@ weight = 2
 {{% note %}}
 **0:07 · The chairs (30 sec) · 1 click.**
 - Say "I sat in these chairs" completely deadpan. Stop. Look at the chairs.
-- Click: "Well, not these exact chairs." My chair rolls away down the road to JU. →
+- Click: "Well, not these exact chairs." My chair rolls away down the road to JU. ↓
+{{% /note %}}
+
+---
+
+{{< slide class="navy" auto-animate="true" auto-animate-id="intro" >}}
+
+<div class="stage s1 s1-path" data-play="1300 2800 4300 6000">
+  <h2 class="t-big"><span class="line"><span class="d1">Nine years.</span></span><span class="line"><span class="d2">Four stops.</span></span></h2>
+  <svg class="s1-route" viewBox="0 0 1680 620" aria-hidden="true"><path class="s1-rail" d="M150 400L1500 70"/><path class="s1-ahead" d="M1500 70L1720 16"/><path class="s1-ride" pathLength="1" d="M150 400L1500 70"/></svg>
+  <div class="s1-stop is-on" style="--s:0;"><i></i><span>2017</span><b>JU</b><em>Taught Java, C++, OOP</em></div>
+  <div class="s1-stop" style="--s:1;" data-on="1"><i></i><span>2017–2019</span><b>Atypon</b><em>Intern to Full-Stack</em></div>
+  <div class="s1-stop" style="--s:2;" data-on="2"><i></i><span>2019–2021</span><b>Amazon</b><em>SDE</em></div>
+  <div class="s1-stop" style="--s:3;" data-on="3"><i></i><span>2021–now</span><b>Expedia</b><em>SDE III</em></div>
+  <div class="s1-me"><div class="me-pic is-small settled" data-id="me-pic"><span class="me-disc"></span><img class="me-photo" src="pics/noor.png" width="460" height="460" alt=""></div></div>
+  <p class="t-lead s1-moved" data-on="4">Next stop: <span class="s1-key">your first website.</span></p>
+</div>
+
+{{% note %}}
+**0:08 · My path (30 sec, plays itself, one stop every 1.5 seconds).**
+- Start at JU: "In 2017 I was teaching Java, C++, and OOP on campus."
+- Atypon, intern to full-stack. Amazon. Expedia Group, where I am now. Interned at Samsung R&D along the way.
+- "Next stop: your first website" lands last. →
 {{% /note %}}
 
 {{% /section %}}
