@@ -27,7 +27,7 @@ weight = 6
 
 {{< slide class="navy" >}}
 
-{{< fw-live step="3" title="Fake the data first." do="Build it. Open it. Click every filter." commit="Build the page with fake cards" >}}
+{{< fw-live step="3" title="Fake the data first." do="Build it. Open it. Post a project." commit="Build the page with fake cards" >}}
 === ai
 Follow <b>SPEC.md</b>. Build version 1 with 4 fake projects in an array.
 
@@ -36,8 +36,8 @@ Follow <b>SPEC.md</b>. Build version 1 with 4 fake projects in an array.
 <em>app.js</em> show projects, filter by role needed, add a project
 
 Rules:
-- plain script tags, no frameworks, no build step
-- small functions with clear names
+- plain script tags, small clear functions, no frameworks, no build step
+- keep projects in the array only: <u>no localStorage</u>, no database yet
 - show what people type with <u>textContent</u>, as plain text
 
 Then tell me what each file does, in one line each.
@@ -46,7 +46,8 @@ Then tell me what each file does, in one line each.
 {{% note %}}
 **0:27 · Step 3, live (9 min). Suggested tool: Antigravity, new session.**
 - The prompt starts with `SPEC.md`, so a fresh session knows everything it needs.
-- Generate, open in the browser, click the filters, add a card.
+- Generate, open in the browser, click the filters. Then post one project by hand, with the form. Do not refresh yet: step 5 needs that surprise.
+- Keep the "no localStorage" rule. Without it, AI often saves in the browser by itself, and then nothing is lost in step 5.
 - Read `app.js` with the room. Pick one function and ask a student to explain it. That is the "you check" part.
 - Keep the `textContent` rule. A whole room will type into this form later. If nobody asks, do not stop on it.
 - Commit and push. →

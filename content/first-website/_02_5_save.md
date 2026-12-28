@@ -8,20 +8,23 @@ weight = 8
 {{< slide class="amber" >}}
 
 {{< fw-pips step="5" >}}
-<div class="stage s1 fw fw-refresh is-board" data-play="1300 2300 3400" data-step-fragments>
-  <h2 class="t-big fw-h2"><span class="line"><span>Now press</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">refresh.</span></span></span></h2>
-  <p class="fw-rf-p" data-on="4">Memory forgets.<br>A database does not.</p>
-  {{< fw-site class="is-big" >}}
-  <span class="fw-say is-you" style="left:400px;top:560px;" aria-hidden="true" data-on="3" data-off="4">Where is my project?!</span>
+<div class="stage s1 fw fw-refresh is-board" data-play="2000 3900 5000" data-step-fragments>
+  <h2 class="t-big fw-h2"><span class="line"><span>Post it. Now</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.7s;">refresh.</span></span></span></h2>
+  <p class="fw-rf-p" data-on="4">Browser: only you.<br>Database: everyone.</p>
+  {{< fw-site class="is-big has-form" >}}
+  <span class="fw-say is-you" style="left:400px;top:560px;" aria-hidden="true" data-on="1" data-off="2">Posted!</span>
+  <span class="fw-say is-you" style="left:400px;top:560px;" aria-hidden="true" data-on="3" data-off="4">Where did it go?!</span>
   {{< fw-who kind="you" x="400" s="1.9" class="fw-rf-you" >}}
   <svg class="fw-drum" viewBox="0 0 360 330" aria-hidden="true"><path class="fw-dr-b" d="M10 60V270A170 50 0 0 0 350 270V60Z"/><path class="fw-dr-l" d="M10 130A170 50 0 0 0 350 130M10 200A170 50 0 0 0 350 200"/><ellipse class="fw-dr-t" cx="180" cy="60" rx="170" ry="50"/><text x="180" y="226" text-anchor="middle">listings</text></svg>
   <span class="step-triggers" aria-hidden="true"><span class="fragment" data-step="4" data-then="5:1700 6:3000">&nbsp;</span></span>
 </div>
 
 {{% note %}}
-**0:47 · Step 5, the first pain (1 min) · 1 click.** Do it live first if you can: add a card, press refresh, watch it disappear.
-- "Where is my project?!" The cards lived in the memory of one tab. Refresh wipes it.
-- Click: a database comes up. Refresh again. They are back.
+**0:47 · Step 5, the first pain (1 min) · 1 click.** Do it live first if you can: post a project with the form, press refresh, watch it disappear.
+- Study Buddy was posted by hand. Refresh, and only Study Buddy is gone. The other four are written in `app.js`, so they come back.
+- "Where did it go?!" It lived in the memory of one tab. A refresh wipes it, and so does closing the tab. Publishing the site again does not bring it back.
+- Someone will say: "Save it in the browser." Good answer, and it does survive a refresh. But only on that one laptop. Omar would never see it. It is the locked house again.
+- Click: a database comes up. Refresh again. Study Buddy is back, and now it is there for everyone.
 - "That is the whole reason databases exist. Not for the exam." ↓
 {{% /note %}}
 
@@ -83,8 +86,8 @@ Add this connector once, then log in: <b>https://mcp.supabase.com/mcp</b>
 Read <b>SPEC.md</b>. Use the <b>Supabase</b> connector, project partner-finder.
 1. Create a table <b>listings</b>: project, role_needed, idea, name, contact.
     Visitors can read cards and post cards. Nothing else.
-2. Connect <b>app.js</b> to it. Use supabase-js v2, plain script tags.
-    Find the address and the publishable key yourself.
+2. Connect <b>app.js</b> to it. Move the 4 fake projects in, then delete the array.
+    Use supabase-js v2, plain script tags. Find the address and publishable key.
 3. Newest projects first. If it fails, show the error on the page.
 
 <u>Show me the SQL before you run it.</u>
@@ -96,7 +99,7 @@ Read <b>SPEC.md</b>. Use the <b>Supabase</b> connector, project partner-finder.
 - Claude Code: `claude mcp add --transport http supabase https://mcp.supabase.com/mcp`, then `/mcp` to log in.
 - Antigravity: in the Agent pane, the three dots, MCP Servers, Manage MCP Servers, View raw config. Add `supabase` with `serverUrl` set to the same address, restart, and log in.
 - Read the SQL out loud before you say yes. `CREATE TABLE` is the one they know from class.
-- Post a card, then open the Table Editor. There it is: a real row in a real database. Let that moment breathe. Press refresh. Still there.
+- Post a card, then open the Table Editor. There it is: a real row in a real database. Let that moment breathe. Press refresh. Still there. Then open the page in another browser: it is there too.
 - Keep the line "Visitors can read cards and post cards. Nothing else." It protects the page when the whole room opens it. If someone asks why, say: "Great question. That is another talk." Then move on.
 - Commit and push. ↓
 {{% /note %}}
