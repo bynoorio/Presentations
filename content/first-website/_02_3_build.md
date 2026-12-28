@@ -11,7 +11,7 @@ weight = 6
 {{< fw-chapter step="3" a="lina" say="I can’t click a plan." b="bot" say2="Ready when you are." goal="Make it work. Ugly is fine." >}}
 
 {{% note %}}
-**0:25 · Title: Build (15 sec) · 2 clicks: the answer, then the word.**
+**11:55 · Title: Build (15 sec) · 2 clicks: the answer, then the word.**
 - "Nice plan. But nobody can click a plan."
 - The letters turn into plain gray buttons. "It will work, and it will be ugly. That is on purpose: one problem at a time." ↓
 {{% /note %}}
@@ -43,7 +43,7 @@ weight = 6
 </div>
 
 {{% note %}}
-**0:25 · Step 3, the idea (1 min) · 3 clicks.** Talk about each file before the next click.
+**11:55 · Step 3, the idea (1 min) · 3 clicks.** Talk about each file before the next click.
 - The problem first: "In ten minutes AI gives us a lot of code, and something in it is broken. Where do you look?" Let them think. "You cannot check what you cannot read."
 - Click 1: `index.html`. The page stands up on its bones. Ugly, but every word is there. Its eyes are closed.
 - Click 2: `style.css`. Same words, now dressed: colors, shoes, a cap. It looks real, but it is still asleep. Press a button and nothing happens.
@@ -73,7 +73,7 @@ Then tell me what each file does, in one line each.
 {{< /fw-live >}}
 
 {{% note %}}
-**0:26 · Step 3, live (9 min) · 1 click when you are back. Suggested tool: Antigravity, new session.**
+**11:56 · Step 3, live (9 min) · 1 click when you are back. Suggested tool: Antigravity, new session.**
 - Open a new chat, and say why the prompt starts like that: "This is a new chat, so I have to tell it: follow `SPEC.md`." They will remember this line in step 4.
 - Generate, open in the browser, click the filters. Then post one project by hand, with the form. Do not refresh yet: step 5 needs that surprise.
 - Keep the "no localStorage" rule. Without it, AI often saves in the browser by itself, and then nothing is lost in step 5.

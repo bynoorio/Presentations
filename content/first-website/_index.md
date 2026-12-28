@@ -9,6 +9,13 @@ topics = ["AI-Assisted Web Development", "Git and GitHub", "HTML, CSS, and JavaS
 # The live site the room opens. The "Phones out. Again." slide shows this address and its QR code.
 demo_url = "https://mohnoor94.github.io/partner-finder/"
 
+# The clock in the top right corner. It shows on this day only. target is when Noor wants to finish, end is when the room has to be free.
+[clock]
+date = "2026-12-29"
+start = "11:30"
+target = "12:45"
+end = "13:00"
+
 [reveal_hugo]
 transition = "none"
 background_transition = "none"
@@ -42,7 +49,7 @@ draft = true
 </div>
 
 {{% note %}}
-**0:00 · Opening (30 sec).** Plays alone, in a loop, while people sit down.
+**11:30 · Opening (30 sec).** Plays alone, in a loop, while people sit down.
 - The robot carries one card from my laptop to your phone. That is the whole session in one picture. The QR on the phone is real, but do not mention it. We say it on the last slide.
 - Do not introduce yourself yet. Go straight → to the phones.
 - Never point at the cable along the bottom of the screen. It pays off on the "Phones out. Again." slide.

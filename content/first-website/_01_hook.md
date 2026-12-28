@@ -19,7 +19,7 @@ weight = 2
 </div>
 
 {{% note %}}
-**0:01 · The ask (2 min) · 2 clicks.** Before you introduce yourself.
+**11:31 · The ask (2 min) · 2 clicks.** Before you introduce yourself.
 - "Take out your phones." Wait until you see phones.
 - Click 1: "Open the best website you have ever built." The phone starts loading. Stay silent for five full seconds.
 - If someone really opens one: ask to see it, and make the room clap.
@@ -45,7 +45,7 @@ weight = 2
 </div>
 
 {{% note %}}
-**0:03 · localhost is a house (1 min) · 4 clicks.**
+**11:33 · localhost is a house (1 min) · 4 clicks.**
 - Your site works. It is beautiful. It lives in a locked house called `localhost`.
 - One click for each visitor: Mom wants the link. A classmate wants the link. A recruiter wants the link.
 - Click 4: "Come to my house?" Let them laugh. Then the count comes in.
@@ -56,17 +56,22 @@ weight = 2
 
 {{< slide class="amber" >}}
 
-<div class="stage s1 fw fw-clock-s" data-play="900 3700">
+<div class="stage s1 fw fw-clock-s" data-play="900 3700" data-step-fragments>
   <h2 class="t-huge fw-ck-h"><span class="line"><span>Give me</span></span><span class="line"><span class="d1">until <span class="mark" style="--md:0.8s;">1:00.</span></span></span></h2>
   <p class="t-lead in d4 fw-ck-p">One idea. One live link.<br>On the phone in your hand.</p>
-  <svg class="fw-clock in d2" viewBox="-400 -400 800 800" aria-hidden="true"><circle class="fw-ck-face" r="372"/><circle class="fw-ck-arc" r="330" pathLength="100"/><g class="fw-ck-ticks">{{< fw-ticks >}}</g><g class="fw-ck-hour"><path d="M0 24V-190"/></g><g class="fw-ck-min"><path d="M0 36V-286"/></g><circle class="fw-ck-pin" r="24"/></svg>
-  <span class="fw-ck-tag" aria-hidden="true" data-on="2">Live.</span>
+  {{< fw-clock class="in d2" >}}
+  <span class="fw-ck-tag" aria-hidden="true" data-on="2" data-off="3">Live.</span>
+  {{< fw-clicks "3 4:1700" >}}
 </div>
 
 {{% note %}}
-**0:04 · The promise (20 sec).**
-- "It is 11:30. Give me until one o'clock. We start from an empty folder, and we end with a link that opens on the phone in your hand."
-- Say it like a bet. Bridge: "That is a big promise. So who is asking?" ↓
+**11:34 · The promise (20 sec) · 1 click.**
+- "It just passed 11:30. Give me until one o'clock. We start from an empty folder, and we end with a link that opens on the phone in your hand."
+- Say it like a bet. Then click: the clock goes back to the real time, and moves to the top right corner. It stays there for you.
+- How to read it: the colored slice is the time left until **12:45**, when we want to finish. Green, then lime, yellow, orange, and red for the last five minutes. The room only knows about 1:00.
+- The times in these notes are the times on that clock. On time means: Build at 11:55, Design at 12:05, Save at 12:17, phones out at 12:37.
+- Behind? Cut in this order: "Read the reply" (2 min), the live part of "Make it prettier" (2 min), the stack (1 min), and the second half of the design vote (3 min). All of them together finish the talk around 12:37.
+- Bridge: "That is a big promise. So who is asking?" ↓
 {{% /note %}}
 
 ---
@@ -88,7 +93,7 @@ weight = 2
 </div>
 
 {{% note %}}
-**0:05 · Hi (20 sec).**
+**11:35 · Hi (20 sec).**
 - "Quick intro. I'm Noor. Mohammad Noor Abu Khlaif. Software engineer at Expedia Group." Smile. ↓
 {{% /note %}}
 
@@ -103,7 +108,7 @@ weight = 2
 </div>
 
 {{% note %}}
-**0:05 · The chairs (30 sec) · 1 click.**
+**11:35 · The chairs (30 sec) · 1 click.**
 - Say "I sat in these chairs" completely deadpan. Stop. Look at the chairs.
 - Click: "Well, not these exact chairs." My chair rolls away down the road to JU. ↓
 {{% /note %}}
@@ -125,7 +130,7 @@ weight = 2
 </div>
 
 {{% note %}}
-**0:06 · My path (30 sec) · 4 clicks, one for each stop.**
+**11:36 · My path (30 sec) · 4 clicks, one for each stop.**
 - Start at JU: "In 2017 I was teaching Java, C++, and OOP on campus."
 - Atypon, intern to full-stack. Amazon. Expedia Group, where I am now. Interned at Samsung R&D along the way.
 - "Next stop: your first website" is the last click. Bridge: "A website needs an idea. Look in your group chat." →

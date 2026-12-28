@@ -11,7 +11,7 @@ weight = 7
 {{< fw-chapter step="4" a="lina" say="It works!" b="mom" say2="Is it supposed to look like that?" goal="Make them want to click." >}}
 
 {{% note %}}
-**0:35 · Title: Design (15 sec) · 2 clicks: the answer, then the word.**
+**12:05 · Title: Design (15 sec) · 2 clicks: the answer, then the word.**
 - Lina is proud: "It works!" Then Mom looks at it. Give the room a second for this one.
 - "Mom is right. People decide in one look. So what do you tell AI?" ↓
 {{% /note %}}
@@ -34,7 +34,7 @@ weight = 7
 </div>
 
 {{% note %}}
-**0:35 · Step 4, the pain (3 min) · 2 clicks.**
+**12:05 · Step 4, the pain (3 min) · 2 clicks.**
 - "It looks weird. Fix it." Click 1: you get stars. You asked for vibes, you got vibes.
 - Click 2: say **where** (375px), **what** (filters run off the screen), and **what you want** (wrap them).
 - Do exactly this live, still in Antigravity: open DevTools, switch to phone size, find one real problem, describe it with numbers. ↓
@@ -58,7 +58,7 @@ weight = 7
 </div>
 
 {{% note %}}
-**0:38 · Skills (1 min) · 3 clicks.**
+**12:08 · Skills (1 min) · 3 clicks.**
 - The problem first: "We fixed a bug with exact words. But how do you say 'make it beautiful' in exact words?" Ask the room. Wait.
 - Click 1: "You don't. A designer already did." A skill is one file, `SKILL.md`. The AI reads it before it works. This one is called `frontend-design`.
 - Click 2: it asks before it draws.
@@ -91,7 +91,7 @@ weight = 7
 </div>
 
 {{% note %}}
-**0:39 · The note (1 min) · 4 clicks.** This is where we really switch tools.
+**12:09 · The note (1 min) · 4 clicks.** This is where we really switch tools.
 - "The skill knows design. It does not know our project. And I want Claude for this step. So Antigravity goes home."
 - Click 1, the pain: "Hi! What is this?" A new chat knows nothing, in any tool. "The plan is right there in the folder. But nobody told it to look. In step 3 I had to say it myself."
 - Click 2: "So I leave a note on the door, one time." That is `AGENTS.md`. One line of text: read `SPEC.md` first.
@@ -123,7 +123,7 @@ Use the <b>frontend-design</b> skill on this site.
 {{< /fw-live >}}
 
 {{% note %}}
-**0:40 · Step 4, live (7 min) · 1 click when you are back. Suggested tool: Claude, new session.**
+**12:10 · Step 4, live (7 min) · 1 click when you are back. Suggested tool: Claude, new session.**
 - Type the note first. It is one line, and that is the whole file. Then install the skill, and only then open Claude in the folder, so it finds both.
 - Now the test. Ask only: "What is this project, and who is it for?" You did not name any file. If it answers with Partner Finder and HTU students, the note worked. Let the room enjoy it. If it does not, say "Read AGENTS.md" and go on.
 - The last version is already committed, so there is nothing to be afraid of. Say that out loud.

@@ -7,3 +7,7 @@
 <script src="{{ $engine.RelPermalink }}" defer></script>
 {{- $js := resources.Get "js/first-website.js" | fingerprint -}}
 <script src="{{ $js.RelPermalink }}" defer></script>
+{{- /* The real time, in the top right corner. It shows how much of the talk is left. The times come from _index.md. */ -}}
+{{- with (site.GetPage "/first-website").Params.clock }}
+<svg class="fw-now" viewBox="-400 -400 800 800" aria-hidden="true" data-date="{{ .date }}" data-start="{{ .start }}" data-target="{{ .target }}" data-end="{{ .end }}"><circle class="fw-ck-face" r="372"/><path class="fw-now-left"/><g class="fw-ck-ticks">{{ partial "first-website/ticks.html" . }}</g><g class="fw-ck-hour"><path d="M0 24V-190"/></g><g class="fw-ck-min"><path d="M0 36V-286"/></g><circle class="fw-ck-pin" r="24"/></svg>
+{{- end }}

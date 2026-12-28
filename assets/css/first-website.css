@@ -146,6 +146,7 @@
 .fw-ck-arc { fill: none; stroke: var(--amber); stroke-width: 34; stroke-dasharray: 0 100; transform: rotate(-90deg); } .fw-clock-s.p1 .fw-ck-arc { stroke-dasharray: 0 100; }
 .fw-ck-hour path { stroke: var(--ink); stroke-width: 30; stroke-linecap: round; } .fw-ck-min path { stroke: var(--red); stroke-width: 18; stroke-linecap: round; } .fw-ck-pin { fill: var(--ink); }
 .fw-ck-hour { transform: rotate(345deg); } .fw-ck-min { transform: rotate(180deg); } .fw-clock-s.p1 .fw-ck-hour { transform: rotate(390deg); transition: transform 2.6s cubic-bezier(0.5, 0, 0.2, 1); } .fw-clock-s.p1 .fw-ck-min { transform: rotate(720deg); transition: transform 2.6s cubic-bezier(0.5, 0, 0.2, 1); }
+.fw-clock-s.p3 .fw-ck-hour { transform: rotate(var(--h, 347deg)); transition: transform 1.3s cubic-bezier(0.5, 0, 0.2, 1); } .fw-clock-s.p3 .fw-ck-min { transform: rotate(var(--m, 204deg)); transition: transform 1.3s cubic-bezier(0.5, 0, 0.2, 1); }
 .fw-ck-tag { position: absolute; right: -10px; top: 700px; padding: 20px 44px; border-radius: 16px; background: var(--green); color: #fff; font-size: 100px; line-height: 1; font-weight: 800; letter-spacing: -0.04em; } .s1 .fw-ck-tag[data-on] { transform: scale(2) rotate(-14deg); } .s1 .fw-ck-tag.is-on { transform: rotate(-6deg); transition: opacity 0.1s linear, transform 0.3s cubic-bezier(0.5, 0, 0.8, 0.5); }
 
 /* ---------- Git ---------- */
@@ -493,3 +494,14 @@ body:has(.reveal.overview) .fw-cable.is-ready, body:has(.reveal.paused) .fw-cabl
 /* The problem, before the click that answers it. */
 .fw-qa { transition: opacity 0.15s linear; } .fw .fw-qa.is-off { opacity: 0; }
 .reveal .fw-wish-p { position: absolute; left: 0; top: 410px; margin: 0; font-size: 46px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em; white-space: nowrap; }
+
+/* ---------- The real time, in the corner ---------- */
+/* first-website.js sets the place (left, top, width), the hands, the slice of time left, and data-mood, one color for every part of the talk. */
+.fw-now { --left: #35c08a; position: fixed; z-index: 9; left: 0; top: 0; overflow: visible; pointer-events: none; opacity: 0; filter: drop-shadow(0 3px 8px rgba(11, 18, 32, 0.22)); } .fw-now.is-on { opacity: 1; }
+.fw-now.is-moving { transition: left 0.9s cubic-bezier(0.5, 0, 0.2, 1), top 0.9s cubic-bezier(0.5, 0, 0.2, 1), width 0.9s cubic-bezier(0.5, 0, 0.2, 1), height 0.9s cubic-bezier(0.5, 0, 0.2, 1); }
+.fw-now-left { fill: var(--left); transition: fill 0.6s linear; } .fw-now .fw-ck-min path { stroke: var(--ink); stroke-width: 24; } .fw-now .fw-ck-hour path { stroke-width: 40; } .fw-now.is-small .fw-ck-face { stroke-width: 36; } .fw-now.is-small .fw-ck-ticks path:not(:nth-child(3n + 1)) { opacity: 0; } .fw-now.is-small .fw-ck-ticks path { stroke-width: 24; }
+.fw-now[data-mood="lime"] { --left: #b4d93a; } .fw-now[data-mood="yellow"] { --left: #ffd53d; } .fw-now[data-mood="orange"] { --left: #f7941d; } .fw-now[data-mood="red"] { --left: #ef4a3c; } .fw-now[data-mood="talk"] { --left: #8fb8ff; }
+.fw-now.is-new { animation: fw-now-new 0.7s ease-in-out 2; } @keyframes fw-now-new { 40% { transform: scale(1.22); } }
+body.has-clock :is(.fw-clock-s.p4, .fw-kept:not(.p1)) .fw-clock { visibility: hidden; }
+body:has(.reveal:is(.overview, .paused)) .fw-now { opacity: 0 !important; } @media print { .fw-now { display: none !important; } } @media (prefers-reduced-motion: reduce) { .fw-now.is-moving { transition: none; } .fw-now.is-new { animation: none; } }
+.fw-kept .fw-ck-hour { transform: rotate(var(--h, 382.5deg)); } .fw-kept .fw-ck-min { transform: rotate(var(--m, 270deg)); } .reveal .fw .fw-kp-p { position: absolute; left: 0; top: 350px; font-size: 50px; max-width: none; } .reveal .fw .fw-kp-left { position: absolute; left: 0; top: 560px; margin: 0; } .fw-kp-left b { font-weight: inherit; }

@@ -11,7 +11,7 @@ weight = 9
 {{< fw-chapter step="6" a="lina" say="It works on my laptop!" b="boss" say2="Got a link?" goal="Let everyone in." >}}
 
 {{% note %}}
-**1:02 · Title: Ship (15 sec) · 2 clicks: the answer, then the word.**
+**12:32 · Title: Ship (15 sec) · 2 clicks: the answer, then the word.**
 - The room has heard both lines before. Say nothing, and let them finish it for you: "It works on my laptop!" "Got a link?"
 - The letters are phones now, and they light up one by one. ↓
 {{% /note %}}
@@ -33,7 +33,7 @@ weight = 9
 </div>
 
 {{% note %}}
-**1:02 · Step 6, the idea (1 min) · 4 clicks.** The house from the beginning.
+**12:32 · Step 6, the idea (1 min) · 4 clicks.** The house from the beginning.
 - "Same house. Same people outside."
 - Click 1: the door opens, the sign changes, and the card walks out.
 - One click for each visitor. Mom sees it. Omar sees it: "Hey, I do backend!" That is the partner Lina lost in the group chat. The recruiter asks who built it.
@@ -58,7 +58,7 @@ A few minutes later: <b>https://YOU.github.io/partner-finder/</b>
 {{< /fw-live >}}
 
 {{% note %}}
-**1:03 · Step 6, live (4 min) · 1 click when you are back.**
+**12:33 · Step 6, live (4 min) · 1 click when you are back.**
 - The first line adds the live link to the README, so this commit has something in it. Use your own GitHub name in place of YOU.
 - "The code has been on GitHub since step 1. We only turn on the light."
 - While Pages builds, walk through the six commits on GitHub.

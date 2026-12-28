@@ -15,11 +15,30 @@ weight = 10
 </div>
 
 {{% note %}}
-**1:07 · The payoff (4 min).** Same words as the first slide. Same phones. Now something opens.
+**12:37 · The payoff (4 min).** Same words as the first slide. Same phones. Now something opens.
 - "Phones out. Again." Smile. Let them scan.
 - Switch to the live board on the projector and refresh every few seconds. Read project names out loud as they arrive, and ask: "Who does backend?" No project yet? Any idea counts.
 - Then, quietly: "Look at the bottom of the screen. That robot has been laying a cable since the first slide. It just arrived."
 - If someone posts something silly, delete the row in the Table Editor. ↓
+{{% /note %}}
+
+---
+
+{{< slide >}}
+
+<div class="stage s1 fw fw-kept" data-play="" data-step-fragments>
+  <h2 class="t-big fw-h"><span class="line"><span>You gave me</span></span><span class="line"><span class="d1">until 1:00.</span></span></h2>
+  <p class="t-lead in d2 fw-kp-p">One idea. One live link.<br>On the phone in your hand.</p>
+  <p class="t-big fw-kp-left" data-on="1"><span class="s1-key" data-spare>15 minutes</span> <br><b>to spare.</b></p>
+  {{< fw-clock >}}
+  <span class="fw-ck-tag" aria-hidden="true" data-on="1">Live.</span>
+  {{< fw-clicks "1" >}}
+</div>
+
+{{% note %}}
+**12:41 · The promise, kept (20 sec) · 1 click.**
+- The small clock comes back from the corner, big again, with the real time. "You gave me until one o'clock."
+- Click: the slide counts the minutes that are left by itself. Read them out loud. If you are late, it says so, so smile. ↓
 {{% /note %}}
 
 ---
@@ -43,7 +62,7 @@ weight = 10
 </div>
 
 {{% note %}}
-**1:11 · What you really learned (2 min) · 6 clicks, one for each line.**
+**12:41 · What you really learned (2 min) · 6 clicks, one for each line.**
 - Read the right side only. Each line is something they saw happen today.
 - "We used two AI tools and many sessions, and the project did not care. Antigravity, Claude, Supabase: the names will change. Do the same six in PHP and MySQL and they still work." ↓
 {{% /note %}}
@@ -62,7 +81,7 @@ weight = 10
 </div>
 
 {{% note %}}
-**1:13 · Same AI, no lever (2 min) · 2 clicks.**
+**12:43 · Same AI, no lever (2 min) · 2 clicks.**
 - The slot machine is back. Click 1: this time it falls over, and the robot that was stuck inside comes out. Click 2: it asks: "What is the plan?"
 - "It was always the same AI. You changed. You decide, AI types, you check."
 - One homework, only one: take an old project, even the ugly one, and put it online tonight. Send me the link on LinkedIn. A link, not a screenshot. →

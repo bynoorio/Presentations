@@ -2,6 +2,7 @@
  * The cable along the bottom of /first-website/.
  * The robot lays it from the laptop to a phone, a bit on every slide. It arrives on the slide marked
  * with .fw-ship, and the phone turns on. Adding or removing slides needs no change here.
+ * The clock in the corner is here too.
  * Everything else (scenes, clicks, counters, QR) comes from learn-right.js.
  */
 (function () {
@@ -44,6 +45,137 @@
     svg.classList.add("is-ready");
   }
 
-  if (document.readyState === "complete") boot();
-  else window.addEventListener("load", boot);
+  /* The clock. On the promise slide (.fw-clock-s) a click turns it back to the real time and it moves to the
+     corner. It stays there until the promise is kept (.fw-kept), where it is big again.
+     - On the day of the talk (data-date) it is the real time.
+     - On localhost it is a rehearsal: it starts at 11:34 when you click on the promise slide.
+     - ?clock=12:20 starts it at any time, anywhere. For visitors on other days it stays on its slides. */
+  function clock() {
+    var now = document.querySelector(".fw-now");
+    if (!window.Reveal || !now) return;
+    var root = document.documentElement;
+    var promise = document.querySelector(".fw-clock-s");
+    var kept = document.querySelector(".fw-kept");
+    var slides = Reveal.getSlides();
+    var first = slides.indexOf(promise.closest("section"));
+    var START = mins(now.dataset.start), TARGET = mins(now.dataset.target), END = mins(now.dataset.end);
+    var asked = /[?&]clock=(\d\d?:\d\d)/.exec(location.search);
+    var local = /^(localhost|127\.|10\.|192\.168\.|\[::1\])/.test(location.hostname);
+    var KEY = "fw-clock";
+    var mood = "";
+    var place = "";
+
+    function mins(s) { var p = s.split(":").map(Number); return p[0] * 60 + p[1]; }
+
+    function real() {
+      var d = new Date();
+      var day = [d.getFullYear(), d.getMonth() + 1, d.getDate()].map(function (n) { return String(n).padStart(2, "0"); }).join("-");
+      var t = d.getHours() * 60 + d.getMinutes() + d.getSeconds() / 60;
+      return day === now.dataset.date && t > START - 30 && t < END + 30 ? t : null;
+    }
+
+    /* Rehearsal: remember when it started, so a reload does not start it again. */
+    function begin(at) { sessionStorage.setItem(KEY, JSON.stringify([Date.now(), at])); }
+    if (asked) begin(mins(asked[1]));
+    function pretend() {
+      var s = JSON.parse(sessionStorage.getItem(KEY) || "null");
+      return s ? s[1] + (Date.now() - s[0]) / 60000 : null;
+    }
+
+    function time() {
+      if (asked) return pretend();
+      var t = real();
+      if (t !== null || !local) return t;
+      if (pretend() === null) begin(START + 4);
+      return pretend();
+    }
+
+    function hands(el, t) {
+      el.style.setProperty("--h", (345 + (t - 690) * 0.5).toFixed(2) + "deg");
+      el.style.setProperty("--m", (180 + (t - 690) * 6).toFixed(2) + "deg");
+    }
+
+    function slice(from, left) {
+      var a = from * 6 * Math.PI / 180, b = a + left * 6 * Math.PI / 180, R = 354;
+      if (left >= 60) return "M0-354A354 354 0 1 1 0 354A354 354 0 1 1 0-354Z";
+      function at(x) { return (Math.sin(x) * R).toFixed(3) + " " + (-Math.cos(x) * R).toFixed(3); }
+      return left <= 0 ? "" : "M0 0L" + at(a) + "A" + R + " " + R + " 0 " + (b - a > Math.PI ? 1 : 0) + " 1 " + at(b) + "Z";
+    }
+
+    function draw(t, asking, isKept, tick) {
+      /* After the target, on the kept promise, and while they ask questions, it counts to the end. */
+      var left = (asking || isKept || t >= TARGET ? END : TARGET) - t;
+      var next = isKept ? "green" : asking ? (left > 5 ? "talk" : "red") : t >= TARGET || left <= 5 ? "red" : left <= 15 ? "orange" : left <= 30 ? "yellow" : left <= 45 ? "lime" : "green";
+      now.querySelector(".fw-now-left").setAttribute("d", slice(t % 60, left));
+      now.querySelector(".fw-ck-hour").style.transform = "rotate(" + (t / 2).toFixed(2) + "deg)";
+      now.querySelector(".fw-ck-min").style.transform = "rotate(" + (t * 6 % 360).toFixed(2) + "deg)";
+      now.dataset.mood = next;
+      if (tick && mood && mood !== next) {
+        now.classList.remove("is-new");
+        void now.getBoundingClientRect();
+        now.classList.add("is-new");
+      }
+      mood = next;
+    }
+
+    function spare(t) {
+      var n = Math.floor(END - t);
+      var box = kept.querySelector("[data-spare]");
+      box.textContent = n > 1 ? n + " minutes" : n === 1 ? "One minute" : n === 0 ? "Zero minutes" : "Almost";
+      box.parentNode.querySelector("b").textContent = n < 0 ? "on time." : "to spare.";
+    }
+
+    function put(r) {
+      now.style.left = r.left + "px"; now.style.top = r.top + "px";
+      now.style.width = now.style.height = r.width + "px";
+    }
+
+    function corner() {
+      var w = innerWidth, h = innerHeight, size = Math.max(54, Math.min(w * 0.046, h * 0.09));
+      return { left: w - size - Math.max(12, w * 0.011), top: Math.max(12, h * 0.017) + Math.max(26, w * 0.0146) + 12, width: size };
+    }
+
+    function big(stage) { return stage.querySelector(".fw-clock").getBoundingClientRect(); }
+
+    function update(ev) {
+      var slide = Reveal.getCurrentSlide();
+      var i = slides.indexOf(slide);
+      if (i < 0) return;
+      var t = time();
+      var flat = t === null || innerWidth < 1000 || root.classList.contains("mb-stage") || root.classList.contains("rm-remote");
+      document.body.classList.toggle("has-clock", !flat);
+      if (i === first && !promise.classList.contains("p3") && !asked && real() === null) { sessionStorage.removeItem(KEY); }
+      hands(promise, t === null ? START + 4 : t);
+      hands(kept, t === null ? TARGET : t);
+      spare(t === null ? TARGET : t);
+      var isKept = slide.contains(kept);
+      var want = flat || i < first || (i === first && !promise.classList.contains("p4")) ? "" : isKept ? "big" : "small";
+      if (t !== null) draw(t, !!slide.querySelector(".fw-fin"), isKept, !ev);
+      /* On the click of the kept promise, the clock of the slide takes over, so "Live." can land on it. */
+      now.classList.toggle("is-on", !!want && !(isKept && kept.classList.contains("p1")));
+      if (want === place && !(ev && ev.type === "resize")) return;
+      now.classList.remove("is-moving");
+      if (want) {
+        /* From the big clock of the promise slide, it starts where that one stands. */
+        if (!place && i === first) put(big(promise));
+        else if (!place) put(isKept ? big(kept) : corner());
+        void now.getBoundingClientRect();
+        if (!(ev && ev.type === "resize")) now.classList.add("is-moving");
+        put(isKept ? big(kept) : corner());
+      }
+      now.classList.toggle("is-small", want === "small");
+      place = want;
+    }
+
+    Reveal.on("slidechanged", update);
+    window.addEventListener("resize", function (ev) { requestAnimationFrame(function () { update(ev); }); });
+    /* The steps of the two slides come from learn-right.js, so watch its classes. */
+    [promise, kept].forEach(function (stage) { new MutationObserver(update).observe(stage, { attributes: true, attributeFilter: ["class"] }); });
+    setInterval(update, 1000);
+    update();
+  }
+
+  function start() { boot(); clock(); }
+  if (document.readyState === "complete") start();
+  else window.addEventListener("load", start);
 })();

@@ -11,7 +11,7 @@ weight = 4
 {{< fw-chapter step="1" a="lina" say="Where do I start?" goal="A few essentials first." >}}
 
 {{% note %}}
-**0:11 · Title: Start (15 sec) · 1 click.** Every step opens with a slide like this one: somebody has a problem, and the word answers it.
+**11:41 · Title: Start (15 sec) · 1 click.** Every step opens with a slide like this one: somebody has a problem, and the word answers it.
 - "Lina has an idea and an empty folder. Where does she start?"
 - The letters are empty boxes, like her card. They change in every step, together with the card.
 - "With a few essentials. Three words, and then we start." Do not list them yet. ↓
@@ -37,7 +37,7 @@ weight = 4
 </div>
 
 {{% note %}}
-**0:11 · Step 1, the pain (45 sec) · 1 click.**
+**11:41 · Step 1, the pain (45 sec) · 1 click.**
 - "First, the good news. You know enough to start." HTML, CSS, and JavaScript are the page. PHP and MySQL taught you what a server and a database do. In step 5 those two boxes get new names.
 - Respect the course: "That is enough to build a real product. I mean it."
 - Click: "Then it is 2 AM. You change one line." The errors slam over the paper.
@@ -87,7 +87,7 @@ weight = 4
 </div>
 
 {{% note %}}
-**0:12 · Git (1 min) · 3 clicks.**
+**11:42 · Git (1 min) · 3 clicks.**
 - The answer to 2 AM: a copy before every change. The folders multiply by themselves. Ask: "Who has this folder on their laptop right now?" Wait for the laugh.
 - Click 1: they collapse into one folder. v1, then v2: cards work.
 - Click 2: v3, a "small AI fix", breaks everything.
@@ -121,7 +121,7 @@ weight = 4
 </div>
 
 {{% note %}}
-**0:13 · GitHub (1 min) · 4 clicks.**
+**11:43 · GitHub (1 min) · 4 clicks.**
 - On its own: three saves on one laptop.
 - Click 1: coffee. The laptop is gone, and Git was inside it. Pause.
 - Click 2: rewind, and do it right. `git push`: now the saves are also on GitHub.
@@ -149,7 +149,7 @@ weight = 4
 </div>
 
 {{% note %}}
-**0:14 · API (1 min) · 3 clicks.** The third essential.
+**11:44 · API (1 min) · 3 clicks.** The third essential.
 - The problem: "Lina posts on her laptop. Omar looks on his. So the projects cannot live on her laptop, or on his. They live on one computer that both can reach. But then somebody has to go and get them."
 - Click 1: the robot makes one trip: "Any projects?" "Campus Eats!" And the card shows up on the page.
 - Click 2: now the real names. The page is the **client**. The other computer is the **server**, and the database lives behind it. The way to ask the server is the **API**.
@@ -179,7 +179,7 @@ New repository: <b>partner-finder</b>. Public. Empty.
 {{< /fw-live >}}
 
 {{% note %}}
-**0:15 · Step 1, live (4 min) · 1 click when you are back.**
+**11:45 · Step 1, live (4 min) · 1 click when you are back.**
 - Say the colors once: "Black box: you type it in the terminal. White box: you ask AI. Outlined box: you click." It stays the same all day.
 - An empty folder, one line in a README, one commit, one push. Refresh the repo page on GitHub: there it is.
 - "We have no website yet, and we can already undo and share. That is the right order."
