@@ -58,16 +58,14 @@ weight = 6
 
 {{< fw-live step="3" done="Built." sum="The page works. It is still ugly." title="Fake the data first." do="Build it. Open it. Post a project." commit="Build the page with fake cards" >}}
 === ai
-Follow <b>SPEC.md</b>. Build version 1 with 4 fake projects in an array.
+Follow <b>SPEC.md</b>. Build version 1, and <u>nothing extra</u>.
 
 <em>index.html</em> the page, the filters, and the post form
-<em>style.css</em> simple cards, phone first. Project name big, role needed clear.
+<em>style.css</em> only the layout, phone first. <u>No design yet.</u>
 <em>app.js</em> show projects, filter by role needed, add a project
 
-Rules:
-- plain script tags, small clear functions, no frameworks, no build step
-- keep projects in the array only: <u>no localStorage</u>, no database yet
-- show what people type with <u>textContent</u>, as plain text
+It must open with a <u>double click</u>. Nothing to install.
+Show what people type as <u>plain text</u>, never as HTML.
 
 Then tell me what each file does, in one line each.
 {{< /fw-live >}}
@@ -76,9 +74,11 @@ Then tell me what each file does, in one line each.
 **11:56 · Step 3, live (9 min) · 1 click when you are back. Suggested tool: Antigravity, new session.**
 - Open a new chat, and say why the prompt starts like that: "This is a new chat, so I have to tell it: follow `SPEC.md`." They will remember this line in step 4.
 - Generate, open in the browser, click the filters. Then post one project by hand, with the form. Do not refresh yet: step 5 needs that surprise.
-- Keep the "no localStorage" rule. Without it, AI often saves in the browser by itself, and then nothing is lost in step 5.
+- Every line is something the room can check without reading code: three files, a double click, no design yet.
+- There is no rule about saving here, because `SPEC.md` already says "Not now: saving". That is what a plan is for. Look at the plan before you build: if AI wrote that it saves in the browser, ask it to take that out.
+- "No design yet" keeps the page ugly on purpose, so step 4 has a job to do. If AI makes it pretty anyway, laugh and go on.
 - Read `app.js` with the room. Pick one function and ask a student to explain it. That is the "you check" part.
-- Keep the `textContent` rule. A whole room will type into this form later. If nobody asks, do not stop on it.
+- Keep the "plain text" line. A whole room will type into this form later. If somebody asks: "If I type a tag in the form, I want to see the tag. I do not want it to run."
 - Commit and push.
 - Bridge: "It works. Now let us show it to somebody honest. Like your mother." →
 {{% /note %}}

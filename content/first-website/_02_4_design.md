@@ -112,14 +112,14 @@ weight = 7
 <b>echo</b> <u>"Read SPEC.md first. Ask before you add anything new."</u> &gt; AGENTS.md
 <b>npx</b> skills add anthropics/skills --skill <u>frontend-design</u>
 === ai
-<u>What is this project, and who is it for?</u>
+<u>What is this project, and who is it for? One sentence.</u>
 === ai
 Use the <b>frontend-design</b> skill on this site.
 <em>Who:</em> students who need a teammate before a deadline
 <em>Keep:</em> the filters, the form, and every project card
-<em>Touch:</em> index.html and style.css only
+<em>Change:</em> only index.html and style.css. app.js works, leave it.
 
-<u>Describe 2 directions first, in words. I pick one. Then you build it.</u>
+<u>Describe 2 directions first, 2 lines each. I pick one. Then you build it.</u>
 {{< /fw-live >}}
 
 {{% note %}}
@@ -128,7 +128,8 @@ Use the <b>frontend-design</b> skill on this site.
 - Now the test. Ask only: "What is this project, and who is it for?" You did not name any file. If it answers with Partner Finder and HTU students, the note worked. Let the room enjoy it. If it does not, say "Read AGENTS.md" and go on.
 - The last version is already committed, so there is nothing to be afraid of. Say that out loud.
 - Install the skill. It needs Node.js, and it asks which AI tool gets it: pick the one you use for this step, or both. Open `SKILL.md` and read three lines with the room. It is plain English. That surprises people.
-- Let the room vote on the direction. Then compare: old in one tab, new in the other.
+- It will probably ask before it adds web fonts. That is the note working: "Ask before you add anything new." Point at it. Then answer everything in one message: "Direction 1. Fonts are fine. Keep the text."
+- Let the room vote on the direction. Building it takes about two minutes. Then compare: old in one tab, new in the other.
 - The result is different every time, and it will not look like the slide. If it is worse, `git restore .` and keep the old one. That is a good lesson too.
 - Bridge: "Now people want to post here. So, will their post still be here tomorrow?" →
 {{% /note %}}
