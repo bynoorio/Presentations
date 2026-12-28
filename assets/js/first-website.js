@@ -8,6 +8,14 @@
 (function () {
   "use strict";
 
+  /* ?clock=12:20, before or after the # part, also as 12.20 or 12%3A20. Reveal cleans the # part, so look at the address the page was opened with too. */
+  function askedIn(url) {
+    var m = /[?&]clock=(\d\d?)(?::|\.|%3A)(\d\d)/i.exec(url);
+    return m ? m[1] + ":" + m[2] : "";
+  }
+  var entry = performance.getEntriesByType("navigation")[0];
+  var opened = askedIn(location.href) || askedIn(entry ? entry.name : "");
+
   function boot() {
     var svg = document.querySelector(".fw-cable");
     if (!window.Reveal || !svg) return;
@@ -49,7 +57,7 @@
      corner. It stays there until the promise is kept (.fw-kept), where it is big again.
      - On the day of the talk (data-date) it is the real time.
      - On localhost it is a rehearsal: it starts at 11:34 when you click on the promise slide.
-     - ?clock=12:20 starts it at any time, anywhere. For visitors on other days it stays on its slides. */
+     - ?clock=12:20 starts it at any time, anywhere, and shows it from the first slide. For visitors on other days it stays on its slides. */
   function clock() {
     var now = document.querySelector(".fw-now");
     if (!window.Reveal || !now) return;
@@ -59,7 +67,7 @@
     var slides = Reveal.getSlides();
     var first = slides.indexOf(promise.closest("section"));
     var START = mins(now.dataset.start), TARGET = mins(now.dataset.target), END = mins(now.dataset.end);
-    var asked = /[?&]clock=(\d\d?:\d\d)/.exec(location.search);
+    var asked = opened;
     var local = /^(localhost|127\.|10\.|192\.168\.|\[::1\])/.test(location.hostname);
     var KEY = "fw-clock";
     var mood = "";
@@ -76,7 +84,12 @@
 
     /* Rehearsal: remember when it started, so a reload does not start it again. */
     function begin(at) { sessionStorage.setItem(KEY, JSON.stringify([Date.now(), at])); }
-    if (asked) begin(mins(asked[1]));
+    if (asked) begin(mins(asked));
+    /* Typed after the # in an open page: the page does not load again. */
+    window.addEventListener("hashchange", function (ev) {
+      var again = askedIn(ev.newURL);
+      if (again) { asked = again; begin(mins(again)); update(); }
+    });
     function pretend() {
       var s = JSON.parse(sessionStorage.getItem(KEY) || "null");
       return s ? s[1] + (Date.now() - s[0]) / 60000 : null;
@@ -149,7 +162,7 @@
       hands(kept, t === null ? TARGET : t);
       spare(t === null ? TARGET : t);
       var isKept = slide.contains(kept);
-      var want = flat || i < first || (i === first && !promise.classList.contains("p4")) ? "" : isKept ? "big" : "small";
+      var want = flat || (i < first && !asked) || (i === first && !promise.classList.contains("p4")) ? "" : isKept ? "big" : "small";
       if (t !== null) draw(t, !!slide.querySelector(".fw-fin"), isKept, !ev);
       /* On the click of the kept promise, the clock of the slide takes over, so "Live." can land on it. */
       now.classList.toggle("is-on", !!want && !(isKept && kept.classList.contains("p1")));
