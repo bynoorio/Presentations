@@ -112,7 +112,7 @@ weight = 3
   <h2 class="t-big fw-h"><span class="line"><span>One card. <span class="mark" style="--md:0.7s;">Six steps.</span></span></span></h2>
   <span class="fw-floor" aria-hidden="true"></span>
   <ol class="fw-stops">
-    <li data-on="1">{{< fw-tile class="is-empty" >}}<b>Start</b><span>An empty folder.</span></li>
+    <li data-on="1">{{< fw-tile class="is-empty" >}}<b>Start</b><span>A few essentials.</span></li>
     <li data-on="2">{{< fw-tile class="is-sketch" >}}<b>Plan</b><span>An idea on paper.</span></li>
     <li data-on="3">{{< fw-tile class="is-raw" >}}<b>Build</b><span>It works. It is ugly.</span></li>
     <li data-on="4">{{< fw-tile class="is-pin" >}}<b>Design</b><span>Now you would click it.</span></li>
