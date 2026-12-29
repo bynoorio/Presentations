@@ -165,7 +165,7 @@
 
   function getTalkTitle() {
     var t = document.title || "Presentation";
-    return t.replace(/\s*\|\s*Presentations\s*$/i, "").trim() || "Presentation";
+    return t.replace(/\s*\|\s*(?:Presentations|Mohammad Noor Abu Khlaif)\s*$/i, "").trim() || "Presentation";
   }
 
   function createUI() {
@@ -247,6 +247,24 @@
         "</div>" +
         '<div class="mb-drawer-list"></div>' +
       "</div>";
+
+    var speakingEl = document.querySelector(".slide-meta .slide-speaking");
+    var homeEl = document.querySelector(".slide-meta .slide-credit");
+    var drawerFoot = document.createElement("div");
+    drawerFoot.className = "mb-drawer-foot";
+
+    var speakingLink = document.createElement("a");
+    speakingLink.className = "mb-drawer-speaking";
+    speakingLink.href = (speakingEl && speakingEl.href) ? speakingEl.href : "https://bynoor.io/speaking/";
+    speakingLink.textContent = "About this talk & booking";
+
+    var homeLink = document.createElement("a");
+    homeLink.href = (homeEl && homeEl.href) ? homeEl.href : "https://bynoor.io/";
+    homeLink.textContent = "bynoor.io";
+
+    drawerFoot.appendChild(speakingLink);
+    drawerFoot.appendChild(homeLink);
+    drawerWrap.querySelector(".mb-drawer").appendChild(drawerFoot);
 
     document.body.appendChild(top);
     document.body.appendChild(panel);

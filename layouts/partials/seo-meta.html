@@ -153,7 +153,17 @@
   {{- end -}}
   {{- if gt (len $related) 0 }}{{ $talk = merge $talk (dict "isRelatedTo" $related) }}{{ end -}}
   {{- with $topics }}{{ $talk = merge $talk (dict "about" .) }}{{ end -}}
-  {{- with $about.covers }}{{ $talk = merge $talk (dict "teaches" .) }}{{ end -}}
+  {{- with .Params.topics }}{{ $talk = merge $talk (dict "keywords" (delimit . ", ")) }}{{ end -}}
+  {{- with $about.covers }}{{ $talk = merge $talk (dict "teaches" . "abstract" (delimit . ". ")) }}{{ end -}}
+  {{- with $about.event -}}
+    {{- $talk = merge $talk (dict "recordedAt" (dict
+      "@type" "Event"
+      "name" .
+      "startDate" ($.Date.Format "2006-01-02")
+      "location" (dict "@type" "Place" "name" . "address" (dict "@type" "PostalAddress" "addressLocality" $me.city "addressCountry" $me.country))
+      "performer" $ref
+    )) -}}
+  {{- end -}}
   {{- with $about.audience }}{{ $talk = merge $talk (dict "audience" (dict "@type" "Audience" "audienceType" .)) }}{{ end -}}
   {{- $crumbs := dict
     "@type" "BreadcrumbList"

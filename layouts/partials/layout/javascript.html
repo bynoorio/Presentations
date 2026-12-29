@@ -68,7 +68,7 @@
 */}}
 {{ $hasMermaid := false }}
 {{ $hasMath := false }}
-{{ range .Site.AllPages }}
+{{ range site.Pages }}
   {{ if .Store.Get "hasMermaid" }}
     {{ $hasMermaid = true }}
   {{ end }}
