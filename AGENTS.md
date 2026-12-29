@@ -17,11 +17,14 @@ The list comes from the Hugo sections, so new talks show up on their own. Draft 
 This site and bynoor.io describe one person. Every page uses the same person id (`https://bynoor.io/#person`), and every talk points to its part of `bynoor.io/speaking/` (`#learn-right`, `#java`). bynoor.io uses the same talk ids (`https://present.bynoor.io/java/#talk`).
 
 - `data/person.toml`: name, job, location (`city`, `country`), `speaking`, `speakingAr`, and profiles. If they change on bynoor.io, change them here.
-- `[about]` in a talk's `_index.md`: `summary` (the text under the title in Google, 120 characters at most, " By Mohammad Noor Abu Khlaif." is added), `audience`, `event`, `guide`, `superseded_by` (relative path to a newer version of the talk, such as `"/learn-right/"`), and `covers`. `description` stays the short line on the homepage. Write only what the slides really say.
+- `[about]` in a talk's `_index.md`: `summary` (the text under the title in Google, 120 characters at most, " By Mohammad Noor Abu Khlaif." is added), `audience`, `event` (ends with the city, such as ", Amman"), `event_date` (only when the event was not on the talk's `date`; the same day as in `src/data/identity.js` on bynoor.io, or only the month when that is all it says), `event_country` (only outside Jordan), `guide`, `superseded_by` (relative path to a newer version of the talk, such as `"/learn-right/"`), and `covers`. `description` stays the short line on the homepage. Write only what the slides really say.
 - `layouts/partials/seo-meta.html`: titles, descriptions, share cards, and structured data for all pages.
-- `layouts/partials/reveal-hugo/end.html`: footer chrome on every talk, including the `speaking` link back to `bynoor.io/speaking/#<slug>` (or `bynoor.io/speaking/` when `speaker_page = false`).
+- `layouts/partials/reveal-hugo/end.html`: footer chrome on every talk, including the `speaking` link back to `bynoor.io/speaking/#<slug>` (or `bynoor.io/speaking/` when `speaker_page = false`). The bridge and the cable along the bottom (`.bb`, `.fw-cable`) start at 320px, after these links. If a link gets longer, move them too.
 - `/llms.txt` (`layouts/home.llms.txt`) lists every talk, `/llms-full.txt` (`layouts/home.llmsfull.txt`) combines every talk with cleaned slide text, and `/<talk>/index.md` (`layouts/section.talk.md`) is one talk as plain text (using `layouts/partials/talk-slides-md.html` to extract readable slide text without speaker notes or SVGs). They all link to `bynoor.io/llms.txt` and `bynoor.io/llms-full.txt`, which link back here. A talk needs `outputs = ["Reveal", "Talk"]`.
 - The dates in `sitemap.xml` come from Git: the last commit on any slide of the talk.
+- `scripts/check-seo.mjs` checks all of this on every pull request (`.github/workflows/check.yml`). To run it here: `hugo --minify && node scripts/check-seo.mjs public`.
+- Old addresses (`static/new-java/` and the others) are an instant redirect with a canonical link. Do not add `noindex` to them.
+- What is left to do, mostly outside this repository, is in `docs/seo-ai-search-plan.md`.
 - Share cards are in `static/og/`. After a new talk or a new title, run `node scripts/share-cards.mjs`. A talk with no card uses the homepage card.
 
 When a talk is published (no more `draft`), connect it on bynoor.io too:

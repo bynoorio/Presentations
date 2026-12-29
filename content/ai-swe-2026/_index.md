@@ -19,6 +19,7 @@ auto_animate_easing = "cubic-bezier(0.22, 1, 0.36, 1)"
 summary = "How to stay valuable when AI writes the code: the junior bar in 2026, and LLMs, MCP, skills, and agents in plain words."
 audience = "Students and engineers"
 event = "IEEE SoftVerse, University of Jordan, Amman"
+event_date = "2026-11-24"
 superseded_by = "/learn-right/"
 covers = [
   "How the junior engineering bar moved from 2017 to 2026, and which skills stayed the foundation",

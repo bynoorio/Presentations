@@ -14,19 +14,26 @@
     {{- $html = $html | replaceRE `(?s)<div[^>]*class="[^"]*fw-trail[^"]*"[^>]*>.*?</div>` "" -}}
     {{- $html = $html | replaceRE `(?s)<span[^>]*class="[^"]*step-triggers[^"]*"[^>]*>.*?</span>` "" -}}
     {{- $html = $html | replaceRE `(?s)<button[^>]*class="[^"]*fw-copy[^"]*"[^>]*>.*?</button>` "" -}}
+    {{- /* Things that only make sense when they move: spinning digits, slot reels, the second copy of a struck line, list numbers. */ -}}
+    {{- $html = $html | replaceRE `(?s)<span class="s1-reel"[^>]*>.*?</span>` "" -}}
+    {{- $html = $html | replaceRE `(?s)<div class="fw-reel"[^>]*><div class="fw-rstrip">.*?</div></div>` "" -}}
+    {{- $html = $html | replaceRE `(?s)<span class="poll-strike"[^>]*><span>.*?</span></span>` "" -}}
+    {{- $html = $html | replaceRE `<span aria-hidden="true">[^<]*</span>` "" -}}
     {{- /* Turn split-letter fw-chapter headings into clean headings. */ -}}
     {{- $html = $html | replaceRE `(?s)<h2[^>]*class="[^"]*fw-ch-w[^"]*"[^>]*aria-label="([^"]+)"[^>]*>.*?</h2>` "\n### $1\n" -}}
     {{- /* Preserve code and prompt blocks as fenced Markdown without extra spacing inside. */ -}}
     {{- $parts := split $html "<pre" -}}
-    {{- $rebuilt := index $parts 0 | replaceRE `(?i)</span>\s*<span` "</span> <span" | replaceRE `(?i)</(b|strong|code|em|i|time|small|kbd)>([^\s.,;:!?)])` "</$1> $2" | replaceRE `(?i)([^\s>])<(b|strong|code|em)\b` "$1 <$2" -}}
+    {{- $rebuilt := index $parts 0 | replaceRE `(?i)</span>\s*<span` "</span> <span" | replaceRE `(?i)</(b|strong|code|em|i|time|small|kbd)>([^\s.,;:!?)s]|s\w)` "</$1> $2" | replaceRE `(?i)([^\s>])<(b|strong|code|em)\b` "$1 <$2" -}}
     {{- range $i, $p := after 1 $parts -}}
       {{- $idx := split $p "</pre>" -}}
       {{- $preBody := printf "<pre%s" (index $idx 0) -}}
-      {{- $preBody = $preBody | replaceRE `(?is)^<pre[^>]*>` "\n```\n" -}}
+      {{- /* The pull request on learn-right has one tag per line, and no line breaks. */ -}}
+      {{- if in $preBody "d2-code" }}{{ $preBody = $preBody | replaceRE `</(i|span)><(i|span)` "</$1>\n<$2" }}{{ end -}}
+      {{- $preBody = $preBody | replaceRE `(?is)^<pre[^>]*>` "\n```\n" | replaceRE `\s*(</code>)?\s*$` "" -}}
       {{- $rest := "" -}}
       {{- if gt (len $idx) 1 -}}
         {{- $rest = delimit (after 1 $idx) "</pre>" -}}
-        {{- $rest = $rest | replaceRE `(?i)</span>\s*<span` "</span> <span" | replaceRE `(?i)</(b|strong|code|em|i|time|small|kbd)>([^\s.,;:!?)])` "</$1> $2" | replaceRE `(?i)([^\s>])<(b|strong|code|em)\b` "$1 <$2" -}}
+        {{- $rest = $rest | replaceRE `(?i)</span>\s*<span` "</span> <span" | replaceRE `(?i)</(b|strong|code|em|i|time|small|kbd)>([^\s.,;:!?)s]|s\w)` "</$1> $2" | replaceRE `(?i)([^\s>])<(b|strong|code|em)\b` "$1 <$2" -}}
       {{- end -}}
       {{- $rebuilt = printf "%s%s\n```\n%s" $rebuilt $preBody $rest -}}
     {{- end -}}
@@ -43,6 +50,7 @@
     {{- /* Clean whitespace while preserving indentation inside fenced code blocks. */ -}}
     {{- $inCode := false -}}
     {{- $lines := slice -}}
+    {{- $lastHeading := "" -}}
     {{- range split $text "\n" -}}
       {{- $line := . | replaceRE `\r` "" | replaceRE `\x{00a0}` " " -}}
       {{- $trimmed := trim $line " \t" -}}
@@ -53,9 +61,11 @@
         {{- $lines = $lines | append ($line | replaceRE `[ \t]+$` "") -}}
       {{- else -}}
         {{- $clean := $trimmed | replaceRE `[ \t]+` " " | replaceRE `\|[ \t]+\|` "| |" | replaceRE `[ \t]+\|$` "" -}}
-        {{- if and (ne $clean "-") (ne $clean "###") (ne $clean "####") (ne $clean "|") -}}
+        {{- /* A slide that repeats the title of the one before it (a build in steps) keeps one title. */ -}}
+        {{- if and (ne $clean "-") (ne $clean "###") (ne $clean "####") (ne $clean "|") (or (not $clean) (ne $clean $lastHeading)) -}}
           {{- $lines = $lines | append $clean -}}
         {{- end -}}
+        {{- if $clean }}{{ $lastHeading = cond (hasPrefix $clean "#") $clean "" }}{{ end -}}
       {{- end -}}
     {{- end -}}
     {{- $out := delimit $lines "\n" | replaceRE `\n{3,}` "\n\n" -}}
