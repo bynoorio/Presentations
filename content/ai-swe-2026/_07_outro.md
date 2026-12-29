@@ -7,7 +7,7 @@ weight = 9
 
 <div class="stage outro">
   {{< mic >}}
-  <h1 class="t-mega"><span class="line"><span>Questions?</span></span></h1>
+  <h2 class="t-mega"><span class="line"><span>Questions?</span></span></h2>
   <p class="t-big outro-dare fragment"><span class="mark-f">Don’t you dare.</span></p>
   <div class="outro-links fragment">
     <a href="https://bynoor.io">bynoor.io</a>

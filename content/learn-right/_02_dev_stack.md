@@ -8,7 +8,7 @@ weight = 3
 {{< slide class="amber" >}}
 
 <div class="stage s1 d2-open" data-play="800 1100 1400 1700 2700 3500 4300">
-  <h1 class="t-huge"><span class="line"><span>Uni</span></span> <span class="line"><span class="d1">starts it.</span></span> <span class="line"><span class="d2"><span class="mark" style="--md:0.9s;">Here’s what</span></span></span> <span class="line"><span class="d3"><span class="mark" style="--md:1.05s;">it skips.</span></span></span></h1>
+  <h2 class="t-huge"><span class="line"><span>Uni</span></span> <span class="line"><span class="d1">starts it.</span></span> <span class="line"><span class="d2"><span class="mark" style="--md:0.9s;">Here’s what</span></span></span> <span class="line"><span class="d3"><span class="mark" style="--md:1.05s;">it skips.</span></span></span></h2>
   <div class="d2-paper pop d3" aria-hidden="true">
     <div class="d2-phead"><b>Official transcript</b><span>Four years of hard work</span></div>
     <div class="d2-row " data-on="1"><span>Programming</span><b>A</b></div>

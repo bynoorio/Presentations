@@ -7,11 +7,11 @@ weight = 8
 
 {{% section %}}
 
-# The Afterthoughts
+## The Afterthoughts
 
 ---
 
-# Ask for Feedback
+## Ask for Feedback
 {{% fragment %}} After **1 Week** {{% /fragment %}}
 {{% fragment %}} After **2 Weeks** {{% /fragment %}}
 {{% fragment %}} After **1 Month** {{% /fragment %}}
@@ -19,7 +19,7 @@ weight = 8
 
 ---
 
-# The Offer & Beyond
+## The Offer & Beyond
 {{% fragment %}} Know **Your Value!** {{% /fragment %}}
 {{% fragment %}} Always **Negotiate!** {{% /fragment %}}
 {{% fragment %}} But first, **Learn how to do it** {{% /fragment %}}

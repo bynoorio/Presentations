@@ -9,7 +9,7 @@ weight = 4
 
 <div class="stage">
   <p class="t-lead in">Five words you hear everywhere.</p>
-  <h1 class="t-huge"><span class="line"><span class="d1">The AI stack.</span></span><span class="line"><span class="d2"><span class="mark" style="--md:0.85s;">Plain words.</span></span></span></h1>
+  <h2 class="t-huge"><span class="line"><span class="d1">The AI stack.</span></span><span class="line"><span class="d2"><span class="mark" style="--md:0.85s;">Plain words.</span></span></span></h2>
   <p class="t-lead in d5" style="max-width:none;">LLMs · MCP · Skills · Agents · Autonomous</p>
 </div>
 

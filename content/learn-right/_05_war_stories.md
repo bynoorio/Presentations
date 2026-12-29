@@ -8,7 +8,7 @@ weight = 7
 {{< slide class="navy" >}}
 
 <div class="stage s1 jb" data-play="700 2900 5300 7500">
-  <h1 class="t-big ev-h"><span class="line"><span>What the job <span class="mark" style="--md:0.65s;">looks like.</span></span></span></h1>
+  <h2 class="t-big ev-h"><span class="line"><span>What the job <span class="mark" style="--md:0.65s;">looks like.</span></span></span></h2>
   <p class="t-lead jb-lead in d3">Two real stories from my work.</p>
 {{< job-scene >}}
   <div class="jb-tag is-1" data-on="2"><span>Story 0</span><b>Java4Shell</b></div>

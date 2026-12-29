@@ -8,7 +8,7 @@ weight = 5
 {{< slide class="amber" >}}
 
 <div class="stage">
-  <h1 class="t-huge"><span class="line"><span>AI is a</span></span><span class="line"><span class="d2"><span class="mark" style="--md:0.85s;">multiplier.</span></span></span></h1>
+  <h2 class="t-huge"><span class="line"><span>AI is a</span></span><span class="line"><span class="d2"><span class="mark" style="--md:0.85s;">multiplier.</span></span></span></h2>
   <p class="t-lead in d5" style="max-width:none;">Whatever habits you bring, it hits 10×.</p>
 </div>
 

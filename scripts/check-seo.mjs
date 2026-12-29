@@ -62,6 +62,9 @@ for (const slug of ["", ...slugs]) {
   if (!existsSync(htmlPath)) continue;
 
   const html = readText(htmlPath);
+  const htmlNoScripts = html.replace(/<script[\s\S]*?<\/script>/gi, "");
+  const h1Count = (htmlNoScripts.match(/<h1\b/gi) || []).length;
+  check(h1Count === 1, `${label}: expected exactly 1 <h1>, found ${h1Count}`);
   check(html.includes("llms.txt"), `${label}: missing llms.txt reference`);
   check(html.includes("llms-full.txt"), `${label}: missing llms-full.txt reference`);
   check(/property=["']?og:see_also["']?/i.test(html), `${label}: missing og:see_also meta tag`);

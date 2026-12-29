@@ -92,6 +92,23 @@
   line-height: 1.12;
 }
 
+/* Inner slides of Markdown decks use h2/h3/h4 so each talk keeps one h1 on its cover. */
+.reveal .slides > section:not(:first-child) > h2:not([class]),
+.reveal .slides > section.stack > section > h2:not([class]) {
+  font-size: 2.15em;
+  line-height: 1.12;
+}
+
+.reveal .slides > section:not(:first-child) > h3:not([class]),
+.reveal .slides > section.stack > section > h3:not([class]) {
+  font-size: var(--r-heading2-size);
+}
+
+.reveal .slides > section:not(:first-child) > h4:not([class]),
+.reveal .slides > section.stack > section > h4:not([class]) {
+  font-size: var(--r-heading3-size);
+}
+
 .reveal h5,
 .reveal h6 {
   font-family: var(--r-main-font);

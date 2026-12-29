@@ -535,8 +535,9 @@
       if (/^H[1-6]$/.test(tag)) {
         var hText = cleanText(el);
         if (!hText) return;
-        var hEl = document.createElement(tag === "H1" ? "h2" : "h3");
-        hEl.className = tag === "H1" ? "mb-h1" : tag === "H2" ? "mb-h2" : "mb-h3";
+        var isBigHeading = tag === "H1" || el.classList.contains("t-mega") || el.classList.contains("t-huge") || el.classList.contains("t-big");
+        var hEl = document.createElement(isBigHeading ? "h2" : "h3");
+        hEl.className = isBigHeading ? "mb-h1" : tag === "H2" ? "mb-h2" : "mb-h3";
         hEl.setAttribute("dir", "auto");
         appendFormattedInline(hEl, el);
         if (cleanText(hEl)) box.appendChild(hEl);

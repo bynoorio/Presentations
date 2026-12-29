@@ -7,7 +7,7 @@ weight = 9
 
 <div class="stage fin br" data-step-fragments>
   <div class="fin-ask">
-    <h1 class="t-mega"><span class="line"><span>Questions?</span></span></h1>
+    <h2 class="t-mega"><span class="line"><span>Questions?</span></span></h2>
     <p class="t-big outro-dare fragment"><span class="mark-f">Don’t you dare.</span></p>
     <p class="t-lead fin-mine">I have one for you.</p>
   </div>

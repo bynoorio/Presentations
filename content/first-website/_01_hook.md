@@ -8,7 +8,7 @@ weight = 2
 {{< slide class="amber" >}}
 
 <div class="stage s1 fw fw-ph" data-play="400" data-step-fragments>
-  <h1 class="t-huge"><span class="line"><span>Take out</span></span><span class="line"><span class="d1">your phones.</span></span></h1>
+  <h2 class="t-huge"><span class="line"><span>Take out</span></span><span class="line"><span class="d1">your phones.</span></span></h2>
   <p class="fw-ph-ask fragment" data-step="2">Open the best website <span class="s1-key">you’ve ever built.</span></p>
   <div class="fw-phone in d3" aria-hidden="true">
     <div class="fw-url"><span>localhost:5500</span><i></i></div>

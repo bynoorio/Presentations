@@ -7,37 +7,37 @@ weight = 7
 
 {{% section %}}
 
-# How can You Prepare
+## How can You Prepare
 
-## in THE DAY?
-
----
-
-# Sleep Well
+### in THE DAY?
 
 ---
 
-# Say Good Morning
+## Sleep Well
 
 ---
 
-# Eat Well
+## Say Good Morning
 
 ---
 
-# Talk to People
+## Eat Well
 
 ---
 
-# Talk to Your Interviewer, and Ask Questions
+## Talk to People
 
 ---
 
-# THINK OUT LOUD
+## Talk to Your Interviewer, and Ask Questions
 
 ---
 
-# Good Luck!
+## THINK OUT LOUD
+
+---
+
+## Good Luck!
 
 
 {{% /section %}}

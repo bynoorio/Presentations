@@ -7,7 +7,7 @@ weight = 9
 
 {{% section %}}
 
-# Few Tips
+## Few Tips
 
 ---
 
@@ -20,6 +20,6 @@ weight = 9
 {{% fragment %}} **Master the Soft Skills!** {{% /fragment %}}
 
 
-# Few Tips
+## Few Tips
 
 {{% /section %}}

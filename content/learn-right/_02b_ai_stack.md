@@ -9,7 +9,7 @@ weight = 4
 
 <div class="stage s1 ai-door" data-play="900 2000 2500 3000 3500 4000" data-step-fragments>
   <p class="t-lead in ai-lead">Five words you hear everywhere.</p>
-  <h1 class="t-huge"><span class="line"><span class="d1">The AI stack.</span></span> <span class="ai-plain fragment" data-fragment-index="1" data-step="7" data-then="8:2000"><span class="s1-key">Plain words.</span></span></h1>
+  <h2 class="t-huge"><span class="line"><span class="d1">The AI stack.</span></span> <span class="ai-plain fragment" data-fragment-index="1" data-step="7" data-then="8:2000"><span class="s1-key">Plain words.</span></span></h2>
   <div class="ai-post">
     <div class="ai-who" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#141d38"/><path d="M14 92Q18 66 50 66T86 92A50 50 0 0 1 14 92Z" fill="#f7941d"/><circle cx="50" cy="42" r="22" fill="#fff"/><path d="M36 45Q40 49 44 45M56 45Q60 49 64 45" fill="none" stroke="#141d38" stroke-width="4" stroke-linecap="round"/><path class="ai-shades" d="M26 36H74V42Q72 52 62 52T51 41H49Q48 52 38 52T26 42Z" fill="#141d38"/></svg><div><b>AI Guru</b><span>Founder. Visionary. Awake at 4 AM.</span><span>Student. Tired. Awake at 4 AM.</span></div></div>
     <p class="ai-text">Thrilled to announce my <b data-on="2" style="--i:4;">autonomous</b> multi-<b data-on="3" style="--i:3;">agent</b> system: powered by <b data-on="4" style="--i:0;">LLMs</b>, connected with <b data-on="5" style="--i:1;">MCP</b>, loaded with <b data-on="6" style="--i:2;">Skills</b>. Agree?</p>
