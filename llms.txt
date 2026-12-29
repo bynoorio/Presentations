@@ -4,11 +4,13 @@
 
 The name is also written Mohammad Noor AbuKhleif, and محمد نور أبو خليف in Arabic. The slides are in English.
 
+For every talk with full slide text in one file, see https://present.bynoor.io/llms-full.txt.
+
 ## Talks
 
 - [Build Your First Real Website with AI: From Idea to Live URL](https://present.bynoor.io/first-website/index.md): December 2026, Al Hussein Technical University (HTU), Amman. Build a real website with AI, live: plan it, build it, design it, save the data, and put it online with GitHub Pages. Slides: https://present.bynoor.io/first-website/
 - [Are You Learning the Wrong Things?](https://present.bynoor.io/learn-right/index.md): December 2026, IEEE SIGHT at Applied Science University (ASU), Amman. What a junior engineer needs in 2026: Git, APIs, SQL, and using AI on purpose instead of letting it do the thinking. Slides: https://present.bynoor.io/learn-right/
-- [The AI-Augmented Software Engineer: Beyond Code Generation](https://present.bynoor.io/ai-swe-2026/index.md): November 2026, IEEE SoftVerse, University of Jordan, Amman. How to stay valuable when AI writes the code: the junior bar in 2026, and LLMs, MCP, skills, and agents in plain words. Slides: https://present.bynoor.io/ai-swe-2026/
+- [The AI-Augmented Software Engineer: Beyond Code Generation](https://present.bynoor.io/ai-swe-2026/index.md): November 2026, IEEE SoftVerse, University of Jordan, Amman. How to stay valuable when AI writes the code: the junior bar in 2026, and LLMs, MCP, skills, and agents in plain words. Slides: https://present.bynoor.io/ai-swe-2026/ (Newer version: Are You Learning the Wrong Things? at https://present.bynoor.io/learn-right/)
 - [Cracking the Tech Job Market](https://present.bynoor.io/market/index.md): May 2024. What gets you hired in tech: frontend, backend, and other paths, the basics they all share, and career tips. Slides: https://present.bynoor.io/market/
 - [Cracking the Tech Job Interview](https://present.bynoor.io/interview/index.md): May 2024. Prepare for tech interviews from university to the offer: LinkedIn, a one-page CV, internships, and mock interviews. Slides: https://present.bynoor.io/interview/
 - [The New Java](https://present.bynoor.io/java/index.md): April 2021. What changed from Java 9 to Java 13, with code: JShell, modules, var, container awareness, and new String and File APIs. Slides: https://present.bynoor.io/java/

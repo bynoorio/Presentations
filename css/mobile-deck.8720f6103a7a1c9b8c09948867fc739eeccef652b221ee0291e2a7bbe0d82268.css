@@ -870,6 +870,30 @@ html.mb-stage .mb-drawer-list {
   gap: 6px;
 }
 
+html.mb-stage .mb-drawer-foot {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 2px 18px;
+  border-top: 1px solid var(--mb-line);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+html.mb-stage .mb-drawer-foot a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--mb-ink);
+  text-decoration: none;
+}
+
+html.mb-stage .mb-drawer-foot a.mb-drawer-speaking {
+  color: #9a5b00;
+}
+
 html.mb-stage .mb-drawer-item {
   display: flex;
   align-items: center;

@@ -1,0 +1,3824 @@
+# Talks by Mohammad Noor Abu Khlaif (Full Slide Text)
+
+> Slide decks by Mohammad Noor Abu Khlaif (Noor), a software engineer at Expedia Group (formerly at Amazon) and a speaker in English and Arabic, based in Amman, Jordan. This file combines every published talk with its cleaned slide text.
+
+- Short index: https://present.bynoor.io/llms.txt
+- Speaker profile (English): https://bynoor.io/speaking/
+- Speaker profile (Arabic): https://bynoor.io/ar/speaking/
+- bynoor.io short profile: https://bynoor.io/llms.txt
+- bynoor.io full dossier: https://bynoor.io/llms-full.txt
+
+The slides are in English; sessions are delivered live in English or Arabic.
+
+---
+
+## Build Your First Real Website with AI: From Idea to Live URL
+
+- Date: December 2026
+- Event: Al Hussein Technical University (HTU), Amman
+- Audience: Students
+- Slides: https://present.bynoor.io/first-website/
+- Plain text: https://present.bynoor.io/first-website/index.md
+- About this talk: https://bynoor.io/speaking/#first-website
+- In Arabic: https://bynoor.io/ar/speaking/#first-website
+
+Build a real website with AI, live: plan it, build it, design it, save the data, and put it online with GitHub Pages.
+
+### What it covers
+
+- You decide, AI types, you check: how to build with AI without gambling
+- Git and GitHub from the first empty folder, with one commit for each step
+- A short written plan before any code, so AI builds what you asked for
+- Three files, three jobs: where to look when the page breaks
+- Switching AI tools in the middle, because SPEC.md and AGENTS.md carry the project
+- A skill for the design, and a connector for the database
+- Saving data in Supabase, so everyone sees the same page
+- Going live on GitHub Pages, on every phone in the room
+
+
+Topics: AI-Assisted Web Development; Git and GitHub; HTML, CSS, and JavaScript; Agent Skills; Connectors and MCP; Supabase; GitHub Pages
+
+
+### Slides
+
+### Take out your phones.
+
+Open the best website you’ve ever built.
+
+localhost:5500
+
+:( This site can’t be reached. It lives on one laptop.
+
+### “It works on my laptop.”
+
+1 visitor.
+It is you.
+
+It works! Send me the link! Link? Got a link? Come to my house?
+
+### Give me until 1:00.
+
+One idea. One live link.
+On the phone in your hand.
+
+Live.
+
+WHO IS ASKING?
+
+### Hi, I’m Noor.
+
+Software engineer at Expedia Group.
+
+### I sat in these chairs.
+
+#### Well, not these exact chairs. Computer Engineering, University of Jordan, right down the road.
+
+### Nine years. Four stops.
+
+2017JU Taught Java, C++, OOP
+
+2017–2019Atypon Intern to Full-Stack
+
+2019–2021Amazon SDE
+
+2021–nowExpedia SDE III
+
+Next stop: your first website.
+
+---
+
+### The night before the project is due.
+
+Lina needs a partner.
+Nobody saw it.
+
+1 unread
+
+W Web Dev · Section 2
+
+Lina My project needs a backend person. Anyone?
+
+Yousef Is the lecture cancelled?
+
+Sara slides pls
+
+Ahmad +1
+
+Dana +1
+
+Sami who has the slides
+
+Yousef +1
+
+Rania Wrong group sorry
+
+Ahmad is it due tomorrow???
+
+Dana WHAT is due tomorrow
+
+Sami +1
+
+Omar +1
+
+### So we build this.
+
+One card is one project.
+Post yours. Find a partner.
+
+localhost:5500
+Partner Finder 4 projects
+AllFrontendBackendDesign
+C Campus Eats Needs backend Lina · Frontend
+
+B Book Swap Needs design Sara · Backend
+
+B Bus Times Needs frontend Rania · Design
+
+Q Quiz Night Needs backend Yousef · Frontend
+
+0 projects
+
+Now they can find me.
+
+### Easy. Just ask AI.
+
+That is not building.
+
+That is gambling.
+
+Insert prompt Broken So close Jackpot. New bugs.
+
+“Build it for me.” “Fix it.” “PLEASE.”
+
+### This is building.
+
+You decide.
+AI types.
+You check.
+
+Not right? Fix it.
+Right? Next piece.
+
+---
+
+step 1 · a few essentials
+
+### Start
+
+A few essentials first.
+
+C Campus Eats Needs backend Lina · Frontend
+
+Where do I start?
+
+step 1 · a few essentials
+
+### You can build this.
+
+2:00 AM. You change one line.
+
+Website Design & Development What you bring today
+
+HTMLGot it
+
+CSSGot it
+
+JavaScriptGot it
+
+PHPGot it
+
+MySQLGot it
+
+Everything is broken. Uncaught TypeError: line 1 Uncaught TypeError: line 2 Uncaught TypeError: also line 3
+
+step 1 · a few essentials · 1 of 3
+
+### So you keep copies. Which is real?
+
+final final 2 final final final 9 final for real finaaall final (1) use this one NO, this one do not touch final FINAL old (new)
+
+### Git.
+
+A time machine for code.
+
+One folder. Every version saved.
+
+partner-finder
+
+Hello, world.
+
+Cards work! Saved ✓
+
+:( Everything is broken
+
+v1 Start project
+
+v2 Cards work
+
+v3 “Small AI fix”
+
+You are here Back in one second
+
+step 1 · a few essentials · 2 of 3
+
+### Three saves. On one laptop.
+
+GitHub.
+
+Git is on your laptop.
+GitHub is its home online.
+
+Your laptop can die.
+Your code is fine.
+
+GitHub
+
+v1 v2 v3
+
+v1 v2 v3
+
+git push My coffee!! Again?! New laptop. git clone
+
+step 1 · a few essentials · 3 of 3
+
+### Two people. Two laptops. Where do the projects live?
+
+API.
+
+It takes your question to the server,
+and brings back the answer.
+
+You ask.
+It answers.
+
+Your page Client Projects Server
+Any projects? Campus Eats! Save Book Swap Saved ? API
+
+Live 1 · start Make the folder. Make the repo. Push.
+
+### Start with a save.
+
+Terminal You type.
+
+```
+mkdir partner-finder
+cd partner-finder
+git init -b main
+echo "# HTU Partner Finder" > README.md
+git add .
+git commit -m "Start the project"
+
+```
+
+GitHub You click.
+
+```
+New repository: partner-finder. Public. Empty.
+
+```
+
+Terminal You type.
+
+```
+git remote add origin https://github.com/YOU/partner-finder.git
+git push -u origin main
+
+```
+
+We’re back. Started. An empty folder, safe on GitHub.1 of 6
+
+---
+
+step 2 · plan
+
+### Plan
+
+Decide before it types.
+
+Can AI build it now? Yes! All of it!
+
+step 2 · plan
+
+### AI is stuck in a chat tab.
+
+### So let it in.
+
+It sees your real files. It edits them. It asks you first.
+
+I can’t see your files! Can I edit README.md? Yes. Can I run git diff? Yes. Can I blink? ...yes.
+
+step 2 · plan
+
+### Just say “build it.”
+
+### Plan before you prompt.
+
+SPEC.md: one text file. Your decisions.
+
+Login Payments A blog Dark mode 12 languages Live chat Crypto Cookies? An AI chatbot A pizza menu
+
+SPEC.md What: one page of projects Who: HTU students Files: three Card: project, role needed Not now: login, saving
+
+Build Partner Finder. Done! ...I wanted one page. What do we leave out? Login. And saving. Three files. Got it.
+
+Live 2 · plan Run the prompt. Answer it. Read the plan together.
+
+### Make it ask you first.
+
+AI You ask.
+
+```
+Help me write a short SPEC.md for a site called HTU Partner Finder.
+
+What: one page where students post a project and find a partner
+Card: project name, role needed, idea, your name, contact
+Can do: see all projects, filter by role needed, post a project
+Start with: 4 fake projects. The first is Campus Eats, by Lina. It needs backend.
+Built with: HTML, CSS, and JavaScript, in index.html, style.css, app.js
+Not now: login, editing, saving
+
+Ask me 3 questions first. Do not write any code yet.
+
+```
+
+Terminal git add . && git commit -m "Write the plan" && git push
+
+We’re back. Planned. Our decisions are in SPEC.md.2 of 6
+
+---
+
+step 3 · build
+
+### Build
+
+Make it work. Ugly is fine.
+
+I can’t click a plan. Ready when you are.
+
+Live 3 · build Build it. Open it. Post a project.
+
+### Fake the data first.
+
+AI You ask.
+
+```
+Follow SPEC.md. Build version 1, and nothing extra.
+
+index.html the page, the filters, and the post form
+style.css only the layout, phone first. No design yet.
+app.js show projects, filter by role needed, add a project
+
+It must open with a double click. Nothing to install.
+Show what people type as plain text, never as HTML.
+
+Then tell me what each file does, in one line each.
+
+```
+
+Terminal git add . && git commit -m "Build the page with fake cards" && git push
+
+We’re back. Built. The page works. It is still ugly.3 of 6
+
+step 3 · build
+
+### It works!
+
+### It broke. Where do you look?
+
+### Three files. Three jobs.
+
+index.htmlThe bones.<h3>Campus Eats</h3>
+
+style.cssThe looks..card { border-radius: 14px; }
+
+app.jsThe brain.button.onclick = showDesign;
+
+One tiny fix. Done! Works for me!
+
+localhost:5500
+Partner Finder 4 projects
+AllFrontendBackendDesign
+C Campus Eats Needs backend Lina · Frontend
+
+B Book Swap Needs design Sara · Backend
+
+B Bus Times Needs frontend Rania · Design
+
+Q Quiz Night Needs backend Yousef · Frontend
+
+0 projects
+
+Found one!
+
+---
+
+step 4 · design
+
+### Design
+
+Make them want to click.
+
+It works! Is it supposed to look like that?
+
+step 4 · design
+
+### “Make it prettier.”
+
+Say what you see.
+
+Partner Finder AllFrontendBackendDesign
+C Campus Eats Needs backend Lina · Frontend
+
+B Bus Times Needs frontend Rania · Design
+
+★ ★ ★ ★ ★
+
+It looks weird. Fix it. Say no more. ... At 375px, the filters run off
+the screen. Wrap them. Easy.
+
+step 4 · design
+
+### Taste is hard to explain.
+
+Make it... you know. Nice.
+A skill is a playbook.
+An expert wrote it once.
+
+SKILL.md frontend-design
+
+Who is this page for? Now I would click that.
+localhost:5500
+Partner Finder 4 projects
+AllFrontendBackendDesign
+C Campus Eats Needs backend Lina · Frontend
+
+B Book Swap Needs design Sara · Backend
+
+B Bus Times Needs frontend Rania · Design
+
+Q Quiz Night Needs backend Yousef · Frontend
+
+0 projects
+
+step 4 · design
+
+### Can another AI take over?
+
+### Every new chat starts from zero.
+
+### AI forgets. Your folder does not.
+
+So any AI can take over.
+
+Antigravity
+
+Claude
+
+SPEC.md
+
+AGENTS.md Read SPEC.md first.
+
+My part is done. Bye! Hi! What is this? Oh, a note for me. Got it. Let’s design. I’ll leave a note.
+
+Live 4 · design New tool, new chat. See what it knows. Then vote.
+
+### One note. One skill.
+
+Terminal You type.
+
+```
+echo "Read SPEC.md first. Ask before you add anything new." > AGENTS.md
+npx skills add anthropics/skills --skill frontend-design
+
+```
+
+AI You ask.
+
+```
+What is this project, and who is it for? One sentence.
+
+```
+
+AI You ask.
+
+```
+Use the frontend-design skill on this site.
+Who: students who need a teammate before a deadline
+Keep: the filters, the form, and every project card
+Change: only index.html and style.css. app.js works, leave it.
+
+Describe 2 directions first, 2 lines each. I pick one. Then you build it.
+
+```
+
+Terminal git add . && git commit -m "Redesign it with a skill" && git push
+
+We’re back. Designed. Same projects. Now you would click.4 of 6
+
+---
+
+step 5 · save
+
+### Save
+
+Make it remember.
+
+Will it be here tomorrow? Define tomorrow.
+
+step 5 · save
+
+### Post it. Now refresh.
+
+Browser: only you.
+Database: everyone.
+
+localhost:5500
+Partner Finder 4 projects
+AllFrontendBackendDesign
+C Campus Eats Needs backend Lina · Frontend
+
+B Book Swap Needs design Sara · Backend
+
+B Bus Times Needs frontend Rania · Design
+
+Q Quiz Night Needs backend Yousef · Frontend
+
+S Study Buddy Needs design You · Backend
+
+0 projects
+
+Post a project Project Study Buddy
+Needs Design
+Post
+
+Posted! Where did it go?!
+
+step 5 · save
+
+### Same boxes. New names.
+
+Your course has three.
+Today we swap two.
+
+Page HTML · CSS · JS
+
+Server PHP Supabase API
+
+Database MySQL PostgreSQL
+
+Your SQL still works.
+
+Live 5 · save Get the SQL. Carry it. Carry the reply back.
+
+### First, by hand.
+
+AI You ask.
+
+```
+It is time to save projects. Change that in SPEC.md first.
+Then write the Supabase SQL for one table called listings:
+id, project, role_needed, idea, name, contact, posted_at.
+Keep it private for now.
+
+Do not run anything. I will paste it myself.
+
+```
+
+Supabase You click.
+
+```
+SQL Editor. Paste. Run. Copy the reply.
+
+```
+
+AI You ask.
+
+```
+What else do you need to connect app.js?
+I ran the SQL. Supabase says: (paste the reply)
+
+```
+
+We’re back. One table. And you carried everything.Step 5, not done yet
+
+step 5 · save
+
+### You are the cable.
+
+So plug it in.
+
+A connector lets your AI use another app. The plug has a name: MCP.
+
+Supabase
+
+SQL the reply more SQL an error
+
+Can I let visitors in? Show me the SQL.
+
+Live 5 · save Read the SQL. Say yes. Post. Refresh.
+
+### Let it do the carrying.
+
+AI settings You click.
+
+```
+Add this connector once, then log in: https://mcp.supabase.com/mcp
+
+```
+
+AI You ask.
+
+```
+Use the Supabase connector, project partner-finder.
+1. Look at the table listings. I made it by hand.
+    Visitors can read cards and post cards. Nothing else.
+2. Connect app.js to it. Move the 4 fake projects in, then delete the array.
+    It must still open with a double click. Find the address and publishable key.
+3. Newest projects first. If it fails, show the error on the page.
+
+Show me the SQL before you run it.
+
+```
+
+Terminal git add . && git commit -m "Save cards in Supabase" && git push
+
+We’re back. Saved. Projects survive a refresh, for everyone.5 of 6
+
+step 5 · save
+
+### Broken? Read the reply.
+
+Elements ConsoleNetwork
+
+POST listings 201 Saved.
+
+POST listings 400 You sent something wrong.
+
+POST listings 404 No such table.
+
+Client Server
+"Campus Eats" 201 400 404 API
+
+---
+
+step 6 · ship
+
+### Ship
+
+Let everyone in.
+
+It works on my laptop! Got a link?
+
+step 6 · ship
+
+### Now open the door.
+
+4 visitors.
+And counting.
+
+C Campus Eats Needs backend Lina · Frontend
+
+So pretty! Hey, I do backend! Who built this?
+
+Live 6 · ship Push. Turn on Pages. Wait a few minutes.
+
+### Flip the switch.
+
+Terminal You type.
+
+```
+echo "https://YOU.github.io/partner-finder/" >> README.md
+git add .
+git commit -m "Open the door"
+git push
+
+```
+
+GitHub You click.
+
+```
+Settings, then Pages.
+Deploy from a branch: main, / (root), Save.
+
+```
+
+Any phone You click.
+
+```
+A few minutes later: https://YOU.github.io/partner-finder/
+
+```
+
+We’re back. Shipped. One link. It opens on any phone.6 of 6
+
+---
+
+### Phones out. Again.
+
+Open it. Post your project.
+
+mohnoor94.github.io/partner-finder
+
+### You gave me until 1:00.
+
+One idea. One live link.
+On the phone in your hand.
+
+15 minutes
+to spare.
+
+Live.
+
+### Six commits. One real site.
+
+$ git log --reverse
+
+- Start the project Make undo possible first.
+
+- Write the plan Decide before you prompt.
+
+- Build the page with fake cards One problem at a time.
+
+- Redesign it with a skill Borrow an expert’s playbook.
+
+- Save cards in Supabase Stop being the cable.
+
+- Open the door Give people a link.
+
+The tool was never the goal. Keep these six.
+
+### Same AI. No lever.
+
+You decide. AI types. You check.
+
+Insert prompt Broken So close Jackpot. New bugs.
+
+What is the plan?
+Tonight Put one old project online. Even the ugly one.
+Then send me the link.
+
+---
+
+### Questions?
+
+Me first.
+
+https://
+
+What will you put here?
+
+bynoor.io
+linkedin.com/in/mohnoor94
+present.bynoor.io/first-website
+
+---
+
+## Are You Learning the Wrong Things?
+
+- Date: December 2026
+- Event: IEEE SIGHT at Applied Science University (ASU), Amman
+- Audience: Students
+- Slides: https://present.bynoor.io/learn-right/
+- Plain text: https://present.bynoor.io/learn-right/index.md
+- About this talk: https://bynoor.io/speaking/#learn-right
+- In Arabic: https://bynoor.io/ar/speaking/#learn-right
+
+What a junior engineer needs in 2026: Git, APIs, SQL, and using AI on purpose instead of letting it do the thinking.
+
+### What it covers
+
+- What a junior engineer needs in 2026: the same foundation as before, plus using AI on purpose, explaining the result, and proving it is right
+- Three basics university skips: Git and pull requests, APIs, and one language learned deeply with SQL
+- LLMs, MCP, skills, agents, and autonomous agents in plain words, following one bug to one pull request
+- Why AI multiplies the habits you already have, good or bad
+- A sign-up site that breaks on day one, then the right way to build it: before, during, and after the code
+- Ten habits the room votes on: wrong thing, or right thing?
+- AI beyond code: learning faster, brainstorming, mock interviews, and checking your own project for security holes
+
+
+Topics: AI-Augmented Software Engineering; Learning to Code with AI; Software Engineering Careers; Git and GitHub; Model Context Protocol (MCP)
+
+
+### Slides
+
+### Your first salary?
+
+Shout a number. Any number.
+
+9:00 Payday
+JDYour bank Your salary has arrived.JOD
+
+MMom Sooo? How much??
+
+1,500 – 2,000 + JOD a month Agencies and small software houses. Local and regional tech. Strong full-stack juniors. Multinationals in Amman: Amazon, Expedia, Careem, and peers.
+
+### First salaries in Amman
+
+350 to 550 JOD a month: agencies and small software houses.
+
+600 to 1,000 JOD a month: local and regional tech, strong full-stack juniors.
+
+1,500 to 2,000+ JOD a month: multinationals in Amman. Amazon, Expedia, Careem, and peers.
+
+### Writing syntax got you hired.
+
+### AI writes it for free.
+
+Syntax2,000 JODFree
+
+### So are you learning the wrong things?
+
+BEFORE I ANSWER
+
+### Hi, I’m Noor.
+
+Software engineer at Expedia Group.
+
+### I sat in these chairs.
+
+#### Well, not these exact chairs. Computer Engineering, University of Jordan, right down the road.
+
+### Nine years. Four stops.
+
+2017JU Taught Java, C++, OOP
+
+2017–2019Atypon Intern to Full-Stack
+
+2019–2021Amazon SDE
+
+2021–nowExpedia SDE III
+
+Since I sat there, the bar moved.
+
+2023
+
+### The junior bar.
+
+Five skills got you hired.
+
+You must be this tall
+to get hired 2023 One language Problem solving (DSA) OOP Databases Soft skills Frameworks · Real projects Extra mile Hired ✓
+
+2026
+
+### The junior bar moved.
+
+The foundation stayed.
+Bonus became baseline.
+
+You must be this tall
+to get hired 2026 One language Problem solving (DSA) OOP Databases Soft skills Frameworks · Real projects Now expected Use AI on purpose Explain it out loud Prove it’s right Too short Hired ✓
+
+AI wrote it. It works. Now they ask:
+
+### Why?
+
+CHECKPOINT 0 · HANDS UP
+
+### Wrong thing, or right thing?
+
+Two quick habits. Don’t trust your first answer.
+
+CHECKPOINT 0 · habits[0]
+
+“Finish the full course first. Then start a real project.”
+
+Wrong.
+
+Courses teach syntax. Real problems teach engineering. Do both at once.
+
+CHECKPOINT 0 · habits[1]
+
+“Let AI write code for your graduation project.”
+
+Right.
+
+Using AI is not cheating. Shipping code you cannot explain is.
+
+---
+
+### Uni starts it. Here’s what it skips.
+
+Official transcript Four years of hard work
+
+ProgrammingA
+
+Data structuresA-
+
+OOPB+
+
+DatabasesA
+
+GitNot offered
+
+APIsNot offered
+
+???Not offered
+
+### Which one is the real one?
+
+final final 2 final final final 9 final for real finaaall final (1) use this one NO, this one do not touch final FINAL old (new)
+
+### Git.
+
+A time machine for code.
+
+One folder. Every version saved.
+
+grad-project
+
+Hello, world.
+
+Welcome back! Login works ✓
+
+:( Everything is broken
+
+v1 Start project
+
+v2 Add login
+
+v3 “Small fix”
+
+You are here Back in one second
+
+### GitHub & PRs.
+
+Git is on your laptop. GitHub is the team’s shared home.
+
+AI writes 200 lines in a minute. You say yes or no.
+
+OpenPull Request #12 fix-login → main
+
+```
++ function login(user) {
++   // check the password later
++   // now we check it
++   return true;
++   return checkPassword(user);
++ }
+```
+
+Would you merge it? Anyone can log in. Now it is safe.
+
+Changes requested Approved ✓
+
+### APIs.
+
+The waiter between your app and the server.
+
+200 OK
+
+401 Who are you?
+
+404 Not here
+
+500 We broke it
+
+### Python JavaScript Java C++ Which one
+
+is enough. is enough?
+
+### One language
+is enough.
+
+### + SQL
+
+The language is not the point. Going deep is.
+
+### Build on these three.
+
+The AI stack
+
+The foundation. You already started it. One language Problem solving OOP Databases Soft skills
+
+Git & GitHub Save points. A gate.
+
+APIs The waiter.
+
+One language + SQL Deep, not wide.
+
+---
+
+Five words you hear everywhere.
+
+### The AI stack. Plain words.
+
+AI Guru Founder. Visionary. Awake at 4 AM. Student. Tired. Awake at 4 AM.
+
+Thrilled to announce my autonomous multi- agent system: powered by LLMs, connected with MCP, loaded with Skills. Agree?
+
+I made a
+to-do app.
+
+- Make a to-do app
+
+- Call it autonomous
+
+- Make it work
+
+See translation
+
+12,847 likes Mom likes this.
+
+LLMs MCP Skills Agents Autonomous
+
+LLMs MCP Skills CLI / IDE Agents Autonomous
+
+### LLMs.
+
+A brain in a chat box.
+
+Gemini, Claude, ChatGPT. Smart, but it cannot see or touch your project.
+
+Why does
+it crash? Line 4. A null event. Let me fix... ouch. Copy. Paste.
+Copy. Paste.
+
+LLMs MCP Skills CLI / IDE Agents Autonomous
+
+### MCP.
+
+USB-C for AI.
+
+One standard plug. Any AI app, straight into your real tools.
+
+I can see PR #12. My hands
+are free!
+
+LLMs MCP Skills CLI / IDE Agents Autonomous
+
+### Skills.
+
+A playbook it can reuse.
+
+Write it once, in SKILL.md or AGENTS.md. Never repeat it again.
+
+Write tests. Check the login. Match our style. Every. Time. Yes, chef.
+
+LLMs MCP Skills CLI / IDE Agents Autonomous
+
+### CLI / IDE.
+
+It moves into your project.
+
+Claude Code, Antigravity, Cursor. It still asks before every step.
+
+Can I edit register.js? Yes. Can I run the tests? Yes. Can I blink? ...yes.
+
+LLMs MCP Skills CLI / IDE Agents Autonomous
+
+### Agents.
+
+Give it a goal, not a step.
+
+It edits, runs, reads the error, and tries again. You watch.
+
+Make the
+tests pass.
+
+Try 0 9 of 12
+
+Try 1 11 of 12
+
+Try 2 12 of 12 ✓
+
+Done. Look!
+
+LLMs MCP Skills CLI / IDE Agents Autonomous
+
+### Autonomous agents.
+
+Same loop. Night shift.
+
+You give it a ticket and sleep. You wake up to a pull request.
+
+23:00 You assign
+ticket #12.
+
+02:14 Tests fail. It fixes them.
+
+04:40 Opens PR #12.
+
+Zzz
+PR #12 Ready for your review
+
+I still read
+every line.
+
+### All five, one pull request.
+
+Merge?
+I decide.
+You can only decide if you own these: Git & GitHub APIs One language + SQL
+
+You do not need all five tonight.
+
+### Own the base. Use AI now.
+
+Later Agents. Autonomous.
+
+Can you catch its mistakes?
+
+When ready MCP. Skills.
+
+Use today LLMs. CLI / IDE.
+
+Own first Uni core. Git. APIs.
+SQL. Real projects.
+
+### Can you catch its mistake?
+
+### Read before you write.
+
+One missing character. Now everybody gets 50.
+
+AI types 10× faster. Knowing what ships is your job.
+
+grades.js4,812 lines
+
+```
+function result(grade) {
+  if (grade = 50) {
+    return "Passed: " + grade;
+  }
+  return "See you next year.";
+}
+```
+
+4,812 lines. You are welcome. Oops. I had 12.
+Now I have 50! I had 98.
+Now I have 50. Good catch. See you
+next year. 98.
+Still 98.
+
+CHECKPOINT 1 · habits[2]
+
+“Open a pull request to yourself. Then approve it.”
+
+Right.
+
+One clean diff of everything you and AI changed. Read it like a stranger wrote it.
+
+CHECKPOINT 1 · habits[3]
+
+“Give the agent access to everything. More context, better code.”
+
+Wrong.
+
+More context, yes. More access, no. Give it only what the task needs.
+
+CHECKPOINT 1 · habits[4]
+
+“One AI writes the PR. A second AI approves it. Merge.”
+
+Wrong.
+
+Two AIs agreeing still leaves zero humans who understand what is about to ship.
+
+* well, at least not yet…
+
+CHECKPOINT 1 · habits[5]
+
+“The AI code works, but you cannot explain it. Delete it.”
+
+Right.
+
+Then write it again yourself. While you are learning, understanding beats shipping.
+
+---
+
+### AI is a multiplier.
+
+Whatever habit you bring,
+you get ten.
+
+I will start tomorrow.
+10×
+
+Strong foundation
+
+10×
+
+### leverage.
+
+Paste and pray
+
+10×
+
+### the mess.
+
+AN OLD RULE
+
+### Garbage in, garbage out.
+
+### Garbage in, 10× garbage out.
+
+### Built in 15 minutes. Broken on Day 1.
+
+The sign-up list
+Open to everyone.
+
+1 / 100 100 seats
+140 people. 100 seats.
+
+Online
+280 clicks. Dead.
+
+Build a sign-up site. 100 seats. Done! It looks great. That is MY number! So where do I sit? It works on my laptop. * Fine, it still beats my first draft. I just can’t trust it blind... yet.
+
+00 · Before code 01 · While coding 02 · After code Big picture
+
+### Think before you prompt.
+
+Who can open the list?
+Admins only.
+
+Two clicks, one seat?
+Stop at 100.
+
+280 people at once?
+Make a queue.
+
+I can start coding now! Wait. What can break on Day 1? 3 rules. 0 lines of code.
+
+00 · Before code 01 · While coding 02 · After code Big picture
+
+### Draft in small steps.
+
+Admins only.
+requireAdmin(req) +6 lines
+
+Stop at 100.
+reserveSeat(eventId) +6 lines
+
+Make a queue.
+joinQueue(req) +6 lines
+
++400 lines
+
+Good news! I did it all. No. One piece at a time. 18 lines. I can read that.
+
+00 · Before code 01 · While coding 02 · After code Big picture
+
+### Prove it works before merge.
+
+Admins only.
+“Show me the list.”
+No. 403.
+
+Stop at 100.
+Two clicks, one seat.
+One gets in.
+
+Make a queue.
+280 clicks at once.
+Still smiling.
+
+Now I try to break it. I read all 18 lines.
+PR #12 merged by you
+
+00 · Before code 01 · While coding 02 · After code Big picture
+
+### Beyond code generation.
+
+What most people use AI for:
+
+Typing is only the middle. The 10× is before and after.
+
+#### Before
+Ask what can break.
+Agree on the rules.
+
+#### Typing code
+
+#### After
+Attack it.
+Read it. Own it.
+
+### AI wrote it. You own it.
+
+Demo day, interviews, 3 AM. They all call you.
+
+PR #12 Author: AI You
+
+Demo day “It crashed. Why?”
+
+Interview “Explain line 12.”
+
+3:07 AM “The site is down.”
+
+I wrote it! Not me. Bye!
+
+CHECKPOINT 2 · habits[6]
+
+“Ask the AI that wrote the code to review it. It knows the code best.”
+
+Wrong.
+
+The same chat defends its own code. Use a fresh prompt to hunt bugs, then read it.
+
+CHECKPOINT 2 · habits[7]
+
+“Your first prompt should not ask for code.”
+
+Right.
+
+First ask how it can fail. Planning is cheaper than Day-1 firefighting.
+
+CHECKPOINT 2 · habits[8]
+
+“Tell AI to attack your own project.”
+
+Right.
+
+Happy-path tests prove it runs. Hostile tests prove it survives real users.
+
+CHECKPOINT 2 · habits[9]
+
+“Only submit code you wrote yourself.”
+
+Wrong.
+
+It does not matter who typed it. It matters who can explain it.
+
+---
+
+START TODAY · EVEN BEFORE A JOB
+
+### Beyond code.
+
+Not only for your IDE. Not only for a job. Practice this mindset everywhere.
+
+00 · LEARN FASTER
+
+### Teach you
+anything.
+
+Do not ask for a lecture. Make AI quiz you until it sticks.
+
+COPY THIS PROMPT
+“Teach me database indexing one step at a time. Quiz me after each step. Do not move on until I get it right.”
+
+Works for OS, networks, algorithms, or a 2 AM exam.
+
+Gemini · Tutor mode
+STEP 0 STEP 1 UNLOCKED
+
+STEP 0 · THE IDEA
+An index is like the index at the back of a book. Quick check: why is it faster than reading every page?
+
+Because the book gets smaller?
+
+✕ Not quite
+
+HINT · NOT MOVING ON YET
+Same book, same size. What do you get to skip?
+
+You jump straight to the right page. No scanning.
+
+✓ Got it
+
+01 · UNSTUCK IN 60 SECONDS
+
+### Brainstorm with you.
+
+Not a vending machine.
+A co-founder at a whiteboard.
+
+IEEE SIGHT PROJECT 0:00 00 Narrow 01 Flip 02 Stress 03 Scope
+
+Mobile app Donation site Volunteer map Blood-drive alerts Events calendar AI chatbot Recycling tracker Free tutoring for kids nearby + WhatsApp · zero install ? Quit by week 2 ✓ Weekly reminder PILOT · 2 WEEKS · 10 KIDS · 3 TUTORS
+
+YOU · MESSY SEED“Build a community project for IEEE SIGHT. Help us explore angles.”
+8 random ideas. Zero plan.
+
+GEMINI · 00 NARROWWhich ONE local problem hurts most right now?
+→ Free tutoring for kids nearby
+
+GEMINI · 01 FLIPWhat if it needed zero app install?
+→ Runs on WhatsApp
+
+GEMINI · 02 STRESSWhy would they quit by week 2?
+→ Weekly reminder, same tutor
+
+GEMINI · 03 SCOPEWhat is the smallest real test you can run?
+→ 2 weeks, 10 kids, 3 tutors
+
+02 · THINK SHARPER
+
+### Challenge you on a topic.
+
+YOUR IDEA YOUR IDEA · V2 100 HP
+
+VS
+
+AI · DEVIL’S ADVOCATE 100 HP
+
+“Let’s build a mobile app for this local charity!”
+
+“Let’s build a WhatsApp bot for this local charity!”
+
+PROMPT“Attack my idea. Be brutally honest.”
+
+-32 -29 -31
+
+- Who maintains iOS & Android after you graduate?
+
+- Do users even have space for another app?
+
+- Why not a 1-page web tool or WhatsApp bot?
+
+If your idea survives AI, it survives the real world.
+
+03 · EVERYDAY TECH HACKS
+
+### Fix the stuff around you.
+
+HOME WI-FI · $0 18 Mbps
+
+- Paste router model + signal screenshot
+
+- Move 5 GHz off a crowded channel
+
+- Get the router past the concrete wall
+
+AD AD AD
+
+LAGGY SMART TV · 10 MIN 4s lag Brand new
+
+- Disable pre-installed bloatware via ADB
+
+- Cut system animations down to 0.5×
+
+- Swap to a clean, ad-free launcher
+
+04 · PREP LIKE A PRO
+
+### Mock-interview
+yourself.
+
+COPY THIS PROMPT
+“Act as a senior engineer hiring a junior. First, roast my CV line by line. Then ask me 5 tough questions about my main project, one at a time, and grade my answers.”
+
+Brutal in private so you are calm in the real room.
+
+Your CV Junior software engineer
+
+3 /10
+
+Hard-working team player
+
+Led 4 people. Shipped in 6 weeks.
+
+Says who?
+
+Familiar with React and Node
+
+3 live React + Node projects. Links.
+
+So… one tutorial?
+
+Built a booking app
+
+Booking app. 120 students use it.
+
+Did anyone use it?
+
+5 TOUGH QUESTIONS ✓ ✓ ✓ ✓ ✓
+
+LAST NIGHT · 11:48 PM
+Make me a slide about using AI to make slides.
+
+Done. Do we tell them?
+
+05 · AND ONE MORE THING
+
+### Create slides for your
+presentations.
+
+Outline the story, design custom layouts, iterate in minutes.
+
+Wait… what?You caught me :3
+
+Built with Hugo + Reveal.js + AI.Still argued with it and reviewed every single slide myself.
+
+06 · STAY SAFE
+
+### Hack yourself first.
+
+“Scan my repo for leaked keys and passwords.”
+
+.env DB_HOST=localhost API_KEY=7f3a-91c2-e8 DEBUG=true
+
+Key committed last semester ✓ Key replaced
+
+“Is this ‘IEEE grant’ email real?”
+
+Inbox From: IEEE Grants @ieee.free-cash.example You won $5,000!
+
+Fake sender. Don’t click. ✓ Reported
+
+“Attack our project like a hacker.”
+
+GET /api/users login: not required phone: 079 555 01•• name: Lina
+
+Anyone can read phone numbers ✓ Login required
+
+Attackers have the same AI. Get there first.
+
+---
+
+### What the job looks like.
+
+Two real stories from my work.
+
+Story 0Java4Shell
+
+Story 1The Wizard
+
+Day 1!
+I will code all day. So... when
+do I code?
+
+REAL INCIDENT · JAVA4SHELL STORY 0 · JDK BASE64 DECODER
+
+<$200
+
+One AI run. A few hours.
+
+A serious bug inside Java itself.
+
+BLAST RADIUSMillions of servers
+
+### Finding it was $200. Fixing it everywhere was the job.
+
+Is our app affected? ...Yes. Java is not fixed yet. Guard it! All patched! Can I go home? ...oh. Now I can go home.
+Exposed
+Guarded
+Patched
+Hundreds more
+Days later
+
+STORY 1
+
+### One app? Easy. Hundreds? Build a tool.
+
+### Frameworks get old.
+
+Latestv1 v2 v3 v4 v5
+
+Orders
+
+Payments
+
+Login
+
+Search
+
+I will upgrade them by hand. Weeks later: one is done! v5?! And hundreds to go...
+
+FIRST TRY
+
+### Just ask the AI?
+
+A clever prompt
+is not a plan.
+
+You
+“Upgrade this app to the new framework version.”
+
+AI · very confident
+0 Bump the version in the build file.
+
+1 Run fw migrate --auto Doesn’t exist
+
+2 Delete the old config. Done!Breaks login
+
+CONFIDENCE
+0%
+
+CORRECT
+0%
+
+### So we built The Wizard.
+
+You look... old. Abracadabra! Hmm. Not yet. Again! There we go. Here is what I changed. I review it. Then we merge.
+
+THE RESULT
+
+### Weeks. < 1 hour.
+
+Per app.
+Across hundreds of apps.
+
+Open The Wizard · Upgrade to framework vNext
+
+✓Dependencies upgraded
+
+✓Code changes applied
+
+✓Build green
+
+✓Tests passing
+
+!Needs a human: custom security config
+
+App team reviews, merges, and picks the rollout date.
+
+### The Wizard can open the pull request while you sleep.
+
+✓ orders-api PR
+✓ payments PR
+✓ billing PR
+03:07 AM
+
+### The Wizard can open the pull request while you sleep.
+
+### So what are they paying you for?
+
+Who builds the tools? You.
+
+Who decided what’s safe to automate? You.
+
+Who reviews the pull request? You.
+
+Who gets paged when it breaks? You.
+
+Not for typing. For judgment.
+
+Not for typing. For judgment.
+
+### Still not convinced?
+
+Let’s take an example.
+
+AN EXAMPLE
+
+### Imagine you own a bridge.
+
+A real one. In a very dusty place.
+
+Dust every day. So you clean it every day.
+
+No time left to make it better.
+
+What if you build a tool for the cleaning?
+
+The tool cleans. You build.
+
+YOUR WEEK Cleaning Building
+
+SUN
+
+MON
+
+TUE
+
+WED
+
+THU
+
+FRI
+
+SAT
+
+SomedayNew lights SomedayThe next bridge
+
+That’s The Wizard for me.
+
+### What’s your bridge?
+
+SomedayNew lights SomedayThe next bridge
+
+### The model will change.
+
+### You still decide.
+
+MODEL OF THE MONTH
+
+GPT Claude Gemini Llama DeepSeek Mistral Next one? GPT
+
+WHO DECIDES
+
+YOU
+
+---
+
+### Take this home.
+
+Five rules.
+One small step tonight for each.
+
+Counting from 0. Obviously.
+
+rules[0]
+
+Remember · the bar & the poll
+
+### Foundation first.
+
+The bar moved. The foundation stayed.
+
+1 TUTORIAL One language SQL Frameworks AI Agents
+
+Tonight Pick one language and SQL. Go deep, not wide.
+
+rules[1]
+
+Remember · the AI stack
+
+### Get AI out of the browser.
+
+Chat tab → IDE CLI Skills
+
+Tonight Install an AI CLI or editor. Write a ten-line AGENTS.md.
+
+rules[2]
+
+Remember · before code
+
+### Think before you prompt.
+
+The best bugs are the ones you never write.
+
+Build me a login pageSend WAIT Now send
+
+Password is empty?
+
+Someone tries 1,000 times?
+
+Who can see the data?
+
+Tonight Before your next feature, ask AI: “What can go wrong?”
+
+rules[3]
+
+Remember · who gets paged? You.
+
+### AI wrote it. You own it.
+
+Read every line before it ships.
+
+login.js WRITTEN BY AI
+
+function login(user, pass) { const u = db.find(user) console.log(pass) if (!u) return error() return check(u, pass) }
+Leaks passwords!
+
+OWNERYou.
+
+Tonight Open one pull request to yourself. Read every line.
+
+rules[4]
+
+Remember · beyond code
+
+### Use it everywhere.
+
+Learn, brainstorm, argue, and hack yourself first.
+
+Tonight Ask AI to roast your design, and attack your own project.
+
+### Take this home.
+
+RULE TONIGHT
+
+- Foundation first. one language + SQL
+
+- Get AI out of the browser. install an AI CLI
+
+- Think before you prompt. ask what can go wrong
+
+- AI wrote it. You own it. one PR to yourself
+
+- Use it everywhere. attack your own project
+
+TOTAL 5 rules · 0 excuses
+
+Scan for the slides
+
+present.bynoor.io/learn-right
+
+---
+
+### Questions?
+
+Don’t you dare.
+
+I have one for you.
+
+### What’s your bridge?
+
+SomedayNew lights SomedayThe next bridge
+
+bynoor.io
+linkedin.com/in/mohnoor94
+present.bynoor.io/learn-right
+
+---
+
+## The AI-Augmented Software Engineer: Beyond Code Generation
+
+- Date: November 2026
+- Event: IEEE SoftVerse, University of Jordan, Amman
+- Audience: Students and engineers
+- Slides: https://present.bynoor.io/ai-swe-2026/
+- Plain text: https://present.bynoor.io/ai-swe-2026/index.md
+- About this talk: https://bynoor.io/speaking/#ai-swe-2026
+- In Arabic: https://bynoor.io/ar/speaking/#ai-swe-2026
+- Newer version: [Are You Learning the Wrong Things?](https://present.bynoor.io/learn-right/index.md) (slides: https://present.bynoor.io/learn-right/)
+
+How to stay valuable when AI writes the code: the junior bar in 2026, and LLMs, MCP, skills, and agents in plain words.
+
+### What it covers
+
+- How the junior engineering bar moved from 2017 to 2026, and which skills stayed the foundation
+- Three job basics that AI made essential: Git and GitHub, APIs, and one language with SQL
+- The AI stack step by step: LLMs, MCP, skills, agents, and autonomous agents in one bug fix
+- How AGENTS.md keeps a team's rules where AI follows them every time
+- Why reading code matters more when AI writes ten times as much of it
+- The story of The Wizard, from a real production platform
+
+
+Topics: AI-Augmented Software Engineering; Model Context Protocol (MCP); Autonomous AI Agents; Agent Skills; AI Developer Platforms; Software Engineering Fundamentals
+
+
+### Slides
+
+### Your first salary?
+
+Shout a number. Any number.
+
+350 – 550
+
+JOD a month. Agencies and small software houses.
+
+600 – 1,000
+
+JOD a month. Local and regional tech. Strong full-stack juniors.
+
+Multinationals, in Amman
+
+1,500 – 2,000+
+
+JOD a month. Amazon, Expedia, Careem, and peers.
+
+### Writing syntax got you hired.
+
+### AI writes it for free.
+
+### So what separates those offers?
+
+BEFORE I ANSWER
+
+### Hi, I’m Noor.
+
+Software engineer at Expedia Group.
+
+Hi, I’m Noor.
+
+### I sat in these chairs.
+
+#### Computer Engineering, University of Jordan.
+
+MY PATH
+
+### Nine years. Four stops.
+
+2017 JU Taught Java, C++, OOP
+
+2017–2019 Atypon Intern to Full-Stack
+
+2019–2021 Amazon SDE
+
+2021–now Expedia SDE III NOW
+
+Since I sat there, the bar moved.
+
+2017
+
+### The junior bar.
+
+Five skills got you hired.
+
+Spring / Node · Real projects Extra mile
+
+2017 · HIRED
+
+One language
+
+Problem solving (DSA)
+
+OOP
+
+Databases
+
+Soft skills
+
+2026
+
+### The junior bar moved.
+
+The foundation stayed.
+Bonus became baseline.
+
+2026 · HIRED
+
+03Prove it’s right
+
+02Explain it out loud
+
+01Use AI on purpose
+
+Spring / Node · Real projects Now expected
+
+2017 bar
+
+The Foundation Still required
+
+One language
+
+Problem solving (DSA)
+
+OOP
+
+Databases
+
+Soft skills
+
+AI wrote it. Now they ask:
+
+### Why?
+
+---
+
+### Needed before. Essential now.
+
+Three job basics AI made non-negotiable.
+
+### Git & GitHub.
+
+Before: how teams didn’t overwrite each other.
+Now: how bad AI code gets caught.
+
+Git · your machine
+
+$ git switch -c fix-login
+$ git commit -m "Fix login"
+$ git push
+
+Open PR GitHub · Pull Request
+
+Where a human reads the diff before AI code hits main.
+
+### How apps call each other.
+
+Websites, mobile apps, and AI tools all speak the same language: APIs.
+
+Client · App or AI POST /login
+
+Request → ← JSON + Status
+
+Server · API Checks DB
+
+200
+OK
+
+401
+Who are you?
+
+404
+Not here
+
+500
+We broke it
+
+### Java
+
+is enough.
+
++ SQL
+
+The language is not the point.
+
+SELECT u.name, o.total
+FROM users u
+JOIN orders o
+ON o.user_id = u.id
+WHERE o.total > 100;
+
+---
+
+Five words you hear everywhere.
+
+### The AI stack. Plain words.
+
+LLMs · MCP · Skills · Agents · Autonomous
+
+01 LLMs 02 MCP 03 Skills 04 Agents 05 Autonomous
+
+### LLMs.
+
+A brain in a chat box.
+
+ChatGPT, Claude, Gemini. Great at explaining and drafting. Blind to your repo unless you paste it in.
+
+You
+Why is LoginService crashing?+ pasted 40 lines & stack trace
+
+LLM
+Line 14: user can be null. Check before reading user.password.
+
+Stops here. It can only reply with text.
+
+01 LLMs 02 MCP 03 Skills 04 Agents 05 Autonomous
+
+### MCP.
+
+USB-C for AI.
+
+One standard plug so AI connects straight to your real tools. No more pasting screenshots.
+
+LLM
+
+MCP
+
+GitHub reads PRs & diffs
+
+Postgres inspects your tables
+
+Team Docs reads internal wikis
+
+Ask “Why did PR #12 fail?” → it reads the diff itself.
+
+01 LLMs 02 MCP 03 Skills 04 Agents 05 Autonomous
+
+### Skills.
+
+Your team’s saved playbook.
+
+A plain markdown file inside your repo with rules the AI has to follow every single time.
+
+AGENTS.md Repo rules
+
+- ✓Always write JUnit tests
+
+- ✓Check auth on every endpoint
+
+- ✓Run mvn test before finishing
+
+- ✓Keep PRs small & readable
+
+01 LLMs 02 MCP 03 Skills 04 Agents 05 Autonomous
+
+### Agents.
+
+The chat box gets hands.
+
+It edits files, runs commands, sees the error, and tries again in a loop until it passes.
+
+01 Edits LoginService.java
+
+02 Runs mvn test → 1 test failed
+
+03 Reads the error & fixes the bug
+
+04 Re-runs mvn test → All green
+
+01 LLMs 02 MCP 03 Skills 04 Agents 05 Autonomous
+
+### Autonomous.
+
+An agent on the night shift.
+
+Hand it a clear, scoped ticket and close your laptop. You wake up to a pull request.
+
+11:00 PM
+You assign a ticket “Upgrade 12 services to Java 21”
+
+02:14 AM
+Agent works overnight Branches · edits · runs tests · opens 12 PRs
+
+09:00 AM
+You review & decide Read the diffs. Approve or reject.
+
+### All five, one bug fix.
+
+From broken login ticket to merged pull request
+
+01 · Thinks
+LLM
+Understands the login crash report
+
+02 · Connects
+MCP
+Pulls the GitHub issue & DB schema
+
+03 · Follows rules
+Skills
+Reads AGENTS.md: auth checks + JUnit tests
+
+04 · Runs the loop
+Agent
+Edits code & runs mvn test till green
+
+05 · Opens PR #12
+Autonomous
+Ready in GitHub by morning
+
+The Foundation Git & GitHub · APIs · One language + SQL
+
+YOU review PR #12 & merge
+
+You don’t need all five this year.
+
+### Master the foundation.
+
+Autonomous
+
+Agents
+
+Skills
+
+MCP
+
+LLMs
+
+LATER
+
+The foundation NOW One language DSA OOP Databases Soft skills
+
+When AI writes 10× more code:
+
+### Read before you write.
+
+Your job isn’t typing code faster. It’s understanding what’s about to ship.
+
+AI · writing code 4,812 lines
+
+YOU · READING
+
+---
+
+### AI is a multiplier.
+
+Whatever habits you bring, it hits 10×.
+
+Strong foundation
+
+10×
+
+### leverage.
+
+Paste and pray
+
+10×
+
+### the mess.
+
+AN OLD RULE
+
+### Garbage in, garbage out.
+
+### Garbage in, 10× garbage out.
+
+### What would you refuse to merge?
+
+Bug 1
+Bug 2
+Fix
+
+OpenPR #12 · RefundController.java +8 −0
+
+1 + @PostMapping("/orders/{id}/refund")
+
+2 + public void refund(@PathVariable Long id) {
+
+3 + Order order = orderRepo.findById(id);
+
+4 + if (order.status.equals("REFUNDED")) return;
+
+5 + payments.refund(order.paymentId);
+
+6 + order.status = "REFUNDED";
+
+7 + orderRepo.save(order);
+
+8 + }
+
+Bug 1 · No ownership check Never checks order.belongsTo(currentUser). Anyone can refund anyone’s order.
+
+Bug 2 · Double refund Click twice fast → both pass line 4 before line 7 saves. Customer gets paid twice.
+
+Fix: verify ownership first ( 403 if not theirs), update status atomically in the DB before refunding, and never trust a single happy-path test.
+
+01 · Before code 02 · While coding 03 · After code Big picture
+
+### Think before
+you prompt.
+
+Challenge the design Ask AI what can fail, scale poorly, or get abused.
+
+List the edge cases Permissions, retries, empty inputs, slow networks.
+
+Agree on a short plan Lock down the rules before generating line 1.
+
+EXAMPLE · PR #12 /refund
+
+YOU → AI
+“Before we code POST /orders/{id}/refund, what security holes and edge cases should we handle?”
+
+CAUGHT BEFORE LINE 1
+✓ Verify the order belongs to the current user ( 403)
+
+✓ Block double-clicks with an atomic DB update
+
+✓ Return 404 if the order ID does not exist
+
+01 · Before code 02 · While coding 03 · After code Big picture
+
+### Draft in
+small steps.
+
+Where most people start, and where they stop.
+
+One piece at a time One endpoint or function, not a whole app in one shot.
+
+Give it your rules Point to existing patterns, types, and AGENTS.md.
+
+Keep diffs small Never accept 400 lines you cannot review in 5 minutes.
+
+EXAMPLE · PR #12 /refund
+
+LAZY PROMPT
+“Write a refund endpoint.”
+
+Ships PR #12 with 2 silent production bugs.
+
+GUIDED PROMPT
+“Implement /refund using our auth guard, atomic status update, and OrderRepo pattern.”
+
+Produces a clean, small diff that follows the plan.
+
+01 · Before code 02 · While coding 03 · After code Big picture
+
+### Prove it works
+before merge.
+
+AI writes hostile tests Test attackers, retries, and bad inputs, not just happy paths.
+
+AI roasts the diff Fresh prompt: hunt for security holes and edge cases.
+
+You read every line Run it locally, trace the logic, and sign off as owner.
+
+EXAMPLE · PR #12 mvn test
+
+PASS refund_otherUsersOrder_returns403()
+
+PASS refund_twoClicksAtOnce_refundsOnce()
+
+PASS refund_unknownOrder_returns404()
+
+YOU Read the 18-line diff, run it locally, then merge.
+
+01 · Before code 02 · While coding 03 · After code Big picture
+
+### Beyond code generation.
+
+Typing code is only the middle. The leverage is before and after.
+
+01 · Before code Plan first.
+
+- Challenge the design
+
+- List edge cases
+
+- Agree on a short spec
+
+Prevents bugs before line 1
+
+02 · While coding Draft small.
+
+- Feed your rules
+
+- Small, readable diffs
+
+Where most people stop
+
+03 · After code Prove & own.
+
+- Hostile tests (AI)
+
+- Bug-hunt the diff (AI)
+
+- Read every line (You)
+
+Verified before you merge
+
+### AI wrote it. You own it.
+
+Your name is on the PR. Production pages you, not the model.
+
+Merged PR #12 · RefundController.java
+
+Author AI You
+
+Approved by You
+
+3:07 AM PROD DOWN · PR #12 Paging: you
+
+---
+
+### What the job looks like.
+
+Two stories from my work: Java4Shell and EG Wizard.
+
+NOV 17, 2026 · JAVA4SHELL STORY 1 OF 2 · JDK BASE64 DECODER
+
+<$200
+
+One AI run. A few hours.
+
+HIGH-IMPACT RUNTIME BUG
+A serious bug inside
+Java itself.
+
+Effort to find Tiny prompt budget Blast radius Millions of servers
+
+### Finding it was $200. Fixing it everywhere was the job.
+
+1 AI run · <$200
+
+━━▶
+Emergency war room · Hundreds of services · Days of rollout
+
+01 · Audit Hunt every runtime Every service, container, and JDK version exposed.
+
+02 · Mitigate Contain it first Temporary guards while waiting for the official JDK fix.
+
+03 · Patch & ship Roll out the fix Rebuild images and deploy safely once the JDK patch lands.
+
+04 · At my work 1 week ago. My team was rolling this out across our platform.
+
+STORY 2 OF 2
+
+### One app? Easy. Hundreds? Build a tool.
+
+THE PROBLEM
+
+### Frameworks get old.
+
+Hundreds of apps on old versions
+
+Weeks to upgrade one by hand
+
+Every repo is a little different
+
+orders-apiOUTDATED
+
+paymentsOUTDATED
+
+authBEHIND
+
+searchOUTDATED
+
+billingOUTDATED
+
+gatewayCURRENT
+
+inventoryOUTDATED
+
+checkoutBEHIND
+
+reportsOUTDATED
+
+shippingOUTDATED
+
+catalogOUTDATED
+
+pricingBEHIND
+
+admin-uiOUTDATED
+
+ledgerOUTDATED
+
+profileCURRENT
+
+alertsOUTDATED
+
+cartOUTDATED
+
+supportBEHIND
+
+mobile-bffOUTDATED
+
+analyticsOUTDATED
+
++ hundreds more
+
+FIRST TRY
+
+### Just ask the AI?
+
+A clever prompt
+is not a plan.
+
+You
+“Upgrade this app to the new framework version.”
+
+AI · very confident
+1 Bump the version in the build file.
+
+2 Run fw migrate --auto Doesn’t exist
+
+3 Delete the old config. Done!Breaks login
+
+SO WE BUILT
+
+### EG Wizard.
+
+Human in the loop or Autonomous
+
+Upgrades apps to new framework versions. Safely. Consistently.
+
+01 Check What does this app need? Versions, dependencies, risky code. MCP · reads team docs
+
+02 Upgrade Recipes for known changes. AI for the messy, repo-specific parts. Skills · the playbook
+
+03 Validate Build, tests, checks. Fails? Read the error, fix, retry. Agent · retry loop
+
+04 Summarize Plain-English report: what changed, what needs a human. LLM · explains it
+
+Either mode: a human reviews every change before it merges.
+
+THE RESULT
+
+### Weeks. < 1 hour.
+
+Per app.
+Across hundreds of apps.
+
+Open EG Wizard · Upgrade to framework vNext
+
+✓Dependencies upgraded
+
+✓Code changes applied
+
+✓Build green
+
+✓Tests passing
+
+!Needs a human: custom security config
+
+App team reviews, merges, and picks the rollout date.
+
+### EG Wizard can open the pull request while you sleep.
+
+### So what are they paying you for?
+
+Who builds the tools? You.
+
+Who decided what’s safe to automate? You.
+
+Who reviews the pull request? You.
+
+Who gets paged when it breaks? You.
+
+Not for typing. For judgment.
+
+Not for typing. For judgment.
+
+### Still not convinced?
+
+Let’s take an example.
+
+AN EXAMPLE
+
+### Imagine you own a bridge.
+
+A real one. In a very dusty place.
+
+Dust every day. So you clean it every day.
+
+No time left to make it better.
+
+What if you build a tool for the cleaning?
+
+The tool cleans. You build.
+
+YOUR WEEK Cleaning Building
+
+SUN
+
+MON
+
+TUE
+
+WED
+
+THU
+
+FRI
+
+SAT
+
+SomedayNew lights SomedayThe next bridge
+
+That’s EG Wizard for me.
+
+### What’s your bridge?
+
+SomedayNew lights SomedayThe next bridge
+
+### The model will change.
+
+### You still decide.
+
+MODEL OF THE MONTH
+
+GPT Claude Gemini Llama DeepSeek Mistral Next one? GPT
+
+WHO DECIDES
+
+YOU
+
+---
+
+ONE QUICK DETOUR
+
+### Beyond code.
+
+AI is not only for your IDE. Use it everywhere.
+
+01 · LEARN FASTER
+
+### Teach you
+anything.
+
+Do not ask for a lecture. Make AI quiz you one step at a time until it sticks.
+
+COPY THIS PROMPT SOCRATIC TUTOR
+
+“Teach me database indexing from scratch. One small step at a time. After each step, ask me one question to test me. Do not move on until I get it right.”
+
+Works for OS, networks, algorithms, or a 2 AM exam.
+
+02 · UNSTUCK IN 60 SECONDS
+
+### Brainstorm with you.
+
+MESSY SEED
+“I need a graduation project for JU students. Help me explore angles.”
+
+Start messy. Think out loud.
+
+→
+
+01 · Narrow it Pick 1 real campus pain point, not 10 random features.
+
+02 · Flip it What if it worked with zero app install, right on WhatsApp?
+
+03 · Stress it Why would students stop opening it by week 2?
+
+04 · Scope it Cut the whole thing down to a 2-week live demo.
+
+03 · THINK SHARPER
+
+### Challenge you on a topic.
+
+YOUR TAKE
+“Microservices are always better than a monolith.”
+
+Prompt: “Attack my argument. Be brutally honest.”
+
+VS
+
+AI · DEVIL’S ADVOCATE
+
+- 1Who debugs distributed failures at 3 AM?
+
+- 2Your team has 3 devs, not 300.
+
+- 3Show me the bottleneck before splitting the DB.
+
+If your idea survives AI, it survives the interview.
+
+04 · REAL-LIFE TECH SUPPORT
+
+### Fix your Wi-Fi speed.
+
+BEFORE
+18Mbps
+
+“Why does Zoom freeze in my room?”
+
+PASTE ROUTER MODEL + SIGNAL
+1 Move 5 GHz off a crowded channel
+
+2 Set 80 MHz width + fast DNS
+
+3 Shift router away from concrete wall
+
+AFTER
+284Mbps
+
+Same router. Same ISP. Zero new hardware.
+
+05 · LIVING-ROOM HACKS
+
+### Fix your laggy TV OS.
+
+SMART TV · 2021
+Press remote.
+Wait 4 seconds.
+Ad banner loads.
+
+“My Android TV is painfully slow. Give me safe steps to fix it.”
+
+10-MINUTE AI FIX
+✓ Disable bloated pre-installed apps via ADB
+
+✓ Cut system animations to 0.5×
+
+✓ Swap to a clean, ad-free launcher
+
+Feels like a brand-new TV. Cost: $0.
+
+06 · STAY SAFE
+
+### Hack yourself first.
+
+REMEMBER JAVA4SHELL?
+<$200
+
+of AI found a serious bug in Java itself.
+
+Attackers have the same AI.
+Get there first.
+
+“Scan my repo for leaked keys and passwords.” Found: an API key committed in 2024
+
+“Is this ‘JU scholarship’ email real?” Fake sender domain. Don’t click.
+
+“Attack my graduation project like a hacker.” Found: SQL injection in the search box
+
+07 · AND ONE MORE THING
+
+### Create slides for your
+presentations.
+
+Outline the story, design custom layouts, iterate in minutes.
+
+CAUGHT RED-HANDED present.bynoor.io/ai-swe-2026
+
+Wait… what? You caught me :3
+
+Built with Hugo + Reveal.js + AI.
+Still argued with it and reviewed every single slide myself.
+
+---
+
+### Take this home.
+
+Five rules.
+One small step tonight for each.
+
+Rule 1 of 5
+
+Remember · the junior bar
+
+### Foundation first.
+
+The bar moved. The foundation stayed.
+
+Tonight Pick one language and SQL. Go deep, not wide.
+
+Rule 2 of 5
+
+Remember · the AI stack
+
+### Get AI out of the browser.
+
+Chat tab → CLI IDE MCP Skills Agents
+
+Tonight Install an AI CLI or editor. Write a ten-line AGENTS.md.
+
+Rule 3 of 5
+
+Remember · PR #12
+
+### Think before you prompt.
+
+Both bugs were preventable before line 1.
+
+Tonight Before your next feature, ask AI: “What can go wrong?”
+
+Rule 4 of 5
+
+Remember · who reviews? You.
+
+### AI wrote it. You own it.
+
+Read every line before it ships.
+
+Tonight Open one pull request to yourself. Read every line.
+
+Rule 5 of 5
+
+Remember · beyond code
+
+### Use it everywhere.
+
+Learn, brainstorm, argue, and hack yourself first.
+
+Tonight Ask AI to attack your own project.
+
+### Take this home.
+
+- 01Foundation first.
+
+- 02Get AI out of the browser.
+
+- 03Think before you prompt.
+
+- 04AI wrote it. You own it.
+
+- 05Use it everywhere.
+
+Scan for the slides
+
+present.bynoor.io/ai-swe-2026
+
+ONE LAST THOUGHT
+
+### What’s your bridge?
+
+Find your dust. Build the tool. Then build something new.
+
+SomedayNew lights SomedayThe next bridge
+
+---
+
+### Questions?
+
+Don’t you dare.
+
+bynoor.io
+linkedin.com/in/mohnoor94
+present.bynoor.io/ai-swe-2026
+
+---
+
+## Cracking the Tech Job Market
+
+- Date: May 2024
+- Audience: Computer science students and early-career developers
+- Slides: https://present.bynoor.io/market/
+- Plain text: https://present.bynoor.io/market/index.md
+- About this talk: https://bynoor.io/speaking/#market
+- In Arabic: https://bynoor.io/ar/speaking/#market
+
+What gets you hired in tech: frontend, backend, and other paths, the basics they all share, and career tips.
+
+### What it covers
+
+- The basics for every path: Git and GitHub, problem solving, one programming language, and SQL
+- Frontend: HTML, CSS, JavaScript, and one framework, such as React, Angular, or Vue
+- Backend: Java, JavaScript, Go, PHP, Python, C#, or Ruby, with the framework each is known for
+- Other paths: mobile, DevOps, QA automation, AI, low code, product and program management
+- Career tips, from learning the shell to soft skills and changing jobs
+
+
+Topics: Tech Job Market; Frontend Engineering; Backend Engineering; Software Engineering Careers; Soft Skills
+
+
+### Slides
+
+### Who am I?
+
+#### www.linkedin.com/in/mohnoor94/
+
+### A Computer Engineer
+
+Graduated from the University of Jordan in 2017
+
+### An Intern
+
+- Software Engineering Internship in Samsung R&D Institute - Jordan (2017)
+
+- Software Engineering Internship in Atypon - Jordan (2017)
+
+### A Software Engineer
+
+#### @Atypon
+
+- Automation Engineer (06/2017 - 10/2017)
+
+- FullStack Engineer (10/2017 - 09/2018)
+
+- Mid-Level FullStack Engineer (09/2018 - 08/2019)
+
+### A Software Engineer
+
+#### @Amazon
+
+- Software Development Engineer (09/2019 - 11/2021)
+
+### A Software Engineer
+
+#### @Expedia Group
+
+- Software Development Engineer III (12/2021 - Today)
+
+---
+
+### What will You Learn?
+
+- 101 Software Engineering Interview, Soft Skills && Basics
+
+- 101 Front-End Development
+
+- 101 Back-End Development
+
+- What Else?
+
+- Few Tips
+
+---
+
+### 101 Software Engineering Interview, Soft Skills && Basics
+
+### Cracking the Tech Job Interview
+
+---
+
+### 101 Software Engineering
+
+### Required Basics (Takeaways)
+
+Git & GitHub
+
+Problem Solving (Data Structures & Algorithms)
+
+X Programming Language
+
+SQL Basics
+
+---
+
+### 101 Frontend Engineering
+
+### What is Frontend?
+
+Let’s talk…
+
+### The Minimal Frontend Engineering Stack
+
+HTML
+
+CSS
+
+JavaScript
+
+### HTML
+
+HTML is the standard markup language for Web pages.
+
+With HTML, you can create your own Website.
+
+### CSS
+
+CSS is the language we use to style an HTML document.
+
+CSS describes how HTML elements should be displayed.
+
+### HTML & CSS
+
+#### Build Responsive Real-World Websites with HTML and CSS
+
+### JavaScript
+
+JavaScript is the world’s most popular programming language.
+
+JavaScript is the programming language of the Web.
+
+### JavaScript
+
+#### The Complete JavaScript Course 2024: From Zero to Expert!
+
+### Frameworks
+
+A JavaScript framework is a collection of JavaScript code libraries that provide a web developer with pre-written code for routine programming tasks.
+
+Frameworks are structures with a particular context and help you create web applications within that context.
+
+### Frameworks
+
+X JavaScript Framework
+
+where count(X) = 1
+
+### Frameworks
+
+React
+
+Angular
+
+Vue
+
+### Practice
+
+“Talk is cheap. Show me the code.”
+
+― Linus Torvalds
+
+PRACTICE!
+
+---
+
+### 101 Backend Engineering
+
+### What is Backend?
+
+Let’s talk…
+
+### The Minimal Backend Engineering Stack
+
+it depends…
+
+Let’s talk…
+
+### Most Common Programming Languages for Backend Development
+
+Java
+
+JavaScript
+
+Go
+
+PHP
+
+Python
+
+C#
+
+Ruby
+
+### Programming Languages
+
+Java: Spring
+
+JavaScript: Node.js
+
+Go: Gin
+
+PHP: Laravel
+
+Python: Django
+
+C#: ASP.NET
+
+Ruby: Ruby on Rails
+
+### Frameworks
+
+### Practice
+
+“Talk is cheap. Show me the code.”
+
+― Linus Torvalds
+
+PRACTICE!
+
+---
+
+### What Else?
+
+Mobile Development
+
+DevOps
+
+QA Automation
+
+AI AI AI! (ML / AI / Gen AI)
+
+### What Else?
+
+---
+
+Low Code
+
+Quality Engineering (QE / QA)
+
+Product Managers (PM)
+
+Program Managers (PM / TPM)
+
+### What Else?
+
+---
+
+### Few Tips
+
+Learn Shell
+
+Know Your IDE
+
+Type Faster
+
+Learn, Learn, and Learn!
+
+Invest in Yourself
+
+It’s Fine to Switch a Job
+
+Master the Soft Skills!
+
+### Few Tips
+
+---
+
+### Questions
+
+Don’t You Dare
+
+bynoor.io
+
+---
+
+## Cracking the Tech Job Interview
+
+- Date: May 2024
+- Audience: University students and candidates
+- Slides: https://present.bynoor.io/interview/
+- Plain text: https://present.bynoor.io/interview/index.md
+- About this talk: https://bynoor.io/speaking/#interview
+- In Arabic: https://bynoor.io/ar/speaking/#interview
+- Free guide: https://bynoor.io/technical-interview-preparation-kit/
+
+Prepare for tech interviews from university to the offer: LinkedIn, a one-page CV, internships, and mock interviews.
+
+### What it covers
+
+- Right now: LinkedIn, a one-page CV, team projects, and internships
+- Graduation year: choosing a specialization, and how big companies and startups differ
+- The last few months: a study plan, mock interviews, and several real ones
+- The interview day: ask questions and think out loud
+- The offer: know your value and learn to negotiate
+
+
+Topics: Technical Interview Preparation; Data Structures and Algorithms; Coding Interviews; Internships; Career Strategy
+
+
+### Slides
+
+### Who am I?
+
+#### www.linkedin.com/in/mohnoor94/
+
+### A Computer Engineer
+
+Graduated from the University of Jordan in 2017
+
+### An Intern
+
+- Software Engineering Internship in Samsung R&D Institute - Jordan (2017)
+
+- Software Engineering Internship in Atypon - Jordan (2017)
+
+### A Software Engineer
+
+#### @Atypon
+
+- Automation Engineer (06/2017 - 10/2017)
+
+- FullStack Engineer (10/2017 - 09/2018)
+
+- Mid-Level FullStack Engineer (09/2018 - 08/2019)
+
+### A Software Engineer
+
+#### @Amazon
+
+- Software Development Engineer (09/2019 - 11/2021)
+
+### A Software Engineer
+
+#### @Expedia Group
+
+- Software Development Engineer III (12/2021 - Today)
+
+---
+
+### How can You Prepare?
+
+- Right Now
+
+- The Graduation Year
+
+- The Last Few Months
+
+- The Interview Day
+
+- The Offer & Beyond
+
+---
+
+### How can You Prepare
+
+### Right Now?
+
+### انجح كهربا
+
+### LinkedIn
+
+Title
+
+Bio
+
+Skills
+
+Open to
+
+Connections
+
+Experience
+
+Projects
+
+Activities
+
+Recommendations
+
+### LinkedIn
+
+#### www.linkedin.com/in/mohnoor94/
+
+### Build Your CV
+
+One and only One Page
+
+No Pictures
+
+No Personal Information (Religion, Age, Relationship Status, Gender, etc.)
+
+Keep it Simple, and use Microsoft Word!
+
+Add Links to your Projects
+
+Add Links to your GitHub and LinkedIn accounts
+
+### Learn
+
+Git & GitHub
+
+X Programming Language
+
+Problem Solving
+
+### Learn
+
+#### Cracking the Coding Interview
+
+### Learn
+
+#### A Common-Sense Guide to Data Structures and Algorithms
+
+### Focus on Your Projects
+
+Work in teams
+
+Enjoy the process!
+
+### Get Multiple Internships
+
+1-3 Real Internships
+
+Startups, Mid & Large Companies
+
+Different Stacks & Experiences
+
+---
+
+### How can You Prepare
+
+### in the Graduation Year?
+
+### Focus on What You Want
+
+The Specialization
+
+The Tech Stack
+
+The Company Size
+
+The Exact Position
+
+### Know the Difference
+
+Big Companies
+Startups
+
+Stable
+Fast
+
+Bureaucratic
+Agile
+
+Focused Experience
+All-in-one
+
+Vertical Learning
+Horizontal Learning
+
+Less Responsibility
+More Responsibility
+
+$$$
+$
+
+### Focus on What Do You Want, and Prepare!
+
+### Focus on What You Want, and Prepare!
+
+Big Companies
+Startups
+
+Problem Solving
+***
+*
+
+Exact Tech Stack
+*
+***
+
+Continuous Learning Mindset
+***
+**
+
+Teamwork
+***
+*
+
+(not so) Soft Skills
+***
+*
+
+“ Any application that can be written in JavaScript, will eventually be written in JavaScript.” - Atwood’s Law
+
+Learn JavaScript
+
+### Learn JavaScript
+
+#### The Complete JavaScript Course 2022: From Zero to Expert!
+
+---
+
+### How can You Prepare
+
+### in the Last Few Months?
+
+### Stick to a Plan!
+
+### Read “Cracking the Coding Interview”, AGAIN!
+
+### Practice, Practice, & Practice!
+
+Technical Interview Preparation Kit
+
+The HackerRank Interview Preparation Kit
+
+### Schedule Multiple Interviews
+
+And make this a habit!
+
+### Fail Fast!
+
+### The (not so) Soft Skills
+
+You have to talk
+
+You have to think out loud
+
+You have to work on a team
+
+You have to accept feedback
+
+You have to have the growth mindset
+
+Communication is THE KEY!
+
+### Practice, Practice, & Practice!
+
+Mock Interviews are a MUST
+
+Pramp: Practice makes Perfect
+
+---
+
+### How can You Prepare
+
+### in THE DAY?
+
+### Sleep Well
+
+### Say Good Morning
+
+### Eat Well
+
+### Talk to People
+
+### Talk to Your Interviewer, and Ask Questions
+
+### THINK OUT LOUD
+
+### Good Luck!
+
+---
+
+### The Afterthoughts
+
+### Ask for Feedback
+
+After 1 Week
+
+After 2 Weeks
+
+After 1 Month
+
+…
+
+### The Offer & Beyond
+
+Know Your Value!
+
+Always Negotiate!
+
+But first, Learn how to do it
+
+---
+
+### Questions
+
+Don’t You Dare
+
+bynoor.io
+
+---
+
+## The New Java
+
+- Date: April 2021
+- Audience: Java and backend engineers
+- Slides: https://present.bynoor.io/java/
+- Plain text: https://present.bynoor.io/java/index.md
+- About this talk: https://bynoor.io/speaking/#java
+- In Arabic: https://bynoor.io/ar/speaking/#java
+
+What changed from Java 9 to Java 13, with code: JShell, modules, var, container awareness, and new String and File APIs.
+
+### What it covers
+
+- How Java releases changed: a new version every six months, with long-term support versions
+- JShell, for trying Java line by line
+- Modules with the Java Platform Module System (JPMS)
+- Local variable type inference with var, and when not to use it
+- Container awareness, so the JVM respects Docker limits
+
+
+Topics: Modern Java; Java 9 to 13; JShell; Java Platform Module System (JPMS); JVM
+
+
+### Slides
+
+### Java Versions
+
+Version
+Release Data
+Notes
+Important New Features
+
+JDK 1.0
+January 1996
+
+J2SE 5.0
+September 2004
+5 releases in 8 years
+Enhanced For Loop, Generics, Enums, Autoboxing
+
+Java SE 8 LTS
+March 2014
+Functional Programming (Lambdas, Streams, …) & static and default methods in interfaces
+
+Version
+Release Data
+Notes
+Important New Features
+
+Java SE 9
+September 2017
+4 releases in 13 years
+Modularization (Java Platform Module System) & JShell
+
+Java SE 10 (18.3)
+March 2018
+The new (time-based) versioning system!
+Local Variable Type Inference
+
+Java SE 11 (18.9) LTS
+September 2018
+First new Long Term Support Version
+
+Version
+Release Data
+Notes
+Important New Features
+
+Java SE 12 (19.3)
+March 2019
+
+Java SE 13 (19.9)
+September 2019
+
+Java SE 14 (20.3)
+March 2020
+switch expressions
+
+Version
+Release Data
+Notes
+Important New Features
+
+Java SE 15 (20.9)
+September 2020
+Text blocks
+
+Java SE 16 (21.3)
+March 2021
+Latest Version
+record classes
+
+Java SE 17 (21.9) LTS
+September 2021
+The next LTS version
+
+---
+
+### Java 9
+
+### JShell
+
+- The Java Shell tool (JShell) is an interactive tool for learning the Java programming language and prototyping Java code.
+
+- JShell is a Read-Evaluate-Print Loop ( REPL), which evaluates declarations, statements, and expressions as they are entered and immediately shows the results.
+
+- The tool is run from the command line.
+
+- Using JShell, you can enter program elements one at a time, immediately see the result, and make adjustments as needed.
+
+- You can use Java to write scripts!
+
+### Modules
+
+(Java 9 Platform Module System - JPMS)
+
+Modularity adds a higher level of aggregation above packages.
+
+The key new language element is the module:
+
+- a uniquely named, reusable group of related packages, as well as resources (such as images and XML files) and a module descriptor specifying.
+
+### Private interface Methods
+
+```
+public interface MyInterface {
+
+    void normalInterfaceMethod();
+
+    default void interfaceMethodWithDefault() {  init(); }
+
+    default void anotherDefaultMethod() { init(); }
+
+    // This method is not part of the public API exposed by MyInterface
+    private void init() { System.out.println("Initializing"); }
+
+    // This method is not part of the public API exposed by MyInterface
+    private static void doSomething() { System.out.println("Doing Something!"); }
+}
+
+```
+
+### Collection Factory Methods
+
+```
+
+Set<Integer> ints = Set.of(1, 2, 3);
+List<String> strings = List.of("first", "second");
+
+```
+
+### More Resources
+
+- 9 new features in Java 9
+
+- Java 9 Features with Examples
+
+- Java Platform, Standard Edition Java Shell User’s Guide
+
+- Understanding Java 9 Modules
+
+- A Guide to Java 9 Modularity
+
+---
+
+### Java 10
+
+### Local Variable Type Inference
+
+```
+String message1 = "Good bye, Java 9";
+
+var message2 = "Hello, Java 10";
+
+```
+
+```
+Map<Integer, String> map = new HashMap<>();
+
+var idToNameMap = new HashMap<Integer, String>();
+
+```
+
+- Note that this feature is available only for local variables with the initializer.
+
+It cannot be used for member variables, method parameters, return types, etc.
+
+The initializer is required as without which compiler won’t be able to infer the type.
+
+It is not always a good idea to use a var.
+
+```
+var result = obj.prcoess();
+
+var x = emp.getProjects.stream()
+    .findFirst()
+    .map(String::length)
+    .orElse(0);
+
+```
+
+### Container Awareness
+
+JVMs are now aware of being run in a Docker container and will extract container-specific configuration instead of querying the operating system itself.
+
+- This applies to data like the number of CPUs and total memory that have been allocated to the container.
+
+This support is only available for Linux-based platforms
+
+### copyOf()
+
+(Create Unmodifiable Collections)
+
+- java.util.List, java.util.Map and java.util.Set each got a new static method copyOf(#collection#).
+
+- It returns the unmodifiable copy of the given Collection.
+
+```
+List<Integer> copyList = List.copyOf(someIntList);
+
+```
+
+- Any attempt to modify such a collection would result in java.lang.UnsupportedOperationException runtime exception.
+
+### toUnmodifiable###()
+
+- java.util.stream.Collectors get additional methods to collect a Stream into an unmodifiable List, Map or Set.
+
+```
+List<Integer> evenList = someIntList.stream()
+    .filter(i -> i % 2 == 0)
+    .collect(Collectors.toUnmodifiableList());
+
+```
+
+- Any attempt to modify such a collection would result in java.lang.UnsupportedOperationException runtime exception.
+
+### Time-Based Release Versioning
+
+- A new Java release every six months starting from this version (Java 10 / 18.3).
+
+- These are called feature releases and are expected to contain at least one significant feature.
+
+- Support for the feature release will last only for six months, i.e., until next feature release.
+
+- Long-term support release will be marked as LTS.
+
+- Support for such release will be for three years.
+
+- Java 11 (18.9) will be an LTS release.
+
+### More Resources
+
+- New Features in Java 10
+
+- Java 10 Local Variable Type-Inference
+
+---
+
+### Java 11
+
+#### The Current LTS Version
+
+### Oracle vs. Open JDK
+
+- Java 10 was the last free Oracle JDK release that we could use commercially without a license.
+
+- Starting with Java 11, there’s no free long-term support (LTS) from Oracle.
+
+- Open JDK releases are still free and open-source.
+
+### New String Methods
+
+- isBlank: Empty Strings and Strings with only white spaces are treated as blank.
+
+```
+System.out.println(" ".isBlank());      // true
+System.out.println("Noor".isBlank());   // false
+System.out.println("".isBlank());       // true
+
+```
+
+- lines: Returns a stream of strings, which is a collection of all substrings split by lines.
+
+- Can be very useful when reading from files.
+
+```
+String str = "First\nSecond\nThird";
+System.out.println(str);
+System.out.println("---");
+System.out.println(str.lines().collect(Collectors.toList()));
+
+```
+
+This will result in the following output:
+
+```
+First
+Second
+Third
+---
+[First, Second, Third]
+```
+
+- strip: Removes the white space from both, beginning, and the end of string.
+
+- stripLeading: Removes the white space from the beginning of string.
+
+- stripTrailing: Removes the white space from the end of string.
+
+```
+String str = "  Noor  ";
+System.out.println("|" + str                  + "|"); // |  Noor  |
+System.out.println("|" + str.strip()          + "|"); // |Noor|
+System.out.println("|" + str.stripLeading()   + "|"); // |Noor  |
+System.out.println("|" + str.stripTrailing()  + "|"); // |  Noor|
+
+```
+
+- repeat: Returns a string whose value is the concatenation of this string repeated count times.
+
+```
+System.out.println("=".repeat(10));   // ==========
+
+```
+
+### New File Methods
+
+- We can use the new readString and writeString static methods from the Files class.
+
+```
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
+
+public class StringMethods {
+    public static void main(String[] args) throws IOException {
+        Path filePath = Files.createFile(Path.of("file.txt"));
+
+        // writeString: will wtite a string to the file
+        Files.writeString(filePath, "Sample text");
+
+        // readString: will read the file as a string
+        String fileContent = Files.readString(filePath);
+
+        System.out.println(fileContent);  // Sample text
+    }
+}
+
+```
+
+### The not Predicate Method
+
+```
+import java.util.List;
+import java.util.function.Predicate;
+import java.util.stream.Collectors;
+
+public class StringMethods {
+    public static void main(String[] args) {
+        List<String> sampleList = List.of("Hello", "\n \n", "World", " ", "");
+
+        // Java 10 and before
+        List<String> notEmptyStrings10 = sampleList.stream()
+                .filter(s -> !s.isBlank())
+                .collect(Collectors.toList());
+        System.out.println(notEmptyStrings10);  // [Hello, World]
+
+        // Java 11
+        List<String> notEmptyStrings11 = sampleList.stream()
+                .filter(Predicate.not(String::isBlank))
+                .collect(Collectors.toList());
+        System.out.println(notEmptyStrings11);  // [Hello, World]
+    }
+}
+
+```
+
+### More Resources
+
+- New Features in Java 11
+
+- Java 11 Features
+
+- What is new in Java 11
+
+---
+
+### Java 12
+
+### New String Methods
+
+- indent: Adjusts the indentation of each line of this string based on the value of n.
+
+```
+String text = "Hello World!\nThis is Noor.";
+System.out.println(text.indent(4));
+
+```
+
+```
+    Hello World!
+    This is Noor.
+
+```
+
+There are some other new methods, like transform.
+
+### File::mismatch Method
+
+- Finds and returns the position of the first mismatched byte in the content of two files, or -1L if there is no mismatch.
+
+- The position will be in the inclusive range of 0L up to the size (in bytes) of the smaller file.
+
+```
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
+
+public class StringMethods {
+    public static void main(String[] args) throws IOException {
+        Path filePath1 = Files.createFile(Path.of("file1.txt"));
+        Path filePath2 = Files.createFile(Path.of("file2.txt"));
+        Path filePath3 = Files.createFile(Path.of("file3.txt"));
+        Files.writeString(filePath1, "Hello world from Noor");
+        Files.writeString(filePath2, "Hello world from Noor");
+        Files.writeString(filePath3, "Hello world from noor");
+
+        System.out.println(Files.mismatch(filePath1, filePath2));   // -1
+        System.out.println(Files.mismatch(filePath1, filePath3));   // 17
+    }
+}
+
+```
+
+### More Resources
+
+- New Features in Java 12
+
+- Java 12 Features
+
+- Java 12: New Features and Enhancements Developers Should Know
+
+---
+
+### Java 13
+
+Not a lot of finalized new features are introduced in Java 13.
+
+### More Resources
+
+- New Features in Java 13
+
+- Java 13 Features
+
+- Java 13 – a deep dive into the JDK’s new features
+
