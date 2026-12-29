@@ -16,9 +16,10 @@ The list comes from the Hugo sections, so new talks show up on their own. Draft 
 
 This site and bynoor.io describe one person. Every page uses the same person id (`https://bynoor.io/#person`), and every talk points to its part of `bynoor.io/speaking/` (`#learn-right`, `#java`). bynoor.io uses the same talk ids (`https://present.bynoor.io/java/#talk`).
 
-- `data/person.toml`: name, job, and profiles. If they change on bynoor.io, change them here.
-- `[about]` in a talk's `_index.md`: `summary` (the text under the title in Google, 120 characters at most, " By Mohammad Noor Abu Khlaif." is added), `audience`, `event`, `guide`, and `covers`. `description` stays the short line on the homepage. Write only what the slides really say.
+- `data/person.toml`: name, job, location (`city`, `country`), `speaking`, `speakingAr`, and profiles. If they change on bynoor.io, change them here.
+- `[about]` in a talk's `_index.md`: `summary` (the text under the title in Google, 120 characters at most, " By Mohammad Noor Abu Khlaif." is added), `audience`, `event`, `guide`, `superseded_by` (relative path to a newer version of the talk, such as `"/learn-right/"`), and `covers`. `description` stays the short line on the homepage. Write only what the slides really say.
 - `layouts/partials/seo-meta.html`: titles, descriptions, share cards, and structured data for all pages.
+- `layouts/partials/reveal-hugo/end.html`: footer chrome on every talk, including the `speaking` link back to `bynoor.io/speaking/#<slug>` (or `bynoor.io/speaking/` when `speaker_page = false`).
 - `/llms.txt` (`layouts/home.llms.txt`) lists every talk, and `/<talk>/index.md` (`layouts/section.talk.md`) is one talk as plain text. Both are built from the same facts, and both link to `bynoor.io/llms.txt` and `bynoor.io/llms-full.txt`, which link back here. A talk needs `outputs = ["Reveal", "Talk"]`.
 - The dates in `sitemap.xml` come from Git: the last commit on any slide of the talk.
 - Share cards are in `static/og/`. After a new talk or a new title, run `node scripts/share-cards.mjs`. A talk with no card uses the homepage card.

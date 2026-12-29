@@ -1,7 +1,12 @@
+{{- $me := hugo.Data.person -}}
+{{- $about := .Params.about | default dict -}}
 {{- $path := strings.TrimSuffix "/" .RelPermalink -}}
+{{- $slug := path.Base .RelPermalink -}}
+{{- $speaking := cond (ne $about.speaker_page false) (printf "%s#%s" $me.speaking $slug) $me.speaking -}}
 <div class="slide-meta">
   <span class="slide-links">
-    <a class="slide-credit" href="https://bynoor.io">bynoor.io</a>
+    <a class="slide-credit" href="{{ $me.url }}">bynoor.io</a>
+    <a class="slide-speaking" href="{{ $speaking }}" title="About this talk on bynoor.io">speaking</a>
     <a class="slide-home" href="{{ "/" | relURL }}">present.bynoor.io</a>
   </span>
   <span class="slide-path">present.bynoor.io{{ $path }}</span>
