@@ -1,0 +1,69 @@
+{{- /* Extract readable plain-text Markdown from a talk's child slide pages.
+       Speaker notes, SVGs, scripts, styles, and decorative stage props are stripped. */ -}}
+{{- $chunks := slice -}}
+{{- range .Pages.ByWeight -}}
+  {{- if not .Draft -}}
+    {{- $html := .Content -}}
+    {{- /* Remove non-content blocks first so nested tags do not complicate later rules. */ -}}
+    {{- $html = $html | replaceRE `(?s)<aside[^>]*class="[^"]*notes[^"]*"[^>]*>.*?</aside>` "" -}}
+    {{- $html = $html | replaceRE `(?s)<script[^>]*>.*?</script>` "" -}}
+    {{- $html = $html | replaceRE `(?s)<style[^>]*>.*?</style>` "" -}}
+    {{- $html = $html | replaceRE `(?s)<svg[^>]*>.*?</svg>` "" -}}
+    {{- $html = $html | replaceRE `(?s)<div[^>]*class="[^"]*fw-door fw-go[^"]*"[^>]*>.*?</div>` "" -}}
+    {{- $html = $html | replaceRE `(?s)<div[^>]*class="[^"]*fw-onair[^"]*"[^>]*>.*?</div>` "" -}}
+    {{- $html = $html | replaceRE `(?s)<div[^>]*class="[^"]*fw-trail[^"]*"[^>]*>.*?</div>` "" -}}
+    {{- $html = $html | replaceRE `(?s)<span[^>]*class="[^"]*step-triggers[^"]*"[^>]*>.*?</span>` "" -}}
+    {{- $html = $html | replaceRE `(?s)<button[^>]*class="[^"]*fw-copy[^"]*"[^>]*>.*?</button>` "" -}}
+    {{- /* Turn split-letter fw-chapter headings into clean headings. */ -}}
+    {{- $html = $html | replaceRE `(?s)<h2[^>]*class="[^"]*fw-ch-w[^"]*"[^>]*aria-label="([^"]+)"[^>]*>.*?</h2>` "\n### $1\n" -}}
+    {{- /* Preserve code and prompt blocks as fenced Markdown without extra spacing inside. */ -}}
+    {{- $parts := split $html "<pre" -}}
+    {{- $rebuilt := index $parts 0 | replaceRE `(?i)</span>\s*<span` "</span> <span" | replaceRE `(?i)</(b|strong|code|em|i|time|small|kbd)>([^\s.,;:!?)])` "</$1> $2" | replaceRE `(?i)([^\s>])<(b|strong|code|em)\b` "$1 <$2" -}}
+    {{- range $i, $p := after 1 $parts -}}
+      {{- $idx := split $p "</pre>" -}}
+      {{- $preBody := printf "<pre%s" (index $idx 0) -}}
+      {{- $preBody = $preBody | replaceRE `(?is)^<pre[^>]*>` "\n```\n" -}}
+      {{- $rest := "" -}}
+      {{- if gt (len $idx) 1 -}}
+        {{- $rest = delimit (after 1 $idx) "</pre>" -}}
+        {{- $rest = $rest | replaceRE `(?i)</span>\s*<span` "</span> <span" | replaceRE `(?i)</(b|strong|code|em|i|time|small|kbd)>([^\s.,;:!?)])` "</$1> $2" | replaceRE `(?i)([^\s>])<(b|strong|code|em)\b` "$1 <$2" -}}
+      {{- end -}}
+      {{- $rebuilt = printf "%s%s\n```\n%s" $rebuilt $preBody $rest -}}
+    {{- end -}}
+    {{- $html = $rebuilt -}}
+    {{- /* Map headings, lists, breaks, and table cells to Markdown. */ -}}
+    {{- $html = $html | replaceRE `(?i)<h[12][^>]*>` "\n### " -}}
+    {{- $html = $html | replaceRE `(?i)<h[34][^>]*>` "\n#### " -}}
+    {{- $html = $html | replaceRE `(?i)<li[^>]*>` "\n- " -}}
+    {{- $html = $html | replaceRE `(?i)<br\s*/?>` "\n" -}}
+    {{- $html = $html | replaceRE `(?i)</(h[1-6]|p|li|div|section|tr|blockquote)>` "\n" -}}
+    {{- $html = $html | replaceRE `(?i)</(td|th)>` " | " -}}
+    {{- /* Remove all remaining HTML tags and decode entities. */ -}}
+    {{- $text := $html | replaceRE `<[^>]+>` "" | htmlUnescape -}}
+    {{- /* Clean whitespace while preserving indentation inside fenced code blocks. */ -}}
+    {{- $inCode := false -}}
+    {{- $lines := slice -}}
+    {{- range split $text "\n" -}}
+      {{- $line := . | replaceRE `\r` "" | replaceRE `\x{00a0}` " " -}}
+      {{- $trimmed := trim $line " \t" -}}
+      {{- if eq $trimmed "```" -}}
+        {{- $inCode = not $inCode -}}
+        {{- $lines = $lines | append "```" -}}
+      {{- else if $inCode -}}
+        {{- $lines = $lines | append ($line | replaceRE `[ \t]+$` "") -}}
+      {{- else -}}
+        {{- $clean := $trimmed | replaceRE `[ \t]+` " " | replaceRE `\|[ \t]+\|` "| |" | replaceRE `[ \t]+\|$` "" -}}
+        {{- if and (ne $clean "-") (ne $clean "###") (ne $clean "####") (ne $clean "|") -}}
+          {{- $lines = $lines | append $clean -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $out := delimit $lines "\n" | replaceRE `\n{3,}` "\n\n" -}}
+    {{- $out = trim $out "\n" -}}
+    {{- if $out -}}
+      {{- $chunks = $chunks | append $out -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- /* Return raw string so Hugo does not HTML-escape Markdown quotes, +, or >. */ -}}
+{{- return (delimit $chunks "\n\n---\n\n") -}}

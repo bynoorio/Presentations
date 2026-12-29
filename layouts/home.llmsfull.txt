@@ -1,0 +1,66 @@
+{{- $me := hugo.Data.person -}}
+# Talks by {{ $me.name }} (Full Slide Text)
+
+> Slide decks by {{ $me.name }} (Noor), a software engineer at {{ $me.employer }} (formerly at Amazon) and a speaker in English and Arabic, based in Amman, Jordan. This file combines every published talk with its cleaned slide text.
+
+- Short index: {{ site.Home.Permalink }}llms.txt
+- Speaker profile (English): {{ $me.speaking }}
+- Speaker profile (Arabic): {{ $me.speakingAr }}
+- bynoor.io short profile: {{ $me.llms }}
+- bynoor.io full dossier: {{ $me.llmsFull }}
+
+The slides are in English; sessions are delivered live in English or Arabic.
+
+{{ range partial "talks.html" . -}}
+{{- $about := .Params.about | default dict -}}
+{{- $slug := path.Base .RelPermalink -}}
+---
+
+## {{ .Title }}
+
+- Date: {{ .Date.Format "January 2006" }}
+{{- with $about.event }}
+- Event: {{ . }}
+{{- end }}
+{{- with $about.audience }}
+- Audience: {{ . }}
+{{- end }}
+- Slides: {{ .Permalink }}
+{{- with .OutputFormats.Get "Talk" }}
+- Plain text: {{ .Permalink }}
+{{- end }}
+{{- if ne $about.speaker_page false }}
+- About this talk: {{ $me.speaking }}#{{ $slug }}
+- In Arabic: {{ $me.speakingAr }}#{{ $slug }}
+{{- end }}
+{{- with $about.guide }}
+- Free guide: {{ . }}
+{{- end }}
+{{- with $about.superseded_by -}}
+  {{- with site.GetPage . }}
+- Newer version: [{{ .Title }}]({{ with .OutputFormats.Get "Talk" }}{{ .Permalink }}{{ else }}{{ .Permalink }}{{ end }}) (slides: {{ .Permalink }})
+  {{- end -}}
+{{- end }}
+
+{{ or $about.summary .Description }}
+{{- with $about.covers }}
+
+### What it covers
+
+{{ range . -}}
+- {{ . }}
+{{ end -}}
+{{- end }}
+{{- with .Params.topics }}
+
+Topics: {{ delimit . "; " }}
+{{- end }}
+{{ $slides := partial "talk-slides-md.html" . -}}
+{{- if $slides }}
+
+### Slides
+
+{{ $slides }}
+{{- end }}
+
+{{ end -}}

@@ -5,11 +5,19 @@
 
 The name is also written Mohammad Noor AbuKhleif, and محمد نور أبو خليف in Arabic. The slides are in English.
 
+For every talk with full slide text in one file, see {{ site.Home.Permalink }}llms-full.txt.
+
 ## Talks
 
 {{ range partial "talks.html" . -}}
 {{- $about := .Params.about | default dict -}}
-- [{{ .Title }}]({{ with .OutputFormats.Get "Talk" }}{{ .Permalink }}{{ else }}{{ $.Permalink }}{{ end }}): {{ .Date.Format "January 2006" }}{{ with $about.event }}, {{ . }}{{ end }}. {{ or $about.summary .Description }} Slides: {{ .Permalink }}
+{{- $newerNote := "" -}}
+{{- with $about.superseded_by -}}
+  {{- with site.GetPage . -}}
+    {{- $newerNote = printf " (Newer version: %s at %s)" .Title .Permalink -}}
+  {{- end -}}
+{{- end -}}
+- [{{ .Title }}]({{ with .OutputFormats.Get "Talk" }}{{ .Permalink }}{{ else }}{{ $.Permalink }}{{ end }}): {{ .Date.Format "January 2006" }}{{ with $about.event }}, {{ . }}{{ end }}. {{ or $about.summary .Description }} Slides: {{ .Permalink }}{{ $newerNote }}
 {{ end }}
 ## About the speaker
 
