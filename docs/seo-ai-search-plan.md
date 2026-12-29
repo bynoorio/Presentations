@@ -38,4 +38,7 @@ This checklist tracks every improvement for search engines, AI search tools, and
 
 ## Priority 4: Optional polish
 
+- [x] (`Presentations`) Add `recordedAt` (`Event`), `abstract`, and `keywords` to talk JSON-LD in `layouts/partials/seo-meta.html`.
+- [x] (`Presentations`) Add `About this talk & booking` and `bynoor.io` footer links to the mobile slide drawer and fix the mobile title suffix stripping in `assets/js/mobile-deck.js` and `assets/css/mobile-deck.css`.
+- [x] (`Presentations`) Fix Hugo's `.Site.AllPages` deprecation warning in `layouts/partials/layout/javascript.html`.
 - [ ] (`Presentations`) Audit and convert inner-slide `<h1>` tags to `<h2>` carefully where CSS selectors (`first-website.css:115`, `learn-right.css:3778,4251,4452,4594`, `noor-slides.css:90`) allow without visual changes.
