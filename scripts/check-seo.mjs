@@ -2,7 +2,8 @@
 // OG share cards, and the no-em-dash writing rule against a built Hugo directory.
 // Usage: node scripts/check-seo.mjs [buildDir]
 
-import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { extname, join, resolve } from "node:path";
 
 const buildDir = resolve(process.argv[2] || "public");
@@ -102,6 +103,14 @@ for (const slug of ["", ...slugs]) {
         check(Boolean(talk.keywords), `${label}: talk missing keywords`);
         check(Boolean(talk.datePublished), `${label}: talk missing datePublished`);
         check(Boolean(talk.dateModified), `${label}: talk missing dateModified`);
+        // Schema.org allows isRelatedTo on products and services only.
+        check(!talk.isRelatedTo, `${label}: use mentions, not isRelatedTo, on a talk`);
+        if (talk.recordedAt) {
+          check(
+            /^\d{4}-\d{2}(-\d{2})?$/.test(talk.recordedAt.startDate),
+            `${label}: event_date should look like 2026-11-24, or 2026-11 when the day is not known`
+          );
+        }
       }
 
       // OG card
@@ -125,45 +134,29 @@ for (const slug of ["", ...slugs]) {
   }
 }
 
-// 4. Validate static legacy redirect pages include noindex, follow
+// 4. Old addresses redirect at once and name the new page. No noindex: it would tell
+// search engines to drop the page instead of passing it on.
 const staticDir = join(repoRoot, "static");
 for (const entry of readdirSync(staticDir)) {
-  const full = join(staticDir, entry);
-  if (!statSync(full).isDirectory() || entry === "og") continue;
-  const idx = join(full, "index.html");
+  const idx = join(staticDir, entry, "index.html");
   if (!existsSync(idx)) continue;
   const html = readText(idx);
-  if (/http-equiv=["']?refresh["']?/i.test(html)) {
-    check(
-      /<meta[^>]*name=["']?robots["']?[^>]*content=["']?noindex,\s*follow["']?/i.test(html),
-      `static/${entry}/index.html: missing noindex, follow meta tag`
-    );
-  }
+  const target = html.match(/http-equiv="refresh" content="0; url=(\/[^"]+\/)"/i)?.[1];
+  if (!target) continue;
+  const label = `static/${entry}/index.html`;
+  check(html.includes(`rel="canonical" href="https://present.bynoor.io${target}"`), `${label}: canonical is not ${target}`);
+  check(existsSync(join(buildDir, target, "index.html")), `${label}: ${target} does not exist`);
+  check(!/noindex/i.test(html), `${label}: remove noindex, the redirect and the canonical are enough`);
 }
 
-// 5. Enforce the no-em-dash writing rule across repo text files
-const textExts = new Set([".md", ".html", ".txt", ".toml", ".yml", ".yaml", ".js", ".mjs", ".css", ".json"]);
-const walk = (dir) => {
-  if (!existsSync(dir)) return;
-  for (const name of readdirSync(dir)) {
-    const full = join(dir, name);
-    const st = statSync(full);
-    if (st.isDirectory()) {
-      walk(full);
-    } else if (textExts.has(extname(name))) {
-      const content = readText(full);
-      if (content.includes("\u2014")) {
-        errors.push(`Em dash (U+2014) found in ${full.slice(repoRoot.length + 1)}`);
-      }
-    }
-  }
-};
-
-for (const target of ["content", "layouts", "data", "docs", "scripts"]) {
-  walk(join(repoRoot, target));
-}
-if (existsSync(join(repoRoot, "AGENTS.md")) && readText(join(repoRoot, "AGENTS.md")).includes("\u2014")) {
-  errors.push("Em dash (U+2014) found in AGENTS.md");
+// 5. Enforce the no-em-dash writing rule on every text file in Git. The two skipped
+// folders hold tool output and the rule's own bad examples.
+const textExts = new Set([".md", ".html", ".txt", ".toml", ".yml", ".yaml", ".js", ".mjs", ".css", ".json", ".jsonc", ".ts"]);
+const skipped = /^(\.taste-skill|\.cursor)\//;
+const tracked = execFileSync("git", ["ls-files", "-z"], { cwd: repoRoot, encoding: "utf8" }).split("\0");
+for (const file of tracked) {
+  if (!textExts.has(extname(file)) || skipped.test(file) || !existsSync(join(repoRoot, file))) continue;
+  check(!readText(join(repoRoot, file)).includes("\u2014"), `Em dash (U+2014) found in ${file}`);
 }
 
 if (errors.length > 0) {

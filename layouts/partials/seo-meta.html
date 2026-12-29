@@ -149,18 +149,22 @@
   {{- with $about.superseded_by -}}
     {{- with site.GetPage . -}}
       {{- $related = $related | append (dict "@type" "PresentationDigitalDocument" "@id" (printf "%s#talk" .Permalink) "url" .Permalink "name" .Title) -}}
+    {{- else -}}
+      {{- errorf "superseded_by %q in %s is not a published talk" . $.File.Path -}}
     {{- end -}}
   {{- end -}}
-  {{- if gt (len $related) 0 }}{{ $talk = merge $talk (dict "isRelatedTo" $related) }}{{ end -}}
+  {{- if gt (len $related) 0 }}{{ $talk = merge $talk (dict "mentions" $related) }}{{ end -}}
   {{- with $topics }}{{ $talk = merge $talk (dict "about" .) }}{{ end -}}
   {{- with .Params.topics }}{{ $talk = merge $talk (dict "keywords" (delimit . ", ")) }}{{ end -}}
   {{- with $about.covers }}{{ $talk = merge $talk (dict "teaches" . "abstract" (delimit . ". ")) }}{{ end -}}
+  {{- /* The day of the event can differ from the day the slides went online. The city is the last part of the event. */ -}}
   {{- with $about.event -}}
+    {{- $place := split . ", " -}}
     {{- $talk = merge $talk (dict "recordedAt" (dict
       "@type" "Event"
       "name" .
-      "startDate" ($.Date.Format "2006-01-02")
-      "location" (dict "@type" "Place" "name" . "address" (dict "@type" "PostalAddress" "addressLocality" $me.city "addressCountry" $me.country))
+      "startDate" (or $about.event_date ($.Date.Format "2006-01-02"))
+      "location" (dict "@type" "Place" "name" . "address" (dict "@type" "PostalAddress" "addressLocality" (index $place (sub (len $place) 1)) "addressCountry" (or $about.event_country $me.country)))
       "performer" $ref
     )) -}}
   {{- end -}}

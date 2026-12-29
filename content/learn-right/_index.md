@@ -19,6 +19,7 @@ auto_animate_easing = "cubic-bezier(0.22, 1, 0.36, 1)"
 summary = "What a junior engineer needs in 2026: Git, APIs, SQL, and using AI on purpose instead of letting it do the thinking."
 audience = "Students"
 event = "IEEE SIGHT at Applied Science University (ASU), Amman"
+event_date = "2026-12"
 covers = [
   "What a junior engineer needs in 2026: the same foundation as before, plus using AI on purpose, explaining the result, and proving it is right",
   "Three basics university skips: Git and pull requests, APIs, and one language learned deeply with SQL",

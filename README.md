@@ -27,10 +27,10 @@ hugo server
 
 ## Project Structure
 
-- `content/` — Markdown slide decks (one directory per talk)
-- `layouts/` — Custom Hugo templates, homepage, and remote client (`layouts/partials/remote.html`)
-- `remote-relay/` — Cloudflare Worker + Durable Object WebSocket relay for controlling slides from a phone (`?deck=KEY` on the screen, `?remote=KEY` on the phone)
-- `themes/reveal-hugo/` — `reveal-hugo` theme submodule
+- `content/`: Markdown slide decks (one directory per talk)
+- `layouts/`: Custom Hugo templates, homepage, and remote client (`layouts/partials/remote.html`)
+- `remote-relay/`: Cloudflare Worker + Durable Object WebSocket relay for controlling slides from a phone (`?deck=KEY` on the screen, `?remote=KEY` on the phone)
+- `themes/reveal-hugo/`: `reveal-hugo` theme submodule
 
 ## Deployment
 

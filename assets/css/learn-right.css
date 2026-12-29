@@ -3846,9 +3846,9 @@ body:has(.reveal.overview) .bb.is-ready, body:has(.reveal.paused) .bb.is-ready {
 .bb {
   position: fixed;
   z-index: 7;
-  left: 250px;
+  left: 320px;
   bottom: 0;
-  width: calc(100vw - 600px);
+  width: calc(100vw - 670px);
   height: auto;
   overflow: visible;
   pointer-events: none;
