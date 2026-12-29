@@ -7,6 +7,7 @@
 - Event: Al Hussein Technical University (HTU), Amman
 - Audience: Students
 - Slides: https://present.bynoor.io/first-website/
+- About this talk: https://bynoor.io/speaking/#first-website
 
 ## What it covers
 
