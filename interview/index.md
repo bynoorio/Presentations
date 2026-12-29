@@ -28,17 +28,17 @@ Topics: Technical Interview Preparation; Data Structures and Algorithms; Coding 
 
 #### www.linkedin.com/in/mohnoor94/
 
-### A Computer Engineer
+#### A Computer Engineer
 
 Graduated from the University of Jordan in 2017
 
-### An Intern
+#### An Intern
 
 - Software Engineering Internship in Samsung R&D Institute - Jordan (2017)
 
 - Software Engineering Internship in Atypon - Jordan (2017)
 
-### A Software Engineer
+#### A Software Engineer
 
 #### @Atypon
 
@@ -48,13 +48,13 @@ Graduated from the University of Jordan in 2017
 
 - Mid-Level FullStack Engineer (09/2018 - 08/2019)
 
-### A Software Engineer
+#### A Software Engineer
 
 #### @Amazon
 
 - Software Development Engineer (09/2019 - 11/2021)
 
-### A Software Engineer
+#### A Software Engineer
 
 #### @Expedia Group
 
@@ -78,7 +78,7 @@ Graduated from the University of Jordan in 2017
 
 ### How can You Prepare
 
-### Right Now?
+#### Right Now?
 
 ### انجح كهربا
 
@@ -154,9 +154,11 @@ Different Stacks & Experiences
 
 ### How can You Prepare
 
-### in the Graduation Year?
+#### in the Graduation Year?
 
 ### Focus on What You Want
+
+#### Focus on What You Want
 
 The Specialization
 
@@ -191,7 +193,7 @@ $
 
 ### Focus on What Do You Want, and Prepare!
 
-### Focus on What You Want, and Prepare!
+#### Focus on What You Want, and Prepare!
 
 Big Companies
 Startups
@@ -228,7 +230,7 @@ Learn JavaScript
 
 ### How can You Prepare
 
-### in the Last Few Months?
+#### in the Last Few Months?
 
 ### Stick to a Plan!
 
@@ -270,7 +272,7 @@ Pramp: Practice makes Perfect
 
 ### How can You Prepare
 
-### in THE DAY?
+#### in THE DAY?
 
 ### Sleep Well
 

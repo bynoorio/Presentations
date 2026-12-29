@@ -2797,17 +2797,17 @@ Topics: Tech Job Market; Frontend Engineering; Backend Engineering; Software Eng
 
 #### www.linkedin.com/in/mohnoor94/
 
-### A Computer Engineer
+#### A Computer Engineer
 
 Graduated from the University of Jordan in 2017
 
-### An Intern
+#### An Intern
 
 - Software Engineering Internship in Samsung R&D Institute - Jordan (2017)
 
 - Software Engineering Internship in Atypon - Jordan (2017)
 
-### A Software Engineer
+#### A Software Engineer
 
 #### @Atypon
 
@@ -2817,13 +2817,13 @@ Graduated from the University of Jordan in 2017
 
 - Mid-Level FullStack Engineer (09/2018 - 08/2019)
 
-### A Software Engineer
+#### A Software Engineer
 
 #### @Amazon
 
 - Software Development Engineer (09/2019 - 11/2021)
 
-### A Software Engineer
+#### A Software Engineer
 
 #### @Expedia Group
 
@@ -2847,7 +2847,7 @@ Graduated from the University of Jordan in 2017
 
 ### 101 Software Engineering Interview, Soft Skills && Basics
 
-### Cracking the Tech Job Interview
+#### Cracking the Tech Job Interview
 
 ---
 
@@ -3075,17 +3075,17 @@ Topics: Technical Interview Preparation; Data Structures and Algorithms; Coding 
 
 #### www.linkedin.com/in/mohnoor94/
 
-### A Computer Engineer
+#### A Computer Engineer
 
 Graduated from the University of Jordan in 2017
 
-### An Intern
+#### An Intern
 
 - Software Engineering Internship in Samsung R&D Institute - Jordan (2017)
 
 - Software Engineering Internship in Atypon - Jordan (2017)
 
-### A Software Engineer
+#### A Software Engineer
 
 #### @Atypon
 
@@ -3095,13 +3095,13 @@ Graduated from the University of Jordan in 2017
 
 - Mid-Level FullStack Engineer (09/2018 - 08/2019)
 
-### A Software Engineer
+#### A Software Engineer
 
 #### @Amazon
 
 - Software Development Engineer (09/2019 - 11/2021)
 
-### A Software Engineer
+#### A Software Engineer
 
 #### @Expedia Group
 
@@ -3125,7 +3125,7 @@ Graduated from the University of Jordan in 2017
 
 ### How can You Prepare
 
-### Right Now?
+#### Right Now?
 
 ### انجح كهربا
 
@@ -3201,9 +3201,11 @@ Different Stacks & Experiences
 
 ### How can You Prepare
 
-### in the Graduation Year?
+#### in the Graduation Year?
 
 ### Focus on What You Want
+
+#### Focus on What You Want
 
 The Specialization
 
@@ -3238,7 +3240,7 @@ $
 
 ### Focus on What Do You Want, and Prepare!
 
-### Focus on What You Want, and Prepare!
+#### Focus on What You Want, and Prepare!
 
 Big Companies
 Startups
@@ -3275,7 +3277,7 @@ Learn JavaScript
 
 ### How can You Prepare
 
-### in the Last Few Months?
+#### in the Last Few Months?
 
 ### Stick to a Plan!
 
@@ -3317,7 +3319,7 @@ Pramp: Practice makes Perfect
 
 ### How can You Prepare
 
-### in THE DAY?
+#### in THE DAY?
 
 ### Sleep Well
 
@@ -3390,7 +3392,7 @@ Topics: Modern Java; Java 9 to 13; JShell; Java Platform Module System (JPMS); J
 
 ### Slides
 
-### Java Versions
+#### Java Versions
 
 Version
 Release Data
@@ -3465,7 +3467,7 @@ The next LTS version
 
 ### Java 9
 
-### JShell
+#### JShell
 
 - The Java Shell tool (JShell) is an interactive tool for learning the Java programming language and prototyping Java code.
 
@@ -3477,7 +3479,7 @@ The next LTS version
 
 - You can use Java to write scripts!
 
-### Modules
+#### Modules
 
 (Java 9 Platform Module System - JPMS)
 
@@ -3487,7 +3489,7 @@ The key new language element is the module:
 
 - a uniquely named, reusable group of related packages, as well as resources (such as images and XML files) and a module descriptor specifying.
 
-### Private interface Methods
+#### Private interface Methods
 
 ```
 public interface MyInterface {
@@ -3507,7 +3509,7 @@ public interface MyInterface {
 
 ```
 
-### Collection Factory Methods
+#### Collection Factory Methods
 
 ```
 
@@ -3516,7 +3518,7 @@ List<String> strings = List.of("first", "second");
 
 ```
 
-### More Resources
+#### More Resources
 
 - 9 new features in Java 9
 
@@ -3532,7 +3534,7 @@ List<String> strings = List.of("first", "second");
 
 ### Java 10
 
-### Local Variable Type Inference
+#### Local Variable Type Inference
 
 ```
 String message1 = "Good bye, Java 9";
@@ -3566,7 +3568,7 @@ var x = emp.getProjects.stream()
 
 ```
 
-### Container Awareness
+#### Container Awareness
 
 JVMs are now aware of being run in a Docker container and will extract container-specific configuration instead of querying the operating system itself.
 
@@ -3574,7 +3576,7 @@ JVMs are now aware of being run in a Docker container and will extract container
 
 This support is only available for Linux-based platforms
 
-### copyOf()
+#### copyOf()
 
 (Create Unmodifiable Collections)
 
@@ -3589,7 +3591,7 @@ List<Integer> copyList = List.copyOf(someIntList);
 
 - Any attempt to modify such a collection would result in java.lang.UnsupportedOperationException runtime exception.
 
-### toUnmodifiable###()
+#### toUnmodifiable###()
 
 - java.util.stream.Collectors get additional methods to collect a Stream into an unmodifiable List, Map or Set.
 
@@ -3602,7 +3604,7 @@ List<Integer> evenList = someIntList.stream()
 
 - Any attempt to modify such a collection would result in java.lang.UnsupportedOperationException runtime exception.
 
-### Time-Based Release Versioning
+#### Time-Based Release Versioning
 
 - A new Java release every six months starting from this version (Java 10 / 18.3).
 
@@ -3616,7 +3618,7 @@ List<Integer> evenList = someIntList.stream()
 
 - Java 11 (18.9) will be an LTS release.
 
-### More Resources
+#### More Resources
 
 - New Features in Java 10
 
@@ -3628,7 +3630,7 @@ List<Integer> evenList = someIntList.stream()
 
 #### The Current LTS Version
 
-### Oracle vs. Open JDK
+#### Oracle vs. Open JDK
 
 - Java 10 was the last free Oracle JDK release that we could use commercially without a license.
 
@@ -3636,7 +3638,7 @@ List<Integer> evenList = someIntList.stream()
 
 - Open JDK releases are still free and open-source.
 
-### New String Methods
+#### New String Methods
 
 - isBlank: Empty Strings and Strings with only white spaces are treated as blank.
 
@@ -3691,7 +3693,7 @@ System.out.println("=".repeat(10));   // ==========
 
 ```
 
-### New File Methods
+#### New File Methods
 
 - We can use the new readString and writeString static methods from the Files class.
 
@@ -3716,7 +3718,7 @@ public class StringMethods {
 
 ```
 
-### The not Predicate Method
+#### The not Predicate Method
 
 ```
 import java.util.List;
@@ -3743,7 +3745,7 @@ public class StringMethods {
 
 ```
 
-### More Resources
+#### More Resources
 
 - New Features in Java 11
 
@@ -3755,7 +3757,7 @@ public class StringMethods {
 
 ### Java 12
 
-### New String Methods
+#### New String Methods
 
 - indent: Adjusts the indentation of each line of this string based on the value of n.
 
@@ -3773,7 +3775,7 @@ System.out.println(text.indent(4));
 
 There are some other new methods, like transform.
 
-### File::mismatch Method
+#### File::mismatch Method
 
 - Finds and returns the position of the first mismatched byte in the content of two files, or -1L if there is no mismatch.
 
@@ -3800,7 +3802,7 @@ public class StringMethods {
 
 ```
 
-### More Resources
+#### More Resources
 
 - New Features in Java 12
 
@@ -3814,7 +3816,7 @@ public class StringMethods {
 
 Not a lot of finalized new features are introduced in Java 13.
 
-### More Resources
+#### More Resources
 
 - New Features in Java 13
 

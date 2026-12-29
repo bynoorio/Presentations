@@ -3775,7 +3775,7 @@ body:has(section.present:not(.stack) .cs:not(.p1)) .reveal .controls { color: va
 
 .stage.fin { position: relative; display: block; padding: 0; }
 .fin-ask { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 30px; transition: opacity 0.25s linear, transform 0.5s var(--ease); }
-.reveal .slides section.navy .fin-ask h1, .fin-ask .fin-mine { color: var(--ink); }
+.reveal .slides section.navy .fin-ask :is(h1, h2), .fin-ask .fin-mine { color: var(--ink); }
 .reveal .fin-ask .fin-mine { margin-top: 18px; font-size: 64px; font-weight: 700; opacity: 0; transform: translateY(24px); transition: opacity 0.2s linear, transform 0.6s var(--ease); }
 .fin:has(.outro-dare.visible) .fin-mine { opacity: 1; transform: none; transition-delay: 1.9s; }
 .fin:has(.br-t4.visible) .fin-ask { opacity: 0; transform: scale(0.96); }
@@ -4248,7 +4248,7 @@ body:has(section.present:not(.stack) .s1-sky:not(.p3)) .bb { color: var(--ink); 
 /* They share the .s1 base above: data-on, the student, the amber key. */
 
 /* The transcript */
-.reveal .d2-open h1 { position: absolute; left: 0; top: 170px; font-size: 158px; }
+.reveal .d2-open :is(h1, h2) { position: absolute; left: 0; top: 170px; font-size: 158px; }
 .d2-paper { position: absolute; right: 10px; top: 84px; width: 690px; height: 800px; padding: 40px 56px 0; box-sizing: border-box; background: #fff; box-shadow: 0 30px 60px rgba(20, 29, 56, 0.25); rotate: 2deg; }
 .d2-phead { padding-bottom: 26px; border-bottom: 6px solid var(--ink); }
 .d2-phead b { display: block; font-size: 50px; line-height: 1.1; font-weight: 800; letter-spacing: -0.03em; }
@@ -4449,7 +4449,7 @@ body:has(section.present:not(.stack) .s1-sky:not(.p3)) .bb { color: var(--ink); 
 /* ---------- The AI stack: the door ---------- */
 /* A guru post with all five words in one breath. The click is "See translation". */
 .reveal .ai-door .ai-lead { position: absolute; left: 0; top: 150px; font-size: 48px; }
-.reveal .ai-door h1 { position: absolute; left: 0; top: 226px; font-size: 142px; line-height: 1; white-space: nowrap; }
+.reveal .ai-door :is(h1, h2) { position: absolute; left: 0; top: 226px; font-size: 142px; line-height: 1; white-space: nowrap; }
 .reveal .slides section .ai-plain.fragment { display: block; margin-top: 14px; }
 .reveal .slides section .ai-plain.fragment.visible { transition-delay: 0.7s; }
 .ai-door .s1-key { color: #fff; } .ai-door .s1-key::before { background: var(--ink); inset: 0 -0.06em -0.02em; }
@@ -4591,7 +4591,7 @@ body:has(section.present:not(.stack) .ai-6.p4) .slide-meta .slide-path, body:has
 /* Bubbles beside a character: is-you points left, is-bot points right */
 .ev-say { position: absolute; z-index: 3; padding: 20px 32px; border-radius: 20px; font-size: 52px; line-height: 1.1; font-weight: 800; letter-spacing: -0.03em; white-space: nowrap; } .ev-say::after { content: ""; position: absolute; top: 50%; margin-top: -16px; border: 16px solid transparent; } .ev-say.is-you { background: #fff; color: var(--ink); } .ev-say.is-you::after { right: 100%; border-right-color: #fff; } .ev-say.is-bot { background: var(--amber); color: var(--ink); } .ev-say.is-bot::after { left: 100%; border-left-color: var(--amber); }
 /* 1. One habit, ten times */
-.reveal .mx1 h1 { position: absolute; left: 0; top: 250px; font-size: 172px; white-space: nowrap; } .reveal .slides section .mx-why.fragment { position: absolute; left: 0; top: 640px; width: 780px; font-size: 56px; line-height: 1.15; font-weight: 700; }
+.reveal .mx1 :is(h1, h2) { position: absolute; left: 0; top: 250px; font-size: 172px; white-space: nowrap; } .reveal .slides section .mx-why.fragment { position: absolute; left: 0; top: 640px; width: 780px; font-size: 56px; line-height: 1.15; font-weight: 700; }
 .mx-crowd { position: absolute; right: -40px; top: 120px; width: 840px; height: 820px; overflow: visible; color: var(--ink); } .mx-crowd .st-cap { fill: #fff; } .mx-crowd .st-tassel { stroke: #fff; } .mx-tmr rect { fill: #fff; } .mx-tmr text { font: 800 29px/1 var(--font); fill: var(--ink); letter-spacing: -0.02em; }
 .mx-kid { opacity: 0; } .mx-kid.is-first { opacity: 1; } .mx-tmr { opacity: 0; } .mx1.p2 :is(.mx-kid, .mx-tmr) { opacity: 1; } .mx1.p2 .mx-kid:not(.is-first) { animation: mx-pop 0.4s cubic-bezier(0.3, 1.5, 0.5, 1) calc(0.35s + var(--i) * 0.11s) backwards; transform-box: fill-box; transform-origin: 50% 100%; } .mx1.p2 .is-first .mx-tmr { animation: rise 0.3s var(--ease) 0.2s backwards; } @keyframes mx-pop { from { opacity: 0; transform: scale(0.2); } }
 .mx-one { right: 135px; top: 632px; background: var(--ink) !important; color: #fff !important; } .ev-say.is-you.mx-one::after { right: auto; left: 50%; margin: 0 0 0 -16px; top: 100%; border-color: transparent; border-top-color: var(--ink); }
