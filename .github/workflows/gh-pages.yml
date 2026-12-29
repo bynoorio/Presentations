@@ -32,3 +32,7 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./public
           cname: present.bynoor.io
+
+      - name: Notify IndexNow
+        continue-on-error: true
+        run: node scripts/ping-indexnow.mjs public

@@ -22,6 +22,7 @@ This site and bynoor.io describe one person. Every page uses the same person id 
 - `layouts/partials/reveal-hugo/end.html`: footer chrome on every talk, including the `speaking` link back to `bynoor.io/speaking/#<slug>` (or `bynoor.io/speaking/` when `speaker_page = false`). The bridge and the cable along the bottom (`.bb`, `.fw-cable`) start at 320px, after these links. If a link gets longer, move them too.
 - `/llms.txt` (`layouts/home.llms.txt`) lists every talk, `/llms-full.txt` (`layouts/home.llmsfull.txt`) combines every talk with cleaned slide text, and `/<talk>/index.md` (`layouts/section.talk.md`) is one talk as plain text (using `layouts/partials/talk-slides-md.html` to extract readable slide text without speaker notes or SVGs). They all link to `bynoor.io/llms.txt` and `bynoor.io/llms-full.txt`, which link back here. A talk needs `outputs = ["Reveal", "Talk"]`.
 - The dates in `sitemap.xml` come from Git: the last commit on any slide of the talk.
+- `scripts/ping-indexnow.mjs` uses `static/e428b636a5d9457b9f1b5b0d7c5c7bf6.txt` and runs in `.github/workflows/gh-pages.yml` after deploy to notify Bing and other IndexNow search engines.
 - `scripts/check-seo.mjs` checks all of this on every pull request (`.github/workflows/check.yml`). To run it here: `hugo --minify && node scripts/check-seo.mjs public`.
 - Old addresses (`static/new-java/` and the others) are an instant redirect with a canonical link. Do not add `noindex` to them.
 - What is left to do, mostly outside this repository, is in `docs/seo-ai-search-plan.md`.

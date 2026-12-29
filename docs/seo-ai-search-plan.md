@@ -18,20 +18,8 @@ The main work in this repository is done. How it works is in `AGENTS.md`. Most i
 
 ## Search Console and Bing
 
-- [ ] Check that `bynoor.io` is a domain property in Google Search Console and is in Bing Webmaster Tools, and that `https://present.bynoor.io/sitemap.xml` is submitted in both.
-
-## Cloudflare (optional)
-
-The old addresses already redirect with an instant refresh, which Google reads as a permanent redirect. A real 301 is more reliable for other tools. Match each path with and without the last slash:
-
-| Old path | New address |
-|---|---|
-| `/NewJava`, `/new-java` | `https://present.bynoor.io/java/` |
-| `/TechInterview`, `/tech-interview`, `/tech_interview` | `https://present.bynoor.io/interview/` |
-| `/TechJobMarket`, `/tech-job`, `/tech-job-market` | `https://present.bynoor.io/market/` |
+- [ ] `bynoor.io` already has a `google-site-verification` DNS TXT record at the apex. Confirm the domain property in Google Search Console, import or verify it in Bing Webmaster Tools, and submit `https://present.bynoor.io/sitemap.xml` in both.
 
 ## Other optional ideas
 
-- [ ] Cloudflare: serve `/<talk>/index.md` when a tool asks for `Accept: text/markdown`. Every talk page already links to that file, so this only saves a tool one step.
-- [ ] This repository: send new and changed pages to IndexNow (Bing and others) after a deploy in `gh-pages.yml`. It needs a key file on the site.
 - [ ] This repository: use one `<h1>` for each talk, and `<h2>` for the titles inside. Some styles select `h1`, so compare the slides before and after.
