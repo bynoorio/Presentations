@@ -34,6 +34,7 @@ This checklist tracks every improvement for search engines, AI search tools, and
   - `/TechInterview/`, `/tech-interview/`, `/tech_interview/` -> `/interview/`
   - `/TechJobMarket/`, `/tech-job/`, `/tech-job-market/` -> `/market/`
 - [ ] (`Search Console and Bing`) Verify `sc-domain:bynoor.io` as a domain property in Google Search Console and Bing Webmaster Tools, and submit `https://present.bynoor.io/sitemap.xml`.
+- [x] (`Presentations` / CI) Add automated build, SEO, Schema.org, AI search, redirect, and em-dash PR checks (`scripts/check-seo.mjs` and `.github/workflows/check.yml`).
 - [ ] (`Presentations` / CI) Optionally add an IndexNow ping step to `.github/workflows/gh-pages.yml` after verifying an IndexNow key file.
 
 ## Priority 4: Optional polish
@@ -42,3 +43,52 @@ This checklist tracks every improvement for search engines, AI search tools, and
 - [x] (`Presentations`) Add `About this talk & booking` and `bynoor.io` footer links to the mobile slide drawer and fix the mobile title suffix stripping in `assets/js/mobile-deck.js` and `assets/css/mobile-deck.css`.
 - [x] (`Presentations`) Fix Hugo's `.Site.AllPages` deprecation warning in `layouts/partials/layout/javascript.html`.
 - [ ] (`Presentations`) Audit and convert inner-slide `<h1>` tags to `<h2>` carefully where CSS selectors (`first-website.css:115`, `learn-right.css:3778,4251,4452,4594`, `noor-slides.css:90`) allow without visual changes.
+
+## Ready-to-apply external configs
+
+### 1. `bynoor.io` repo
+
+Add in `<head>` of `bynoor.io/speaking/` and `bynoor.io/ar/speaking/`:
+
+```html
+<link rel="alternate" type="text/plain" href="https://present.bynoor.io/llms.txt" title="All talks by Mohammad Noor Abu Khlaif, as plain text">
+<link rel="alternate" type="text/plain" href="https://present.bynoor.io/llms-full.txt" title="All talks by Mohammad Noor Abu Khlaif, full text">
+```
+
+Give each `Event` in `Person.performerIn` a stable `@id` and link it to its slide deck `@id` via `workFeatured`:
+
+```json
+{
+  "@type": "Event",
+  "@id": "https://bynoor.io/speaking/#event-first-website",
+  "name": "Al Hussein Technical University (HTU)",
+  "startDate": "2026-12-29",
+  "workFeatured": {
+    "@id": "https://present.bynoor.io/first-website/#talk"
+  }
+}
+```
+
+Dates to align on `bynoor.io`:
+- `first-website`: update homepage `datePublished` from `2026-12-27` to `2026-12-29` (matches `/speaking/` and `present.bynoor.io`).
+- `learn-right`: update `datePublished` from `2026-12` to `2026-12-19` (or confirm exact event day).
+- `ai-swe-2026`: confirm whether `2026-11-21` or `2026-11-24` is the canonical date and match both sites.
+
+### 2. Cloudflare rules for `present.bynoor.io`
+
+**301 Single Redirects** (replace the 8 meta-refresh pages at the edge):
+
+| Source path (matches exact or trailing slash) | Target URL | Status |
+|---|---|---|
+| `/NewJava`, `/NewJava/`, `/new-java`, `/new-java/` | `https://present.bynoor.io/java/` | 301 |
+| `/TechInterview`, `/TechInterview/`, `/tech-interview`, `/tech-interview/`, `/tech_interview`, `/tech_interview/` | `https://present.bynoor.io/interview/` | 301 |
+| `/TechJobMarket`, `/TechJobMarket/`, `/tech-job`, `/tech-job/`, `/tech-job-market`, `/tech-job-market/` | `https://present.bynoor.io/market/` | 301 |
+
+**Optional: Markdown content negotiation (Transform Rule: URL Rewrite):**
+- When `Hostname` equals `present.bynoor.io`, `http.request.headers["accept"][0]` contains `text/markdown`, and `URI Path` matches `^/(first-website|learn-right|ai-swe-2026|market|interview|java)/$`
+- Rewrite path dynamically to `concat(http.request.uri.path, "index.md")`.
+
+**Optional: HTTP `Link` and `Vary` response headers (Transform Rule: Modify Response Header):**
+- For `present.bynoor.io` talk pages:
+  - Set `Vary`: `Accept`
+  - Add `Link`: `<https://present.bynoor.io/llms.txt>; rel="alternate"; type="text/plain", <https://present.bynoor.io/llms-full.txt>; rel="alternate"; type="text/plain"`
