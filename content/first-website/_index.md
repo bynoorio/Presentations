@@ -1,7 +1,7 @@
 +++
 title = "Build Your First Real Website with AI: From Idea to Live URL"
 description = "From an empty folder to a live link. Git, GitHub, a plan, a skill, a connector, and one real website, built live."
-date = 2026-12-27
+date = 2026-12-29
 outputs = ["Reveal", "Talk"]
 url = "/first-website/"
 weight = 1

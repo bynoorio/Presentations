@@ -5,12 +5,15 @@ name = "Mohammad Noor Abu Khlaif"
 alternateName = ["محمد نور أبو خليف", "Noor Abu Khlaif", "Mohammad Noor AbuKhleif", "Mohammad Noor Abu Khleif", "Noor AbuKhleif", "Code with Noor", "mohnoor94", "bynoor.io", "@bynoor.io"]
 url = "https://bynoor.io/"
 speaking = "https://bynoor.io/speaking/"
+speakingAr = "https://bynoor.io/ar/speaking/"
 llms = "https://bynoor.io/llms.txt"
 llmsFull = "https://bynoor.io/llms-full.txt"
 image = "https://bynoor.io/profile-pic.webp"
 jobTitle = "Software Development Engineer III"
 employer = "Expedia Group"
 employerUrl = "https://www.expediagroup.com"
+city = "Amman"
+country = "JO"
 email = "hi@bynoor.io"
 sameAs = [
   "https://www.linkedin.com/in/mohnoor94",
