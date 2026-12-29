@@ -28,8 +28,6 @@ auto_animate_easing = "cubic-bezier(0.22, 1, 0.36, 1)"
 summary = "Build a real website with AI, live: plan it, build it, design it, save the data, and put it online with GitHub Pages."
 audience = "Students"
 event = "Al Hussein Technical University (HTU), Amman"
-# Remove this line when the talk is on bynoor.io/speaking/.
-speaker_page = false
 covers = [
   "You decide, AI types, you check: how to build with AI without gambling",
   "Git and GitHub from the first empty folder, with one commit for each step",
