@@ -21,9 +21,9 @@ This checklist tracks every improvement for search engines, AI search tools, and
 
 ## Priority 2: Rich AI search and LLM readability
 
-- [ ] (`Presentations`) Create `layouts/partials/talk-slides-md.html` to extract clean, readable slide text (headings, prose, lists, code and prompt blocks; stripping speaker notes, SVGs, scripts, styles, decorative stage props, and fixing `fw-chapter` split letters).
-- [ ] (`Presentations`) Upgrade `layouts/section.talk.md` to include the Arabic speaking page link (`https://bynoor.io/ar/speaking/#<slug>`), English/Arabic delivery note, `superseded_by` pointer, link to `llms-full.txt`, and the full cleaned `## Slides` section.
-- [ ] (`Presentations`) Add `LLMSFull` output format (`llms-full.txt`) in `config.toml`, `content/_index.md`, and `layouts/home.llmsfull.txt`, and update `layouts/home.llms.txt` to link to `llms-full.txt` and surface `superseded_by`.
+- [x] (`Presentations`) Create `layouts/partials/talk-slides-md.html` to extract clean, readable slide text (headings, prose, lists, code and prompt blocks; stripping speaker notes, SVGs, scripts, styles, decorative stage props, and fixing `fw-chapter` split letters).
+- [x] (`Presentations`) Upgrade `layouts/section.talk.md` to include the Arabic speaking page link (`https://bynoor.io/ar/speaking/#<slug>`), English/Arabic delivery note, `superseded_by` pointer, link to `llms-full.txt`, and the full cleaned `## Slides` section.
+- [x] (`Presentations`) Add `LLMSFull` output format (`llms-full.txt`) in `config.toml`, `content/_index.md`, and `layouts/home.llmsfull.txt`, and update `layouts/home.llms.txt` to link to `llms-full.txt` and surface `superseded_by`.
 - [ ] (`Cloudflare`) Configure Cloudflare content negotiation so requests with `Accept: text/markdown` to `/<slug>/` serve `/<slug>/index.md` (`Vary: Accept`), and add HTTP `Link` response headers pointing to `index.md` and `llms.txt`.
 
 ## Priority 3: Technical SEO and fast indexing

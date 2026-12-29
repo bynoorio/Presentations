@@ -25,6 +25,13 @@ mediaType = "text/plain"
 isPlainText = true
 root = true
 
+# /llms-full.txt: every talk with full slide text, for AI tools
+[outputFormats.LLMSFull]
+baseName = "llms-full"
+mediaType = "text/plain"
+isPlainText = true
+root = true
+
 # /<talk>/index.md: one talk as plain text, for AI tools
 [outputFormats.Talk]
 baseName = "index"

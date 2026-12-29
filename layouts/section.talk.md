@@ -15,6 +15,13 @@
 - Slides: {{ .Permalink }}
 {{- if ne $about.speaker_page false }}
 - About this talk: {{ $me.speaking }}#{{ path.Base .RelPermalink }}
+- In Arabic: {{ $me.speakingAr }}#{{ path.Base .RelPermalink }}
+{{- end }}
+- Languages available: Slides in English; delivered live in English or Arabic.
+{{- with $about.superseded_by -}}
+  {{- with site.GetPage . }}
+- Newer version: [{{ .Title }}]({{ with .OutputFormats.Get "Talk" }}{{ .Permalink }}{{ else }}{{ .Permalink }}{{ end }}) (slides: {{ .Permalink }})
+  {{- end -}}
 {{- end }}
 {{- with $about.guide }}
 - Free guide: {{ . }}
@@ -29,10 +36,19 @@
 {{- end }}
 {{- with .Params.topics }}
 Topics: {{ delimit . "; " }}
-{{ end }}
+{{- end }}
+{{ $slides := partial "talk-slides-md.html" . -}}
+{{- if $slides }}
+
+## Slides
+
+{{ $slides }}
+{{- end }}
+
 ## More
 
 - All talks: {{ site.Home.Permalink }}llms.txt
+- All talks with full slide text: {{ site.Home.Permalink }}llms-full.txt
 - About the speaker, in short: {{ $me.llms }}
 - About the speaker, in full: {{ $me.llmsFull }}
 - Invite {{ $me.name }} to speak: {{ $me.speaking }}
