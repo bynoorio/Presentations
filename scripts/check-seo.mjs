@@ -110,6 +110,12 @@ for (const slug of ["", ...slugs]) {
             /^\d{4}-\d{2}(-\d{2})?$/.test(talk.recordedAt.startDate),
             `${label}: event_date should look like 2026-11-24, or 2026-11 when the day is not known`
           );
+          if (talk.subjectOf) {
+            check(
+              talk.recordedAt["@id"] === `https://bynoor.io/speaking/#event-${slug}`,
+              `${label}: recordedAt @id should be https://bynoor.io/speaking/#event-${slug}`
+            );
+          }
         }
       }
 

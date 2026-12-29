@@ -160,13 +160,17 @@
   {{- /* The day of the event can differ from the day the slides went online. The city is the last part of the event. */ -}}
   {{- with $about.event -}}
     {{- $place := split . ", " -}}
-    {{- $talk = merge $talk (dict "recordedAt" (dict
+    {{- $event := dict
       "@type" "Event"
       "name" .
       "startDate" (or $about.event_date ($.Date.Format "2006-01-02"))
       "location" (dict "@type" "Place" "name" . "address" (dict "@type" "PostalAddress" "addressLocality" (index $place (sub (len $place) 1)) "addressCountry" (or $about.event_country $me.country)))
       "performer" $ref
-    )) -}}
+    -}}
+    {{- if ne $about.speaker_page false -}}
+      {{- $event = merge $event (dict "@id" (printf "%s#event-%s" $me.speaking $slug)) -}}
+    {{- end -}}
+    {{- $talk = merge $talk (dict "recordedAt" $event) -}}
   {{- end -}}
   {{- with $about.audience }}{{ $talk = merge $talk (dict "audience" (dict "@type" "Audience" "audienceType" .)) }}{{ end -}}
   {{- $crumbs := dict
