@@ -10,7 +10,7 @@ weight = 8
 <div class="stage">
   <div class="split bag-split">
     <div class="bag-copy">
-      <h1 class="t-huge"><span class="line"><span>Take this</span></span><span class="line"><span class="d1">home.</span></span></h1>
+      <h2 class="t-huge"><span class="line"><span>Take this</span></span><span class="line"><span class="d1">home.</span></span></h2>
       <p class="t-lead in d4">Five rules.<br>One small step tonight for each.</p>
       <p class="bag-zero in d6">Counting from 0. Obviously.</p>
     </div>

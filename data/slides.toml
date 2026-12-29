@@ -1,5 +1,5 @@
 practice = '''
-# Practice
+## Practice
 
 
 {{% fragment %}} **"Talk is cheap. Show me the code."** {{% /fragment %}}
@@ -9,7 +9,7 @@ practice = '''
 
 
 outro = '''
-# Questions
+## Questions
 {{% fragment %}} Don't You Dare {{% /fragment %}}
 
 <p><br><br><br></p>

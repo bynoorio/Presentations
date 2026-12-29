@@ -8,7 +8,7 @@ weight = 3
 {{< slide class="amber" >}}
 
 <div class="stage">
-  <h1 class="t-huge" style="font-size:184px;"><span class="line"><span>Needed before.</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.8s;">Essential now.</span></span></span></h1>
+  <h2 class="t-huge" style="font-size:184px;"><span class="line"><span>Needed before.</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.8s;">Essential now.</span></span></span></h2>
   <p class="t-lead in d4" style="max-width:34ch;">Three job basics AI made non-negotiable.</p>
 </div>
 

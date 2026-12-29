@@ -6,7 +6,7 @@ weight = 11
 {{< slide class="navy" >}}
 
 <div class="stage s1 fw fw-fin" data-play="300" data-step-fragments>
-  <h1 class="t-mega fw-fin-q"><span class="line"><span>Questions?</span></span></h1>
+  <h2 class="t-mega fw-fin-q"><span class="line"><span>Questions?</span></span></h2>
   <p class="fw-fin-me">Me first.</p>
   <div class="fw-fin-bar"><i></i><i></i><i></i><code>https://<span></span></code></div>
   <p class="t-big fw-fin-end">What will you <span class="s1-key">put here?</span></p>

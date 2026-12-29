@@ -8,7 +8,7 @@ weight = 6
 {{< slide class="navy" >}}
 
 <div class="stage">
-  <h1 class="t-huge"><span class="line"><span>What the job</span></span><span class="line"><span class="d1">looks like.</span></span></h1>
+  <h2 class="t-huge"><span class="line"><span>What the job</span></span><span class="line"><span class="d1">looks like.</span></span></h2>
   <p class="t-lead in d4" style="max-width:none;">Two stories from my work: <b>Java4Shell</b> and <b>EG Wizard.</b></p>
 </div>
 

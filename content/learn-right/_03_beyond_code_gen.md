@@ -8,7 +8,7 @@ weight = 5
 {{< slide class="amber" >}}
 
 <div class="stage s1 mx1" data-play="1100" data-step-fragments>
-  <h1 class="t-huge"><span class="line"><span>AI is a</span></span><span class="line"><span class="d2"><span class="mark" style="--md:0.85s;">multiplier.</span></span></span></h1>
+  <h2 class="t-huge"><span class="line"><span>AI is a</span></span><span class="line"><span class="d2"><span class="mark" style="--md:0.85s;">multiplier.</span></span></span></h2>
   <p class="t-lead mx-why fragment" data-fragment-index="1" data-step="2">Whatever habit you bring,<br>you get ten.</p>
 {{< ten-times >}}
   <span class="ev-say is-you mx-one" aria-hidden="true" data-on="1" data-off="2">I will start tomorrow.</span>

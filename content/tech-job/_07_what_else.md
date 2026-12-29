@@ -7,7 +7,7 @@ weight = 8
 
 {{% section %}}
 
-# What Else?
+## What Else?
 
 ---
 
@@ -17,6 +17,6 @@ weight = 8
 {{% fragment %}} **AI AI AI! (ML / AI / Gen AI)** {{% /fragment %}}
 
 
-# What Else?
+## What Else?
 
 {{% /section %}}

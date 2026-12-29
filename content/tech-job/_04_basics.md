@@ -7,11 +7,11 @@ weight = 5
 
 {{% section %}}
 
-# 101 Software Engineering
+## 101 Software Engineering
 
 ---
 
-# Required Basics (Takeaways)
+## Required Basics (Takeaways)
 {{% fragment %}} **Git & GitHub** {{% /fragment %}}
 {{% fragment %}} **Problem Solving (Data Structures & Algorithms)** {{% /fragment %}}
 {{% fragment %}} **X Programming Language** {{% /fragment %}}

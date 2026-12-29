@@ -7,18 +7,18 @@ weight = 4
 
 {{% section %}}
 
-# How can You Prepare
-## Right Now?
+## How can You Prepare
+### Right Now?
 
 ---
 
-# انجح كهربا
+## انجح كهربا
 
 ---
-# LinkedIn
+## LinkedIn
 ---
 
-# LinkedIn
+## LinkedIn
 
 {{% fragment %}} **Title** {{% /fragment %}}
 {{% fragment %}} **Bio** {{% /fragment %}}
@@ -32,17 +32,17 @@ weight = 4
 
 ---
 
-# LinkedIn
+## LinkedIn
 
 ####  www.linkedin.com/in/mohnoor94/
 
 ---
 
-# Build Your CV
+## Build Your CV
 
 ---
 
-# Build Your CV
+## Build Your CV
 {{% fragment %}} **One** and only One **Page** {{% /fragment %}}
 {{% fragment %}} **No Pictures** {{% /fragment %}}
 {{% fragment %}} **No Personal Information** (Religion, Age, Relationship Status, Gender, etc.) {{% /fragment %}}
@@ -54,39 +54,39 @@ weight = 4
 
 ---
 
-# Learn
+## Learn
 
 ---
 
-# Learn
+## Learn
 {{% fragment %}} **Git & GitHub** {{% /fragment %}}
 {{% fragment %}} **X Programming Language** {{% /fragment %}}
 {{% fragment %}} **Problem Solving** {{% /fragment %}}
 
 ---
 
-# Learn
+## Learn
 <img class="r-stretch" src="pics/cracking-the-coding-interview.png" alt="Cracking the Coding Interview">
 
-### Cracking the Coding Interview
+#### Cracking the Coding Interview
 
 ---
-# Learn
+## Learn
 <img class="r-stretch" src="pics/common-sense-guide-ds.jpg" alt="A Common-Sense Guide to Data Structures and Algorithms: Level Up Your Core Programming Skills">
 
-### A Common-Sense Guide to Data Structures and Algorithms
+#### A Common-Sense Guide to Data Structures and Algorithms
 
 
 ---
 
-# Focus on Your Projects
+## Focus on Your Projects
 {{% fragment %}} **Work in teams** {{% /fragment %}}
 {{% fragment %}} **Enjoy the process!** {{% /fragment %}}
 
 
 ---
 
-# Get Multiple Internships
+## Get Multiple Internships
 {{% fragment %}} **1-3 Real Internships** {{% /fragment %}}
 {{% fragment %}} Startups, Mid & Large Companies {{% /fragment %}}
 {{% fragment %}} Different Stacks & Experiences {{% /fragment %}}

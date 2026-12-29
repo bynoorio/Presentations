@@ -5,11 +5,11 @@ weight = 3
 
 {{% section %}}
 
-# Java 9
+## Java 9
 
 ---
 
-## JShell
+### JShell
 
 - The Java Shell tool (JShell) is an interactive tool for learning the Java programming language and prototyping Java code.
 - JShell is a Read-Evaluate-Print Loop (`REPL`), which evaluates declarations, statements, and expressions as they are entered and immediately shows the results.
@@ -19,7 +19,7 @@ weight = 3
 
 ---
 
-## Modules
+### Modules
 ##### (Java 9 Platform Module System - `JPMS`)
 
 - **Modularity adds a higher level of aggregation above `package`s.**
@@ -29,7 +29,7 @@ weight = 3
 
 ---
 
-## Private interface Methods
+### Private interface Methods
 
 ```java{}
 public interface MyInterface {
@@ -50,7 +50,7 @@ public interface MyInterface {
 
 ---
 
-## Collection Factory Methods
+### Collection Factory Methods
 
 ```java{}
 
@@ -61,7 +61,7 @@ List<String> strings = List.of("first", "second");
 
 ---
 
-## More Resources
+### More Resources
 
 - [9 new features in Java 9](https://www.pluralsight.com/blog/software-development/java-9-new-features)
 - [Java 9 Features with Examples](https://www.journaldev.com/13121/java-9-features-with-examples#repl)

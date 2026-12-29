@@ -11,7 +11,7 @@ weight = 6
   <div class="split rb-split">
     <div class="rb-copy">
       <p class="bc-kicker in">START TODAY · EVEN BEFORE A JOB</p>
-      <h1 class="t-huge"><span class="line"><span>Beyond</span></span><span class="line"><span class="d2"><span class="mark" style="--md:0.85s;">code.</span></span></span></h1>
+      <h2 class="t-huge"><span class="line"><span>Beyond</span></span><span class="line"><span class="d2"><span class="mark" style="--md:0.85s;">code.</span></span></span></h2>
       <p class="t-lead in d4">Not only for your IDE. Not only for a job. Practice this mindset everywhere.</p>
     </div>
     {{< robot-escape >}}

@@ -8,7 +8,7 @@ weight = 10
 {{< slide class="amber" >}}
 
 <div class="stage s1 fw fw-ship" data-play="900">
-  <h1 class="t-huge fw-h"><span class="line"><span>Phones out.</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.8s;">Again.</span></span></span></h1>
+  <h2 class="t-huge fw-h"><span class="line"><span>Phones out.</span></span><span class="line"><span class="d1"><span class="mark" style="--md:0.8s;">Again.</span></span></span></h2>
   <p class="fw-ship-p in d4">Open it. Post your project.</p>
   <div class="fw-ship-qr in d3">{{< fw-demo part="qr" >}}<b>{{< fw-demo >}}</b></div>
   <div class="fw-room" aria-hidden="true"><i style="--i:0;"></i><i style="--i:3;"></i><i style="--i:1;"></i><i style="--i:5;"></i><i style="--i:2;"></i><i style="--i:6;"></i></div>

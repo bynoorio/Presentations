@@ -5,7 +5,7 @@ weight = 2
 
 {{% section %}}
 
-## Java Versions
+### Java Versions
 
 ---
 

@@ -11,7 +11,7 @@ weight = 7
   <div class="split rb-split">
     <div class="rb-copy">
       <p class="bc-kicker in">ONE QUICK DETOUR</p>
-      <h1 class="t-huge"><span class="line"><span>Beyond</span></span><span class="line"><span class="d2"><span class="mark" style="--md:0.85s;">code.</span></span></span></h1>
+      <h2 class="t-huge"><span class="line"><span>Beyond</span></span><span class="line"><span class="d2"><span class="mark" style="--md:0.85s;">code.</span></span></span></h2>
       <p class="t-lead in d4">AI is not only for your IDE. Use it everywhere.</p>
     </div>
     {{< robot >}}

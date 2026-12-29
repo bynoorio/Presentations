@@ -7,17 +7,17 @@ weight = 5
 
 {{% section %}}
 
-# How can You Prepare
+## How can You Prepare
 
-## in the Graduation Year?
-
----
-
-# Focus on What You Want
+### in the Graduation Year?
 
 ---
 
 ## Focus on What You Want
+
+---
+
+### Focus on What You Want
 
 {{% fragment %}} The Specialization {{% /fragment %}}
 {{% fragment %}} The Tech Stack {{% /fragment %}}
@@ -27,11 +27,11 @@ weight = 5
 
 ---
 
-# Know the Difference
+## Know the Difference
 
 ---
 
-# Know the Difference
+## Know the Difference
 
 |     | Big Companies           | Startups                |
 |-----|-------------------------|-------------------------|
@@ -44,11 +44,11 @@ weight = 5
 
 ---
 
-# Focus on What Do You Want, and Prepare!
+## Focus on What Do You Want, and Prepare!
 
 ---
 
-## Focus on What You Want, and Prepare!
+### Focus on What You Want, and Prepare!
 
 |  | Big Companies | Startups |
 |--|-----------------------------|------------|
@@ -66,9 +66,9 @@ weight = 5
 
 ---
 
-# Learn JavaScript
+## Learn JavaScript
 <img class="r-stretch smaller-img" src="pics/js-course.png" alt="The Complete JavaScript Course 2022: From Zero to Expert!">
 
-### [The Complete JavaScript Course 2022: From Zero to Expert!](https://www.udemy.com/course/the-complete-javascript-course/)
+#### [The Complete JavaScript Course 2022: From Zero to Expert!](https://www.udemy.com/course/the-complete-javascript-course/)
 
 {{% /section %}}
