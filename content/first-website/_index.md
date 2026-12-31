@@ -27,6 +27,7 @@ auto_animate_easing = "cubic-bezier(0.22, 1, 0.36, 1)"
 [about]
 summary = "Build a real website with AI, live: plan it, build it, design it, save the data, and put it online with GitHub Pages."
 audience = "Students"
+format = "Workshop"
 event = "Al Hussein Technical University (HTU), Amman"
 covers = [
   "You decide, AI types, you check: how to build with AI without gambling",

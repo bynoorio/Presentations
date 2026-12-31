@@ -20,6 +20,7 @@ topics = ["Tech Job Market", "Frontend Engineering", "Backend Engineering", "Sof
 [about]
 summary = "What gets you hired in tech: frontend, backend, and other paths, the basics they all share, and career tips."
 audience = "Computer science students and early-career developers"
+event = "University of Jordan, Amman"
 covers = [
   "The basics for every path: Git and GitHub, problem solving, one programming language, and SQL",
   "Frontend: HTML, CSS, JavaScript, and one framework, such as React, Angular, or Vue",

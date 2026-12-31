@@ -34,7 +34,7 @@ covers = [
 {{< slide class="navy" >}}
 
 <div class="stage tight">
-  <div class="cover-top in"><span class="t-small">University of Jordan</span><span class="t-small">Amman, 2026</span></div>
+  <div class="cover-top in"><span class="t-small">IEEE SoftVerse · University of Jordan</span><span class="t-small">Amman, 2026</span></div>
   <div style="margin:auto 0;">
     <h1 class="t-big"><span class="line"><span>The AI-Augmented</span></span><span class="line"><span class="d1">Software Engineer</span></span></h1>
     <p class="t-lead in d4" style="margin-top:44px;"><span class="mark" style="--md:0.9s;">Beyond code generation.</span></p>

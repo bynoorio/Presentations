@@ -9,6 +9,9 @@
 {{- with $about.event }}
 - Event: {{ . }}
 {{- end }}
+{{- with $about.format }}
+- Format: {{ . }}
+{{- end }}
 {{- with $about.audience }}
 - Audience: {{ . }}
 {{- end }}

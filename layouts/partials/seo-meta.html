@@ -5,12 +5,19 @@
 {{- $home := site.Home.Permalink -}}
 {{- $about := .Params.about | default dict -}}
 
-{{- $title := printf "Tech Talks by %s | bynoor.io" $me.name -}}
-{{- $desc := printf "Slides from talks by %s, a software engineer and speaker in Amman, Jordan: AI for engineers, tech careers, interviews, and Java." $me.name -}}
+{{- $title := printf "AI & Tech Talks by %s | Amman, Jordan" $me.name -}}
+{{- $shareTitle := $title -}}
+{{- $desc := printf "AI and tech talks by %s, a software engineer, speaker and trainer in Amman, Jordan. Slides on AI, careers, interviews and Java." $me.name -}}
 {{- $slug := "home" -}}
 {{- if $isTalk -}}
-  {{- $title = printf "%s | %s" .Title $me.name -}}
-  {{- $desc = printf "%s By %s." (or $about.summary .Description) $me.name -}}
+  {{- /* Search results cut long titles, so the title stops at the first colon, like the homepage. Shared links keep all of it. */ -}}
+  {{- $title = printf "%s | %s" (index (split .Title ": ") 0) $me.name -}}
+  {{- $shareTitle = printf "%s | %s" .Title $me.name -}}
+  {{- $summary := or $about.summary .Description -}}
+  {{- $desc = printf "%s By %s." $summary $me.name -}}
+  {{- with partial "talk-event.html" . -}}
+    {{- $desc = printf "%s %s, %s." $summary .place (.month.Format "Jan 2006") -}}
+  {{- end -}}
   {{- $slug = path.Base .RelPermalink -}}
 {{- end -}}
 
@@ -43,7 +50,7 @@
 
 <meta property="og:type" content="{{ cond $isTalk "article" "website" }}">
 <meta property="og:site_name" content="Talks by {{ $me.name }}">
-<meta property="og:title" content="{{ $title }}">
+<meta property="og:title" content="{{ $shareTitle }}">
 <meta property="og:description" content="{{ $desc }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:locale" content="en_US">
@@ -63,7 +70,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@mohnoor94">
 <meta name="twitter:creator" content="@mohnoor94">
-<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:title" content="{{ $shareTitle }}">
 <meta name="twitter:description" content="{{ $desc }}">
 <meta name="twitter:image" content="{{ $image }}">
 <meta name="twitter:image:alt" content="{{ $imageAlt }}">

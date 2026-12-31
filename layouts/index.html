@@ -29,8 +29,10 @@
           <a class="talk{{ if eq $i 0 }} is-on{{ end }}" href="{{ .RelPermalink }}">
             <span class="title"><span>{{ index $parts 0 }}</span></span>
             <span class="meta">
-              {{- if gt .Date.Year 1 }}<time datetime="{{ .Date.Format "2006-01" }}">{{ .Date.Format "2006" }}</time>{{ end -}}
-              <span>{{ .Description }}</span>
+              {{- $event := partial "talk-event.html" . }}
+              {{- if $event }}<time datetime="{{ $event.month.Format "2006-01" }}">{{ $event.month.Format "Jan 2006" }}</time>
+              {{- else if gt .Date.Year 1 }}<time datetime="{{ .Date.Format "2006-01" }}">{{ .Date.Format "2006" }}</time>{{ end }}
+              <span>{{ with $event }}<span class="place">{{ .place }}</span> {{ end }}{{ .Description }}</span>
             </span>
           </a>
           {{- if eq $i 0 }}
@@ -44,7 +46,7 @@
     <footer class="bar">
       <p class="on-desktop"><kbd>Space</kbd> moves a talk forward. <kbd>?</kbd> shows every shortcut.</p>
       <p class="on-phone">Swipe to move through a talk.</p>
-      <p>Want one for your group? <a href="https://bynoor.io/speaking/">See my speaker page</a></p>
+      <p>I give AI and tech talks and workshops in Jordan. <a href="{{ hugo.Data.person.speaking }}">Invite me to speak or train</a> <a href="{{ hugo.Data.person.speakingAr }}" lang="ar" hreflang="ar" dir="rtl">بالعربية</a></p>
     </footer>
     {{ partial "remote" . }}
   </body>

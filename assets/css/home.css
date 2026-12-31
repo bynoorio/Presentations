@@ -58,6 +58,7 @@ footer.bar { padding: 20px 0 calc(clamp(20px, 3vh, 32px) + env(safe-area-inset-b
 }
 
 footer.bar a { text-decoration-color: var(--amber); }
+footer.bar a[lang="ar"] { margin-inline-end: 12px; }
 
 kbd {
   padding: 2px 8px;
@@ -102,7 +103,9 @@ main { flex: 1; display: grid; align-content: center; }
 .is-on .title span { background-size: 100% 100%; color: var(--ink); }
 
 .meta { display: flex; gap: 14px; margin-top: 8px; color: var(--soft); }
-.meta time { color: #fff; font-weight: 600; font-variant-numeric: tabular-nums; }
+.meta time { flex: none; color: #fff; font-weight: 600; font-variant-numeric: tabular-nums; }
+/* Where the talk was given, on its own line above the description. */
+.place { display: block; color: #fff; }
 
 /* ---------- The robot ---------- */
 
