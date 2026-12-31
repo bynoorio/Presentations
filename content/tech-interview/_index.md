@@ -20,6 +20,8 @@ topics = ["Technical Interview Preparation", "Data Structures and Algorithms", "
 [about]
 summary = "Prepare for tech interviews from university to the offer: LinkedIn, a one-page CV, internships, and mock interviews."
 audience = "University students and candidates"
+event = "University of Jordan, Amman"
+event_date = "2024-05"
 guide = "https://bynoor.io/technical-interview-preparation-kit/"
 covers = [
   "Right now: LinkedIn, a one-page CV, team projects, and internships",
