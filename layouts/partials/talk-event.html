@@ -1,0 +1,11 @@
+{{- /* Where and when a talk was given, for people to read: "place" and "month" (a time). Empty when the talk has no event. */ -}}
+{{- $about := .Params.about | default dict -}}
+{{- $out := dict -}}
+{{- with $about.event -}}
+  {{- $place := . -}}
+  {{- with $about.format }}{{ $place = printf "%s at %s" . $place }}{{ end -}}
+  {{- /* event_date can be only a month, such as 2026-11. */ -}}
+  {{- $day := or $about.event_date ($.Date.Format "2006-01-02") -}}
+  {{- $out = dict "place" $place "month" (time.AsTime (printf "%s-01" (substr $day 0 7))) -}}
+{{- end -}}
+{{- return $out -}}
